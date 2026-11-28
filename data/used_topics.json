@@ -1,25 +1,5 @@
 [
   {
-    "title": "OpenAI plans to buy Google's AI chips, The Information reports",
-    "category": "Breaking AI News",
-    "date": "2026-10-28"
-  },
-  {
-    "title": "Legora is building the agentic operating system for legal work",
-    "category": "AI Tools You Should Know",
-    "date": "2026-10-28"
-  },
-  {
-    "title": "Google Cloud brings production-ready AI to India's small and mid-sized businesses",
-    "category": "Breaking AI News",
-    "date": "2026-10-28"
-  },
-  {
-    "title": "Google launches Gemini 4 Carbon AI model with cybersecurity focus",
-    "category": "New AI Models",
-    "date": "2026-10-28"
-  },
-  {
     "title": "AI Search ads arrive in India as Google expands global rollout",
     "category": "Breaking AI News",
     "date": "2026-10-29"
@@ -588,5 +568,10 @@
     "title": "OpenAI countersues Apple over trade secrets as AI race heats up",
     "category": "Breaking AI News",
     "date": "2026-11-27"
+  },
+  {
+    "title": "'Planning India-made AI model for securities market': SEBI chairman Tuhin Kanta Pandey- Moneycontrol.com",
+    "category": "Trending Technology",
+    "date": "2026-11-28"
   }
 ]
