@@ -1,61 +1,80 @@
 {
-  "job_id": "2026-11-28-evening-1701",
-  "chosen": "'Planning India-made AI model for securities market': SEBI chairman Tuhin Kanta Pandey- Moneycontrol.com",
-  "reason": "SEBI's announcement of a specialized, India-made AI model for the securities market highlights a major push towards sovereign AI in financial tech and regulatory monitoring.",
+  "job_id": "2026-11-28-evening-1801",
+  "chosen": "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+  "reason": "It showcases a practical new tool built by a former Cursor engineer that transforms simple prompts into production-ready, formally verified code for developers.",
   "candidates": [
     {
-      "title": "'Planning India-made AI model for securities market': SEBI chairman Tuhin Kanta Pandey- Moneycontrol.com",
-      "score": 19.24,
+      "title": "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "score": 18.0,
       "kinds": [
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT18yZzJsanpRWHFrVWcySFh5OGJYWVVEc3BYUHVXOE43ODU4b011R051ODI3YnAwTUR4NnRxeVFTWUpBZU9MakVsSG1yLWxfd29SRmNCamM5VlJISUF2SFRQRnpvNkZXREF6V1ljaEZLNXFyUnNJOW5pYW5JeWZ5cC1iZTRCTlpHRUdKRWVyWTcxc0hXRXRSZUNyZUtTVnZyOUFGSkRveTBocGo2WXJFNTR5Sm1ESjd2bGd5S0pR?oc=5",
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS1RZMTlFYVc2NnVSVmhYNFNLdEdOZXZSd3JwTzF4TWtPaGxodkdveU82TjlEdlF6V19WbGFaWHhZdGNzU1NiTHgzQTNRVTdMOHZnWC1FcmVvemdHM1YxNkRES2d0dGxFU2t5R3dGcHo2RTg2RXBaWU1UQ0tkSFJ4ZnFKbzJPb2FhWjJZd1JieE05YTV3c1NIQ1UyQ3prWklOMzE2Tmh3eUlaM2hJbVZ4YmV1Nnc2S1dGSk9kb09NdnI5T1gzRDJRRVhkMGZGMU1ZSUVrYzRZQ1BmOUVWcG93bGpR?oc=5"
+        "https://github.com/DeadInternetStudios/100x-engineer-skill"
       ]
     },
     {
-      "title": "Meta Launches Instagram for TV in India: Watch Reels and Stories on the Big Screen",
-      "score": 20.88,
+      "title": "Instagram for TV launches in India: Here's how to watch Reels on Apple TV, Fire TV, Google TV",
+      "score": 20.63,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQlRqRFJDUlo5QmpxUEdyM0xuUGhJZUhiVFNaVEEtelpyTzdBSWhqM1o3c05Jb2NqcFdiWnlWWFdzVGY1ZTBwbWdUVUk5dkRQemduMm1xZmRyVWRsZml2YXNlckJocmt4UmJ4aDcxSjNkRXBaa2Z1dFJQSlE1NWdQcXlZQ1piR3p3TzFTcEFYeWRlbXFfNnFDQVZEdnFRY1gwQnU5SHZJWDhZdlVjTHEtakNiak4yeHhI?oc=5",
         "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcEJrM09BdkpCWTJXcmpnVkhVVkFqNFVQM3VSYnd0dlZYaVozckNISklqZzVPb3dNSk1tam1BQlZrRG5LZy1TRGIydENhUnA2YmtfZEhLRU1ncXZTMzhZRVZhVnUzUUNYOVJQWklqUTY0dmNrUzBVZzVjSHhGX3BrOHVCWDFueU5HOVBTWmFQOXhZakkyRVZfMW8yem5VR2xPbmJFcDVaZVA1MVNyUDB3cG9yWktCeFhabnhwQmJ6TEFZdlZ1WTVJRklEeE9ZS0lTZXk5NFhFOVhfZ2JDRnJaalZrNDV3cmtOYVlJ0gHwAUFVX3lxTFBwSHd0ZlVZeEJIYTlycm03X0FCVDRidndlWng2Z2VjdlpWaTMzb1lseWJZdU1yS2dsSTV0TGdkTzZ2bVhwUGVtS215ZXVER0luRjhjTVpwMjd2X0dscHFWaGlWX0V1UjJVZW9DMDlXdGxEUWpoQ2RKTWVvTHJNUzk0eG5SYmRPdm9FUVJoS295aUhiei1Rd25WYkVEN2l5dFZ1XzZHN2lvYWNOSjh3R3V3QThaU0dIck1Kak5NTGFYbDF2N1BLSkpTMkpRbGdSZ3dlbzJrSnlqcVlXbktYN2V1OTBfYmtjZUlqSFZZQTBOag?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOXRiS0dGQ1JZVVhVVjY1a2NLRFZGdHc0YlYySEdsLU1WRGdtRExkb0dnM090YmZqXzlZMHdSOFN4S3p6VERBLVQyTEJIamhtdUltVnYzUXlPWXpCZE5LeTJ3dkJDdVE2bHhYOG9jUkN3NFIzQW1IV2pERnl5dGp5SlFvZFZIbjhtQld5cUN4RjB0WlQxRldNaDQ1Ql9Xak1mczNLSDVKQ29OSXVnZks2M25DaTZZUdIBuwFBVV95cUxORlpNanVxMkpKbTBCR2tVNC1IVENHQU82V1BXd1lzVlN0MWZlTzM1ajNBa0pBTlpsRDdYNWxjZGxJQXJhS0ZuR2ZjeHZuS3Fib0pZLUpSYzFYUVRmV3RTcFJreGVqZEhkLWR5X1RfLThoanVYOTlRRERKYlVpSTczU0plN3BpVjhtZ3g5Umc4T3lWYmxpZlRQZmQzTkN4c0xWVW9BbER2WEwxRm5Iakk5aUFMUkRvUkZBWGg4?oc=5"
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQlRqRFJDUlo5QmpxUEdyM0xuUGhJZUhiVFNaVEEtelpyTzdBSWhqM1o3c05Jb2NqcFdiWnlWWFdzVGY1ZTBwbWdUVUk5dkRQemduMm1xZmRyVWRsZml2YXNlckJocmt4UmJ4aDcxSjNkRXBaa2Z1dFJQSlE1NWdQcXlZQ1piR3p3TzFTcEFYeWRlbXFfNnFDQVZEdnFRY1gwQnU5SHZJWDhZdlVjTHEtakNiak4yeHhI?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQlRqRFJDUlo5QmpxUEdyM0xuUGhJZUhiVFNaVEEtelpyTzdBSWhqM1o3c05Jb2NqcFdiWnlWWFdzVGY1ZTBwbWdUVUk5dkRQemduMm1xZmRyVWRsZml2YXNlckJocmt4UmJ4aDcxSjNkRXBaa2Z1dFJQSlE1NWdQcXlZQ1piR3p3TzFTcEFYeWRlbXFfNnFDQVZEdnFRY1gwQnU5SHZJWDhZdlVjTHEtakNiak4yeHhI?oc=5"
       ]
     },
     {
       "title": "ISRO invites Indian industry to develop human space flight analog simulation facility",
-      "score": 19.96,
+      "score": 21.71,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS28tWDJ6eXJDN1FNRUdDOGZBRHlFMjNvZDdkcGVZemhKRlZGc0V3VXBtTzczM0F3YWNydkJuYVhSd0ZNUjFQZjA3dGMzNy1TaXF6QmNMZjg4RjhtZ0tCOXY4ZTJJVFctYjJvU1VUdnNiVnNaR3JnanNscThobzVGeWstSE9RdzhaN0xTX3lpTlZzeWhVaFdBSHNYREt3RXhqZjF1dDF6RjNPNGdNckxlMC1NRjNhVHJVWGNmbFNzQTN1dTNQU1pTeDdWbWo4OTg2dkNETXZELXlFTEV5LXVVRNIB5wFBVV95cUxOQmQzX01jQmg1UUdGQ0xBNzVqelJ5dmtuYW0zNzJnaWRzdFdWZzRaQW5GOUhqNVFkd1JlVXdqQkM1dUJpZVA2Zk91SFlGUjZucEc3NFRLR1N0cmc5M00zcnJhRE1OWWw3SmNlbDVUc1JrcGw5bzllVk5WNXlhUmlvN0ZqdEdTd1hSdEhRVVNNNmgtYTAwZ2VJcFhqcnEyZ3B6NzdZUThZMkdpc3VOVUhNRjBacFdMeFlCeWVNbVh0QmxhM2pwcmxPVkFpYjBjNG5sZ1BEZm1zYkh0Z3l1bm50M3ZfTmVvZFk?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTHNQREl3ZGQwOGVwaHBvemZaRWFoTHlJczkyZWVpVW9kZ0llck5CaGJldzRqd3l6d005TmQ4MFN1aUQydkUxUFVCR2NBVERvcXlncDBmN3U2WlJrVDNIbnRBaThMd3pDcjdlY2hZd3NQRkUtQWVPUFo5WTkxaDRpVm5HejlDbWhXd3JKNVRHNnp2X00xQ3AxYlhZN29TeGI1SmdZ?oc=5"
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTHNQREl3ZGQwOGVwaHBvemZaRWFoTHlJczkyZWVpVW9kZ0llck5CaGJldzRqd3l6d005TmQ4MFN1aUQydkUxUFVCR2NBVERvcXlncDBmN3U2WlJrVDNIbnRBaThMd3pDcjdlY2hZd3NQRkUtQWVPUFo5WTkxaDRpVm5HejlDbWhXd3JKNVRHNnp2X00xQ3AxYlhZN29TeGI1SmdZ?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS28tWDJ6eXJDN1FNRUdDOGZBRHlFMjNvZDdkcGVZemhKRlZGc0V3VXBtTzczM0F3YWNydkJuYVhSd0ZNUjFQZjA3dGMzNy1TaXF6QmNMZjg4RjhtZ0tCOXY4ZTJJVFctYjJvU1VUdnNiVnNaR3JnanNscThobzVGeWstSE9RdzhaN0xTX3lpTlZzeWhVaFdBSHNYREt3RXhqZjF1dDF6RjNPNGdNckxlMC1NRjNhVHJVWGNmbFNzQTN1dTNQU1pTeDdWbWo4OTg2dkNETXZELXlFTEV5LXVVRNIB5wFBVV95cUxOQmQzX01jQmg1UUdGQ0xBNzVqelJ5dmtuYW0zNzJnaWRzdFdWZzRaQW5GOUhqNVFkd1JlVXdqQkM1dUJpZVA2Zk91SFlGUjZucEc3NFRLR1N0cmc5M00zcnJhRE1OWWw3SmNlbDVUc1JrcGw5bzllVk5WNXlhUmlvN0ZqdEdTd1hSdEhRVVNNNmgtYTAwZ2VJcFhqcnEyZ3B6NzdZUThZMkdpc3VOVUhNRjBacFdMeFlCeWVNbVh0QmxhM2pwcmxPVkFpYjBjNG5sZ1BEZm1zYkh0Z3l1bm50M3ZfTmVvZFk?oc=5"
+      ]
+    },
+    {
+      "title": "HDFC Bank UPI SMS alert changes from January 1, 2027: Bank won’t send alerts for these UPI transactions",
+      "score": 23.61,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSTBYcFNwV3ViNWNaMEJLMkM1M2UtVHVnUmtiT0l3SFNlanVWUXVxdzg5UjRUeGl3RUZSczl0TGEzODZDMDZHNmlSa24zLVFlQ0hBS1hjczNPLVlGbEVjdGVqOUFmY09aS0Z5cmQ5TFlwaFJFYzROaUN6UUtWa0wwMmg1X3V1c05QS3BBbDQ0UnJKWE1nY1VwSWlua2RnZVpCM0pZQnlyZ3BoT0pnMzU3VENfcG5MdDA2UlIxMy1JZEJ2dV9CeWdueUpKMXRaeUJ2SlYtT1pUWDhHaDRvc0dUdm1neVJmU01MaVRsd1FCWXNpQ0hyRHJadVMzN0ljX3pUZDFxandR0gH_AUFVX3lxTE8zanI3MTg0WU1qXzZINlFiQ25ERGhSc25UUlBIVUotcEtfRGhvU2dpTl9oMFB6eV9pTHNNXzdrd3Y4Qk41a2dYYWFIUzdpODVRMjRxc29sSEhwUFpEVEVTdmZrVkxXcGhPSzNjbnROa3BmWTJOZlVCLWhiWnRQLUxzeEpoTzI1TXgzbXJIVmtuMUVKTDQzc3dDbnRfaXBOTHhKODAyTUpfT09Gbkprdi1xdzNoMzdPaEJVbjNjRmN1ZVBVMmlzU1d6OS01TFVZWVFnLV9ZMDZOZERqV0dJUm9DbmtaMVlUbE12SUxDaVpUSTNRUkRhUVREaXNSaVZLYw?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0NFODF2aDNVZXgzQWJmY3R1VXFLblFCbXFOOG9uVHFjSzUxWWNnektmUEJTQTBRbkZVczdMd3RnTXhjSzBkbHJ3M3BTLWw5ZnhXSmtCYXJ4UWt2Mk95WEFzcHNvLUJiZTdrT1hGWHktWnRYM29fWkJVREt0NUVHa21kSWZ6Y1B4VS1DZUxvaS1ZZENIVy1LTklFY00tTFhqUURkM2w1QkZQdzRzc0RlYWR0SVBTeFBh?oc=5",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR282Z1JubFVSOGtYZUNOY00zUllpZUtYazliZUNEcGRvWi0xRHNvUmswaWtUSGtVU1VORHlRRzQzbDBRUWFCU1BuMkdRc2VsZExKMzd3TzVPRmdFUVotdnc3ajdBTlFHQXZNWTBENklxTXdGbGxHRlZvR08zVjVBbXdYelJ1WlZTeWR1ZDNJUEFoZnhWUUp5MTJGRHc0VGhMbXIzc3hjWXVJbEVfVU05ZTRsYkxaS1k1d21LVzJvNXZ5czVaU2NnU1pBVlVPdVZSMVgwdXRB0gHbAUFVX3lxTE1oUTltUkdJcDFyeUV4ckxDR0QwSGNTNWtKdndsNW9JeTBteElOQTI2R0NraGhscUpSUHhFcHpNX1VjQUEybVNGbTZUN1NkN2hHaTNWMjRiV3JNTlBuTFhlZlk0R0t6NExiODdaTXBjcGlWdnduZkhOQzgzVXRHMXo2cnViRGVWUzIwYmZQeTR0TW4yNTZDRFZFOGZleHE4TDVzQnVacUE1YW1DOFdfZklnQ3BJUzlGMjllQjl0dGwwY3lwSlJHQ0RVUU10b2VrekNuREFGdEZRVW5tVQ?oc=5"
       ]
     },
     {
       "title": "UPI Payments to Remain Free for Consumers: Govt",
-      "score": 19.37,
+      "score": 21.12,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdE1jXzVwUUthTE5oamRLSi13Z04wUzc5aUxuMEJGWXNFZ2hvaHlzVjVqOFR6aXFyWlpvVDBSaFlLekNnZnk2Qm1hNkJQTnVtcm5uOXIxVDJHZzdHRmxxR0xnWXk1Z3huVkxNQ1ZZOVFIc1otWFB1d1hUVEI?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ24yTU9RNGVfMkdqclBGaFZhVlFlREotZmItWGJ1a3BGNVBvZlQ0SjBfa0NIU1ltNFpvb3o5REJsOUdtbVJiZ01YNkctdzdFU3VlNVlacHF0OWEwaHRkZmdoekJaWDJzRXAyYnJTWGVSLTRPdWRMRGtxQVlJdVliYW1zYTNpZ2I0THpSbjZlcXhjVVU?oc=5"
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ24yTU9RNGVfMkdqclBGaFZhVlFlREotZmItWGJ1a3BGNVBvZlQ0SjBfa0NIU1ltNFpvb3o5REJsOUdtbVJiZ01YNkctdzdFU3VlNVlacHF0OWEwaHRkZmdoekJaWDJzRXAyYnJTWGVSLTRPdWRMRGtxQVlJdVliYW1zYTNpZ2I0THpSbjZlcXhjVVU?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdE1jXzVwUUthTE5oamRLSi13Z04wUzc5aUxuMEJGWXNFZ2hvaHlzVjVqOFR6aXFyWlpvVDBSaFlLekNnZnk2Qm1hNkJQTnVtcm5uOXIxVDJHZzdHRmxxR0xnWXk1Z3huVkxNQ1ZZOVFIc1otWFB1d1hUVEI?oc=5"
       ]
     },
     {
       "title": "Nvidia Said to Slash Gaming GPU Allocations 20-30% as RTX 50 Supply Tightens Ahead of Black Friday",
-      "score": 21.14,
+      "score": 20.89,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -67,8 +86,9 @@
     },
     {
       "title": "Checks and Balance newsletter: How GTA helped build the AI revolution",
-      "score": 19.93,
+      "score": 19.68,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -79,22 +99,21 @@
       ]
     },
     {
-      "title": "HDFC Bank UPI SMS alert changes from January 1, 2027: Bank won’t send alerts for these UPI transactions",
-      "score": 21.86,
+      "title": "From collaborating with NASA and the US Army to building indigenous aerospace technology in India. Dr. Prithwish Kundu, who previously worked at the US-based Argonne National Laboratory, returned to India and went on to develop indigenous aerospace",
+      "score": 17.64,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSTBYcFNwV3ViNWNaMEJLMkM1M2UtVHVnUmtiT0l3SFNlanVWUXVxdzg5UjRUeGl3RUZSczl0TGEzODZDMDZHNmlSa24zLVFlQ0hBS1hjczNPLVlGbEVjdGVqOUFmY09aS0Z5cmQ5TFlwaFJFYzROaUN6UUtWa0wwMmg1X3V1c05QS3BBbDQ0UnJKWE1nY1VwSWlua2RnZVpCM0pZQnlyZ3BoT0pnMzU3VENfcG5MdDA2UlIxMy1JZEJ2dV9CeWdueUpKMXRaeUJ2SlYtT1pUWDhHaDRvc0dUdm1neVJmU01MaVRsd1FCWXNpQ0hyRHJadVMzN0ljX3pUZDFxandR0gH_AUFVX3lxTE8zanI3MTg0WU1qXzZINlFiQ25ERGhSc25UUlBIVUotcEtfRGhvU2dpTl9oMFB6eV9pTHNNXzdrd3Y4Qk41a2dYYWFIUzdpODVRMjRxc29sSEhwUFpEVEVTdmZrVkxXcGhPSzNjbnROa3BmWTJOZlVCLWhiWnRQLUxzeEpoTzI1TXgzbXJIVmtuMUVKTDQzc3dDbnRfaXBOTHhKODAyTUpfT09Gbkprdi1xdzNoMzdPaEJVbjNjRmN1ZVBVMmlzU1d6OS01TFVZWVFnLV9ZMDZOZERqV0dJUm9DbmtaMVlUbE12SUxDaVpUSTNRUkRhUVREaXNSaVZLYw?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0NFODF2aDNVZXgzQWJmY3R1VXFLblFCbXFOOG9uVHFjSzUxWWNnektmUEJTQTBRbkZVczdMd3RnTXhjSzBkbHJ3M3BTLWw5ZnhXSmtCYXJ4UWt2Mk95WEFzcHNvLUJiZTdrT1hGWHktWnRYM29fWkJVREt0NUVHa21kSWZ6Y1B4VS1DZUxvaS1ZZENIVy1LTklFY00tTFhqUURkM2w1QkZQdzRzc0RlYWR0SVBTeFBh?oc=5",
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR282Z1JubFVSOGtYZUNOY00zUllpZUtYazliZUNEcGRvWi0xRHNvUmswaWtUSGtVU1VORHlRRzQzbDBRUWFCU1BuMkdRc2VsZExKMzd3TzVPRmdFUVotdnc3ajdBTlFHQXZNWTBENklxTXdGbGxHRlZvR08zVjVBbXdYelJ1WlZTeWR1ZDNJUEFoZnhWUUp5MTJGRHc0VGhMbXIzc3hjWXVJbEVfVU05ZTRsYkxaS1k1d21LVzJvNXZ5czVaU2NnU1pBVlVPdVZSMVgwdXRB0gHbAUFVX3lxTE1oUTltUkdJcDFyeUV4ckxDR0QwSGNTNWtKdndsNW9JeTBteElOQTI2R0NraGhscUpSUHhFcHpNX1VjQUEybVNGbTZUN1NkN2hHaTNWMjRiV3JNTlBuTFhlZlk0R0t6NExiODdaTXBjcGlWdnduZkhOQzgzVXRHMXo2cnViRGVWUzIwYmZQeTR0TW4yNTZDRFZFOGZleHE4TDVzQnVacUE1YW1DOFdfZklnQ3BJUzlGMjllQjl0dGwwY3lwSlJHQ0RVUU10b2VrekNuREFGdEZRVW5tVQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnYTBsOVhGQjBlaGcwLXJOcXk1WXFucUFJS3ZNcmVjbkZvMVVDWWFrT0ZxQlluNlFEa3MwVVdROC1wejZ4Z2JvM3FjNnVWOHgzSEE?oc=5"
       ]
     },
     {
       "title": "M5 MacBook Air Falls to $999 as Black Friday Discounts Erase Apple's June Price Hike",
-      "score": 18.85,
+      "score": 18.6,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -105,33 +124,8 @@
       ]
     },
     {
-      "title": "Denmark Foreign Minister's Bengaluru visit focuses on tapping India's tech talent, expanding cooperation",
-      "score": 18.51,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOT3p4eENDRzRjV1N1S0Y3RW1LeWt2N0k5TzNEd3hzWXpmT1RJcFhJWng4cDQ4T19zdGE5Q0VMaXlJOENDR3AySTNSZWY5N29TM0JQeTdDMlpYalRlWUdrbVJib0xaNFB0ME5LVHlCNGFteEN6bjBhbTRuWFRlVDBCRVViVHY2UzNVTFZnMUNQVW5ZQUNIcnRPNWJ6NnA5SDVfcUl5V0JsSGxRRW9hUHl4NE1vUVZIM2hQUmpGelotcllpTkFoVVQ3a09HOV82UlJvZm45Y0pXZ180S2xzTDRQdTUxUV8xNnBvMGFudU9ESnNMS1pkZllF?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPekVLWGI0REJwRjNpR0lFN1BwU1pNVlNwZElWRzUxLUlfRUVyeDVEVUhBcE01VmlNMWs3Y1Vzc0xGS1RRRnpEbkV0NDVoQkFxSTh5cmZiMi1qTjRTQV8zQ0JMNDRmWk50Z0QtSzhCWlEzMVlTUVJxREZ4VkxINTlWS3I2UkUtZ3ZfLXdEVFBickdfRjMyV1JXQnNzbUstU3VrTWJqbl9R?oc=5"
-      ]
-    },
-    {
-      "title": "Realme 17 Ultra India Launch Tipped With 200MP Camera, 120x Zoom and 9,000mAh Battery",
-      "score": 21.74,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQVV5MVNZaFBUejhocFpyeWtjVjdqRUlFNW5KMUdiSmtyNkRENUstLXh2elZHdzZHWFFFY2tiRDhwcEhLdTc2T3J1S2tTU0NtMzhxaHMweGpfSnRtLWhENFZIRXBEMjRtSEFtNFJWVkJ6VW9OeExQeWR0ZFVSNUdRSVFVMnk5dEF2YS1GSjlZU1BtWGd0bnVRZUVvM1JES3ZEX3Y3S1J1dkw2QzZiRWhwckNPb2U?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUG5jZzIyNE1oNW5RMmkzUlR2ajJDMUtxd1hLZTRvTmswdWRJMFRiNFVrVFcxeVRDMkVGNFlhaHhzUWRKWWxQMGdYak1BLS1rcThRMnFWRUVKemtUd2ZOdi1WZ3NGSFlYSDdOS1p4THZuX1E4cEJBcG9BeHFOM0Fua3RvTXhnTElRRjN3NE16WEdxUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbF9kblRPc2Z0VW9HcDBEdFVQYi15VkgyZnUwSUxwdFVQczVoVlFJMUJST2ZZUjJyUkhzR0VQcE9GalRWd3pERGw2T05vOWJNcmliZGRXZDZITnM4Y0RyOXVwa2h6V2Y2ay03bU5aZHJkUDVVdXhzOXc1bExIQ3ZKTk9uajNhb1k?oc=5"
-      ]
-    },
-    {
       "title": "HMD Rise Launched in India: Specs, Features & Price",
-      "score": 18.9,
+      "score": 18.65,
       "kinds": [
         "news"
       ],
@@ -142,16 +136,25 @@
       ]
     },
     {
-      "title": "Full Forged Carbon x Red Frame! Ninja H2 [Webike Festival 2026 Custom Contest Entry]",
-      "score": 19.55,
+      "title": "India GDP Growth at 7.8% Does Not Guarantee Stock Gains",
+      "score": 17.62,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFJta2FBdVNhaFZISklCaWY1UUljcEZmUmh1WDA0UlpfWGRwUS10SHFYS0Y3Q1NSSk1oNDJCaWVPM3I2RjlpQWJlTDhKZ1ZZNDUyY1J3cmtSSUdTeTF2Y1hsMHZZWFRlMmRXWXEzblhsYWtJbEp4elhkcy1iNTZVMHItTHgyMExKMkp1Y1JJc0IzSzhwNXZ1QU95cXlUNVl4WXZQdkdReXNvYXRZTzBWanlEWTZsWHlC?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFJta2FBdVNhaFZISklCaWY1UUljcEZmUmh1WDA0UlpfWGRwUS10SHFYS0Y3Q1NSSk1oNDJCaWVPM3I2RjlpQWJlTDhKZ1ZZNDUyY1J3cmtSSUdTeTF2Y1hsMHZZWFRlMmRXWXEzblhsYWtJbEp4elhkcy1iNTZVMHItTHgyMExKMkp1Y1JJc0IzSzhwNXZ1QU95cXlUNVl4WXZQdkdReXNvYXRZTzBWanlEWTZsWHlC?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFJta2FBdVNhaFZISklCaWY1UUljcEZmUmh1WDA0UlpfWGRwUS10SHFYS0Y3Q1NSSk1oNDJCaWVPM3I2RjlpQWJlTDhKZ1ZZNDUyY1J3cmtSSUdTeTF2Y1hsMHZZWFRlMmRXWXEzblhsYWtJbEp4elhkcy1iNTZVMHItTHgyMExKMkp1Y1JJc0IzSzhwNXZ1QU95cXlUNVl4WXZQdkdReXNvYXRZTzBWanlEWTZsWHlC?oc=5"
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnZXRXZUeVpLTm4zLUotR2Z2SWZ5QmdKa2Y5WGg0T2Q3WkhyVTE2al9HNGNWME1DbWNaU0lQUzJabTVtWF9BRDRQYjZnYjUydFV1azdodWpZdUZrOFotdFRGVTRuUFhHc09hTFZhc29NQncwYVA0alF1Slp3eW9kcFp5S0lxc2lzQ25tWGgwYUprNlEwRVZUMWVQYjBJYkNET0Y0cg?oc=5"
+      ]
+    },
+    {
+      "title": "Reliable Ventures India Ltd Discloses Promoter 19.58% Share Deal",
+      "score": 17.68,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVg0cnp3TnlsMWt3RWs0YlZTM0hDc25vUGluY1ZuYTQtb0tLUERjaWdqdE5uRGFGZUo4WjloNk9aaGJNY2VSNnFZTEowdjBRUno5em5qUlp6aGVYWldRVTMxNXZLalhuZm9XOXRVcl9uSnB5Qk8tN0p5V0NkbU1tWGV5NGV2dkN5RVlGYkktUU44WEZib09pY0lHU085ZWlxOXBfR1JSMEZ4T0hYT3lF?oc=5"
       ]
     }
   ]
