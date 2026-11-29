@@ -583,5 +583,10 @@
     "title": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
     "category": "Build With AI",
     "date": "2026-11-29"
+  },
+  {
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "category": "AI Tools You Should Know",
+    "date": "2026-11-29"
   }
 ]
