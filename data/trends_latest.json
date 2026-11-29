@@ -1,50 +1,33 @@
 {
-  "job_id": "2026-11-29-evening-1801",
-  "chosen": "Google launches Gemini-powered ad solutions for Indian businesses",
-  "reason": "Google's launch of localized Gemini-powered ad solutions offers actionable AI tools tailored for Indian businesses and creators looking to automate and optimize their marketing workflows.",
+  "job_id": "2026-11-30-morning-0059",
+  "chosen": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+  "reason": "This impressive open-source project showcases running an LLM on bare-metal OS built entirely in pure assembly language with zero external dependencies, making it a mind-blowing feat for AI developers and tech enthusiasts.",
   "candidates": [
     {
-      "title": "Google launches Gemini-powered ad solutions for Indian businesses",
-      "score": 19.33,
+      "title": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "score": 18.0,
       "kinds": [
-        "backlog",
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxORGVQQWwxeHZBYkJlVHFUN1FiRHJJR3BUNmV2VUoxTVBScklQVzA1V3VVUTRwWTZuRUFVYWVkZDh4clAtaVRWeTFrNjZQbURQRDExbmJTc3FmSU8wby0yRWN2RDJIWTJQWWZxY1M0UVVJQ0N0OThiLVJNVDBZeWEyQlJ0T0F2ckg5RTFwNEVvdmtmcUhvQkNFWU9veVc?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxORGVQQWwxeHZBYkJlVHFUN1FiRHJJR3BUNmV2VUoxTVBScklQVzA1V3VVUTRwWTZuRUFVYWVkZDh4clAtaVRWeTFrNjZQbURQRDExbmJTc3FmSU8wby0yRWN2RDJIWTJQWWZxY1M0UVVJQ0N0OThiLVJNVDBZeWEyQlJ0T0F2ckg5RTFwNEVvdmtmcUhvQkNFWU9veVc?oc=5"
+        "https://github.com/alesha-pro/llm.asm"
       ]
     },
     {
-      "title": "AI-Driven Chip Shortage Pushes Up Consumer Electronics Prices in India: Finance Ministry",
-      "score": 21.83,
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "score": 18.21,
       "kinds": [
-        "backlog",
-        "news"
+        "community"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUjJZX2JxWW4xTTI1LXFsRVZkX1d2SEZyLVgzV0Jka0ZaRWthRXZrSzJXNDRCSzZSVlZuTGJMRW9naVY3aHJNZU8xT3VLN2Q2aFVnWHY0d1JRbFZ0cDBrTUE2Q3J3QjlTamhNMXdwM2VROWltS2kyYk5uNTZrU2ZObEFzdjRmTlQ3WkstTE01SkFad0pvOE90TDZrdVVieEVVRFJqRWZmVTF5YTVaZ0JiU3RQT0RYY2YzYVdGeXpOM3pxSzJQQm8xSUJBR0duRmFPbEHSAdcBQVVfeXFMT3FnRXVIWUdHSUhFdDNtMXVxWXhRRkp2Nm1UZWluclg1TmFJTm9vLVJKQUVwTkRLMFA2dUItMERicWlnWWc5VllwT3kxeHJRS1dhd3BwdlluN2Z6YWpFZmZTR3JjQlRDTjdiTkhSM2NuOExwMU9yOVVLQW5HWURJbk45U1M5Z2VxVko2bU9GSHo1QzM2bGNyaDJlUkdOLVlaeFliV1l4eTFOUUdsM0RQaGZfNWFobExJQ2I5WjBqcjhFV1htakJEU1BSd3hkVmRfSEt0S3Q2aGs?oc=5",
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzFBTzNmSzIyWHVvQjAzY1lXa25nbzk0b3U2LTBxNTBENENDM3JaVXhGVTBnOGpJMWV0YjZjVW9xQTY5SEVVS0ozM3RNSWUxUFp4QnVvelZpNktvN2E4clI2YWFOUGdZYzFGS1NBQURUZlNlV2oxRl94RjJGWWo0SHJTcWZmbVFQSUYtVHhBbEVJa2pBUFM5VXRFX1NEbXNNQmhoQlhyazNjSFRubTlrVWZBSGNLOHdhSGJncVpKTmxhamdwVUl3dXRMdG5hV2Jhc3dreQ?oc=5"
-      ]
-    },
-    {
-      "title": "UPI Payments to Remain Free for Consumers: Govt",
-      "score": 19.39,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdE1jXzVwUUthTE5oamRLSi13Z04wUzc5aUxuMEJGWXNFZ2hvaHlzVjVqOFR6aXFyWlpvVDBSaFlLekNnZnk2Qm1hNkJQTnVtcm5uOXIxVDJHZzdHRmxxR0xnWXk1Z3huVkxNQ1ZZOVFIc1otWFB1d1hUVEI?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdE1jXzVwUUthTE5oamRLSi13Z04wUzc5aUxuMEJGWXNFZ2hvaHlzVjVqOFR6aXFyWlpvVDBSaFlLekNnZnk2Qm1hNkJQTnVtcm5uOXIxVDJHZzdHRmxxR0xnWXk1Z3huVkxNQ1ZZOVFIc1otWFB1d1hUVEI?oc=5"
+        "https://github.com/google-antigravity/antigravity-cli/issues/1890"
       ]
     },
     {
       "title": "EPFO – Withdraw PF Via UPI, Debit Card, Rs 25,000 Limit",
-      "score": 19.72,
+      "score": 17.98,
       "kinds": [
         "backlog",
         "news"
@@ -57,7 +40,7 @@
     },
     {
       "title": "HDFC Bank To Stop UPI SMS Alerts Up To Rs 500 From Jan 2027",
-      "score": 24.71,
+      "score": 25.17,
       "kinds": [
         "backlog",
         "news"
@@ -65,64 +48,79 @@
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNENGZG5mLTVnRHlSMU9lb3JuVDdma2gxaVJnYXItTU5fSXVoc1F3SktxLWgwTkdGMGNNa0E5U3hLSTJrT0JsbmdlRUItSEJoRC04MnYtZksxLXRfQ3ZVM19sellIbU5yeW5XTFR4eVN5N2wxd1RpV25WeUVyUTNHU1ZyRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnJqQTBteVVMQWdMelpzODVWUUdPX2hHTS1JYlZHaWNfVmJIeUlRMy1nXy1XSDEwS0ppT2hGZkVPdzFaV3c5U0lCbVM1LUZtZGxTRkthWWZNZjBUc2R3VlNBNnliYWxWeDBObEpCb2JOOUh4TWxlT0tweDV2ZTBhM3B5WlUzUUF5Y0pUb2dMOXkyWWJaSDZTeE1ieC0?oc=5",
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYmZvcEk0SkpuLXRLeTBvRmtfSEItRWQtMDNhZEpfX0ZUVC1JUW5NZU90OF9zRzhMSWpsXy01ZjFJMVRDcFU5Y2FTd05oOFZKaVk0SXBTZE9HeG54RTlqQTVLQUNiY3JnbHFCZFAyYkJHVE45QnZQaUxlQjdVMWhUVVl4U2NaSGZUTGIyVDM2ajRlMS1ub1JtTzJlV2YxRFozZW5OMWVQOXFtaFY3Z1gwT09XZkpSaTBkU3RybG9xbXBxZ1ZmVFpKeGdiUdIB0AFBVV95cUxQRndESll2RHNPcEpLTDRGSlJpdFNSWHVZWG5xdHljdGdVUkRBanlCVGVwNXBGM1kwYjZiNUlHVDNJMFp6VXZaN2tMRS1oSDg5LUpRWW1iRjBqNHZ2dk1NVDVNMDZzT0xsc3MyWFNOM2g1SFhUSHlXeXlrTmM2ZW12Y1dzQ0VLSTViaDFzaEtPM25fdU82SllkVG9yTUc3eU43TWpGeVdRaXZOek1IRzF0LWFmMGhfZWJ0djZGZFBYNTNLbHRNOEhIZHB4UXpNSU9P?oc=5"
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaE1pdVdNRV93cThpQ0ZTLWV1VjJ2NUJheHVWM0NYOVV6UFNJMHhWVWpzdmZLcllINDdJNmxQQS1FYjlEQmZhSmw5NFY4V3NMTTAyaWhLXzFueDRVRmJESXlBSUlFd04ybl9tRm1TVW5RV3JzOHB1VVQxYkVFWWdyVGpYT2Q1ZjJfbVBRN2RIU3g3VERwOW94aWZQbGQ1XzE5cFY5VkRMXzk3RG45bGE5RUZWRzdqSXJyaVRYUjZySWIydlE?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZHh3RGRsQU80bFY0UWJCeHF0Y2ZEMnIzMW1zZktNeWZ0cGZ4alRkWFlDTk9xdV9LTmRYSWQ0RTRTSEgtenJlNGROYThtS3N6R2ZLUy1kTEYtNmx1cUItaUdQSGs1Z2xPQUhEMFRhMTZKZzNxSWZNZS1JT0Z6Ump4QTMyc1UyNm8xN2FYcHNrLUwwNWdwMXRRRjlfREk4V1RYRWdnelNHNmhwbWtubFE?oc=5"
       ]
     },
     {
-      "title": "RBI should regulate UPI MDR to protect consumers: IIT Bombay report",
-      "score": 19.45,
+      "title": "Bertelsmann India Bullish on Domestic IPOs, Eyes AI & Deep Tech",
+      "score": 19.97,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0owNW5wdGs1dmdPcU1YcFh2RVdSZV9aSnp5YjJaaF9hcVJuS0RrM3ktYVFoZGxvSzh5Y01sZnA5NlVvdWZLc2dRM19ZR1BuMWRYTzN4c0RKLXBDVEt2Q3NqSUh3N2hoLXFZZGFrbE5JV2tTU0VOdkh3YWoxM3VjZy1ZYV9FbGhXeUNtQVpLRjA5OFZ4cXNQWDE2ZTcyeW9nRGtIeURvY1I3X09UUF9GSEdR0gG3AUFVX3lxTE1rYnR2YUJacG96enVQRFIySXBTeGJVcmtVTGw2bUJGdHI4RXlVRnpPN2FFalp0X0hwMWtwUXVWNGxzbUdhXzhfRVFIN1hPQWdRQlB4VDkwSnZPbExCU1VNM0dmbDY1RWcxU1pFVGd3dWJ0ZHBGTDIwQW5iZ1FvQ0V5ZXJpMXowRVlkMS1oZE1VeGF1bUN3dHhzTVA2dWhwSDBSU2M0N2t2dmg5OTBROGhOd1F1Q1NUbw?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGVTUG9GeU1NMElnMDZNVEczRllZWlZtWjNYRjAzd0kyQmdNT3BmTDVuS2htSk45N3pvc1UxT0pWdDMyZ0JDZGlENkhoQk1TTXUyMVNLWTk2aHV0MmxLWEk0bHhoVV8xa0NheV9rZkFRYVBPZEM0dzNiUkhBMGItZUlpWFhobmxnOTBhYzV3RHFNbkJTVC0wamxzQUVyZ2JUMERwYkQwUFZMQdIBrAFBVV95cUxQUE83bDFSTDR4ZE5sUUZQbldpcGhweGdwSDRqVzBBdVYxYVY2T3NleDZuQ1lSQ0p3LURLQndhakNyYUZyUl83UjFPLXkxTmN4bGx5cTZmV1lyV3hOWmw3TTYwLXhwVzJNSzRQcFFHS0lpVzhqaVZDd3I5YmpZb19ZZm4wUUFlb1BJN2lFWXhobF9kbHVQRjI4TkZ0elRNNkx4ZzYzRldjbXdZNjZx?oc=5",
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMnd2a0tUOXNHdVJqWWVzUXdBaGRSckRiSThObGhKOHlrLWpXRTd4UWozTmtVQ2gwbnJob3dsV0J0VEpKS195dzhOMnBuUUxGQXdUaEZBSXdsRGJEZlpYelJhdWNneDJjUWZ3UzRnb0l4OFRvV3g3UWNSM0xSTHdpeE5ZWWNpYUpDRlpTMG14OE5MWGViRUUtYTVaWHlTeGlXUnUyelRSWnJ6UldJY0xIZjdienI0VlFBZVRpV0E5VkUwSUZCNTg3eEg5LUhYNGl3SllFLWg5a2JSOUZVUnQxOHVMVdIB6AFBVV95cUxQdGQxNmpyMlg2VkNrZmFDSGx1QldycHNjcHgwaGJMUmVMbEdHMWRpRXBYYVlPWnptbU5KcEEyQ0o5Rlo3aHg2SGM1WjQ3NEpVejZuVldLSUhTMVB3bXFmQTZtb2lWMjF5bXo1UVl2QlRpWmxSTUo5V2FaSDVDLWRQbldXSHdxOGlMT0FXQS1sVUdhY3gzMmZwQ0c4Yjg4UTgzSDFyMEVLTmlFR0Z6Z2JzaDN3VHAxNmRoTzQ5QVo2djNabkZtZHlZVWkweTl0dW5TR1BuOFBDWU00eUFKc3Z6M2gtLU04cXNf?oc=5"
+      ]
+    },
+    {
+      "title": "Nanjing University Team Finds Eight ‘labels’ Suffice For Quantum Correlations",
+      "score": 17.95,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDRLSzdOTnBjcGY1bHIyZDY5cUh4OTlVSXhZT1pONjh3bWVLZkpQUEh3TW5mdE1YRm8tR2JxVnJUX1Y0VFVqRzFuLW9BRUJkTjU0YVI0eHAzRzZXcm9YMWpHQ2JzamFyNDRYOC0yS3R1RGVmVnhTSm8wcEMxM0tnQ2I3SlZCVUZMQWhmYzUxcktjMWxXTXc?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDRLSzdOTnBjcGY1bHIyZDY5cUh4OTlVSXhZT1pONjh3bWVLZkpQUEh3TW5mdE1YRm8tR2JxVnJUX1Y0VFVqRzFuLW9BRUJkTjU0YVI0eHAzRzZXcm9YMWpHQ2JzamFyNDRYOC0yS3R1RGVmVnhTSm8wcEMxM0tnQ2I3SlZCVUZMQWhmYzUxcktjMWxXTXc?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDRLSzdOTnBjcGY1bHIyZDY5cUh4OTlVSXhZT1pONjh3bWVLZkpQUEh3TW5mdE1YRm8tR2JxVnJUX1Y0VFVqRzFuLW9BRUJkTjU0YVI0eHAzRzZXcm9YMWpHQ2JzamFyNDRYOC0yS3R1RGVmVnhTSm8wcEMxM0tnQ2I3SlZCVUZMQWhmYzUxcktjMWxXTXc?oc=5"
+      ]
+    },
+    {
+      "title": "Silicon Carbide Defects Show Millisecond Coherence, Could Aid Quantum Sensors",
+      "score": 17.95,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZk1qM2JhSTg2U1JjeTNRQjNqaXlxcC1oSmg3aUxtcVgwc1l1bklQQzNGRDk5bkZzRG1iY3NPanlveDdRVDhSdjVYT2Ntd3U4OFNZLUM2ZzlKX2Q5cWpweHFvV042VVpxMnBJbmpaTEQwTk1EVVBYTnBINVJxRnZSU010a3ZmdDZPSkpaR3JDemFPTTBZZWc?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZk1qM2JhSTg2U1JjeTNRQjNqaXlxcC1oSmg3aUxtcVgwc1l1bklQQzNGRDk5bkZzRG1iY3NPanlveDdRVDhSdjVYT2Ntd3U4OFNZLUM2ZzlKX2Q5cWpweHFvV042VVpxMnBJbmpaTEQwTk1EVVBYTnBINVJxRnZSU010a3ZmdDZPSkpaR3JDemFPTTBZZWc?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZk1qM2JhSTg2U1JjeTNRQjNqaXlxcC1oSmg3aUxtcVgwc1l1bklQQzNGRDk5bkZzRG1iY3NPanlveDdRVDhSdjVYT2Ntd3U4OFNZLUM2ZzlKX2Q5cWpweHFvV042VVpxMnBJbmpaTEQwTk1EVVBYTnBINVJxRnZSU010a3ZmdDZPSkpaR3JDemFPTTBZZWc?oc=5"
+      ]
+    },
+    {
+      "title": "Realme 17 Ultra Gets BIS Certification In India, Launch Could Be Closer",
+      "score": 19.0,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMitwJBVV95cUxNWktIQzZnQS0zU1BYeEVTVDFUYlRoWVR5RFQ3bkRfWnBqRVlfZmJYdGtjX3RIeXRJeWVkUlpxZ0FPQzBfVmN2QXdVOXlMSEp1YmZ1em8xaU1ObXA5bXlzV2NudTRLUTkyVE1xX1QxM0VHdnJzVzIxSllHRWo3M3Q4Mm9BVDN0TkNVbGkyaTl6eDFXS1VmSkdhdjkwcHN6YThnanFKSF9UQzVzeWc2NVNiUF9XeUIwT0hZNzFPa1VDZmZ3TVEycHZGTEM2cm90ak94eERPWHhic1ZQWWN0NUV5MzFrUEV1OXhMM3YyUmt3UVdnUjI4VlNSVmJfRGZ5WWRndkFNQ1RTTkNFdktDblcyS19JVkpLbzJlTktZZkxQNDFlRUc5OWo3S3BJeFdYMnJ6bkRWUEJDc9IB7AFBVV95cUxQZm1VZHRud1pCUU11R0pBajBvUzEybUUwVGNzMllSOHNNdHZlTUl6aURxOEhCeTlEdVFsTXBfYjQxSElNQzFzRmVjUjd0LUpCdFU4cndCcVRENjU3MnNTZXdMWlg0WUliNEhhWTdsZzFKT2VnTU03RnkzZ2ROTEpjR2Q4T0RIRVNqR1Y2eXNMclc5Q2cxMjNIZ0pRelp6aUdDMVFPcVNibGZSNVFTMnhiZ3FuQndBY2NwZHZVZ0xHbXJDMG1IY0kwRnR0UWx2M0dXSUw5SVY2bG44VXZCSjlUa09ZTHVuaWU0Tnl5OQ?oc=5",
-        "https://news.google.com/rss/articles/CBMitwJBVV95cUxNWktIQzZnQS0zU1BYeEVTVDFUYlRoWVR5RFQ3bkRfWnBqRVlfZmJYdGtjX3RIeXRJeWVkUlpxZ0FPQzBfVmN2QXdVOXlMSEp1YmZ1em8xaU1ObXA5bXlzV2NudTRLUTkyVE1xX1QxM0VHdnJzVzIxSllHRWo3M3Q4Mm9BVDN0TkNVbGkyaTl6eDFXS1VmSkdhdjkwcHN6YThnanFKSF9UQzVzeWc2NVNiUF9XeUIwT0hZNzFPa1VDZmZ3TVEycHZGTEM2cm90ak94eERPWHhic1ZQWWN0NUV5MzFrUEV1OXhMM3YyUmt3UVdnUjI4VlNSVmJfRGZ5WWRndkFNQ1RTTkNFdktDblcyS19JVkpLbzJlTktZZkxQNDFlRUc5OWo3S3BJeFdYMnJ6bkRWUEJDc9IB7AFBVV95cUxQZm1VZHRud1pCUU11R0pBajBvUzEybUUwVGNzMllSOHNNdHZlTUl6aURxOEhCeTlEdVFsTXBfYjQxSElNQzFzRmVjUjd0LUpCdFU4cndCcVRENjU3MnNTZXdMWlg0WUliNEhhWTdsZzFKT2VnTU03RnkzZ2ROTEpjR2Q4T0RIRVNqR1Y2eXNMclc5Q2cxMjNIZ0pRelp6aUdDMVFPcVNibGZSNVFTMnhiZ3FuQndBY2NwZHZVZ0xHbXJDMG1IY0kwRnR0UWx2M0dXSUw5SVY2bG44VXZCSjlUa09ZTHVuaWU0Tnl5OQ?oc=5"
-      ]
-    },
-    {
-      "title": "Foldable Crease Wars Heat Up: Huawei's Magnets, Samsung's Titanium, Apple's Nano-Texture",
-      "score": 19.14,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jc05RZEdhbEs5OXBJTzJfUWN4OGZkck5tYnZLb3ZhOWZfemRXTnJUNGszUm5lRTN5OUVnY3J2ZnlCa1pmVDhYZFpwTzl5T0l0VElFVzA3ZmRSMGIzMzVVWVpMdG1ycloySDNfVHI2VjNQZXk3U3c?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jc05RZEdhbEs5OXBJTzJfUWN4OGZkck5tYnZLb3ZhOWZfemRXTnJUNGszUm5lRTN5OUVnY3J2ZnlCa1pmVDhYZFpwTzl5T0l0VElFVzA3ZmRSMGIzMzVVWVpMdG1ycloySDNfVHI2VjNQZXk3U3c?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jc05RZEdhbEs5OXBJTzJfUWN4OGZkck5tYnZLb3ZhOWZfemRXTnJUNGszUm5lRTN5OUVnY3J2ZnlCa1pmVDhYZFpwTzl5T0l0VElFVzA3ZmRSMGIzMzVVWVpMdG1ycloySDNfVHI2VjNQZXk3U3c?oc=5"
-      ]
-    },
-    {
-      "title": "Realme 17 Ultra (RMX5341) Gets BIS Certification in India; 200MP Camera, 9,000mAh Battery Tipped",
-      "score": 18.74,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGs1NlRyZmtzWU83aG53THRodDNHdTlxd1A4NTdWaXZmNGV0d1EwWm81b2pVMWFXV1BsVUx6SklSdERFNW1wS0xHTTRXYmV3cHlrLUpZcDlvM1p4VTZTZW5fX3NvNGt6QXRpa2NjWVFOTHlLTF80YXY3R1FnOVNxTHVQRk9oU0ZyNjJqX2xIbU9qSWdRN1hZZFhjS19vNGhjVk9WSEtPWHNSVk5SV2xPOExta2t5MzMwUE1ISTBEMTXSAcABQVVfeXFMTnBrNTZUcmZrc1lPN2hud0x0aHQzR3U5cXdQODU3Vml2ZjRldHdRMFpvNW9qVTFhV1dQbFVMekpJUnRERTVtcEtMR000V2Jld3B5ay1KWXA5bzNaeFU2U2VuX19zbzRrekF0aWtjY1lRTkx5S0xfNGF2N0dRZzlTcUx1UEZPaFNGcjYyal9sSG1PaklnUTdYWWRYY0tfbzRoY1ZPVkhLT1hzUlZOUldsTzhMbWtreTMzMFBNSEkwRDE1?oc=5",
         "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY1I2T0FQNC1hU2VFVXdpQzQwMEI4Z2NMSkhFQzkwOTR2RE0xQWU5MWR4c3EybkpXOWFUUS1qVWRReHNJelB6SUd6eENNQVQ1X3lCLUFqQjFGZ2pLai0tY2RjVUxyMXAtZGdXRjZHc09JLWhNR3BqTElhNFVISnZvWnpoc3pDSGRHWGxsUVJMc0ZHWVN3Z20zYU1zRU9WODRVLWZmVVRuTWpCZjh3cVR2ZUoxbUpLZUk5bmNFSW9qQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGs1NlRyZmtzWU83aG53THRodDNHdTlxd1A4NTdWaXZmNGV0d1EwWm81b2pVMWFXV1BsVUx6SklSdERFNW1wS0xHTTRXYmV3cHlrLUpZcDlvM1p4VTZTZW5fX3NvNGt6QXRpa2NjWVFOTHlLTF80YXY3R1FnOVNxTHVQRk9oU0ZyNjJqX2xIbU9qSWdRN1hZZFhjS19vNGhjVk9WSEtPWHNSVk5SV2xPOExta2t5MzMwUE1ISTBEMTXSAcABQVVfeXFMTnBrNTZUcmZrc1lPN2hud0x0aHQzR3U5cXdQODU3Vml2ZjRldHdRMFpvNW9qVTFhV1dQbFVMekpJUnRERTVtcEtMR000V2Jld3B5ay1KWXA5bzNaeFU2U2VuX19zbzRrekF0aWtjY1lRTkx5S0xfNGF2N0dRZzlTcUx1UEZPaFNGcjYyal9sSG1PaklnUTdYWWRYY0tfbzRoY1ZPVkhLT1hzUlZOUldsTzhMbWtreTMzMFBNSEkwRDE1?oc=5"
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY1I2T0FQNC1hU2VFVXdpQzQwMEI4Z2NMSkhFQzkwOTR2RE0xQWU5MWR4c3EybkpXOWFUUS1qVWRReHNJelB6SUd6eENNQVQ1X3lCLUFqQjFGZ2pLai0tY2RjVUxyMXAtZGdXRjZHc09JLWhNR3BqTElhNFVISnZvWnpoc3pDSGRHWGxsUVJMc0ZHWVN3Z20zYU1zRU9WODRVLWZmVVRuTWpCZjh3cVR2ZUoxbUpLZUk5bmNFSW9qQQ?oc=5"
       ]
     },
     {
-      "title": "Cyber Monday Apple deals 2026: Shop AirPods, MacBooks, Apple Watch",
-      "score": 19.83,
+      "title": "A specced-out Microsoft Surface laptop is $720 off on Cyber Monday",
+      "score": 17.93,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRDBqOG9qbHMtOEdReUFvd1RMY1g1bTJyMUtqMER5RFlaVzBOUTVBUmNtRFJzc2sxRkR6M1JnYmtfYklfZUhXOWM3ZEx0S3MwZlpUUWdIaW9WTW1GM2NnMzl0eEFLUFU5TGJLdg?oc=5",
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRDBqOG9qbHMtOEdReUFvd1RMY1g1bTJyMUtqMER5RFlaVzBOUTVBUmNtRFJzc2sxRkR6M1JnYmtfYklfZUhXOWM3ZEx0S3MwZlpUUWdIaW9WTW1GM2NnMzl0eEFLUFU5TGJLdg?oc=5",
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRDBqOG9qbHMtOEdReUFvd1RMY1g1bTJyMUtqMER5RFlaVzBOUTVBUmNtRFJzc2sxRkR6M1JnYmtfYklfZUhXOWM3ZEx0S3MwZlpUUWdIaW9WTW1GM2NnMzl0eEFLUFU5TGJLdg?oc=5"
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSmg4R1FJaDdnUFU4UWI4ZEVDMXZRRzNkZkZ5eGM5eVl5RXBCRElHVWhfNmI2UVV3LTkxOE5qNXNXZ2duSUdQTEV1MUVIbVF4Wk1URUF3WkFGMnJtZ29UbEF1STZtdGRCYnlQMFJsUXVXQlh2NHFaUFE3VUJPUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSmg4R1FJaDdnUFU4UWI4ZEVDMXZRRzNkZkZ5eGM5eVl5RXBCRElHVWhfNmI2UVV3LTkxOE5qNXNXZ2duSUdQTEV1MUVIbVF4Wk1URUF3WkFGMnJtZ29UbEF1STZtdGRCYnlQMFJsUXVXQlh2NHFaUFE3VUJPUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSmg4R1FJaDdnUFU4UWI4ZEVDMXZRRzNkZkZ5eGM5eVl5RXBCRElHVWhfNmI2UVV3LTkxOE5qNXNXZ2duSUdQTEV1MUVIbVF4Wk1URUF3WkFGMnJtZ29UbEF1STZtdGRCYnlQMFJsUXVXQlh2NHFaUFE3VUJPUQ?oc=5"
       ]
     },
     {
       "title": "Inside the legendary studio working ‘every day’ on ‘Elder Scrolls VI’",
-      "score": 19.63,
+      "score": 17.77,
       "kinds": [
         "news"
       ],
@@ -134,21 +132,8 @@
       ]
     },
     {
-      "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground - GSMArena.com news",
-      "score": 19.13,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWwxMzRVY1dUMGlLY2pEc2ZPb1phUVhIdUdxYzNvYVdMOWh1ZHE1cG85elFIbE0xV0pCWlk2NUhUbHhVM2ZKVWtOT1N4T1hnblFXS3k1UVM0ekhBYmFQRjN5ZTVsZDA2b3kyTDlMVGFrN1VPTV9ZbVBNdHhudXJpQlhIdTY1LThiSUJvOTNIR19HcVdTal9nR29mRzRHM1o5dmVDTHhQSzhfV2F2MWFSRHVKMVVYRWlhNGVR0gG3AUFVX3lxTE5IdnVkSXkxeHJHd1dRbVRjbXFuZEdIYjQ5cE94Z3V5QUtCR3B0T2ZpcTFqSHdfV3RobHdSVEZqZ1ktMmVEMVhIR0xNaDB0d2VrYnNYVkFGQmVETzhhUUVSTFZrcmplRnY0SUhZSDJYZ0R3QjZUZ25lWUd3R0s2ZGFjcEFEMEZ6cXNpQVNZejl6ZjFHaGhxdnFOVEtLRi1xN2FIY0dGZFZPNDk5WWlwWkxOd0FKQUlEZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWwxMzRVY1dUMGlLY2pEc2ZPb1phUVhIdUdxYzNvYVdMOWh1ZHE1cG85elFIbE0xV0pCWlk2NUhUbHhVM2ZKVWtOT1N4T1hnblFXS3k1UVM0ekhBYmFQRjN5ZTVsZDA2b3kyTDlMVGFrN1VPTV9ZbVBNdHhudXJpQlhIdTY1LThiSUJvOTNIR19HcVdTal9nR29mRzRHM1o5dmVDTHhQSzhfV2F2MWFSRHVKMVVYRWlhNGVR0gG3AUFVX3lxTE5IdnVkSXkxeHJHd1dRbVRjbXFuZEdIYjQ5cE94Z3V5QUtCR3B0T2ZpcTFqSHdfV3RobHdSVEZqZ1ktMmVEMVhIR0xNaDB0d2VrYnNYVkFGQmVETzhhUUVSTFZrcmplRnY0SUhZSDJYZ0R3QjZUZ25lWUd3R0s2ZGFjcEFEMEZ6cXNpQVNZejl6ZjFHaGhxdnFOVEtLRi1xN2FIY0dGZFZPNDk5WWlwWkxOd0FKQUlEZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWwxMzRVY1dUMGlLY2pEc2ZPb1phUVhIdUdxYzNvYVdMOWh1ZHE1cG85elFIbE0xV0pCWlk2NUhUbHhVM2ZKVWtOT1N4T1hnblFXS3k1UVM0ekhBYmFQRjN5ZTVsZDA2b3kyTDlMVGFrN1VPTV9ZbVBNdHhudXJpQlhIdTY1LThiSUJvOTNIR19HcVdTal9nR29mRzRHM1o5dmVDTHhQSzhfV2F2MWFSRHVKMVVYRWlhNGVR0gG3AUFVX3lxTE5IdnVkSXkxeHJHd1dRbVRjbXFuZEdIYjQ5cE94Z3V5QUtCR3B0T2ZpcTFqSHdfV3RobHdSVEZqZ1ktMmVEMVhIR0xNaDB0d2VrYnNYVkFGQmVETzhhUUVSTFZrcmplRnY0SUhZSDJYZ0R3QjZUZ25lWUd3R0s2ZGFjcEFEMEZ6cXNpQVNZejl6ZjFHaGhxdnFOVEtLRi1xN2FIY0dGZFZPNDk5WWlwWkxOd0FKQUlEZw?oc=5"
-      ]
-    },
-    {
       "title": "Air India suspends Saudi flights till December 31; AI Express to resume Jeddah flights from Dec 2",
-      "score": 21.8,
+      "score": 20.06,
       "kinds": [
         "news"
       ],
@@ -157,6 +142,19 @@
         "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZElWTjhRM0NONFl5VU51X3NHX285SE5lcUNvdmRxV05VOFEtVnpSb1NLbnZ6eWtCcUZoeDk5anIxN0JSbkNBSkVoNnl1cEt2Y1N3NnNoc21RZjQ4R2pxN2RuTkMwUGFtemRwOHBTdFV6anBxOXZkNXY2WFVsNmM3R2t0ajFVS2dhSWhENWpUcktScEdpZ1BmYUZSSS12aTFUMk56aGRlU3BFc1djVTFMTDB3LTlBejZYNGhMWnVyZThVU2IwRVdoSGFaR0d0ZVhzN1I2ODNBcmtoNXhxanc?oc=5",
         "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWG43UE5rZWhCa1ZIekdQUTFYS0sxZXNudW9nYWRlblNnem82ZnBoRjRUcURJYm5mVWRDR0VfRUdtZlNRZjNaRGJla0tlb2tuR3ZuWmNoVmtTc1JyWTZ0Yl9RcG5xQUU3Yk16ZXZTNFZ6ZW9FSVVuTmV4SEpzc2N4T0ZPS1dmQ1FrcUp2YkR4cGM0MlRmeDUtS2k0aUpCYkJlSUZ3UFhVNWpWQlJRNXItYmMxVFludjZvMWpoaXZ6M0JoVWpwOVBHbGxxSXQzdEhuZW5YaU9aSzI1bEdnbkxoRFpn?oc=5",
         "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQjdWNWdqcVFlVFJ2QVZzdmRqcWk1TzQxUF9CMzdTWnBtYklGaHI3RWkzQ2stUHV3dTBMU1RhLUFpMXRoWVBvWTZTY3BETGpyV2dWakN0bG9MRDl3UnotVV9lTXNVTE1SeHhEeVBqMmZRa1VvTDllTkRMbld6U3B4d29VQlVBT241U0pZQzRYbkFBbWc2WXJMZFRQVGFlUlhLUUxRLVBQNFZDTFFzcDVGSVQ1TGFKOVY3THRhSjBMTdIBxAFBVV95cUxOY1FCelp0enlGLVdCbzBsQ2M4T0tZMlJlUWFlcE9JcW5ONC1wdndFMFM5ZzYyRlNaX1RCQmVfNmliX2lwRFVTczJSQW1ybk56MHBlSVRoTWtZYXQ4aHp4X2xCZl9leDRFTmlZTEluZ2dQRmZqdHU2TFRtTmItOWR4SkZMZ3NIWlFndmZ1MVhpM1R5RGZ3TF9kZlNkcEJ5enM3X2xOaUwzaEdpWEZwRWpadkRUam5RSW9CZzFsUUc2VkduemRt?oc=5"
+      ]
+    },
+    {
+      "title": "Defending Winner Brennsteiner Takes Run 1 Lead at Copper as Radamus Advances for U.S.",
+      "score": 17.85,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVJSTHdPQTRyQXpuR3ZMODZtaWZFV3RVQ25vQ1pMUnFGNmM5M2RFeFdoSHJvbU9FdVZOTk9EQnNkLUtKQ0xVMTJWQnBOMmkwQWxwTjNTT0h4dDVxYWpncjJwczNFRnRESzEzaHR3U2V2cXA4OVN2WV9WOWhvVllvejlqT1NmX3BLMHlGZnVFYkZCamw4NzdOa1FzT2NJYW1RcVJkRUx3bFhOQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVJSTHdPQTRyQXpuR3ZMODZtaWZFV3RVQ25vQ1pMUnFGNmM5M2RFeFdoSHJvbU9FdVZOTk9EQnNkLUtKQ0xVMTJWQnBOMmkwQWxwTjNTT0h4dDVxYWpncjJwczNFRnRESzEzaHR3U2V2cXA4OVN2WV9WOWhvVllvejlqT1NmX3BLMHlGZnVFYkZCamw4NzdOa1FzT2NJYW1RcVJkRUx3bFhOQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVJSTHdPQTRyQXpuR3ZMODZtaWZFV3RVQ25vQ1pMUnFGNmM5M2RFeFdoSHJvbU9FdVZOTk9EQnNkLUtKQ0xVMTJWQnBOMmkwQWxwTjNTT0h4dDVxYWpncjJwczNFRnRESzEzaHR3U2V2cXA4OVN2WV9WOWhvVllvejlqT1NmX3BLMHlGZnVFYkZCamw4NzdOa1FzT2NJYW1RcVJkRUx3bFhOQQ?oc=5"
       ]
     }
   ]
