@@ -1,38 +1,56 @@
 {
-  "job_id": "2026-11-29-morning-0200",
-  "chosen": "Lenovo Business Laptops Ship With ChatGPT Preinstalled, OpenAI Offers $100 in Workspace Credits",
-  "reason": "Lenovo preinstalling ChatGPT on business laptops alongside $100 in OpenAI workspace credits marks a major milestone in AI becoming default enterprise hardware.",
+  "job_id": "2026-11-29-evening-1701",
+  "chosen": "“A Darwinian moment”: Palo Alto CEO says India's IT workers must adapt to survive AI disruption",
+  "reason": "It highlights the urgent impact of AI disruption on Indian IT workers, driving high viewer engagement and discussion around career adaptability in tech.",
   "candidates": [
     {
-      "title": "Lenovo Business Laptops Ship With ChatGPT Preinstalled, OpenAI Offers $100 in Workspace Credits",
-      "score": 23.39,
+      "title": "“A Darwinian moment”: Palo Alto CEO says India's IT workers must adapt to survive AI disruption",
+      "score": 17.48,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pRkpiUjNTc1plRlBLSEo5UGVOUmxOYXp6dC1obGhmZmNYZk1tcVZNcWRyVzk3dXBfNmRFdllWcGRINUdGU2U4emJPblhvaWpzMVBEMndSTVNDQmVyVUltUmZibnd5dUJMQWl3T08yVGsydWRIaGc?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pRkpiUjNTc1plRlBLSEo5UGVOUmxOYXp6dC1obGhmZmNYZk1tcVZNcWRyVzk3dXBfNmRFdllWcGRINUdGU2U4emJPblhvaWpzMVBEMndSTVNDQmVyVUltUmZibnd5dUJMQWl3T08yVGsydWRIaGc?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pRkpiUjNTc1plRlBLSEo5UGVOUmxOYXp6dC1obGhmZmNYZk1tcVZNcWRyVzk3dXBfNmRFdllWcGRINUdGU2U4emJPblhvaWpzMVBEMndSTVNDQmVyVUltUmZibnd5dUJMQWl3T08yVGsydWRIaGc?oc=5"
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISm15TVFjWGt5ZXYtS2pROUp5OVZUdnFUMkdFNV9nN0Q3NDA1Q1NpTmx1M1A0MmlxQmhMSld3cGo1UTExd240NVhpRkdxamxLMDVWcmE4UFdKVEhlQXkzSHpTRDh0eWs?oc=5"
       ]
     },
     {
-      "title": "Meta Launches Instagram for TV in India: Watch Reels and Stories on the Big Screen",
-      "score": 18.64,
+      "title": "Google launches Gemini-powered ad solutions for Indian businesses",
+      "score": 17.58,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQlRqRFJDUlo5QmpxUEdyM0xuUGhJZUhiVFNaVEEtelpyTzdBSWhqM1o3c05Jb2NqcFdiWnlWWFdzVGY1ZTBwbWdUVUk5dkRQemduMm1xZmRyVWRsZml2YXNlckJocmt4UmJ4aDcxSjNkRXBaa2Z1dFJQSlE1NWdQcXlZQ1piR3p3TzFTcEFYeWRlbXFfNnFDQVZEdnFRY1gwQnU5SHZJWDhZdlVjTHEtakNiak4yeHhI?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOXRiS0dGQ1JZVVhVVjY1a2NLRFZGdHc0YlYySEdsLU1WRGdtRExkb0dnM090YmZqXzlZMHdSOFN4S3p6VERBLVQyTEJIamhtdUltVnYzUXlPWXpCZE5LeTJ3dkJDdVE2bHhYOG9jUkN3NFIzQW1IV2pERnl5dGp5SlFvZFZIbjhtQld5cUN4RjB0WlQxRldNaDQ1Ql9Xak1mczNLSDVKQ29OSXVnZks2M25DaTZZUdIBuwFBVV95cUxORlpNanVxMkpKbTBCR2tVNC1IVENHQU82V1BXd1lzVlN0MWZlTzM1ajNBa0pBTlpsRDdYNWxjZGxJQXJhS0ZuR2ZjeHZuS3Fib0pZLUpSYzFYUVRmV3RTcFJreGVqZEhkLWR5X1RfLThoanVYOTlRRERKYlVpSTczU0plN3BpVjhtZ3g5Umc4T3lWYmxpZlRQZmQzTkN4c0xWVW9BbER2WEwxRm5Iakk5aUFMUkRvUkZBWGg4?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQlRqRFJDUlo5QmpxUEdyM0xuUGhJZUhiVFNaVEEtelpyTzdBSWhqM1o3c05Jb2NqcFdiWnlWWFdzVGY1ZTBwbWdUVUk5dkRQemduMm1xZmRyVWRsZml2YXNlckJocmt4UmJ4aDcxSjNkRXBaa2Z1dFJQSlE1NWdQcXlZQ1piR3p3TzFTcEFYeWRlbXFfNnFDQVZEdnFRY1gwQnU5SHZJWDhZdlVjTHEtakNiak4yeHhI?oc=5"
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxORGVQQWwxeHZBYkJlVHFUN1FiRHJJR3BUNmV2VUoxTVBScklQVzA1V3VVUTRwWTZuRUFVYWVkZDh4clAtaVRWeTFrNjZQbURQRDExbmJTc3FmSU8wby0yRWN2RDJIWTJQWWZxY1M0UVVJQ0N0OThiLVJNVDBZeWEyQlJ0T0F2ckg5RTFwNEVvdmtmcUhvQkNFWU9veVc?oc=5"
+      ]
+    },
+    {
+      "title": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "score": 18.0,
+      "kinds": [
+        "github"
+      ],
+      "primary": true,
+      "links": [
+        "https://github.com/alesha-pro/llm.asm"
+      ]
+    },
+    {
+      "title": "AI-driven chip shortage pushes up consumer electronics prices in India: Finance Ministry",
+      "score": 17.95,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzFBTzNmSzIyWHVvQjAzY1lXa25nbzk0b3U2LTBxNTBENENDM3JaVXhGVTBnOGpJMWV0YjZjVW9xQTY5SEVVS0ozM3RNSWUxUFp4QnVvelZpNktvN2E4clI2YWFOUGdZYzFGS1NBQURUZlNlV2oxRl94RjJGWWo0SHJTcWZmbVFQSUYtVHhBbEVJa2pBUFM5VXRFX1NEbXNNQmhoQlhyazNjSFRubTlrVWZBSGNLOHdhSGJncVpKTmxhamdwVUl3dXRMdG5hV2Jhc3dreQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzFBTzNmSzIyWHVvQjAzY1lXa25nbzk0b3U2LTBxNTBENENDM3JaVXhGVTBnOGpJMWV0YjZjVW9xQTY5SEVVS0ozM3RNSWUxUFp4QnVvelZpNktvN2E4clI2YWFOUGdZYzFGS1NBQURUZlNlV2oxRl94RjJGWWo0SHJTcWZmbVFQSUYtVHhBbEVJa2pBUFM5VXRFX1NEbXNNQmhoQlhyazNjSFRubTlrVWZBSGNLOHdhSGJncVpKTmxhamdwVUl3dXRMdG5hV2Jhc3dreQ?oc=5"
       ]
     },
     {
       "title": "UPI Payments to Remain Free for Consumers: Govt",
-      "score": 19.16,
+      "score": 19.64,
       "kinds": [
         "backlog",
         "news"
@@ -44,123 +62,84 @@
       ]
     },
     {
-      "title": "Musk says Google has ‘expressed interest’ in renting more AI computing power from SpaceX",
-      "score": 17.75,
+      "title": "EPFO – Withdraw PF Via UPI, Debit Card, Rs 25,000 Limit",
+      "score": 17.97,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dzlVdEZ3VmlKY3BoX1g0ckViZTlxZ1BKS05jcnBxVVc0T2FVdm1sZ3pkcFhBbGNINXV5OWVVdkJXbU96Q21fc0VvQ3ROcThuTmlqT2JRa3JVWXEyUW5rbHVBMGRRbEprYkp4QjFWU0lROGx5TEHSAXtBVV95cUxPbTlxdmY2Q1lkV1lEVk1KNkFlWlRrenBWZlZxMWJuSGZsY1ppU3dLa2MwMWZkZzExYWV5MmZDNThKTWZKSElUNFBtWElaRE16X0VtTy1qaFQtRVdEVjJkX3UzREdUWl82UVhnbDh4dDFiaEVRNG53TEVfU0U?oc=5",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHa3N4bjF6b29LRUxmLXFyTXgxT0c2bTdQeWZtNmVLVEF5Q1I1YVJDNE90TFA0VF9pQmRaZmhxRXA3ZGE4TkF1TFdSR0ptRzAtcmw5QUVYSWs?oc=5",
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTGFzWkZydVd5YlBXaGswWldJaGh6a3FpbkoydUdza1daSklvXzJMRFhjUGhUX01wNlVSQldvU1J6bm43TWE1bkR5dlVWVUh2UDQ2Wi1xdHRPUzlybXlJZjFxeGo2WV9UeTN4UXR3eFhsX0N1RkV0S012UnhXUm1DZEZNZ2xIWkF2Nkt1TjNnTFo4NmE3SkE2cTNUc251SW95VF9sdVczSDd6RHZkR01lcU5HeGlPMFFZM3BHMXVIU3F5VFBSVThWV2x1Vy1tRFl3X2ZyaA?oc=5"
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTRwaWhqclRjRG9TNXBNYldRb3lpQks0cDRmc2RySnBYQzdaWjZ1b01EaGRQTEItYm85WEJ6eWZWMVpySU9NbTNaZk1WYmx2MzhmLXVJVjhqWFBPd1BRaUFpdDNVU200dkstMF9nOG1jUzhHNWpyUXZuaUQ3YkJTQ0dWSQ?oc=5"
       ]
     },
     {
-      "title": "HDFC Bank to stop SMS alerts for UPI transactions up to Rs 500 from Jan 2027",
-      "score": 29.74,
+      "title": "HDFC Bank UPI SMS Alerts: New Rules From January 2027",
+      "score": 22.96,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnJqQTBteVVMQWdMelpzODVWUUdPX2hHTS1JYlZHaWNfVmJIeUlRMy1nXy1XSDEwS0ppT2hGZkVPdzFaV3c5U0lCbVM1LUZtZGxTRkthWWZNZjBUc2R3VlNBNnliYWxWeDBObEpCb2JOOUh4TWxlT0tweDV2ZTBhM3B5WlUzUUF5Y0pUb2dMOXkyWWJaSDZTeE1ieC0?oc=5",
-        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSTBYcFNwV3ViNWNaMEJLMkM1M2UtVHVnUmtiT0l3SFNlanVWUXVxdzg5UjRUeGl3RUZSczl0TGEzODZDMDZHNmlSa24zLVFlQ0hBS1hjczNPLVlGbEVjdGVqOUFmY09aS0Z5cmQ5TFlwaFJFYzROaUN6UUtWa0wwMmg1X3V1c05QS3BBbDQ0UnJKWE1nY1VwSWlua2RnZVpCM0pZQnlyZ3BoT0pnMzU3VENfcG5MdDA2UlIxMy1JZEJ2dV9CeWdueUpKMXRaeUJ2SlYtT1pUWDhHaDRvc0dUdm1neVJmU01MaVRsd1FCWXNpQ0hyRHJadVMzN0ljX3pUZDFxandR0gH_AUFVX3lxTE8zanI3MTg0WU1qXzZINlFiQ25ERGhSc25UUlBIVUotcEtfRGhvU2dpTl9oMFB6eV9pTHNNXzdrd3Y4Qk41a2dYYWFIUzdpODVRMjRxc29sSEhwUFpEVEVTdmZrVkxXcGhPSzNjbnROa3BmWTJOZlVCLWhiWnRQLUxzeEpoTzI1TXgzbXJIVmtuMUVKTDQzc3dDbnRfaXBOTHhKODAyTUpfT09Gbkprdi1xdzNoMzdPaEJVbjNjRmN1ZVBVMmlzU1d6OS01TFVZWVFnLV9ZMDZOZERqV0dJUm9DbmtaMVlUbE12SUxDaVpUSTNRUkRhUVREaXNSaVZLYw?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0NFODF2aDNVZXgzQWJmY3R1VXFLblFCbXFOOG9uVHFjSzUxWWNnektmUEJTQTBRbkZVczdMd3RnTXhjSzBkbHJ3M3BTLWw5ZnhXSmtCYXJ4UWt2Mk95WEFzcHNvLUJiZTdrT1hGWHktWnRYM29fWkJVREt0NUVHa21kSWZ6Y1B4VS1DZUxvaS1ZZENIVy1LTklFY00tTFhqUURkM2w1QkZQdzRzc0RlYWR0SVBTeFBh?oc=5"
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNENGZG5mLTVnRHlSMU9lb3JuVDdma2gxaVJnYXItTU5fSXVoc1F3SktxLWgwTkdGMGNNa0E5U3hLSTJrT0JsbmdlRUItSEJoRC04MnYtZksxLXRfQ3ZVM19sellIbU5yeW5XTFR4eVN5N2wxd1RpV25WeUVyUTNHU1ZyRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYmZvcEk0SkpuLXRLeTBvRmtfSEItRWQtMDNhZEpfX0ZUVC1JUW5NZU90OF9zRzhMSWpsXy01ZjFJMVRDcFU5Y2FTd05oOFZKaVk0SXBTZE9HeG54RTlqQTVLQUNiY3JnbHFCZFAyYkJHVE45QnZQaUxlQjdVMWhUVVl4U2NaSGZUTGIyVDM2ajRlMS1ub1JtTzJlV2YxRFozZW5OMWVQOXFtaFY3Z1gwT09XZkpSaTBkU3RybG9xbXBxZ1ZmVFpKeGdiUdIB0AFBVV95cUxQRndESll2RHNPcEpLTDRGSlJpdFNSWHVZWG5xdHljdGdVUkRBanlCVGVwNXBGM1kwYjZiNUlHVDNJMFp6VXZaN2tMRS1oSDg5LUpRWW1iRjBqNHZ2dk1NVDVNMDZzT0xsc3MyWFNOM2g1SFhUSHlXeXlrTmM2ZW12Y1dzQ0VLSTViaDFzaEtPM25fdU82SllkVG9yTUc3eU43TWpGeVdRaXZOek1IRzF0LWFmMGhfZWJ0djZGZFBYNTNLbHRNOEhIZHB4UXpNSU9P?oc=5",
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51a1UtRzQzN1BzdE4ydWNaTmNISkdvcXpvRGpNaVZLaFBab0c2QkZQWGk2bV8tUWgzVE44NHFGcXJYZXU4Z0NRVTdoZl84YUsyeVNWSlQ4NEd4eVBvMkhrWDRPaVg?oc=5"
       ]
     },
     {
-      "title": "ISRO invites Indian firms to build Mission ANTARIKSH facility",
-      "score": 19.77,
+      "title": "RBI should regulate UPI MDR to protect consumers: IIT Bombay report",
+      "score": 17.7,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdU10eFVHOXMzWU8yNVlmd21NWWJtd3lTcjI3WXNGaUdGTjhIOGFtN1F6bWpIX29zT0ZvMmdEOElzSWpRV1B0WUltYWwyVzBjcVdKVFA5WWFGNU5tMFZneXhuMHNmQUp3MzRFOVhmNVhET1AwUTJ0aTRIemVfdHdTT0NyVVNVazVfQkVyc2ZkM0xRMnhaVk5wTXVuUExuN1AwWUowSC1KZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcGkxMGtaLWpwZlJyaXJ5V3BXam82blNjbjZWeEh5N0JMUDVaVmY0UGpYeHBVaXNlUURMc0FLS0NZOXhHY1ZNdklrSjdTSTJodkI4Zmk5M3BzSDR5UDlTMUp6ZmpmdS1laTdNd1Fjb3lnVWI4SWRwTkZ5aFpzVVY5LWpBNGxWbXJOQnRJT0twRUZFMDRUYS1MdmtqdVo4WVZLTXMxNEZLXzhPVGRSSmxDNnRyWmlqTG5tRUhELUp1VTFnUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdU10eFVHOXMzWU8yNVlmd21NWWJtd3lTcjI3WXNGaUdGTjhIOGFtN1F6bWpIX29zT0ZvMmdEOElzSWpRV1B0WUltYWwyVzBjcVdKVFA5WWFGNU5tMFZneXhuMHNmQUp3MzRFOVhmNVhET1AwUTJ0aTRIemVfdHdTT0NyVVNVazVfQkVyc2ZkM0xRMnhaVk5wTXVuUExuN1AwWUowSC1KZw?oc=5"
+        "https://news.google.com/rss/articles/CBMitwJBVV95cUxNWktIQzZnQS0zU1BYeEVTVDFUYlRoWVR5RFQ3bkRfWnBqRVlfZmJYdGtjX3RIeXRJeWVkUlpxZ0FPQzBfVmN2QXdVOXlMSEp1YmZ1em8xaU1ObXA5bXlzV2NudTRLUTkyVE1xX1QxM0VHdnJzVzIxSllHRWo3M3Q4Mm9BVDN0TkNVbGkyaTl6eDFXS1VmSkdhdjkwcHN6YThnanFKSF9UQzVzeWc2NVNiUF9XeUIwT0hZNzFPa1VDZmZ3TVEycHZGTEM2cm90ak94eERPWHhic1ZQWWN0NUV5MzFrUEV1OXhMM3YyUmt3UVdnUjI4VlNSVmJfRGZ5WWRndkFNQ1RTTkNFdktDblcyS19JVkpLbzJlTktZZkxQNDFlRUc5OWo3S3BJeFdYMnJ6bkRWUEJDc9IB7AFBVV95cUxQZm1VZHRud1pCUU11R0pBajBvUzEybUUwVGNzMllSOHNNdHZlTUl6aURxOEhCeTlEdVFsTXBfYjQxSElNQzFzRmVjUjd0LUpCdFU4cndCcVRENjU3MnNTZXdMWlg0WUliNEhhWTdsZzFKT2VnTU03RnkzZ2ROTEpjR2Q4T0RIRVNqR1Y2eXNMclc5Q2cxMjNIZ0pRelp6aUdDMVFPcVNibGZSNVFTMnhiZ3FuQndBY2NwZHZVZ0xHbXJDMG1IY0kwRnR0UWx2M0dXSUw5SVY2bG44VXZCSjlUa09ZTHVuaWU0Tnl5OQ?oc=5"
       ]
     },
     {
-      "title": "ISRO invites Indian industry to develop human spaceflight analog simulation facility",
-      "score": 19.71,
+      "title": "HMD Rise Launched in India at ₹9,999: Full Specs, Features, and Flipkart Sale Date",
+      "score": 17.6,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS28tWDJ6eXJDN1FNRUdDOGZBRHlFMjNvZDdkcGVZemhKRlZGc0V3VXBtTzczM0F3YWNydkJuYVhSd0ZNUjFQZjA3dGMzNy1TaXF6QmNMZjg4RjhtZ0tCOXY4ZTJJVFctYjJvU1VUdnNiVnNaR3JnanNscThobzVGeWstSE9RdzhaN0xTX3lpTlZzeWhVaFdBSHNYREt3RXhqZjF1dDF6RjNPNGdNckxlMC1NRjNhVHJVWGNmbFNzQTN1dTNQU1pTeDdWbWo4OTg2dkNETXZELXlFTEV5LXVVRNIB5wFBVV95cUxOQmQzX01jQmg1UUdGQ0xBNzVqelJ5dmtuYW0zNzJnaWRzdFdWZzRaQW5GOUhqNVFkd1JlVXdqQkM1dUJpZVA2Zk91SFlGUjZucEc3NFRLR1N0cmc5M00zcnJhRE1OWWw3SmNlbDVUc1JrcGw5bzllVk5WNXlhUmlvN0ZqdEdTd1hSdEhRVVNNNmgtYTAwZ2VJcFhqcnEyZ3B6NzdZUThZMkdpc3VOVUhNRjBacFdMeFlCeWVNbVh0QmxhM2pwcmxPVkFpYjBjNG5sZ1BEZm1zYkh0Z3l1bm50M3ZfTmVvZFk?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTHNQREl3ZGQwOGVwaHBvemZaRWFoTHlJczkyZWVpVW9kZ0llck5CaGJldzRqd3l6d005TmQ4MFN1aUQydkUxUFVCR2NBVERvcXlncDBmN3U2WlJrVDNIbnRBaThMd3pDcjdlY2hZd3NQRkUtQWVPUFo5WTkxaDRpVm5HejlDbWhXd3JKNVRHNnp2X00xQ3AxYlhZN29TeGI1SmdZ?oc=5",
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS28tWDJ6eXJDN1FNRUdDOGZBRHlFMjNvZDdkcGVZemhKRlZGc0V3VXBtTzczM0F3YWNydkJuYVhSd0ZNUjFQZjA3dGMzNy1TaXF6QmNMZjg4RjhtZ0tCOXY4ZTJJVFctYjJvU1VUdnNiVnNaR3JnanNscThobzVGeWstSE9RdzhaN0xTX3lpTlZzeWhVaFdBSHNYREt3RXhqZjF1dDF6RjNPNGdNckxlMC1NRjNhVHJVWGNmbFNzQTN1dTNQU1pTeDdWbWo4OTg2dkNETXZELXlFTEV5LXVVRNIB5wFBVV95cUxOQmQzX01jQmg1UUdGQ0xBNzVqelJ5dmtuYW0zNzJnaWRzdFdWZzRaQW5GOUhqNVFkd1JlVXdqQkM1dUJpZVA2Zk91SFlGUjZucEc3NFRLR1N0cmc5M00zcnJhRE1OWWw3SmNlbDVUc1JrcGw5bzllVk5WNXlhUmlvN0ZqdEdTd1hSdEhRVVNNNmgtYTAwZ2VJcFhqcnEyZ3B6NzdZUThZMkdpc3VOVUhNRjBacFdMeFlCeWVNbVh0QmxhM2pwcmxPVkFpYjBjNG5sZ1BEZm1zYkh0Z3l1bm50M3ZfTmVvZFk?oc=5"
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVpuQlBVTG1PcXBVV2hYT19aSUJEQmtKdGp4T0lOZ0lNbWFNR1k5WXpnVVRKSmt5dW1DSnUzbWNGRE9HWVdLRU41SW9WZkpXVkVBcGcxWUo4ZXpBU3dPM1ktODM0ZjkxQkRaMEFEb094TG1DaHNWVDhIdDVFbUI2NGtKR0RCMVI1QVFEQXA5aDFsT0FXN2xKZjhwT0kyX0M5ZTZQZkMxbEJFaDJjNWRHN21oQkNsSVEyNWhV?oc=5"
       ]
     },
     {
-      "title": "Indian mission in Nigeria wins Space Diplomacy Award, ISRO honoured for Chandrayaan-3 success",
-      "score": 21.37,
+      "title": "Realme 17 Ultra Gets BIS Certification In India, Launch Could Be Closer",
+      "score": 18.99,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHQ5Qk5CZ2tSb2ZSZnZRLVFYdHp6STZLNDljYmE2ZVhoVzhGb2IwVFU5U0NlbVFjV3haWGk5cldESlU1MjBTSWVSQldHcjBYZmpwMVJTTllqMmRyN3RPNFNRUWZuNUhmMEJRS0FJVlZ4MTRfU2hucElWdVdtOXF0MDgxYUg1akVrYnRXWExjQ3lvZ1drM0lwX0RlakxDM0c1U0w4NHhHMkJ0NzlFUHc2ZF9Xc2EyR2xLS05aQnRYQVVnVzc4MDAw?oc=5",
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOekNYMGpsVEEzelRIeUgyZ0M2S0otOXBJR0VaNm1tWEktWFB6bFVBVXY3ZnI4Z01IZmVqdWJRckNkLV9JdkpBUUlSNm5GNVpMUFFqeno2VmppUGJEOHRwekNyWTI0c1U1WlpIemtWZG51TFpMbFRUZTVlR3Vnb1VzWTJNb2RHREhRM2ZEbnN1R2Q1VG1HaTdMUVo0MkpveVJyck9yLXRGN1RGZDB4eE94RFphSGVkZW5VeGtTbTRLRzlEdGdnc0xjZE50R3JDUGM5Y1dPMnRsdkvSAd8BQVVfeXFMTTlQU3JJRGhSa3Q0Q2tPQXBKV2ZPZ2RyYkgwcmlMLXNhZ3VCMW1fSE5pNHV4bU1kaWxkNms1bmdRZG94Sk5CMHFLdE1IaGJQaTFMV0duRnNqaGNsM3JtUmdDOGNQVy0xaDFGcWpJZnJRQm5CTVppcU1RUVM0UlNwNTN4MnlaUFAwSHJIYVIwRlJjWWR0X1g0TGZPWDJuX0VjbXF1SzFVTWtGeHFnY1hKclZhVTdrbXZRTlYwYUN0TWh1X1p6eEMwNUdmdGF1QlJmTWkxNVZsRlRZSXViQ3gwSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZGtuTW1mMmgwUHJTZ3VyVzBEYkhqdEg1a0xZUTFPRXlPU1Fic0dHdVRieFZBZm1ZaE9nZHZFOHdmNjZkWkxXdXBjdVdUOGxibzJkZlJGNUEtRkZPcHBaT2ZHbXE0Zk5OaWI5MlJjbGRBNGVmR1NpTDZVaWZzaG5BeGV2NzRoTFZnMDc3OWs1U2tBUmlzNFBDMC00SFQzekw3dHB6UHpvczdSVFRlLU42SmNPUUU2aEJDMk50N2p2dG02dm1mZ1JCTV9qcEJIcVVSRWZj0gHYAUFVX3lxTE94R1FjVnRXM3A5OXdSZEFSanpjVVVoYnpOYlJ1eVNUM2JkdUVEeEl6WWJ6WnRyUDZFSUZFeFVheGxfUjFqd0JfZ01xcll6STFTRHFIeDVHNDdVVGZvcTZhTlNxUXBNVll4ME9jVHg3eHA4V0dXQlJCQUZ0bTNPNjNJa01xVzZyRFNQMENQYXkzaUxsT2J4N1hrTHp5aTVKTlhvOUFUeU91clpPZzdBQ3I0NXVtQXJRN3VZNV9mU3Z3cTFRd01WckdJdERXaE1nMGZuOC1CRVFHYg?oc=5"
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGs1NlRyZmtzWU83aG53THRodDNHdTlxd1A4NTdWaXZmNGV0d1EwWm81b2pVMWFXV1BsVUx6SklSdERFNW1wS0xHTTRXYmV3cHlrLUpZcDlvM1p4VTZTZW5fX3NvNGt6QXRpa2NjWVFOTHlLTF80YXY3R1FnOVNxTHVQRk9oU0ZyNjJqX2xIbU9qSWdRN1hZZFhjS19vNGhjVk9WSEtPWHNSVk5SV2xPOExta2t5MzMwUE1ISTBEMTXSAcABQVVfeXFMTnBrNTZUcmZrc1lPN2hud0x0aHQzR3U5cXdQODU3Vml2ZjRldHdRMFpvNW9qVTFhV1dQbFVMekpJUnRERTVtcEtMR000V2Jld3B5ay1KWXA5bzNaeFU2U2VuX19zbzRrekF0aWtjY1lRTkx5S0xfNGF2N0dRZzlTcUx1UEZPaFNGcjYyal9sSG1PaklnUTdYWWRYY0tfbzRoY1ZPVkhLT1hzUlZOUldsTzhMbWtreTMzMFBNSEkwRDE1?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY1I2T0FQNC1hU2VFVXdpQzQwMEI4Z2NMSkhFQzkwOTR2RE0xQWU5MWR4c3EybkpXOWFUUS1qVWRReHNJelB6SUd6eENNQVQ1X3lCLUFqQjFGZ2pLai0tY2RjVUxyMXAtZGdXRjZHc09JLWhNR3BqTElhNFVISnZvWnpoc3pDSGRHWGxsUVJMc0ZHWVN3Z20zYU1zRU9WODRVLWZmVVRuTWpCZjh3cVR2ZUoxbUpLZUk5bmNFSW9qQQ?oc=5"
       ]
     },
     {
-      "title": "Pension Funds Need To Enter India's Venture Capital Market: Rajan Anandan",
-      "score": 19.57,
+      "title": "Bertelsmann India Investments Bullish On Domestic IPO Market",
+      "score": 17.93,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNEdNM3NXN1hGWTlKSGZKeldiWmNpeHNJS21vY2xDUFpIZjU1TFJsNnJvcXZFTHktdS1aaExQcWJ3dGtIYy1HcGI5X1NqanFuMk5KQkc2NjhybVFtWGotbU9QV0R5WVRibm5IVnZxMU1BdkFoTkFUMklORWtldGFyeGdzUy1oLVBYc3QzZUtTb0ZobngyLTlmcHFYbjIzekFLOHVlWnlkSXVDa3Etc3hrTV9OR0hMc2s?oc=5",
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdTN3Z0hrTHRieTNmWVFSalNITDVzNWxaQXpQUUVKZFphTF9RVEYyMjBnY0FwTC1hUmpBN09qbmNOaG1mOVN6ekZkNkJWR1NQN01IYlJiQjIyb3ZlakpFNV9RRGoyRjdfN0F2VUFTNTlRNVVuSUpaVVdKYlo1UFlSQTAzWFBMejgtZ3doOFZoZm8ySXhzZHBZQ1lqUmJwRGFlX1Iwb0lyNE5yRFBTQWFQbTE5NjYydEJuM21uOFNoUXZ5X0xPUTRkdUgtRVEybFh6Y3U5bTFRY0RpTDgtVUxtWHpxa3Fkb3BvVEI3eHBpZXfSAfABQVVfeXFMTXUzd2dIa0x0YnkzZllRUmpTSEw1czVsWkF6UFFFSmRaYUxfUVRGMjIwZ2NBcEwtYVJqQTdPam5jTmhtZjlTenpGZDZCVkdTUDdNSGJSYkIyMm92ZWpKRTVfUURqMkY3XzdBdlVBUzU5UTVVbklKWlVXSmJaNVBZUkEwM1hQTHo4LWd3aDhWaGZvMkl4c2RwWUNZalJicERhZV9SMG9JcjROckRQU0FhUG0xOTY2MnRCbjNtbjhTaFF2eV9MT1E0ZHVILUVRMmxYemN1OW0xUWNEaUw4LVVMbVh6cWtxZG9wb1RCN3hwaWV3?oc=5"
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGVTUG9GeU1NMElnMDZNVEczRllZWlZtWjNYRjAzd0kyQmdNT3BmTDVuS2htSk45N3pvc1UxT0pWdDMyZ0JDZGlENkhoQk1TTXUyMVNLWTk2aHV0MmxLWEk0bHhoVV8xa0NheV9rZkFRYVBPZEM0dzNiUkhBMGItZUlpWFhobmxnOTBhYzV3RHFNbkJTVC0wamxzQUVyZ2JUMERwYkQwUFZMQdIBrAFBVV95cUxQUE83bDFSTDR4ZE5sUUZQbldpcGhweGdwSDRqVzBBdVYxYVY2T3NleDZuQ1lSQ0p3LURLQndhakNyYUZyUl83UjFPLXkxTmN4bGx5cTZmV1lyV3hOWmw3TTYwLXhwVzJNSzRQcFFHS0lpVzhqaVZDd3I5YmpZb19ZZm4wUUFlb1BJN2lFWXhobF9kbHVQRjI4TkZ0elRNNkx4ZzYzRldjbXdZNjZx?oc=5"
       ]
     },
     {
-      "title": "India Startup Ecosystem Leaders 100: 9 Named Names",
-      "score": 19.2,
+      "title": "Air India suspends Saudi flights till Dec 31; AI Express to resume Jeddah flights from Dec 2",
+      "score": 19.91,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYl9NRjN0UDBWdEdaemJ3WkxNZF80TmpjU0pxbzZpNDlaa2RxQ19UcUtLTDZ5c1FZSWJPUWRiMXp0a0dyMWRWTGRPWDI0MXNQMjRncWZxc0RTSmxsc3BaeXJDUlVzNWpfZDZlMjNBcnVtNU5rU2ctTS1mQjctclFZelE1MHU0WDZ2UFhWeGlZTUtfbEo0QnA5U3FxUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYl9NRjN0UDBWdEdaemJ3WkxNZF80TmpjU0pxbzZpNDlaa2RxQ19UcUtLTDZ5c1FZSWJPUWRiMXp0a0dyMWRWTGRPWDI0MXNQMjRncWZxc0RTSmxsc3BaeXJDUlVzNWpfZDZlMjNBcnVtNU5rU2ctTS1mQjctclFZelE1MHU0WDZ2UFhWeGlZTUtfbEo0QnA5U3FxUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMHMySnZ4cDNIaGF2YlpLY2l0MU4yUENhYTZIQXgwaWNkTldTNmw4X2doZWprQnlHeXZBdkRtaV9zcUd4Mk02Qm42WFV3TFVtV3QtS0NWVWcxdnRCTTdSejg2NWVfbGNDN0R2LTBSMWQ4RW56N3NDdU5LenBaUjZueF95M3dMYm5PSl96RFVOcFotR3F4ZE9EOFZYQWNWS1B0YWVsd0RhdVFaanEwdFg2LXhmb3NLSExIemFyQzhKdVdoeHpNYmNiaVRJMF9UTFRocW5iTGJoZEcyOXEzZUR6SVZOYVYxYjloQnc?oc=5"
-      ]
-    },
-    {
-      "title": "Unofficial 'GTA 6' PC port makes rapid progress",
-      "score": 17.74,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MTnZHem9xSjkxd3gwelVyYXNVWjMteW9BV0pRNFBZVEE1MkFRaHJ2VHd2aFBxV0tUQzdNNTNlbVpfSjYyR2pNUmhXRGFiVXZwSEwwY1hVQTVsUV9Dd3EtUENvZFNHanlvVFdrMkFYN0JTSk9W?oc=5",
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MTnZHem9xSjkxd3gwelVyYXNVWjMteW9BV0pRNFBZVEE1MkFRaHJ2VHd2aFBxV0tUQzdNNTNlbVpfSjYyR2pNUmhXRGFiVXZwSEwwY1hVQTVsUV9Dd3EtUENvZFNHanlvVFdrMkFYN0JTSk9W?oc=5",
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MTnZHem9xSjkxd3gwelVyYXNVWjMteW9BV0pRNFBZVEE1MkFRaHJ2VHd2aFBxV0tUQzdNNTNlbVpfSjYyR2pNUmhXRGFiVXZwSEwwY1hVQTVsUV9Dd3EtUENvZFNHanlvVFdrMkFYN0JTSk9W?oc=5"
-      ]
-    },
-    {
-      "title": "New Alice in Wonderland Game Combines Dark Souls and Arc Raiders",
-      "score": 17.69,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMNFRQZHBVNjRleWI5SDluUExRNUg0bGd0bS10Z0NmM3hHTDkxbHplZlI2ZEhIUGx5U3hJU1lKTUFTVUdJbDhHVm92WFp5cDR4cmwwUE9aX3gza0lTbmdJOGtPWTBTT2M?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMNFRQZHBVNjRleWI5SDluUExRNUg0bGd0bS10Z0NmM3hHTDkxbHplZlI2ZEhIUGx5U3hJU1lKTUFTVUdJbDhHVm92WFp5cDR4cmwwUE9aX3gza0lTbmdJOGtPWTBTT2M?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMNFRQZHBVNjRleWI5SDluUExRNUg0bGd0bS10Z0NmM3hHTDkxbHplZlI2ZEhIUGx5U3hJU1lKTUFTVUdJbDhHVm92WFp5cDR4cmwwUE9aX3gza0lTbmdJOGtPWTBTT2M?oc=5"
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWG43UE5rZWhCa1ZIekdQUTFYS0sxZXNudW9nYWRlblNnem82ZnBoRjRUcURJYm5mVWRDR0VfRUdtZlNRZjNaRGJla0tlb2tuR3ZuWmNoVmtTc1JyWTZ0Yl9RcG5xQUU3Yk16ZXZTNFZ6ZW9FSVVuTmV4SEpzc2N4T0ZPS1dmQ1FrcUp2YkR4cGM0MlRmeDUtS2k0aUpCYkJlSUZ3UFhVNWpWQlJRNXItYmMxVFludjZvMWpoaXZ6M0JoVWpwOVBHbGxxSXQzdEhuZW5YaU9aSzI1bEdnbkxoRFpn?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQjdWNWdqcVFlVFJ2QVZzdmRqcWk1TzQxUF9CMzdTWnBtYklGaHI3RWkzQ2stUHV3dTBMU1RhLUFpMXRoWVBvWTZTY3BETGpyV2dWakN0bG9MRDl3UnotVV9lTXNVTE1SeHhEeVBqMmZRa1VvTDllTkRMbld6U3B4d29VQlVBT241U0pZQzRYbkFBbWc2WXJMZFRQVGFlUlhLUUxRLVBQNFZDTFFzcDVGSVQ1TGFKOVY3THRhSjBMTdIBxAFBVV95cUxOY1FCelp0enlGLVdCbzBsQ2M4T0tZMlJlUWFlcE9JcW5ONC1wdndFMFM5ZzYyRlNaX1RCQmVfNmliX2lwRFVTczJSQW1ybk56MHBlSVRoTWtZYXQ4aHp4X2xCZl9leDRFTmlZTEluZ2dQRmZqdHU2TFRtTmItOWR4SkZMZ3NIWlFndmZ1MVhpM1R5RGZ3TF9kZlNkcEJ5enM3X2xOaUwzaEdpWEZwRWpadkRUam5RSW9CZzFsUUc2VkduemRt?oc=5"
       ]
     }
   ]
