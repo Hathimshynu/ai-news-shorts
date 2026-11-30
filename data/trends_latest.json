@@ -1,103 +1,13 @@
 {
-  "job_id": "2026-11-30-evening-1701",
-  "chosen": "OpenAI challenges India copyright law over AI training on foreign servers",
-  "reason": "This legal clash between OpenAI and Indian copyright framework directly impacts the future of AI development in the region, driving high viewer engagement and commentary.",
+  "job_id": "2026-11-30-evening-1801",
+  "chosen": "mays69426/oobabooga-webui: Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
+  "reason": "Oobabooga‑WebUI lets Indian makers run cutting‑edge LLMs locally on Windows PCs, unlocking powerful AI without cloud costs – a must‑watch for the audience.",
   "candidates": [
     {
-      "title": "OpenAI challenges India copyright law over AI training on foreign servers",
-      "score": 39.92,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZVpuaXA4ZTZJSmVLcGdnbkdKeG1ZN0dJeG1qWmFWVE1HRmJuT29HeWNhX25pY1dIeFpIdHMyUFE1NzAzUjNuM0JMbE5pZk93dkltSVdMZlVqei0wbTNYdXZPUUk3bmF6MEdlb2laSU1xaXIyYmVmV00yUjhqUGZPVEx1WFBWS2dDcFpXaTVFdHBjWkI3UDlMTFBuSkI3dUprc2Y4UXoxS0dHMTB1bGtBY3dfbVZvazlUcjdvd2VpdmZVT0otTndYaDVDaWxxOFRJSlJFLVpGSkXSAd4BQVVfeXFMUGI2dmVGckRCNmNtLU9CdWc4TGN6TVc4NDNoR29UVmlnNGtxaHdKeUo5b2IwbEFDYVgzQlZQMDhBZFVlVDg2VEZZU3djM215NzFMM2gwS1pGN2FJbzQ0cXV6bGp3cXBjcENzQloxS25pWHFyNmk2YkRlekYxaGRBd0pIeWowQ01jcFIzcDgwbDF3WmVtYWdETWQ2Rlp3QmR1cG0tSTgtUEdPeVZxc1lrWkplWDFUdW5FeEl1RjZOVlZJdVhtVHlSMWpGaFY2Ukh5aFBvN24wZ2NCSGE2R2xn?oc=5",
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNU3c3azBmZjZ3RGFYbVlqZnJSN1RuN1NKTGdjTFVBNGtua0FYVElvS0tKeVJvNXFVM1hPTUVTbDZyQjBTeXdBaE5kM3RWSGx3N0pvUzUwOWJ4M1RNeEtsZG1WeURrWml2cW5Rc3dyT2dPczNiUTdjQURTLXEyTnJjNUlPdTdFWF9sWWU3amNyUjk2akNCR3REZHlkWUlrdTRWcE1aNHF0UTBiWUVrdEJyTTRmeGprc2RNa2VXU09kUDBlUWdlT19VNU1LMXc4NWlPd3V5SG1kV1N1a3lhX3pqelIxa1NLTnYtaUHSAeoBQVVfeXFMTVN3N2swZmY2d0RhWG1ZamZyUjdUbjdTSkxnY0xVQTRrbmtBWFRJb0tLSnlSbzVxVTNYT01FU2w2ckIwU3l3QWhOZDN0VkhsdzdKb1M1MDlieDNUTXhLbGRtVnlEa1ppdnFuUXN3ck9nT3MzYlE3Y0FEUy1xMk5yYzVJT3U3RVhfbFllN2pjclI5NmpDQkd0RGR5ZFlJa3U0VnBNWjRxdFEwYllFa3RCck00Znhqa3NkTWtlV1NPZFAwZVFnZU9fVTVNSzF3ODVpT3d1eUhtZFdTdWt5YV96anpSMWtTS052LWlB?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hTTJiSkRBdGk4Tm9kczh0S0RsTU9uS1dhSW1nTThvRXJ0d19jbm5VbDQ2blh5eG9pV2lWcEY0NUptbHRkdEJzS25FVG1wLTNvY0VESEVkX2xrbnNSd0QyeW94andiN1A5bS1ndW5NWmhjaldoRTctZnBOcw?oc=5"
-      ]
-    },
-    {
-      "title": "Astrobase raises $75 million for reusable rocket development, targets 2029 launch",
-      "score": 23.49,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjJoT1BIb1JsOFYzN2hieEFTeGdkYkZqOFZWdV85eXpPeF9fY21UMU5IT25uMXM1T1AybDExZDVmTmZLM0h1c0pEazdlNndpeTBXeUZSb1VSZTRPS0xBOTFSUnFGTFlONVBBSWNjRUFsSjVEUmU1TmFyNlBta3VzREVtUWtUUEl0V2lGcWNIMDQ1S1ZycHhaYnRyNmNNWXIzbDYydkNMdEVPQm13TUFPM1FxejFPcG44WHl4SWtVONIBvwFBVV95cUxPMjJoT1BIb1JsOFYzN2hieEFTeGdkYkZqOFZWdV85eXpPeF9fY21UMU5IT25uMXM1T1AybDExZDVmTmZLM0h1c0pEazdlNndpeTBXeUZSb1VSZTRPS0xBOTFSUnFGTFlONVBBSWNjRUFsSjVEUmU1TmFyNlBta3VzREVtUWtUUEl0V2lGcWNIMDQ1S1ZycHhaYnRyNmNNWXIzbDYydkNMdEVPQm13TUFPM1FxejFPcG44WHl4SWtVOA?oc=5",
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MLXh6cGRJd1dFZ0pzWFljSWF2SFk5dGxuMlhPU0E2UWMxN1kwamsyTl9wUTBuRFdIdVNNTk9USDhDaGZhMl9lUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbmlGb25GbkthTW9xNkg3dXpnQVVlN1NhT2JOVnhRZC00MExRamZSWHRsNWZwVGlnb3lKV0hnRURnLTkzMjBXZk1Sd3ZJZUlLc3ZQcFBHRG11dW9PWnJTanUyMVdjXzJ0M1F2akFGbnBjQmtidTNjX1FVWkNiZ08zbWctbEZuMWt2TkFmTU1MdVk3MWpB?oc=5"
-      ]
-    },
-    {
-      "title": "India's Astrobase raises Rs 700 crore to build SpaceX-style reusable rockets",
-      "score": 23.57,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVlWajhHZWlaRzc3TGRGd1hWRnBibFZ1dVlzNDd0dmtKV19UMG9LUGlNcU9zMjVkX0FfRzlERENtak5zVUFzMXg2X1hkSXZCMW1GY004YUdaTmt1bWNITEk3MkVTclRhc2hBVUlmY0hEYXhncXp0eWVNSUJtUDc1TTJ3eGxRZWZLZnZ3Y2dTXzRRbENxVHBnWkQzTHVKZjVIcURpcUtnZy1iNXdqdHdSeNIBtgFBVV95cUxPaTJTZ3hheXltU1JlXzZ6WnE2UGxMRFpmN09fdzJzdDF1cXpXeEZ5NC1ETWZuRFRBSHN0V0dES1QxZ2traVRuVFRtVi04X1dQVi1ONXhLNGtoWXZQT0J3OU1xaGdWdjFTeVYyTkVkT2xvVWNnRDdTUEFSZkhjdjlEdkhWTkdlbnZxeTF3QVIxemtkX2FHd0dpajlHMmJNcFo2T2lJcWk5cE9QZDJubnlXeUduSzJPQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWR6WjBLNi15RmlCRUdCSzZZWWY0ODdXRVRlNldxXzV0MlVHeFRZckQ5V3ltbTU0WUJEY0lPMDdrcTBONHlrR1YzOWhzOE9sYThGMTFNTThkX0lqYjBBdmF3azBsWjdzelFVc2NGMWtLSXFRR3RxbHE3cmFUdVlvZzhOR1hiYWhiSWJpci1acHdSYUJRal9uNWc3X2dJQWdRam90R3lnRkFNZ3ZQSkJMSzM0aHI?oc=5",
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVzIzaWZhdFNWRS13SW1tUGpwQ2cyWGh4cWJ4Nm9zWUM1aDNXNF8xRm4zY3ZhNldIVzVvTTlZMjBlYjBzSzg0ZTA2N1N2S3BJb1NpMzNnRkpJdlZPTDZoVVVlQWQ5ckdDZXVPTG9vd2lORnh3cTZzM3hVQkJqQWhRZkZCMElxcHhGa3hUU0pkN1FpX2wtOUN5SThoY2dxUGdjVUxGcXpfeEJmWTZleEpLUFV5UkhPLVhqYnM4bXNWRU5PRHloMnJuVEdhNC0?oc=5"
-      ]
-    },
-    {
-      "title": "India's Astrobase raises $75 million to develop reusable rocket using engine combustion technology similar to SpaceX",
-      "score": 21.06,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMnFlb083X3lUcEtSNEs4QmVTN3A1Y3BINU1lNTlLMFFtNWlMR3dQQzl1T0paVFpaNGVYa2RvRnhUYXl5MFJRSGw5cW16UGEyel8yYUU0SDhVQnM5Z2hzeUNQeER2cHU4ckRwZng2em03SzdIUDRSZUU2SmJLbHdqVm0wZkFKcTBjZjF0VXFDTGtRMkFPeEQwelpRd1dVRFR3aVR5NVZMeDJKT3FsbHFSekx1ZndSR04zTFV2eHFuWXpXVFJmNFJGQnBVY21XSUJxTlNSR3FnMlp2UmdVeGwwVl9JeEE3M3BicEp0STluMlIwQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb3VKd0ZWa3NyZTBFaTFPSjNHWC1vbFFLYm1lMDhrY1MwWk5nZDVSRTFsOV9ndGhLa3dXVklaY2JDYXlOS3JhLTNVb0E5dnA5aVJhNlFHQTlDM3N2NWtDU1hITTJHNHl2X2xTd2Q3Y19UQ0s0S0NmZkhvVUV5d3RMQkp2UEM5ZzBzZHlKZkczZjVwTlY5UHAxazBuOElyY1ZUUUw2RVhTSHhGSjVsUkw5OF9uTjAtMXlPcjJteEF1dzYwVkRjRlZmMTktQmR1NlZBRTM0azlKckRQNUM5a281UDd0NNIB6AFBVV95cUxQWjRXQmtYUHE2bGMzV2cycjM0UUR6c2E0cDdGNEpMUVlTUjRRV2NYN2E2Q1czQjZrNGV0dDUxb080eHVONWNJN2VacXJVSV9ka0VwRnpRRFdXMmJoc0Q2aTFNT1FrQ2xScE9JYjVlcUN3X21URGRjMVZLUFE5RUZ2RW9UcGhBMF9KaXcyUkYzaUtBeV9FbXgwWk40X3JlM1VHOVFiRnpTTXhmY1NFYTZSenRfMVIwSUhnN3dVOGZqWmhkTS1tWG9jbHBucmg5V3FMVXIwMkQ2Z0RVeFFoUlY5S01vd3c3NlhS?oc=5",
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHdhOFktT3ZyOW1JV2RuT2Qtak04SFg1aWxfTVoxR29OWXUzVlMxZHdSMzdMTUd3MkRxUWlCSU5Qc2ZGWmhtSXNNNXB3MzJZZENoQlNaYzVJRTZZNzkxajZMeUdnN3RBa0d6a29uNWhQVU5DNmhScC1tREdpcS1GTEpMektNM0NXcmR3enFkM242aWFkSEZBdE8wY0ViSExSc3VpdGZVZW93U2lIbHY5M0FNaDdtWEJwMnZUYzFqaFdQMi1UbnVIa3pRTEFHMjA0czl3ay14RVPSAd4BQVVfeXFMTi1sQXh6cmc2ZzB0S05BQWktQ3MyUnhmOEFuTjZGSUoxaERQa1RLd3hmUGhuaGlDVi01YnI4YTB2TE5EVW1wSkFubmVtM3V1M3pPTnUwMjJWNW5tZ2gyMDhhQU5DZ3JJalZNbVIyRDJhRTdoOHY3VzdwZ1BMNlJsREVucDdsaTFLYjcwSlpnOHB4UTJPNGlCaUVQd2Z4SFF5c1A5OWNuRVVBRkxrUnNHeHFlNm9Hc2J6QWxReUJJZk5LRlFMN1BLMk0yWmFtc29tcWZod2h1QUpVOGR5X19B?oc=5"
-      ]
-    },
-    {
-      "title": "Astrobase Space Technologies raises $75 million in Series A funding",
-      "score": 20.16,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5",
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5",
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEE?oc=5"
-      ]
-    },
-    {
-      "title": "Bengaluru-Based Astrobase Raises $75 Million Series A To Build Reusable Rockets",
-      "score": 21.1,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeWUyZmMzQXI5eE1XNmFsUy1HenlPQWNxSVl2ZjNaeEoxLVVaTFotcndfWkFIa2doeER0dHpNZ3NvU1ZMc2NlOGtOM1JGcWMzNzI3dFkxdkItWEFLMDR1aGl2eEVULVlwZDU1cllyR2FNNmUtTFVOZjIwMnpxaDc0ME9aYXNDb2RCdWlCOGZOU0dXT0FrckFKX3FVTFFfc2VMUmZCRDNmLTJRTU1YRFYxVg?oc=5",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2VON3ZMUW5wbFBtM3JUd3lzREZUNGF1dnZSS2pVV2hCYnduSjk4S1JkOHA3SEhxWGY4LTltY2RMUXlsVmg5Umo0NUI0Njk3bk1oSmxjSkVWN2tfamxNekw4eTZrTmZQaHN2Wk40bkJrak5xc2pSTkhNZkZha1hYdUxnem9fLWdDbTdZNzNwUm1POV9ETDVkT2FhXzlYWTl2X2lVZkJKazgzZzZzQ01PcTdQOEFVeG9WdTZTb0VRM2R0ZERHTnN0UkZDUXZZcjFB0gHQAUFVX3lxTE5TZU43dkxRbnBsUG0zclR3eXNERlQ0YXV2dlJLalVXaEJid25KOThLUmQ4cDdISHFYZjgtOW1jZExReWxWaDlSajQ1QjQ2OTduTWhKbGNKRVY3a19qbE16TDh5NmtOZlBoc3ZaTjRuQmtqTnFzalJOSE1mRmFrWFh1TGd6b18tZ0NtN1k3M3BSbU85X0RMNWRPYWFfOVhZOXZfaVVmQkprODNnNnNDTU9xN1A4QVV4b1Z1NlNvRVEzZHRkREdOc3RSRkNRdllyMUE?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQXy1JV3dFZURTOTJXYTBpeG1yZ1o1ckdCTDM5TzV6a1kyRVJjNFRWYV8tdVlCSzhUZWJJM0l6azJrclR6bVkxbVNNN0R0bkJibGZRUmV0azZreWk3ZTIycWY0YmpXLWFCWGtvMFIzWlF2XzdQdFdSb3lYd0ZRS25aZ0VKSDFxLUpQXzhYOQ?oc=5"
-      ]
-    },
-    {
-      "title": "India: Spacetech startup Astrobase raises $75m funding led by Peak XV Partners",
-      "score": 19.05,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yNm90ZkwxTVhyOVZEeThqSUkzLXh5Q01KVEd5VUJrMmUzYTc1SzFkeG9IZnRqZGsxWnlDejZCcDc4eHRMakQya2h0ZVVrVkdQdy1XUks5b0FxWjYwb1oyZ2ZtdU5HdWh0RFp2TlFJUlNwYVJoZzBFY2ZoY3I?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yNm90ZkwxTVhyOVZEeThqSUkzLXh5Q01KVEd5VUJrMmUzYTc1SzFkeG9IZnRqZGsxWnlDejZCcDc4eHRMakQya2h0ZVVrVkdQdy1XUks5b0FxWjYwb1oyZ2ZtdU5HdWh0RFp2TlFJUlNwYVJoZzBFY2ZoY3I?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejk5RV9OWDBBeHhTaVl6d05BR002UE95VUtMOWlpSkNBMHBGN1Bsa2hXNGRYWldiaGNBZVd5cnNidUkxaE1MbEk5SzFfcVA2d3U1TWI4NTd3bnE2TzNncWZjSUZRSGYzOFlFcV9XOU9wem1IRjA5WVptTk52bmpLX3VQVHRoOUlKc0VodDFhTHjSAZgBQVVfeXFMUGdsM1RNQ0htZlBmeTlkWTh1WHVOamJvSjhGRnlxazFvNlFLWGhreDNEUmtIOXpsSWUydEViRl9Hd29WYmtFX3RqbHZRbzJZOU9LNkpqWGk3NTY1ODVPOEdYOHQ4TWx1ZVJPaG83d1dlSVZfbTlaMXlocldzUlRDU1ZwTUdsMlpUUEFob3BUMG9WVkFndzF2NHo?oc=5"
-      ]
-    },
-    {
       "title": "mays69426/oobabooga-webui: Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
-      "score": 20.19,
+      "score": 21.94,
       "kinds": [
+        "backlog",
         "github"
       ],
       "primary": true,
@@ -109,7 +19,7 @@
     },
     {
       "title": "Edge AI in wonderland",
-      "score": 20.94,
+      "score": 20.69,
       "kinds": [
         "official"
       ],
@@ -119,20 +29,61 @@
       ]
     },
     {
-      "title": "UPI vs credit cards vs debit cards: RBI data shows how payment habits are changing - CNBC TV18",
-      "score": 19.21,
+      "title": "​​At 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale",
+      "score": 17.89,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTC1UeUtYRENsYUlXZ2ctdG14dDl2WWtWamJUeEpiYnNVcktsZXhCR1VaSGpsb19qel9DTEFYUVMxNHlsNEFEYjNPT3NObWZzaWVkQ3ljdTNDcXpHWWc4M0JVbEpOeXBxeldST1pQODltOFhUVF8yeUdDbnpCNTBjTjF5VGQ4SkgzQTdjTXdIeGpZeDBqenJieEtZLWpYUXEtRTF3NmFFY3kxb1Y0N2RVX0d0TUx4Tk5pTEE?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOURmVWdfbTlqTHhxTXR1TFNqS2xXMVpvaTdBNl91ZTRXN1JXZ01URHNxMDZsa2YxSGo5U0k5OWFkNlkzQk45ck8zLVo2MEllZy05SGxXUWZNOXhBSGVoZUlhZU9TVURCLU5aLVdZSG5rRWdhQkVQU2NfZUs5eXVsQ2JrdWtLWmQ0WEplUV9LVWxOM1hfNkZTVGhwdUxoY083WkxhLWN4ajZ2TkdrelJPVzNjYjEzbHdvWHYxVTlLYWFla0XSAcMBQVVfeXFMTTlEZlVnX205akx4cU10dUxTaktsVzFab2k3QTZfdWU0VzdSV2dNVERzcTA2bGtmMUhqOVNJOTlhZDZZM0JOOXJPMy1aNjBJZWctOUhsV1FmTTl4QUhlaGVJYWVPU1VEQi1OWi1XWUhua0VnYUJFUFNjX2VLOXl1bENia3VrS1pkNFhKZVFfS1VsTjNYXzZGU1RocHVMaGNPN1pMYS1jeGo2dk5Ha3pST1czY2IxM2x3b1h2MVU5S2FhZWtF?oc=5"
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzRlNFhoSkZ0MlloMUl4ckxEWlVJN1pEcjBnaDZ5aG82V3FOMU1pOU9mbUpxQXF1MmYyTlY0cEpEcDdVQlBPamZxVW5XTVZRbGl6aHFjQU1iVURTNWFuVG5CMFlobHRFXzYzTkxSOGtDUXFRYWw1Rl9YenF0b0JBdEZJaW05ZHNRVkx0VjhUSEE4RXlKVFBZVmluZ1ZQdFNCTlVRUHdSSXQxb3pZeHpab3E0Uk0?oc=5"
+      ]
+    },
+    {
+      "title": "Astrobase Space Technologies raises $75 million in Series A funding",
+      "score": 25.75,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeVpTRzVhTTY2UmtueVFueHlraGR2eVI4U2x6eHp0NkdxUEpjN2xnOGNQeWNsUTlCNFJDRE9QN2M2SFNFRFA4eVBzM0lCSndoMnU5bEVtcmk5UHp3b0l2TTNhcTZGejV3QnVrU1lqTlVTdXpfU0h6YzlyOENPSnlSM1RwV1pRMHMyaUJPZ1dueVZzSnJlOFdvaVVNRkdtdF9tU3VfQVQwUE1RcHFwQWZTSnBwNEpWNHZxRng4?oc=5"
+      ]
+    },
+    {
+      "title": "India's Astrobase raises Rs 700 crore to build SpaceX-style reusable rockets",
+      "score": 25.32,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVlWajhHZWlaRzc3TGRGd1hWRnBibFZ1dVlzNDd0dmtKV19UMG9LUGlNcU9zMjVkX0FfRzlERENtak5zVUFzMXg2X1hkSXZCMW1GY004YUdaTmt1bWNITEk3MkVTclRhc2hBVUlmY0hEYXhncXp0eWVNSUJtUDc1TTJ3eGxRZWZLZnZ3Y2dTXzRRbENxVHBnWkQzTHVKZjVIcURpcUtnZy1iNXdqdHdSeNIBtgFBVV95cUxPaTJTZ3hheXltU1JlXzZ6WnE2UGxMRFpmN09fdzJzdDF1cXpXeEZ5NC1ETWZuRFRBSHN0V0dES1QxZ2traVRuVFRtVi04X1dQVi1ONXhLNGtoWXZQT0J3OU1xaGdWdjFTeVYyTkVkT2xvVWNnRDdTUEFSZkhjdjlEdkhWTkdlbnZxeTF3QVIxemtkX2FHd0dpajlHMmJNcFo2T2lJcWk5cE9QZDJubnlXeUduSzJPQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWR6WjBLNi15RmlCRUdCSzZZWWY0ODdXRVRlNldxXzV0MlVHeFRZckQ5V3ltbTU0WUJEY0lPMDdrcTBONHlrR1YzOWhzOE9sYThGMTFNTThkX0lqYjBBdmF3azBsWjdzelFVc2NGMWtLSXFRR3RxbHE3cmFUdVlvZzhOR1hiYWhiSWJpci1acHdSYUJRal9uNWc3X2dJQWdRam90R3lnRkFNZ3ZQSkJMSzM0aHI?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVzIzaWZhdFNWRS13SW1tUGpwQ2cyWGh4cWJ4Nm9zWUM1aDNXNF8xRm4zY3ZhNldIVzVvTTlZMjBlYjBzSzg0ZTA2N1N2S3BJb1NpMzNnRkpJdlZPTDZoVVVlQWQ5ckdDZXVPTG9vd2lORnh3cTZzM3hVQkJqQWhRZkZCMElxcHhGa3hUU0pkN1FpX2wtOUN5SThoY2dxUGdjVUxGcXpfeEJmWTZleEpLUFV5UkhPLVhqYnM4bXNWRU5PRHloMnJuVEdhNC0?oc=5"
+      ]
+    },
+    {
+      "title": "Astrobase raises $75 million for reusable rocket development, targets 2029 launch",
+      "score": 25.24,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ01yODRtU0dvRDJLVk44bVZjRk1nRnRrMGRQb1Q2Tk41eTczWmdRSVNCTmtmbTl5RTNSWFNKaG1DLWVlcVZTT0VDRmhacThMTnk1V3JXMzRvU1o0SmNCQU9nek8tdXFHQmNBZndyc1FyaEd6N0JBTHJNMVptTTVtdTNoUTdtc2ZlbnhMY3lpN3paN3A3aVZydlVqMExFX1dpbk81WUFJb053aGt5SzZITlpn0gG_AUFVX3lxTE8yMmhPUEhvUmw4VjM3aGJ4QVN4Z2RiRmo4VlZ1Xzl5ek94X19jbVQxTkhPbm4xczVPUDJsMTFkNWZOZkszSHVzSkRrN2U2d2l5MFd5RlJvVVJlNE9LTEE5MVJScUZMWU41UEFJY2NFQWxKNURSZTVOYXI2UG1rdXNERW1Ra1RQSXRXaUZxY0gwNDVLVnJweFpidHI2Y01ZcjNsNjJ2Q0x0RU9CbXdNQU8zUXF6MU9wbjhYeXhJa1U4?oc=5",
+        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MLXh6cGRJd1dFZ0pzWFljSWF2SFk5dGxuMlhPU0E2UWMxN1kwamsyTl9wUTBuRFdIdVNNTk9USDhDaGZhMl9lUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbmlGb25GbkthTW9xNkg3dXpnQVVlN1NhT2JOVnhRZC00MExRamZSWHRsNWZwVGlnb3lKV0hnRURnLTkzMjBXZk1Sd3ZJZUlLc3ZQcFBHRG11dW9PWnJTanUyMVdjXzJ0M1F2akFGbnBjQmtidTNjX1FVWkNiZ08zbWctbEZuMWt2TkFmTU1MdVk3MWpB?oc=5"
       ]
     },
     {
       "title": "Smartphones launching in India in December: Motorola Signature 27, iQOO 16 and more",
-      "score": 23.69,
+      "score": 23.44,
       "kinds": [
         "news"
       ],
@@ -144,15 +95,69 @@
       ]
     },
     {
-      "title": "Alleged Realme 17 Ultra gets BIS certification in India; 200MP camera and 9,000mAh battery tipped",
-      "score": 19.11,
+      "title": "Bengaluru-Based Astrobase Raises $75 Million Series A To Build Reusable Rockets",
+      "score": 22.85,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeWUyZmMzQXI5eE1XNmFsUy1HenlPQWNxSVl2ZjNaeEoxLVVaTFotcndfWkFIa2doeER0dHpNZ3NvU1ZMc2NlOGtOM1JGcWMzNzI3dFkxdkItWEFLMDR1aGl2eEVULVlwZDU1cllyR2FNNmUtTFVOZjIwMnpxaDc0ME9aYXNDb2RCdWlCOGZOU0dXT0FrckFKX3FVTFFfc2VMUmZCRDNmLTJRTU1YRFYxVg?oc=5",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2VON3ZMUW5wbFBtM3JUd3lzREZUNGF1dnZSS2pVV2hCYnduSjk4S1JkOHA3SEhxWGY4LTltY2RMUXlsVmg5Umo0NUI0Njk3bk1oSmxjSkVWN2tfamxNekw4eTZrTmZQaHN2Wk40bkJrak5xc2pSTkhNZkZha1hYdUxnem9fLWdDbTdZNzNwUm1POV9ETDVkT2FhXzlYWTl2X2lVZkJKazgzZzZzQ01PcTdQOEFVeG9WdTZTb0VRM2R0ZERHTnN0UkZDUXZZcjFB0gHQAUFVX3lxTE5TZU43dkxRbnBsUG0zclR3eXNERlQ0YXV2dlJLalVXaEJid25KOThLUmQ4cDdISHFYZjgtOW1jZExReWxWaDlSajQ1QjQ2OTduTWhKbGNKRVY3a19qbE16TDh5NmtOZlBoc3ZaTjRuQmtqTnFzalJOSE1mRmFrWFh1TGd6b18tZ0NtN1k3M3BSbU85X0RMNWRPYWFfOVhZOXZfaVVmQkprODNnNnNDTU9xN1A4QVV4b1Z1NlNvRVEzZHRkREdOc3RSRkNRdllyMUE?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQXy1JV3dFZURTOTJXYTBpeG1yZ1o1ckdCTDM5TzV6a1kyRVJjNFRWYV8tdVlCSzhUZWJJM0l6azJrclR6bVkxbVNNN0R0bkJibGZRUmV0azZreWk3ZTIycWY0YmpXLWFCWGtvMFIzWlF2XzdQdFdSb3lYd0ZRS25aZ0VKSDFxLUpQXzhYOQ?oc=5"
+      ]
+    },
+    {
+      "title": "India's Astrobase raises $75 million to develop reusable rocket using engine combustion technology similar to SpaceX",
+      "score": 22.81,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMnFlb083X3lUcEtSNEs4QmVTN3A1Y3BINU1lNTlLMFFtNWlMR3dQQzl1T0paVFpaNGVYa2RvRnhUYXl5MFJRSGw5cW16UGEyel8yYUU0SDhVQnM5Z2hzeUNQeER2cHU4ckRwZng2em03SzdIUDRSZUU2SmJLbHdqVm0wZkFKcTBjZjF0VXFDTGtRMkFPeEQwelpRd1dVRFR3aVR5NVZMeDJKT3FsbHFSekx1ZndSR04zTFV2eHFuWXpXVFJmNFJGQnBVY21XSUJxTlNSR3FnMlp2UmdVeGwwVl9JeEE3M3BicEp0STluMlIwQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb3VKd0ZWa3NyZTBFaTFPSjNHWC1vbFFLYm1lMDhrY1MwWk5nZDVSRTFsOV9ndGhLa3dXVklaY2JDYXlOS3JhLTNVb0E5dnA5aVJhNlFHQTlDM3N2NWtDU1hITTJHNHl2X2xTd2Q3Y19UQ0s0S0NmZkhvVUV5d3RMQkp2UEM5ZzBzZHlKZkczZjVwTlY5UHAxazBuOElyY1ZUUUw2RVhTSHhGSjVsUkw5OF9uTjAtMXlPcjJteEF1dzYwVkRjRlZmMTktQmR1NlZBRTM0azlKckRQNUM5a281UDd0NNIB6AFBVV95cUxQWjRXQmtYUHE2bGMzV2cycjM0UUR6c2E0cDdGNEpMUVlTUjRRV2NYN2E2Q1czQjZrNGV0dDUxb080eHVONWNJN2VacXJVSV9ka0VwRnpRRFdXMmJoc0Q2aTFNT1FrQ2xScE9JYjVlcUN3X21URGRjMVZLUFE5RUZ2RW9UcGhBMF9KaXcyUkYzaUtBeV9FbXgwWk40X3JlM1VHOVFiRnpTTXhmY1NFYTZSenRfMVIwSUhnN3dVOGZqWmhkTS1tWG9jbHBucmg5V3FMVXIwMkQ2Z0RVeFFoUlY5S01vd3c3NlhS?oc=5",
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHdhOFktT3ZyOW1JV2RuT2Qtak04SFg1aWxfTVoxR29OWXUzVlMxZHdSMzdMTUd3MkRxUWlCSU5Qc2ZGWmhtSXNNNXB3MzJZZENoQlNaYzVJRTZZNzkxajZMeUdnN3RBa0d6a29uNWhQVU5DNmhScC1tREdpcS1GTEpMektNM0NXcmR3enFkM242aWFkSEZBdE8wY0ViSExSc3VpdGZVZW93U2lIbHY5M0FNaDdtWEJwMnZUYzFqaFdQMi1UbnVIa3pRTEFHMjA0czl3ay14RVPSAd4BQVVfeXFMTi1sQXh6cmc2ZzB0S05BQWktQ3MyUnhmOEFuTjZGSUoxaERQa1RLd3hmUGhuaGlDVi01YnI4YTB2TE5EVW1wSkFubmVtM3V1M3pPTnUwMjJWNW5tZ2gyMDhhQU5DZ3JJalZNbVIyRDJhRTdoOHY3VzdwZ1BMNlJsREVucDdsaTFLYjcwSlpnOHB4UTJPNGlCaUVQd2Z4SFF5c1A5OWNuRVVBRkxrUnNHeHFlNm9Hc2J6QWxReUJJZk5LRlFMN1BLMk0yWmFtc29tcWZod2h1QUpVOGR5X19B?oc=5"
+      ]
+    },
+    {
+      "title": "India: Spacetech startup Astrobase raises $75m funding led by Peak XV Partners",
+      "score": 20.8,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yNm90ZkwxTVhyOVZEeThqSUkzLXh5Q01KVEd5VUJrMmUzYTc1SzFkeG9IZnRqZGsxWnlDejZCcDc4eHRMakQya2h0ZVVrVkdQdy1XUks5b0FxWjYwb1oyZ2ZtdU5HdWh0RFp2TlFJUlNwYVJoZzBFY2ZoY3I?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yNm90ZkwxTVhyOVZEeThqSUkzLXh5Q01KVEd5VUJrMmUzYTc1SzFkeG9IZnRqZGsxWnlDejZCcDc4eHRMakQya2h0ZVVrVkdQdy1XUks5b0FxWjYwb1oyZ2ZtdU5HdWh0RFp2TlFJUlNwYVJoZzBFY2ZoY3I?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejk5RV9OWDBBeHhTaVl6d05BR002UE95VUtMOWlpSkNBMHBGN1Bsa2hXNGRYWldiaGNBZVd5cnNidUkxaE1MbEk5SzFfcVA2d3U1TWI4NTd3bnE2TzNncWZjSUZRSGYzOFlFcV9XOU9wem1IRjA5WVptTk52bmpLX3VQVHRoOUlKc0VodDFhTHjSAZgBQVVfeXFMUGdsM1RNQ0htZlBmeTlkWTh1WHVOamJvSjhGRnlxazFvNlFLWGhreDNEUmtIOXpsSWUydEViRl9Hd29WYmtFX3RqbHZRbzJZOU9LNkpqWGk3NTY1ODVPOEdYOHQ4TWx1ZVJPaG83d1dlSVZfbTlaMXlocldzUlRDU1ZwTUdsMlpUUEFob3BUMG9WVkFndzF2NHo?oc=5"
+      ]
+    },
+    {
+      "title": "Motorola Signature 27 tipped to cost up to Rs 1.3 lakh in India",
+      "score": 19.84,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOGN2dFJLaEdEUk1sY2lBWkJLM011ZFk2Ulhsb0dSSE5adkozbUxaVTJuZmFYbEpaZTN0bEJpWERoZzd4UU1JcFEzakpSRlhPeHBSNVdDcWJlNGEzc2VhREdiTFRMeVpKZGhKYmZzT0lWZWZIT2Q4WEVwaFdNeEZia0dKcm1FbWZ4V09TY2ZPNnnSAZABQVVfeXFMTThjdnRSS2hHRFJNbGNpQVpCSzNNdWRZNlJYbG9HUkhOWnZKM21MWlUybmZhWGxKWmUzdGxCaVhEaGc3eFFNSXBRM2pKUkZYT3hwUjVXQ3FiZTRhM3NlYURHYkxUTHlaSmRoSmJmc09JVmVmSE9kOFhFcGhXTXhGYmtHSnJtRW1meFdPU2NmTzZ5?oc=5",
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX20ydFF3YXBqYVc0R19XOHFHZktEWVY5REc0NGxUM1RhX3laNzUtRS1wbkFoRy1HMEx3NlR6dTZfaGNGc2U4NEwxZkNsQ0RoVGJMcjFXM2lwcHpZLVNjV3pBMmVpQmFmQzh2eTZOaTd1a1ZEUTRsRXVkSHk3cjl6bWp4MXBJLTBKSnBHemJ2RUU3TVFoODVsbVNIbzlVNy1lSTlVODEzbHpzbkh4eG9fb05nXzFzcDQ?oc=5"
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSnZYZlRiUFF5X3c2c1o1S2NlVS11bHlaQjNGMHQ0cnFhMk1aQ2hSRjR0eXlBS1NEdUhnOURleWVDQWsxbFFpNG04YnZGRFNST3ZJdlBDdnpwYUNrdHd6NGpMWVBDRkdQTVVhWDJtVlY0bElCbXV6X2Q2TDU4MEhxa9IBgAFBVV95cUxPSnZYZlRiUFF5X3c2c1o1S2NlVS11bHlaQjNGMHQ0cnFhMk1aQ2hSRjR0eXlBS1NEdUhnOURleWVDQWsxbFFpNG04YnZGRFNST3ZJdlBDdnpwYUNrdHd6NGpMWVBDRkdQTVVhWDJtVlY0bElCbXV6X2Q2TDU4MEhxaw?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVUtdjFOREViQklPRTVnTGFkaGd2NFZrRU1BaUwtZ3ZGWmtaTkxyZ1dDLW1fVW1OZ09DU2NoRnV5Mzc5aDFNcGxjdS0zTUtOOUdmTEFfLUIzWU1vQjhLZ2IyVU9adEE3cmRDSTNFWE1ZSlRpWl9YUG1DUEljRFYtVi0zRFQ1NmQya3daTDE1bjlIejJhSGVfSFVmN3YxSUJEWWdsZ3YtbGFpblFt?oc=5"
+      ]
+    },
+    {
+      "title": "UPI vs credit cards vs debit cards: RBI data shows how payment habits are changing - CNBC TV18",
+      "score": 18.96,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTC1UeUtYRENsYUlXZ2ctdG14dDl2WWtWamJUeEpiYnNVcktsZXhCR1VaSGpsb19qel9DTEFYUVMxNHlsNEFEYjNPT3NObWZzaWVkQ3ljdTNDcXpHWWc4M0JVbEpOeXBxeldST1pQODltOFhUVF8yeUdDbnpCNTBjTjF5VGQ4SkgzQTdjTXdIeGpZeDBqenJieEtZLWpYUXEtRTF3NmFFY3kxb1Y0N2RVX0d0TUx4Tk5pTEE?oc=5",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0ctdVdtMTVZNXRLTm9USkRYYzdPUE51MXhJWDRKOWVkbk5hSF9WRWs1MnAzS2Q5M1VHVTI4LWp3Q3VuWnY5X0dJejEyNlVZS3Z4SHZxYTZsSlVtX2s2SUpycEtHbzJ2Ql9fN1d3WUViZndsVnN0Y2JwX1B3QnFFcXJ5VG9PYXNlVzhaWk83cnhwQUxiU0w1a3hoX3VETUszQUxYa3FCV0VWTm9Pc3pLWGx5VzM0SVJXMWVLdXJB0gHDAUFVX3lxTE05RGZVZ19tOWpMeHFNdHVMU2pLbFcxWm9pN0E2X3VlNFc3UldnTVREc3EwNmxrZjFIajlTSTk5YWQ2WTNCTjlyTzMtWjYwSWVnLTlIbFdRZk05eEFIZWhlSWFlT1NVREItTlotV1lIbmtFZ2FCRVBTY19lSzl5dWxDYmt1a0taZDRYSmVRX0tVbE4zWF82RlNUaHB1TGhjTzdaTGEtY3hqNnZOR2t6Uk9XM2NiMTNsd29YdjFVOUthYWVrRQ?oc=5"
       ]
     }
   ]
