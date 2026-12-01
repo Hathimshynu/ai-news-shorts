@@ -1,16 +1,5 @@
 [
   {
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "link": "https://openai.com/business/customer-stories/netomi-2026",
-    "source": "OpenAI",
-    "kind": "official",
-    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "country": "GLOBAL",
-    "published": "2026-11-30T08:00:00+00:00",
-    "engagement": 0,
-    "saved": "2026-12-01T11:38:00.633438+00:00"
-  },
-  {
     "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
     "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
     "source": "NVIDIA",
@@ -19,29 +8,29 @@
     "country": "GLOBAL",
     "published": "2026-12-01T10:00:52+00:00",
     "engagement": 0,
-    "saved": "2026-12-01T11:38:00.633438+00:00"
+    "saved": "2026-12-01T12:37:01.744643+00:00"
   },
   {
-    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-    "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+    "title": "Smartphones launching in India in December: Motorola Signature 27, iQOO 16 and more",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZanRmakQ1dVJTcG9faE1pZWdNN2JjSU9KUFRsSHctSGxrMWtZSTJKUVFEUHlkaDZpdVpmbmlWeTBPUGg0TXZoNUhkQVRscFJoNWhRVEJrNXl3MGRfUTRHdXFZcnJzR2FWNjNmenFYdGcxY2hLUUU3ZE4xdU7SAYIBQVVfeXFMTUVYUGJ4Q1RWaF9kNnJwS1RBVjd3QTlTWTVwVXdMYUtYNm1DT2FIc3ZyeU1pMkJtS0lhaUxJUm8wZXlpVnd0S0tzc1hTYi1LYk1xT2hVX0tzUmdUMzI1cmZ0TDVkdUdPaTB3enYtUXVoeWRhUWJKYW40RkN1TFIyUjY0Zw?oc=5",
+    "source": "91Mobiles",
+    "kind": "news",
+    "summary": " Smartphones launching in India in December: Motorola Signature 27, iQOO 16 and more &nbsp;&nbsp; 91Mobiles ",
+    "country": "IN",
+    "published": "2026-12-01T11:22:25+00:00",
+    "engagement": 0,
+    "saved": "2026-12-01T12:37:01.744643+00:00"
+  },
+  {
+    "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+    "link": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
     "source": "NVIDIA",
     "kind": "official",
-    "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.  NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&#8230;]",
+    "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations.  Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared [&#8230;]",
     "country": "GLOBAL",
-    "published": "2026-12-01T10:00:47+00:00",
+    "published": "2026-12-01T10:00:04+00:00",
     "engagement": 0,
-    "saved": "2026-12-01T11:38:00.633438+00:00"
-  },
-  {
-    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcGppQ3ZMaldfMTNmMkNNZmU5LUZCOXRsMV9ZSmRIaXp0OXNNQmZuM2poUGF2cktsSERmNHFEbjdrTXBYR3lBMGhBVzhJZnYydkh4NG1QVDBDdTNDdjNWaUFBNGxWMTZGTGxjSGFXUlRNOGZhMTZ5YkNtallRMkgzdkx2YjQ?oc=5",
-    "source": "The Hacker News",
-    "kind": "news",
-    "summary": " Google to Let Users Stop AI Training on Their Data Without Losing Search History &nbsp;&nbsp; The Hacker News ",
-    "country": "IN",
-    "published": "2026-12-01T05:27:00+00:00",
-    "engagement": 0,
-    "saved": "2026-12-01T11:38:00.633438+00:00"
+    "saved": "2026-12-01T12:37:01.744643+00:00"
   },
   {
     "title": "Frontier AI and Cybersecurity",
@@ -52,28 +41,39 @@
     "country": "IN",
     "published": "2026-12-01T09:09:35+00:00",
     "engagement": 0,
-    "saved": "2026-12-01T11:38:00.633438+00:00"
+    "saved": "2026-12-01T12:37:01.744643+00:00"
   },
   {
-    "title": "People must remain in control of the future",
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "source": "OpenAI",
+    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+    "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+    "source": "NVIDIA",
     "kind": "official",
-    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed [&#8230;]",
     "country": "GLOBAL",
-    "published": "2026-11-30T00:00:00+00:00",
+    "published": "2026-12-01T10:00:31+00:00",
     "engagement": 0,
-    "saved": "2026-12-01T11:38:00.633438+00:00"
+    "saved": "2026-12-01T12:37:01.744643+00:00"
   },
   {
-    "title": "OpenAI Brings Karthik Sathuragiri On Board To Lead B2B Marketing In India",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDkwVllzTmk2b1MyXzRIcldIcF93YkVpQzEwYWlEcWpiMVU2MGRyRjRmY0xCQU1XalBtRmxpQ0ZHX3V1UWoyV0NkXzlEVXV2YUlJQ25raXYweE9fYXcwdV9VQVVaV25FLWVvX0IxRWpsa0FkME0wR3NkanhjUFY0WmJ5c09Hd2MwdmxEQm4yb05YS05NaGxIb0tjQmVOWXRwZmU2ODYtX2MxMDQ3MVZHV2dZbjVwWXdpRHRDazVB?oc=5",
-    "source": "BW Marketing World",
+    "title": "UPI records 24.72 bn transactions in November, average daily volume edges up to 824 mn",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZTlnRUY4T2g3VDUwZW52UnA1Vkw3N1NlX2hydW5uX2M3SUxBOUJKNV9SdTFMNUdQWUw5ZHowcE84VTNna1BBYkNsVnc5a0ZMcUdrMzBWNFNIaDZ2TlNtOHpHeWZCei1yQ0JMdWNqSzVUVzUtX01WeGVuNmJSMlNIUmEzSk9laEhQaERNQXl5STFwT1M3LVpUQnBCTlktSHI1UFYwRnlGSXZFdm5UbnBVVmppbEc0QTN4WFJzTnVMelNSZW9DRXVkZVZPaTdLUTFORUV1VzRoQ0ctazVEOU1F0gHkAUFVX3lxTE9XVEItM2ZoVHN4U0dtak9vQXpCQ2dVV3VXdDlVVm1xcVFtMWt2djFKWVQxUkdKRGxuUW1IUFg1d2dLbmFRMmN3NjJhaGN3R0VsSG1temFmckhJUnQyS241OV96V2JmdlpmcUFxNnFrR2FkNkRMN1ZsMnYxV1Z1LXJWRWl0dS1kSUdyYVd6WXBRbDBicUxqVmQzZ0FaejJpWFB2VjJ4aXhteHdwaHVDYlJsUXhhODZzekh4T2tDaDdETk9aUFVFSkVzR2t0T1BGMGlYWkRpWnNHcnVGUnFiZHlLa1oxOQ?oc=5",
+    "source": "bfsi.economictimes.indiatimes.com",
     "kind": "news",
-    "summary": " OpenAI Brings Karthik Sathuragiri On Board To Lead B2B Marketing In India &nbsp;&nbsp; BW Marketing World ",
+    "summary": " UPI records 24.72 bn transactions in November, average daily volume edges up to 824 mn &nbsp;&nbsp; bfsi.economictimes.indiatimes.com ",
     "country": "IN",
-    "published": "2026-12-01T06:24:24+00:00",
+    "published": "2026-12-01T08:12:25+00:00",
     "engagement": 0,
-    "saved": "2026-12-01T11:38:00.633438+00:00"
+    "saved": "2026-12-01T12:37:01.744643+00:00"
+  },
+  {
+    "title": "UPI transactions ease from festive high to ₹31.13 lakh crore in November",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmpLY2RGSVRiTTRGZTlSREU3YTBuQy1qdlBQOWFDUmI0ajhJYnVqcmFmRGFoYzlab0NBYl8xOTlKUGhBd3h5eXRxRkN3SG9ncEh1eGttaUZILVhQeFBlM044MmFWb0V5bjNXYkFsbHdCSlVCZ3pxZl9PV01MMXhMYkhyelZkcXBJZUI1VmgtU0M2c3ZJNlRvTWdDX2ZVaDd6bVlreTlxNGp4bDBqRlVjc09HM2t6X3cxRG5mRzl4blNsRmhjeVJIcHZlS0_SAdMBQVVfeXFMTS1xUnVzQ1RlVlFueWpaekVNSDg1SWpKS0tVaDJaMW1wZEZGVThhX2V0REVLazRYZ3NqMEkxZDlldlg0ejdzVVpsN0FKLVlGTmthbmVNQjl1aE1mNHN1bTdnSmJramNBaTFZNXlXN2NDVDVTR3pVSWpLV2VqRlNqellidklleTlJYnlIQ0o5S3d1cXFLbmxFVlZDXzMxNmZFS0trclBtVVVqWXJrNGRlT1NVV3FKbnc5dnVzMUtYQUVkNnRjVlptYi1MeGY2SmtXeGpkZw?oc=5",
+    "source": "The Hindu",
+    "kind": "news",
+    "summary": " UPI transactions ease from festive high to ₹31.13 lakh crore in November &nbsp;&nbsp; The Hindu ",
+    "country": "IN",
+    "published": "2026-12-01T07:22:28+00:00",
+    "engagement": 0,
+    "saved": "2026-12-01T12:37:01.744643+00:00"
   }
 ]

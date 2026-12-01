@@ -1,112 +1,108 @@
 {
-  "job_id": "2026-12-01-evening-1702",
-  "chosen": "Smart Biz iT builds a cyber coach for small businesses with dots",
-  "reason": "An AI‑powered cyber‑coach that helps Indian small businesses protect themselves, offering a practical tool viewers can adopt today.",
+  "job_id": "2026-12-01-evening-1801",
+  "chosen": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+  "reason": "NVIDIA has launched GeoNeMo, a new framework enabling developers to easily build AI agents that analyze satellite and geospatial data for mapping and environmental monitoring.",
   "candidates": [
     {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "score": 20.73,
-      "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/business/customer-stories/smart-biz-it-dots",
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwR2tEX0s4bDk5QmZiSEZmWlB1SzVsTWV2LU5yX1VyYm1OME1manVPRUF4XzhYU1RnYjdlZDQxbVczOHpMcVM0ZjdFaU1wSEJvZk9MUXp4R1FlR2FwN0RaeGVCY1RwcWtnSkptY2pMd2o?oc=5"
-      ]
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "score": 21.02,
-      "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/business/customer-stories/netomi-2026",
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QSUdNSjdTNmVzSkZZdVBkR2x1VnByNHo3RXBKZUptRXNuTVFYZ3laaldLX1IzNDNRXzZpVXo5VXhOTjU2a2F1bzBXc21td01sUG5BN3RUQldCZEozeDJfREpNdHl5bTRkbVA3T0dYcy0?oc=5"
-      ]
-    },
-    {
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "score": 20.62,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
-      ]
-    },
-    {
       "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "score": 20.62,
+      "score": 22.37,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
         "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
       ]
     },
     {
-      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-      "score": 21.53,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcGppQ3ZMaldfMTNmMkNNZmU5LUZCOXRsMV9ZSmRIaXp0OXNNQmZuM2poUGF2cktsSERmNHFEbjdrTXBYR3lBMGhBVzhJZnYydkh4NG1QVDBDdTNDdjNWaUFBNGxWMTZGTGxjSGFXUlRNOGZhMTZ5YkNtallRMkgzdkx2YjQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE50Q05fYnlRWlFDMnZhb3NUZlRnV1VidHo5VzhPMndJSWxmMzBaUDBrcG1GbEhtMVdWem1JMndVZHFoRTVZUkFTU1FLeHVnQ1lscVEzNW1YSVRTNW9SUUFWbGNfSWdiZEROSWJLLWhaUUNueDlDOW44ZFdR?oc=5",
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWN2MnFkempXOXEyVVJfX3R1d1BxanBpQnZ1VldybERIWlFEdmEwMmY1U3JsdFhmaURqQ0FrbU1CTzR0dlFRN0U3dFBMNFhiNjExWG1QeV9fTXI5MU1PU00tWUliWm94TmtOTm40T2x0LXl2Nm9TeDNUaEVrMlY5QzJwZlQ?oc=5"
-      ]
-    },
-    {
-      "title": "Frontier AI and Cybersecurity",
-      "score": 29.99,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUEJ0RFBxdjBoeHVSMk5EN1dMMFlnbTBUc3NpTmNDU0VPQ2V0VVdleTBsblV3blNXel8xYVc4WVZYaVVNSFNUNENKUS1Jd3FYSDRZak1aSXdYcnlQTW0ybmw1QU15eDZlSlAxRmw1bF9fbzhwS1Ntc0Y5bk9kU0ctMG1MSlExMl9IWFZwQlpra19fUVBR?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUEJ0RFBxdjBoeHVSMk5EN1dMMFlnbTBUc3NpTmNDU0VPQ2V0VVdleTBsblV3blNXel8xYVc4WVZYaVVNSFNUNENKUS1Jd3FYSDRZak1aSXdYcnlQTW0ybmw1QU15eDZlSlAxRmw1bF9fbzhwS1Ntc0Y5bk9kU0ctMG1MSlExMl9IWFZwQlpra19fUVBR?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcm1HX01NeTRUZ3lQOENZRi1oUzNKenlmNHlBdVpCeU0zX1pFRkNfT2NyblBrNVczeDN1RllJZ3ZIaDQ5bHYwcFo4Y3ZKaVBYVE5RSHF3ZWVaWHlRd09YekJMalYtamRjN1l4c25ZV3hab2E0dU04RU1vZXB5M0J1TnF0bGVwcXZvSFRUampCQ2FhczhqYWoycmRpcWpBV1NVNERmMDB0UmhEdzZQSkw3RW42cw?oc=5"
-      ]
-    },
-    {
-      "title": "People must remain in control of the future",
-      "score": 22.96,
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "score": 22.37,
       "kinds": [
         "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalVoQmNaN0k0MkI5MTdHY0tESWp5NWIzQVZzc2lLUTJXd0RPMF9SRjFsM1BkNXVkRVhlZnRVVGhINEZCUWpadWVvVzRCMGdmdkFBMU8yUHAzSEdTZTJ0MUZLa3NRV0FiekJkTUhqbERGTFg5WE5HYk9CUm9uVG1VUnM2YmgxdlZxUW1qMEw4THFmOGQyVjJPbHo2WDBSc0FOc1A1N1FIeXdIQm81VlJN?oc=5"
+        "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+        "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
       ]
     },
     {
-      "title": "OpenAI Brings Karthik Sathuragiri On Board To Lead B2B Marketing In India",
-      "score": 27.88,
+      "title": "Smartphones launching in India in December: Motorola Signature 27, iQOO 16 and more",
+      "score": 23.71,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDkwVllzTmk2b1MyXzRIcldIcF93YkVpQzEwYWlEcWpiMVU2MGRyRjRmY0xCQU1XalBtRmxpQ0ZHX3V1UWoyV0NkXzlEVXV2YUlJQ25raXYweE9fYXcwdV9VQVVaV25FLWVvX0IxRWpsa0FkME0wR3NkanhjUFY0WmJ5c09Hd2MwdmxEQm4yb05YS05NaGxIb0tjQmVOWXRwZmU2ODYtX2MxMDQ3MVZHV2dZbjVwWXdpRHRDazVB?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcjhMWmJTNGp2OWwtaEZNNXhFRWpmVG92NWtzVVpJYjVJMlFGVkJhVDlTZGJYQ3JtYzc5Mzc5TDA2MWgzZ21scnV1YlFyS1pPdE5QdHVKVERCVTQ0ZENjbXp5aEVrd3Z5UGtfN3JGZ0xkZDVNa0ZaTW5lOUczeFhUbmNoU1pWY09Tb3hVSGNxbnV0OVE5VWN0dzN0Z0p4REk?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3ppZlJ1UnVTc3NwR2p6b0tYWW1OaXFPSk5ENmlPR2Vnb3FFR0dnODZRbmF6Q3h0LTZUYkxiNzNpUUZJY3UybFZ0dktGZGlxd3BickZjejZFOTVCZGo4b3lzam9ZVGliRDhPalVzMk9zQ0ZyeV9sZGg5WVp1TTRNcmJVd3dPSVNYc08zSGlJU25aR09SUXkyZUl2bF95S2hQbHVvMHo2NjRZZEp6clRGSV9IaDZHaUc1MDdvdA?oc=5"
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZanRmakQ1dVJTcG9faE1pZWdNN2JjSU9KUFRsSHctSGxrMWtZSTJKUVFEUHlkaDZpdVpmbmlWeTBPUGg0TXZoNUhkQVRscFJoNWhRVEJrNXl3MGRfUTRHdXFZcnJzR2FWNjNmenFYdGcxY2hLUUU3ZE4xdU7SAYIBQVVfeXFMTUVYUGJ4Q1RWaF9kNnJwS1RBVjd3QTlTWTVwVXdMYUtYNm1DT2FIc3ZyeU1pMkJtS0lhaUxJUm8wZXlpVnd0S0tzc1hTYi1LYk1xT2hVX0tzUmdUMzI1cmZ0TDVkdUdPaTB3enYtUXVoeWRhUWJKYW40RkN1TFIyUjY0Zw?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zaUZCMnltR3h1WmNyZ3hzOTNUS2pWVGlXcXNLWkp3UUQyQ1MwOHdWVXpDcERZRHFCbmN2eGlLZDhRQms2MUZ6Wm9kdnFXUGhLeExqa0xsWXYwbENJanFnUlJQdm80MEpoZGJ1enZoM1k5cm1ZYURZQWNR?oc=5",
+        "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUzUtU1JUZFRlYjBQSFNkZXJCVUVkblAzZmVtZnFnTmlaVDV3bVN1b0F2aUFRQjBCX192SHM3LWJuak9CeWVaMnAxSEQ5UVNxS0lUU2dld0V0Y0E3NGVLRU1lTUJRQkJjN2JyN2lPX3VzNW1SRmVURnBsdFBqcDJUX3V1alo3XzRZaWdTY09oeWFleG5UYnVIYTJUaER2S1N2cXR4cGI5V2RXcXpyNUgwSzNnTGlZREFRYXhwQnlab0RIb3RwN3Bzdkd5Wk41cU5VN1RaTHgxTzZxYnVDVDJ4TEFVY2pzTHNYTGpCVjgwZGJmWFRBTjM4cWZESFRoRWNwelBhTnR5dE9ZTnFEamM4NWIyUmtKcEnSAZwCQVVfeXFMTTNDX2ZmYl9ZVzFWaTEzSG54Sm9PSGZDQmFWVUo5azU0blp1V1V5TWFCbTRvbHVySEFYeHFYTEZ2aENKQkxiUmlubW1CN2ZBOVMwcUFDbUZwN045blBMUDhPVlVZMTI1NGxuUGNnOVl3M2hBOEdYUDA4QlVoaHBjQzRBME9xUHozYXJlQ1RKLVprSm0taHNKbFNsU1RfVGZyYng4ZGk1aDhCTV92NUNyNWVrSDZsVmM2SkZ4M2FCTHpUNnZyWFZrOGxqSFlhXzI0cWIxOEM3eEJJWWY3a1hkZnc0Rk9sWEtEZXNSdEpoZnd6TklDN2Y5ME82THY2Tm9BUGJ0WGx5M2VVa0ljUi1HaWhuREtocnZfb1dnVnY?oc=5"
+      ]
+    },
+    {
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "score": 20.37,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+      ]
+    },
+    {
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "score": 20.37,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+      ]
+    },
+    {
+      "title": "Frontier AI and Cybersecurity",
+      "score": 33.92,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUEJ0RFBxdjBoeHVSMk5EN1dMMFlnbTBUc3NpTmNDU0VPQ2V0VVdleTBsblV3blNXel8xYVc4WVZYaVVNSFNUNENKUS1Jd3FYSDRZak1aSXdYcnlQTW0ybmw1QU15eDZlSlAxRmw1bF9fbzhwS1Ntc0Y5bk9kU0ctMG1MSlExMl9IWFZwQlpra19fUVBR?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmJBcTRCalRJSmE5WG9iZVY2aGJsUjlYM2szdHc4Ny1TTnBZaWQwRkRkOUJVZFdwQVg4NGZkSGNpR2NlRTVQVE40d0s2SzF2Yi1EQU41bGJidkFKSk1MdEZPOXBrZ1Q0VnVpSUkyZ0xfQkZJWXVkYzV3VmwxbFQwb3pMU0RZbC1EWVVYWTR5dUZSVDMzZkhuTTRwVmlfdzhVZ1VFdVprbGRHWS0xV2Q5eThOZVlGN05xd2RLcGNHY25xNWcwY1hsUVJvRdIB0gFBVV95cUxObkxpOFVxeFRTZzlxeUNZTEI4Z2V5SVVDcjRmZWM2bkYxRnctMGFkcjRwMS1GU0VZWl9iUHJGM0xIVEt4Z0hJXy1aTzJZNEtCNDNWWHdHM1ZUVmNELUNCRWtHYXVQUVpRYnFzNTJxdVowOU85aWpaSFNRVDYtZm9EMFlzMjVHRVJSUTF5QzFJVGtNOW15OFVGbk5XUEtuLTJaR3VJdUVTTmhSVDlLb2pIRURDeHFMcGRVTDJaVTlvbURVdlF3YkVjMS1NLUV0UmRKTWc?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUEJ0RFBxdjBoeHVSMk5EN1dMMFlnbTBUc3NpTmNDU0VPQ2V0VVdleTBsblV3blNXel8xYVc4WVZYaVVNSFNUNENKUS1Jd3FYSDRZak1aSXdYcnlQTW0ybmw1QU15eDZlSlAxRmw1bF9fbzhwS1Ntc0Y5bk9kU0ctMG1MSlExMl9IWFZwQlpra19fUVBR?oc=5"
+      ]
+    },
+    {
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "score": 20.37,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
+      ]
+    },
+    {
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "score": 20.37,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
       ]
     },
     {
       "title": "UPI records 24.72 bn transactions in November, average daily volume edges up to 824 mn",
-      "score": 23.17,
+      "score": 22.92,
       "kinds": [
         "news"
       ],
@@ -119,7 +115,7 @@
     },
     {
       "title": "UPI transactions ease from festive high to ₹31.13 lakh crore in November",
-      "score": 22.96,
+      "score": 22.71,
       "kinds": [
         "news"
       ],
@@ -131,22 +127,8 @@
       ]
     },
     {
-      "title": "Ex-ISRO scientist, crypto firm founder raise ₹700 crore for Bengaluru startup to build SpaceX-style reusable rockets | Trending",
-      "score": 22.46,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcUs2bDFMRVU1WmFKaFN3UE9MbDlabE1VV0l5U2pHcFJmUTE5eXYwekkyWTFZU2dJcE1Kb1huVno2MVBIT0VabkFlZ0d2OXkxOEpxOXRzbHIxaEFnS210RjUwWENILWM5ZjRNUkR1MVkzNFREZ1VfNTdqR3pwZHRKN3lRelpCVzFTZHJVT2ZzSHRzMnppZjNrdnFoS0FEd3FUTzFTU040QThxbVFZMFdZNFFhSEZHLTRFanRPV0ZKRVk1WTg2YTBPRUNnUUxlUDBBSUQ3SjNfbGpBUzU2SGY4OGFMdGZYX2x1M3FxZEx2VEJuT2xrVkswNmtlek5DMnRSaGtYatIBigJBVV95cUxOWG9VdTJIZmZVN2hvWnEteTJSeVNBLU9KaXdtWWk4Wi1OeENYbkFEcktZTjlfZW0zd1hNcjNieWhUekRmSVZlYjB6T3VPNDRINkJUUXlXeVhJRzBUWHl0ei1mREhuQzN6WlVTUWR4UU9vU09GMkxnMElQRGNSWWhHcC1sb19WNUs1N0I3bDJ3WndBcTI2WENBRFpSVk5MYWlTN0w3ZExYeE9DSTZLQ3hyZUV5S2xGUTVGUTBwbzBtb0NnNXpUNmRwVk1QVzV4UjhNbHVLczZwc2tvUmRocUJiam5MSjRBaVppMkRGSFdPNWFiSHZSU3kxZndmX2liRzc1R01TQ3Voa09HQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVBRQkNnc0hYemh2RF9Kb09xVk5pYzA4Z21HRWtyZnRTMVdDcXg2bXpxanVQN002Zl9TckVBUzJRX0t2NHE4d3IzVnBOeFhuWWtfSUxoYy03bVhRZlZ4cDhIRHRGbUNFdGFjZE5MU0dDUlF4eDhkbl9uV2ZtQThObW1CNHJTbjRvMmZhYWZFazVWWExIV2pIdU56WTVhZFpBYmxGQ3JmQzYyQnZP?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVlWajhHZWlaRzc3TGRGd1hWRnBibFZ1dVlzNDd0dmtKV19UMG9LUGlNcU9zMjVkX0FfRzlERENtak5zVUFzMXg2X1hkSXZCMW1GY004YUdaTmt1bWNITEk3MkVTclRhc2hBVUlmY0hEYXhncXp0eWVNSUJtUDc1TTJ3eGxRZWZLZnZ3Y2dTXzRRbENxVHBnWkQzTHVKZjVIcURpcUtnZy1iNXdqdHdSeNIBtgFBVV95cUxPaTJTZ3hheXltU1JlXzZ6WnE2UGxMRFpmN09fdzJzdDF1cXpXeEZ5NC1ETWZuRFRBSHN0V0dES1QxZ2traVRuVFRtVi04X1dQVi1ONXhLNGtoWXZQT0J3OU1xaGdWdjFTeVYyTkVkT2xvVWNnRDdTUEFSZkhjdjlEdkhWTkdlbnZxeTF3QVIxemtkX2FHd0dpajlHMmJNcFo2T2lJcWk5cE9QZDJubnlXeUduSzJPQQ?oc=5"
-      ]
-    },
-    {
       "title": "Capria Ventures’ Rs 800 Cr India Fund III Secures Anchor Commitment From SIDBI",
-      "score": 21.41,
+      "score": 23.16,
       "kinds": [
         "news"
       ],
@@ -154,7 +136,18 @@
       "links": [
         "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0txeG5vNDVlNWRpb3hYdDROa0N6TXFFVGNmRmVNdWU0Z010elBnYWljMV9NNEFxRm5rUzRyMTNQSFB5T2Vla0RLbTFuRGIxYlc3OHBXbEpNWTVhTEFIU0ZjR2t6R1VHQk5WTjdNTXNueE14XzRaM2d5cGFzNFZvZl9uWnVIQzU4VTI5MnFUeDBvazE5RmN1bHBZVEZEbFg3Q2ZOYXNrUTFxZVB6MzVGNFFpUjQxT2VlckE?oc=5",
         "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdFY3Uzk5ZDRvNC1iNjFRWmRKTkR4RExwZzVtYU0zQzVLMncxWmpreEhEeUpmTktIcXRyNWFDM2JNaHM0NkI1RkMtczdBUXpNQTVWRnJJZy1UQjNMNFhMMEpWZUc0MHY5OGtYUTlBVS1uRXpUd3Bsb1hmOHl1LWo2M2xwZmdzaFZBVjJDY0prc04wR0hhVHFvZXN4NU12UTlGalVwd1Q5QldXOGtqc0pVWndiR2Z0RGYyamx2RXMtMUcxZFJNeW04cVlDbnJ6a05OZHM4V3IwUm1EWVVGQzYyN25R0gHnAUFVX3lxTE1CQWVxOFpad3UwSG1VS1BVdW5ha3hKekxZVW0weV9pTkZjellmOWIzZlhaT0x5aWZxd3VRbHBjQWU1YUFfcm9UcWt0cGdIZUl6a1dfUlhRSGhnNzVMcWVpS003UXJTR1BwMGFnaFE4cVJIaFdEOGdnTHdzdjdYTzkwTGZTNFJfVGlkY3hZblFJR1d4aUJTc3lqZENtUnBfNHhPN1NRNDlJWnd2eVFLSm10UGZzT05EUGhEY3g0SEJJc0lwbDdKbTQxMXUtUU9Td3pxZzRtR1ZDNThlTFNvaVFNTUhVNHgxdw?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkRGlPZDZWbW9uYWRFV1d1TVpReTVjbE1maHVGbFIxdlRlTDI5X1NpTTVJREE3XzFnZW5OZXVwQmIyYzBpZkV6UEJTTGlNN0lNcldKV2V3Wk55ZmV2X0sxN19LY2hjc0FBOEFJVGhjYlg3N3BZaUpLQnpZMWZ2aE0?oc=5"
+        "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZUx3bnlOM05Kcm5Ob1Z2UDhyb1lvYmtFT3VUR3c4WWtxRDcxTlZVTF9fWFNaYzEtU05oMHVNNUFjYkZYLXY5WURDd25XWDkwRXlHbUFvVm1VbXd0QjZyaGpVWXJ0T3J1OUx3alRxVktQdmZEV2tQMWdYUHdVcFBDcWtIRmhVY0ZYNnhCRE5fZmtlT3ZxUDVraFNsXzFjRWRpMy1vS0o3QzFxWFlmWkJ1R0lWS0JZVEVEb1hwV0o2d21IMmNneWkySzVWV1JUdmlDUmVRTzRUNlY1bmNON0lsVWlDOURNQkZZRDRGbXpfTmx6a2pBM1EzSlR3MmJ2eXB5Uy0zY2ZkcXd6Wl9jZzlER9IBngJBVV95cUxQbERVTUgzaU8zV29QdkZISndBNkx3SWg0YWkta0I3RG5ENXpBMEFTYjlSVjNodW81WkV6bGtrZm9ueTUzUm9BMGU1Nk9qa3h5NHZDbWtFM1U5ZFFOVUFYaGIzSWVrZDRnd1NBZ0lBLWJVbU9ZWW9sb055djlwcGliMF81NUtwQVo2ZzcydUxySlppYjdhc01kdTd5aTlMcV82cGdBUEw5UFR0c014UlJ6QXRHNlpuY0hub1B5TDNyeHRPcEdMbldVQmtSZ2pQbnk2cmlQQzV4WDhLMmtuVWhzc2R2R0RnN2RFa3hMcXVqai0zOXVzMWdnRm5ESmlJYzFwRUE4VUtJWUU1RHpjbEV4S05HOVZGNEJoY2NrX2VB?oc=5"
+      ]
+    },
+    {
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "score": 20.37,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/"
       ]
     }
   ]
