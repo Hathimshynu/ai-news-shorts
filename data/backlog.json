@@ -1,79 +1,79 @@
 [
   {
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "source": "Hugging Face",
-    "kind": "official",
-    "summary": "",
-    "country": "GLOBAL",
-    "published": "2026-11-30T22:15:02+00:00",
-    "engagement": 0,
-    "saved": "2026-12-01T03:05:58.291664+00:00"
-  },
-  {
-    "title": "India's Astrobase raises Rs 700 crore to build SpaceX-style reusable rockets",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVlWajhHZWlaRzc3TGRGd1hWRnBibFZ1dVlzNDd0dmtKV19UMG9LUGlNcU9zMjVkX0FfRzlERENtak5zVUFzMXg2X1hkSXZCMW1GY004YUdaTmt1bWNITEk3MkVTclRhc2hBVUlmY0hEYXhncXp0eWVNSUJtUDc1TTJ3eGxRZWZLZnZ3Y2dTXzRRbENxVHBnWkQzTHVKZjVIcURpcUtnZy1iNXdqdHdSeNIBtgFBVV95cUxPaTJTZ3hheXltU1JlXzZ6WnE2UGxMRFpmN09fdzJzdDF1cXpXeEZ5NC1ETWZuRFRBSHN0V0dES1QxZ2traVRuVFRtVi04X1dQVi1ONXhLNGtoWXZQT0J3OU1xaGdWdjFTeVYyTkVkT2xvVWNnRDdTUEFSZkhjdjlEdkhWTkdlbnZxeTF3QVIxemtkX2FHd0dpajlHMmJNcFo2T2lJcWk5cE9QZDJubnlXeUduSzJPQQ?oc=5",
-    "source": "India Today",
-    "kind": "news",
-    "summary": " India's Astrobase raises Rs 700 crore to build SpaceX-style reusable rockets &nbsp;&nbsp; India Today ",
-    "country": "IN",
-    "published": "2026-11-30T09:48:04+00:00",
-    "engagement": 0,
-    "saved": "2026-12-01T03:05:58.291664+00:00"
-  },
-  {
     "title": "Netomi unlocks the agentic web for the enterprise",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QSUdNSjdTNmVzSkZZdVBkR2x1VnByNHo3RXBKZUptRXNuTVFYZ3laaldLX1IzNDNRXzZpVXo5VXhOTjU2a2F1bzBXc21td01sUG5BN3RUQldCZEozeDJfREpNdHl5bTRkbVA3T0dYcy0?oc=5",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
     "source": "OpenAI",
-    "kind": "news",
-    "summary": " Netomi unlocks the agentic web for the enterprise &nbsp;&nbsp; OpenAI ",
-    "country": "IN",
-    "published": "2026-11-30T19:36:02+00:00",
+    "kind": "official",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "country": "GLOBAL",
+    "published": "2026-11-30T08:00:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-01T03:05:58.291664+00:00"
+    "saved": "2026-12-01T11:38:00.633438+00:00"
+  },
+  {
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+    "source": "NVIDIA",
+    "kind": "official",
+    "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.  NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware.  Aerial Sense includes software, developer tools, datasets [&#8230;]",
+    "country": "GLOBAL",
+    "published": "2026-12-01T10:00:52+00:00",
+    "engagement": 0,
+    "saved": "2026-12-01T11:38:00.633438+00:00"
+  },
+  {
+    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+    "source": "NVIDIA",
+    "kind": "official",
+    "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.  NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&#8230;]",
+    "country": "GLOBAL",
+    "published": "2026-12-01T10:00:47+00:00",
+    "engagement": 0,
+    "saved": "2026-12-01T11:38:00.633438+00:00"
+  },
+  {
+    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcGppQ3ZMaldfMTNmMkNNZmU5LUZCOXRsMV9ZSmRIaXp0OXNNQmZuM2poUGF2cktsSERmNHFEbjdrTXBYR3lBMGhBVzhJZnYydkh4NG1QVDBDdTNDdjNWaUFBNGxWMTZGTGxjSGFXUlRNOGZhMTZ5YkNtallRMkgzdkx2YjQ?oc=5",
+    "source": "The Hacker News",
+    "kind": "news",
+    "summary": " Google to Let Users Stop AI Training on Their Data Without Losing Search History &nbsp;&nbsp; The Hacker News ",
+    "country": "IN",
+    "published": "2026-12-01T05:27:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-01T11:38:00.633438+00:00"
+  },
+  {
+    "title": "Frontier AI and Cybersecurity",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUEJ0RFBxdjBoeHVSMk5EN1dMMFlnbTBUc3NpTmNDU0VPQ2V0VVdleTBsblV3blNXel8xYVc4WVZYaVVNSFNUNENKUS1Jd3FYSDRZak1aSXdYcnlQTW0ybmw1QU15eDZlSlAxRmw1bF9fbzhwS1Ntc0Y5bk9kU0ctMG1MSlExMl9IWFZwQlpra19fUVBR?oc=5",
+    "source": "Drishti IAS",
+    "kind": "news",
+    "summary": " Frontier AI and Cybersecurity &nbsp;&nbsp; Drishti IAS ",
+    "country": "IN",
+    "published": "2026-12-01T09:09:35+00:00",
+    "engagement": 0,
+    "saved": "2026-12-01T11:38:00.633438+00:00"
   },
   {
     "title": "People must remain in control of the future",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalVoQmNaN0k0MkI5MTdHY0tESWp5NWIzQVZzc2lLUTJXd0RPMF9SRjFsM1BkNXVkRVhlZnRVVGhINEZCUWpadWVvVzRCMGdmdkFBMU8yUHAzSEdTZTJ0MUZLa3NRV0FiekJkTUhqbERGTFg5WE5HYk9CUm9uVG1VUnM2YmgxdlZxUW1qMEw4THFmOGQyVjJPbHo2WDBSc0FOc1A1N1FIeXdIQm81VlJN?oc=5",
-    "source": "CNBC",
-    "kind": "news",
-    "summary": " OpenAI: AI should ensure that people remain in control of the future &nbsp;&nbsp; CNBC ",
-    "country": "IN",
-    "published": "2026-11-30T19:23:31+00:00",
-    "engagement": 0,
-    "saved": "2026-12-01T03:05:58.291664+00:00"
-  },
-  {
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwR2tEX0s4bDk5QmZiSEZmWlB1SzVsTWV2LU5yX1VyYm1OME1manVPRUF4XzhYU1RnYjdlZDQxbVczOHpMcVM0ZjdFaU1wSEJvZk9MUXp4R1FlR2FwN0RaeGVCY1RwcWtnSkptY2pMd2o?oc=5",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "source": "OpenAI",
-    "kind": "news",
-    "summary": " Smart Biz iT builds a cyber coach for small businesses with dots &nbsp;&nbsp; OpenAI ",
-    "country": "IN",
-    "published": "2026-11-30T18:27:39+00:00",
+    "kind": "official",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "country": "GLOBAL",
+    "published": "2026-11-30T00:00:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-01T03:05:58.291664+00:00"
+    "saved": "2026-12-01T11:38:00.633438+00:00"
   },
   {
-    "title": "From Motorola Signature 27 To iQOO 16: Upcoming Smartphones In December 2026 In India",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUzUtU1JUZFRlYjBQSFNkZXJCVUVkblAzZmVtZnFnTmlaVDV3bVN1b0F2aUFRQjBCX192SHM3LWJuak9CeWVaMnAxSEQ5UVNxS0lUU2dld0V0Y0E3NGVLRU1lTUJRQkJjN2JyN2lPX3VzNW1SRmVURnBsdFBqcDJUX3V1alo3XzRZaWdTY09oeWFleG5UYnVIYTJUaER2S1N2cXR4cGI5V2RXcXpyNUgwSzNnTGlZREFRYXhwQnlab0RIb3RwN3Bzdkd5Wk41cU5VN1RaTHgxTzZxYnVDVDJ4TEFVY2pzTHNYTGpCVjgwZGJmWFRBTjM4cWZESFRoRWNwelBhTnR5dE9ZTnFEamM4NWIyUmtKcEnSAZwCQVVfeXFMTTNDX2ZmYl9ZVzFWaTEzSG54Sm9PSGZDQmFWVUo5azU0blp1V1V5TWFCbTRvbHVySEFYeHFYTEZ2aENKQkxiUmlubW1CN2ZBOVMwcUFDbUZwN045blBMUDhPVlVZMTI1NGxuUGNnOVl3M2hBOEdYUDA4QlVoaHBjQzRBME9xUHozYXJlQ1RKLVprSm0taHNKbFNsU1RfVGZyYng4ZGk1aDhCTV92NUNyNWVrSDZsVmM2SkZ4M2FCTHpUNnZyWFZrOGxqSFlhXzI0cWIxOEM3eEJJWWY3a1hkZnc0Rk9sWEtEZXNSdEpoZnd6TklDN2Y5ME82THY2Tm9BUGJ0WGx5M2VVa0ljUi1HaWhuREtocnZfb1dnVnY?oc=5",
-    "source": "ETV Bharat",
+    "title": "OpenAI Brings Karthik Sathuragiri On Board To Lead B2B Marketing In India",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDkwVllzTmk2b1MyXzRIcldIcF93YkVpQzEwYWlEcWpiMVU2MGRyRjRmY0xCQU1XalBtRmxpQ0ZHX3V1UWoyV0NkXzlEVXV2YUlJQ25raXYweE9fYXcwdV9VQVVaV25FLWVvX0IxRWpsa0FkME0wR3NkanhjUFY0WmJ5c09Hd2MwdmxEQm4yb05YS05NaGxIb0tjQmVOWXRwZmU2ODYtX2MxMDQ3MVZHV2dZbjVwWXdpRHRDazVB?oc=5",
+    "source": "BW Marketing World",
     "kind": "news",
-    "summary": " From Motorola Signature 27 To iQOO 16: Upcoming Smartphones In December 2026 In India &nbsp;&nbsp; ETV Bharat ",
+    "summary": " OpenAI Brings Karthik Sathuragiri On Board To Lead B2B Marketing In India &nbsp;&nbsp; BW Marketing World ",
     "country": "IN",
-    "published": "2026-11-30T14:05:19+00:00",
+    "published": "2026-12-01T06:24:24+00:00",
     "engagement": 0,
-    "saved": "2026-12-01T03:05:58.291664+00:00"
-  },
-  {
-    "title": "Google to stop blocking search history for users who opt not to share it for AI training",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWN2MnFkempXOXEyVVJfX3R1d1BxanBpQnZ1VldybERIWlFEdmEwMmY1U3JsdFhmaURqQ0FrbU1CTzR0dlFRN0U3dFBMNFhiNjExWG1QeV9fTXI5MU1PU00tWUliWm94TmtOTm40T2x0LXl2Nm9TeDNUaEVrMlY5QzJwZlQ?oc=5",
-    "source": "The Record from Recorded Future News",
-    "kind": "news",
-    "summary": "   Google to stop blocking search history for users who opt not to share it for AI training &nbsp;&nbsp; The Record from Recorded Future News    We're rolling out a new model training control for Search Services History. &nbsp;&nbsp; blog.google    Google backtracks on controversial AI training policy &nbsp;&nbsp; TechCrunch    Google Is Changing How It Uses Your Search History for AI Training &nbsp;&nbsp; Business Insider    Google Changes AI Training Policy After Privacy Backlash &nbsp;&nbsp; Gizmodo   ",
-    "country": "MY",
-    "published": "2026-11-30T21:48:39+00:00",
-    "engagement": 0,
-    "saved": "2026-12-01T03:05:58.291664+00:00"
+    "saved": "2026-12-01T11:38:00.633438+00:00"
   }
 ]
