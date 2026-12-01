@@ -1,124 +1,124 @@
 {
-  "job_id": "2026-12-01-morning-0544",
-  "chosen": "Automation and more in GitHub Copilot for JetBrains",
-  "reason": "This official update introduces new AI automation capabilities directly into JetBrains IDEs, offering developers actionable tools to speed up their coding workflow.",
+  "job_id": "2026-12-01-morning-0830",
+  "chosen": "How agents are reshaping software engineering",
+  "reason": "It offers tech professionals and developers key insights into how autonomous AI agents are actively transforming real-world coding and software development workflows.",
   "candidates": [
     {
-      "title": "Automation and more in GitHub Copilot for JetBrains",
-      "score": 19.94,
+      "title": "How agents are reshaping software engineering",
+      "score": 25.34,
       "kinds": [
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3F4OVVCQnVrb2U1bGRVak5kTWFybUV6SHlpM0FUaUdBMjBMamdPaTRjbExreFlIa1BsR2d0WFJONVUwZUlqOHA4Z2w5U1NDQTd2WHVqalFNb2NHcHZUQVpqcUNqU2g3SUlyRWNFY2NZTTdzZUEzN25OdXd6Q213VDBJMDl3Qjd2T3lzMDhSLUsxQlZJYWstQXlfT3VXQQ?oc=5",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+      ]
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "score": 21.81,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
       ]
     },
     {
       "title": "India's Astrobase raises Rs 700 crore to build SpaceX-style reusable rockets",
-      "score": 23.28,
+      "score": 22.59,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaTJTZ3hheXltU1JlXzZ6WnE2UGxMRFpmN09fdzJzdDF1cXpXeEZ5NC1ETWZuRFRBSHN0V0dES1QxZ2traVRuVFRtVi04X1dQVi1ONXhLNGtoWXZQT0J3OU1xaGdWdjFTeVYyTkVkT2xvVWNnRDdTUEFSZkhjdjlEdkhWTkdlbnZxeTF3QVIxemtkX2FHd0dpajlHMmJNcFo2T2lJcWk5cE9QZDJubnlXeUduSzJPQdIBtgFBVV95cUxPaTJTZ3hheXltU1JlXzZ6WnE2UGxMRFpmN09fdzJzdDF1cXpXeEZ5NC1ETWZuRFRBSHN0V0dES1QxZ2traVRuVFRtVi04X1dQVi1ONXhLNGtoWXZQT0J3OU1xaGdWdjFTeVYyTkVkT2xvVWNnRDdTUEFSZkhjdjlEdkhWTkdlbnZxeTF3QVIxemtkX2FHd0dpajlHMmJNcFo2T2lJcWk5cE9QZDJubnlXeUduSzJPQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVlWajhHZWlaRzc3TGRGd1hWRnBibFZ1dVlzNDd0dmtKV19UMG9LUGlNcU9zMjVkX0FfRzlERENtak5zVUFzMXg2X1hkSXZCMW1GY004YUdaTmt1bWNITEk3MkVTclRhc2hBVUlmY0hEYXhncXp0eWVNSUJtUDc1TTJ3eGxRZWZLZnZ3Y2dTXzRRbENxVHBnWkQzTHVKZjVIcURpcUtnZy1iNXdqdHdSeNIBtgFBVV95cUxPaTJTZ3hheXltU1JlXzZ6WnE2UGxMRFpmN09fdzJzdDF1cXpXeEZ5NC1ETWZuRFRBSHN0V0dES1QxZ2traVRuVFRtVi04X1dQVi1ONXhLNGtoWXZQT0J3OU1xaGdWdjFTeVYyTkVkT2xvVWNnRDdTUEFSZkhjdjlEdkhWTkdlbnZxeTF3QVIxemtkX2FHd0dpajlHMmJNcFo2T2lJcWk5cE9QZDJubnlXeUduSzJPQQ?oc=5",
         "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVBRQkNnc0hYemh2RF9Kb09xVk5pYzA4Z21HRWtyZnRTMVdDcXg2bXpxanVQN002Zl9TckVBUzJRX0t2NHE4d3IzVnBOeFhuWWtfSUxoYy03bVhRZlZ4cDhIRHRGbUNFdGFjZE5MU0dDUlF4eDhkbl9uV2ZtQThObW1CNHJTbjRvMmZhYWZFazVWWExIV2pIdU56WTVhZFpBYmxGQ3JmQzYyQnZP?oc=5",
         "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWR6WjBLNi15RmlCRUdCSzZZWWY0ODdXRVRlNldxXzV0MlVHeFRZckQ5V3ltbTU0WUJEY0lPMDdrcTBONHlrR1YzOWhzOE9sYThGMTFNTThkX0lqYjBBdmF3azBsWjdzelFVc2NGMWtLSXFRR3RxbHE3cmFUdVlvZzhOR1hiYWhiSWJpci1acHdSYUJRal9uNWc3X2dJQWdRam90R3lnRkFNZ3ZQSkJMSzM0aHI?oc=5"
       ]
     },
     {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "score": 20.5,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-      ]
-    },
-    {
       "title": "Netomi unlocks the agentic web for the enterprise",
-      "score": 23.84,
+      "score": 25.15,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QSUdNSjdTNmVzSkZZdVBkR2x1VnByNHo3RXBKZUptRXNuTVFYZ3laaldLX1IzNDNRXzZpVXo5VXhOTjU2a2F1bzBXc21td01sUG5BN3RUQldCZEozeDJfREpNdHl5bTRkbVA3T0dYcy0?oc=5",
-        "https://openai.com/business/customer-stories/netomi-2026"
-      ]
-    },
-    {
-      "title": "Google to stop blocking search history for users who opt not to share it for AI training",
-      "score": 23.39,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWN2MnFkempXOXEyVVJfX3R1d1BxanBpQnZ1VldybERIWlFEdmEwMmY1U3JsdFhmaURqQ0FrbU1CTzR0dlFRN0U3dFBMNFhiNjExWG1QeV9fTXI5MU1PU00tWUliWm94TmtOTm40T2x0LXl2Nm9TeDNUaEVrMlY5QzJwZlQ?oc=5",
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWN2MnFkempXOXEyVVJfX3R1d1BxanBpQnZ1VldybERIWlFEdmEwMmY1U3JsdFhmaURqQ0FrbU1CTzR0dlFRN0U3dFBMNFhiNjExWG1QeV9fTXI5MU1PU00tWUliWm94TmtOTm40T2x0LXl2Nm9TeDNUaEVrMlY5QzJwZlQ?oc=5",
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWN2MnFkempXOXEyVVJfX3R1d1BxanBpQnZ1VldybERIWlFEdmEwMmY1U3JsdFhmaURqQ0FrbU1CTzR0dlFRN0U3dFBMNFhiNjExWG1QeV9fTXI5MU1PU00tWUliWm94TmtOTm40T2x0LXl2Nm9TeDNUaEVrMlY5QzJwZlQ?oc=5"
-      ]
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "score": 23.55,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwR2tEX0s4bDk5QmZiSEZmWlB1SzVsTWV2LU5yX1VyYm1OME1manVPRUF4XzhYU1RnYjdlZDQxbVczOHpMcVM0ZjdFaU1wSEJvZk9MUXp4R1FlR2FwN0RaeGVCY1RwcWtnSkptY2pMd2o?oc=5",
-        "https://openai.com/business/customer-stories/smart-biz-it-dots"
-      ]
-    },
-    {
-      "title": "Smartphones launching in India in December: Motorola Signature 27, iQOO 16 and more",
-      "score": 25.46,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZanRmakQ1dVJTcG9faE1pZWdNN2JjSU9KUFRsSHctSGxrMWtZSTJKUVFEUHlkaDZpdVpmbmlWeTBPUGg0TXZoNUhkQVRscFJoNWhRVEJrNXl3MGRfUTRHdXFZcnJzR2FWNjNmenFYdGcxY2hLUUU3ZE4xdU7SAYIBQVVfeXFMTUVYUGJ4Q1RWaF9kNnJwS1RBVjd3QTlTWTVwVXdMYUtYNm1DT2FIc3ZyeU1pMkJtS0lhaUxJUm8wZXlpVnd0S0tzc1hTYi1LYk1xT2hVX0tzUmdUMzI1cmZ0TDVkdUdPaTB3enYtUXVoeWRhUWJKYW40RkN1TFIyUjY0Zw?oc=5",
-        "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUzUtU1JUZFRlYjBQSFNkZXJCVUVkblAzZmVtZnFnTmlaVDV3bVN1b0F2aUFRQjBCX192SHM3LWJuak9CeWVaMnAxSEQ5UVNxS0lUU2dld0V0Y0E3NGVLRU1lTUJRQkJjN2JyN2lPX3VzNW1SRmVURnBsdFBqcDJUX3V1alo3XzRZaWdTY09oeWFleG5UYnVIYTJUaER2S1N2cXR4cGI5V2RXcXpyNUgwSzNnTGlZREFRYXhwQnlab0RIb3RwN3Bzdkd5Wk41cU5VN1RaTHgxTzZxYnVDVDJ4TEFVY2pzTHNYTGpCVjgwZGJmWFRBTjM4cWZESFRoRWNwelBhTnR5dE9ZTnFEamM4NWIyUmtKcEnSAZwCQVVfeXFMTTNDX2ZmYl9ZVzFWaTEzSG54Sm9PSGZDQmFWVUo5azU0blp1V1V5TWFCbTRvbHVySEFYeHFYTEZ2aENKQkxiUmlubW1CN2ZBOVMwcUFDbUZwN045blBMUDhPVlVZMTI1NGxuUGNnOVl3M2hBOEdYUDA4QlVoaHBjQzRBME9xUHozYXJlQ1RKLVprSm0taHNKbFNsU1RfVGZyYng4ZGk1aDhCTV92NUNyNWVrSDZsVmM2SkZ4M2FCTHpUNnZyWFZrOGxqSFlhXzI0cWIxOEM3eEJJWWY3a1hkZnc0Rk9sWEtEZXNSdEpoZnd6TklDN2Y5ME82THY2Tm9BUGJ0WGx5M2VVa0ljUi1HaWhuREtocnZfb1dnVnY?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSW1tN09fbTNsVlNFT3JwUFZpUUs3RDhYOVNKREpSUi14RFdtOE9KQ1l3VzFSaEVqXzUwT3N5cERUejhEcEd2SW40cnJFWFowSGdEcE9MRklqTHoxVm8wLUktekRhX2E2YzFmcGx6Yk83QWR3REpYUTFDTm5VcDB1MDZHa3I3enFLVEZpNG54R0xPc2xDb19EOWVIR3d3aGVrYmpmQjZ6Q2twV0Y1NTNiSjlUWVM3NGhYcnQwWndmMmFVN1Na0gHKAUFVX3lxTE5hZi1ibVM3aHU4N2ZPZ0tUc0VzZk8xNG9VSHc3RzVsT0ZoOExabXNuaUZmRzIxank4YmpMNDVTV2oxaHVXV09yQUFsbXdJWHk5UzN4UU9wV2xmWk16Y0ljVGhvSktEUnRJOFpXOU9RZ2c3NEJnR0pDQkFMQ3dUQ1JfREZfVDY2NUdhTFNjVDBaRHZwRE91bHVWRGd1MzZ0VWhJS09zajVMZS1xUFFHalZ6Q1lZNHVvZVdDZWVNVTZIRUNrNUNVc3JxMGc?oc=5"
+        "https://openai.com/business/customer-stories/netomi-2026",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QSUdNSjdTNmVzSkZZdVBkR2x1VnByNHo3RXBKZUptRXNuTVFYZ3laaldLX1IzNDNRXzZpVXo5VXhOTjU2a2F1bzBXc21td01sUG5BN3RUQldCZEozeDJfREpNdHl5bTRkbVA3T0dYcy0?oc=5"
       ]
     },
     {
       "title": "People must remain in control of the future",
-      "score": 25.78,
+      "score": 27.1,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalVoQmNaN0k0MkI5MTdHY0tESWp5NWIzQVZzc2lLUTJXd0RPMF9SRjFsM1BkNXVkRVhlZnRVVGhINEZCUWpadWVvVzRCMGdmdkFBMU8yUHAzSEdTZTJ0MUZLa3NRV0FiekJkTUhqbERGTFg5WE5HYk9CUm9uVG1VUnM2YmgxdlZxUW1qMEw4THFmOGQyVjJPbHo2WDBSc0FOc1A1N1FIeXdIQm81VlJN?oc=5",
-        "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalVoQmNaN0k0MkI5MTdHY0tESWp5NWIzQVZzc2lLUTJXd0RPMF9SRjFsM1BkNXVkRVhlZnRVVGhINEZCUWpadWVvVzRCMGdmdkFBMU8yUHAzSEdTZTJ0MUZLa3NRV0FiekJkTUhqbERGTFg5WE5HYk9CUm9uVG1VUnM2YmgxdlZxUW1qMEw4THFmOGQyVjJPbHo2WDBSc0FOc1A1N1FIeXdIQm81VlJN?oc=5"
       ]
     },
     {
-      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-      "score": 20.7,
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "score": 24.86,
       "kinds": [
+        "backlog",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps"
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwR2tEX0s4bDk5QmZiSEZmWlB1SzVsTWV2LU5yX1VyYm1OME1manVPRUF4XzhYU1RnYjdlZDQxbVczOHpMcVM0ZjdFaU1wSEJvZk9MUXp4R1FlR2FwN0RaeGVCY1RwcWtnSkptY2pMd2o?oc=5",
+        "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwR2tEX0s4bDk5QmZiSEZmWlB1SzVsTWV2LU5yX1VyYm1OME1manVPRUF4XzhYU1RnYjdlZDQxbVczOHpMcVM0ZjdFaU1wSEJvZk9MUXp4R1FlR2FwN0RaeGVCY1RwcWtnSkptY2pMd2o?oc=5"
+      ]
+    },
+    {
+      "title": "From Motorola Signature 27 To iQOO 16: Upcoming Smartphones In December 2026 In India",
+      "score": 26.77,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUzUtU1JUZFRlYjBQSFNkZXJCVUVkblAzZmVtZnFnTmlaVDV3bVN1b0F2aUFRQjBCX192SHM3LWJuak9CeWVaMnAxSEQ5UVNxS0lUU2dld0V0Y0E3NGVLRU1lTUJRQkJjN2JyN2lPX3VzNW1SRmVURnBsdFBqcDJUX3V1alo3XzRZaWdTY09oeWFleG5UYnVIYTJUaER2S1N2cXR4cGI5V2RXcXpyNUgwSzNnTGlZREFRYXhwQnlab0RIb3RwN3Bzdkd5Wk41cU5VN1RaTHgxTzZxYnVDVDJ4TEFVY2pzTHNYTGpCVjgwZGJmWFRBTjM4cWZESFRoRWNwelBhTnR5dE9ZTnFEamM4NWIyUmtKcEnSAZwCQVVfeXFMTTNDX2ZmYl9ZVzFWaTEzSG54Sm9PSGZDQmFWVUo5azU0blp1V1V5TWFCbTRvbHVySEFYeHFYTEZ2aENKQkxiUmlubW1CN2ZBOVMwcUFDbUZwN045blBMUDhPVlVZMTI1NGxuUGNnOVl3M2hBOEdYUDA4QlVoaHBjQzRBME9xUHozYXJlQ1RKLVprSm0taHNKbFNsU1RfVGZyYng4ZGk1aDhCTV92NUNyNWVrSDZsVmM2SkZ4M2FCTHpUNnZyWFZrOGxqSFlhXzI0cWIxOEM3eEJJWWY3a1hkZnc0Rk9sWEtEZXNSdEpoZnd6TklDN2Y5ME82THY2Tm9BUGJ0WGx5M2VVa0ljUi1HaWhuREtocnZfb1dnVnY?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSW1tN09fbTNsVlNFT3JwUFZpUUs3RDhYOVNKREpSUi14RFdtOE9KQ1l3VzFSaEVqXzUwT3N5cERUejhEcEd2SW40cnJFWFowSGdEcE9MRklqTHoxVm8wLUktekRhX2E2YzFmcGx6Yk83QWR3REpYUTFDTm5VcDB1MDZHa3I3enFLVEZpNG54R0xPc2xDb19EOWVIR3d3aGVrYmpmQjZ6Q2twV0Y1NTNiSjlUWVM3NGhYcnQwWndmMmFVN1Na0gHKAUFVX3lxTE5hZi1ibVM3aHU4N2ZPZ0tUc0VzZk8xNG9VSHc3RzVsT0ZoOExabXNuaUZmRzIxank4YmpMNDVTV2oxaHVXV09yQUFsbXdJWHk5UzN4UU9wV2xmWk16Y0ljVGhvSktEUnRJOFpXOU9RZ2c3NEJnR0pDQkFMQ3dUQ1JfREZfVDY2NUdhTFNjVDBaRHZwRE91bHVWRGd1MzZ0VWhJS09zajVMZS1xUFFHalZ6Q1lZNHVvZVdDZWVNVTZIRUNrNUNVc3JxMGc?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONzRKUk9mbmlHNVJNWm1yXzFYTC1jTDZRdk9IN18wbFNjVDg4aUlkZXg1VWdWQjlCa2N1dFd4WjNPOHZYc2FIcXZ6OWlZTUJtYXNlVUtaWENuYlo5MGNkd1dhNmw4MHBUQXpuRGZ1Qzh0MWhqTjV3ZTJQY0UzYlhBODNBZlRTLUlDV05KZ2dvNGVmSWxvaV9JUmx6SmZJUWdOLUY2OW5jdHN6ZjREQTJUM1ZydTlzUFpmVFNVX1dDb2trd9IBzwFBVV95cUxPYU92ZzE5dy01NF83cjAyXzdBZWNSSlJjMDFlS1NFbXlRQ1U5TWVERnRoMjlHREZFbmM0SThnMnpCUjkwZzdoY0JCSnRZXzFCTVFITVpwWFBTM3BhTDJUX0d0T1ctTUdta1NjMy1RWUtvWWN2SUxIeGRWVXVjLXB1VHpjcUZNVTBYQ04wS0pZNDdHZlR1WUxVOXJWZ3Z6MFBwY2I5TkJmZkZCYzRfejhSWjQ0elZwNWF6aE1od1V0OG1CSERLV29PUXY5dkFfTnM?oc=5"
+      ]
+    },
+    {
+      "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+      "score": 20.7,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWN2MnFkempXOXEyVVJfX3R1d1BxanBpQnZ1VldybERIWlFEdmEwMmY1U3JsdFhmaURqQ0FrbU1CTzR0dlFRN0U3dFBMNFhiNjExWG1QeV9fTXI5MU1PU00tWUliWm94TmtOTm40T2x0LXl2Nm9TeDNUaEVrMlY5QzJwZlQ?oc=5",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWN2MnFkempXOXEyVVJfX3R1d1BxanBpQnZ1VldybERIWlFEdmEwMmY1U3JsdFhmaURqQ0FrbU1CTzR0dlFRN0U3dFBMNFhiNjExWG1QeV9fTXI5MU1PU00tWUliWm94TmtOTm40T2x0LXl2Nm9TeDNUaEVrMlY5QzJwZlQ?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE84eGZzMndCYXptZ0NTNUxHVXN5ajFxS3FZaWN4UFM2WEFsbVNlaWlBb3hJSGtrRHRmU2tPdXp1OFZyNDRHUlRzbFROdWtvNElEQnFDSVdiVGkwckFTMnZhRHdXek56cldZdDBSNzV5OS1vXzZFTlJ3R1k0QTVodw?oc=5"
       ]
     },
     {
       "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "score": 20.24,
+      "score": 19.55,
       "kinds": [
         "official"
       ],
@@ -128,24 +128,9 @@
       ]
     },
     {
-      "title": "Astrobase Space Technologies raises $75 million in Series A funding",
-      "score": 22.82,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5",
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5",
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEHSAfYBQVVfeXFMTzlyZGxOYlJ3TmhDYkE2dnZ4SEdfUW5lNjJJeXRQb2hRZlJvMkg5Mm9UY1ctRmxyZnBhOUdvNlM0SnFBdVJFYXBHQ2wwaWV0cUo0UkRhN0xxbWlFVXlMZmRUVVg3a0dyMlh5TU9YVVN1Mlk1MWdITTgwM2hjdDdYcDhxNHduZG12ZWFta0tJbDhHSGwtOUFrbU9ETElnNGV5TzlZZ040TFZndDlOemgxV0xnMWdrbmQxUGxvYmFGNTNyY19FQ0Z1bmdhbS1pTXdKRUczOWR5LTlLOTBkeXBLYmRpcEFOQzZUZ3IxXzVVeWhuc19EbThn?oc=5"
-      ]
-    },
-    {
       "title": "Tech3 | Astrobase raises $75 million to build reusable rockets; Sahi valuation zooms to $600 million; and more",
-      "score": 21.67,
+      "score": 18.98,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
@@ -153,6 +138,30 @@
         "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ2oxdnJxNGpvZTNmWkczblBOVElUaWwwTXE0VU1wQTgwRmQ1N2ZweDFuX3BjNTJfZlhuQ1VwYmF6cF9XX3ZWZVBiMmtvLVF3WjJmMFo3aFZkTHVFTi0xUjRmWXhZUFY2d0RPSFlDOWZpMkhtcTlRRnh2QUhJS21iVUgxbTZHRnlFZUNCQnpmZ1UwQ0ozZXgwcGFCOVFyb2ZvdktfY0loYXFVT1kwbVB6ajFrZEdOdnVWekhibEVlSVcxOFJGRUdpVjMwUUVOeWhha3VsUWRHa2pLanAxaGVGSXo3X1lRZjlXcmVlTWFQOHN1Y19ieUR1WUl0UjBxbVg2aEd0dVdnZHgzZw?oc=5",
         "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MLXh6cGRJd1dFZ0pzWFljSWF2SFk5dGxuMlhPU0E2UWMxN1kwamsyTl9wUTBuRFdIdVNNTk9USDhDaGZhMl9lUQ?oc=5",
         "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeWUyZmMzQXI5eE1XNmFsUy1HenlPQWNxSVl2ZjNaeEoxLVVaTFotcndfWkFIa2doeER0dHpNZ3NvU1ZMc2NlOGtOM1JGcWMzNzI3dFkxdkItWEFLMDR1aGl2eEVULVlwZDU1cllyR2FNNmUtTFVOZjIwMnpxaDc0ME9aYXNDb2RCdWlCOGZOU0dXT0FrckFKX3FVTFFfc2VMUmZCRDNmLTJRTU1YRFYxVg?oc=5"
+      ]
+    },
+    {
+      "title": "GitHub Code Quality enablement and disablement fixes",
+      "score": 19.17,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes"
+      ]
+    },
+    {
+      "title": "iPhone 18 and iPhone 18e may share more of their build than expected - GSMArena.com news",
+      "score": 18.99,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3ltZXJCd1JvbGdDMnJZZGNIWmxkREdXVlgzSTdFcHVWUTd3bkxxTTVkZm9KdFdUMWFGZk9OSjlGRjQteEZ3R3R5TElSNW96WVIzUlRpZTJraVZJTDN6RHVMcEJpMGR5aGhLZmJNM3pyTjFtdUFHVTN3dG00dGtITDdNZVFEc3BhcUJ3N1BIdXRiUmVHdWs5eFU2NEdWRVVzUUpZM1p5c2tweC1q0gGoAUFVX3lxTFB1WGxablRKUTlPUVFsby1ESzFMSEQ5STZLY1BfWGRRQUdFYVJSR3paRldLYlgxTzg0cnhGNkdLQ1AwQm9aRExOWEtyMUotVnB0ZndQSlpnNzBmbEhzMFBROWc0cExIaTlVeEZiUlZwTDFNTmZMQlpPdXVfcmoxYVE2VThFUVFBVTZ4ZFl5SmF6UmJkd0kteFZKV2lYY0RVVWJOWFpmMnNmZQ?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3ltZXJCd1JvbGdDMnJZZGNIWmxkREdXVlgzSTdFcHVWUTd3bkxxTTVkZm9KdFdUMWFGZk9OSjlGRjQteEZ3R3R5TElSNW96WVIzUlRpZTJraVZJTDN6RHVMcEJpMGR5aGhLZmJNM3pyTjFtdUFHVTN3dG00dGtITDdNZVFEc3BhcUJ3N1BIdXRiUmVHdWs5eFU2NEdWRVVzUUpZM1p5c2tweC1q0gGoAUFVX3lxTFB1WGxablRKUTlPUVFsby1ESzFMSEQ5STZLY1BfWGRRQUdFYVJSR3paRldLYlgxTzg0cnhGNkdLQ1AwQm9aRExOWEtyMUotVnB0ZndQSlpnNzBmbEhzMFBROWc0cExIaTlVeEZiUlZwTDFNTmZMQlpPdXVfcmoxYVE2VThFUVFBVTZ4ZFl5SmF6UmJkd0kteFZKV2lYY0RVVWJOWFpmMnNmZQ?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3ltZXJCd1JvbGdDMnJZZGNIWmxkREdXVlgzSTdFcHVWUTd3bkxxTTVkZm9KdFdUMWFGZk9OSjlGRjQteEZ3R3R5TElSNW96WVIzUlRpZTJraVZJTDN6RHVMcEJpMGR5aGhLZmJNM3pyTjFtdUFHVTN3dG00dGtITDdNZVFEc3BhcUJ3N1BIdXRiUmVHdWs5eFU2NEdWRVVzUUpZM1p5c2tweC1q0gGoAUFVX3lxTFB1WGxablRKUTlPUVFsby1ESzFMSEQ5STZLY1BfWGRRQUdFYVJSR3paRldLYlgxTzg0cnhGNkdLQ1AwQm9aRExOWEtyMUotVnB0ZndQSlpnNzBmbEhzMFBROWc0cExIaTlVeEZiUlZwTDFNTmZMQlpPdXVfcmoxYVE2VThFUVFBVTZ4ZFl5SmF6UmJkd0kteFZKV2lYY0RVVWJOWFpmMnNmZQ?oc=5"
       ]
     }
   ]
