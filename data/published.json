@@ -1,24 +1,4 @@
 {
-  "2026-11-06-morning-0144": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
-  "2026-11-07-evening-1701": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
-  "2026-11-07-evening-1801": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
-  "2026-11-07-morning-0122": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
   "2026-11-08-evening-1701": {
     "status": "expired",
     "platforms": {},
@@ -467,6 +447,26 @@
     "late_offer": true
   },
   "2026-11-30-morning-0220": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
+  },
+  "2026-12-01-evening-1702": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
+  },
+  "2026-12-01-evening-1801": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
+  },
+  "2026-12-01-morning-0544": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
+  },
+  "2026-12-01-morning-0830": {
     "status": "expired",
     "platforms": {},
     "late_offer": true
