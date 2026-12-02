@@ -1,62 +1,65 @@
 {
-  "job_id": "2026-12-02-evening-1448",
-  "chosen": "OpenAI and AWS expand partnership at re:Invent",
-  "reason": "The major expansion of OpenAI's partnership with AWS announced at re:Invent significantly impacts cloud infrastructure and developer accessibility to industry-leading AI models.",
+  "job_id": "2026-12-02-evening-1644",
+  "chosen": "Amazon introduces open-weight AI model Ergo to take on OpenAI, Anthropic",
+  "reason": "Amazon's launch of its new open-weight AI model Ergo gives developers and tech enthusiasts a powerful open alternative to challenge OpenAI and Anthropic.",
   "candidates": [
     {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "score": 25.94,
+      "title": "Amazon introduces open-weight AI model Ergo to take on OpenAI, Anthropic",
+      "score": 19.68,
       "kinds": [
-        "news",
-        "official"
+        "launch",
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmR6SmRnSXQ4WEloVGozMHNMWEFSX214LXNsSTVwRHJBRkYzS2JvaTYxc0cyNnNRLVNjLXBsUU5NSWc0NVY4YUtkUXFTNzFFc0xaNDhEUUN2T3pxZmx1NUdCVWcyNVdFRld3WFVaaUlVZTJSZzFuOW85eW1HbkJCTExLbkpFVldEb0J6M1dTX2pmeDFRWmtZWk44cC00MUtROHozLTBQQXFud2pyemJvTw?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGNlYXFZTFpsQ1ljYkdPbDJTOUhsdHJfTW9oaklKbDFKU2VvakxLSDBvZGJJVFVjSk0wRXVfeFhQMzhsQTlSdVBIY3VxR3RIR0hiOEdwWnFtd25rLVBJUG1WaVViWDlfX0k2RjQ3R0ltdVpBcmQ3aDAxU0NTMXpjLTNISWt1bHZIazRrMVh6QU9veXRlZWtIV1hZSG41UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5"
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeDRRSklfTlJXZE1Hc0dpeHAxNDZXZUFJdUVReEhKVE0yVDNLTnRUZ3RrcTdBYVI4a2wwLTA3eFo4UmdnYldQa0xsVmFwa1VZNi1sNy1UcjJhMXVDdHRqSHhqN000TmVfRjFEVU8wNWE1Mk56X0p0LV83UnpBaFFTRGY1Q2FnZ2pwU05tRUZxR21vRmM2NnZmWW02dzZxNHRUNE50SmQ2ay1Bal9ZdDVMQmdMaVA5YkpGNTB5Mk5XdDFzLUNlZjJMS1lKYjFJdm1aMjlXNFlTSVJoTGpSY282dV9wZ9IB4wFBVV95cUxNeDRRSklfTlJXZE1Hc0dpeHAxNDZXZUFJdUVReEhKVE0yVDNLTnRUZ3RrcTdBYVI4a2wwLTA3eFo4UmdnYldQa0xsVmFwa1VZNi1sNy1UcjJhMXVDdHRqSHhqN000TmVfRjFEVU8wNWE1Mk56X0p0LV83UnpBaFFTRGY1Q2FnZ2pwU05tRUZxR21vRmM2NnZmWW02dzZxNHRUNE50SmQ2ay1Bal9ZdDVMQmdMaVA5YkpGNTB5Mk5XdDFzLUNlZjJMS1lKYjFJdm1aMjlXNFlTSVJoTGpSY282dV9wZw?oc=5",
+        "https://www.producthunt.com/products/amazon-ergo"
+      ]
+    },
+    {
+      "title": "Soket AI raises $27 mn seed funding led by IndiaAI Mission",
+      "score": 23.23,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbmtSSXB3bUV2UkVRWTRjQWNaRF9zamROc2FueXMyMGQ2OE5PZ1p2QmJCWU9zTFQ0ZTNRMFl2WHZQdXJoWUV2LVRuM3RvMUVSSlRZQmxfWktEOXNRdnVzM3lyWmtFWFVGdUt2WVdGMUdHZEpOa21VVVNUOW8xaGJmZVRMd1NyNzZRVENWcmVzSW8wS0NCOXRSU2ZKX1N0ekdBZWJ2Z0dYX1BibFJrcE1zeTlLY2VCRTl3emhiWVlIQ1hWSXN3RjRvOTFXcGw0czNKWGdzLWhYNUNmb1YwWXZ3TkpZYmQ1TmRZemF4WU9wa1FkVkU3MkNrQkViTXJVVVZxTVZZ0gHPAUFVX3lxTE5fUVdXX0ZfOTBsMEwxQ2dHQ2ZzcmVsalQ1NE4yTUFPZS1PdjhDSE5xektQLTBldkZZNWQyU2FxaW1ySW5VNnJ5bExLMEFHbGY4blBfM2JmN3RfQkl1VFdYX3Npbl9jUUV5LVdraloxVXRzSDZMV0VVNGJ1UGJhUE9lLVUxbnp3VGtaeFM2UmNoNlJzUVU2bHM1VVp1SjBSTlJoZ3VfdU5UcVJZbVFoSno1UkJCWjYzSkpBWE04WTladEZ2LWxaWV8wdnBubFRIbw?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMENhS1lWYUh0RW5qZGVuUm5iYk1UNllscW5PeGNxNng2NC1WSllVcVJMTHhHLXhtdW0yOVV4QUd0UnRIZU5KaEhYTzA2cmZmSnFGT0l5Rl96U1dmSU90Q19zSlhlNU1wMm1teDg5X1JGRDhwcm4ydkxIV2JwOEhxcHBQeG0ySFhOaVdIdk43Nk5MQW5NOGxmYTRHSzVJUVdwRW15S1dndzVnMFd5ZWw4Zg?oc=5",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUGxfUnRWSjllanRXNld4OGtGRDVEUWlBVEtMZXdUblBBYjdhMi10T2V1VGVmZGhyS19oWTItOFk1TmJfLXRBR0hpcXpOTzJCQlIzU2p1aUNfWGQ2X1NxdC1McTJTdW5YMmJzNnpiVHlVSU91cmxXbWhBbmlCVVd6VGwzcHA?oc=5"
+      ]
+    },
+    {
+      "title": "Amazon cloud chief insists AI no replacement for entry-level recruits",
+      "score": 19.86,
+      "kinds": [
+        "launch",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TRVctWE5xb2FwSzdEUUJiYTR6ZG5xQmRCXzRuWlNKdXBkQjhya2dvRTllZW1VY2QtX3FzYkdrakFMWXdnSC1kdm82ZkRQWTkwb1l1Q1gwVGU0S0g1N1lMWWZSaWhMbWJmVXl6VFpIMGtpYUkxRW1sRHp3?oc=5",
+        "https://www.producthunt.com/products/better-stack"
       ]
     },
     {
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "score": 19.0,
+      "score": 20.52,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
         "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
       ]
     },
     {
-      "title": "Could America’s AI backlash redirect capital flows towards India - CNBC TV18",
-      "score": 19.7,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSy1MZWk3TWdzRWg2eUVNS2Z6QkpQSVdVVHVvWEJycWlzTEM1bi1kMXY2S25rWC02SnpyakU1Rm9OREhvSWZvNU1kcmJJcDVVaHRURDA5VGFjVV9QcldjYkRFSndQS1JzOVFkTFdPeEZvUFJVczBmcGcyOERvUEpzSEk1Zno0bWpkTjJmSjVRQXE4ZFQtbGxNVDVNR2lZVkZkWXlaZjRJUXdYOWRvRUZMMFZkdDhDekdycUE?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3VwcG45RTZkaEcybFVvTzBXRmxqbHU5STVEVUc3bUVVOEZ4WHdRQWpHTUFIdWVReGpCQWtrX1JzWF9fNFQwM19fc2J3a2gwb2hycEJIX0ZRQjI1UTliX0NQUEh0MmlCNEg0d2lfZGhGRnlsRnd0cXVqZUo0ZDBYZ2dicnVpOXZ2dlVNdGx5b21sdHZpNUQ5U01vdnVxdGJnNjV2VGFNYUZrc0tWQzBn0gG0AUFVX3lxTE5KR2xqNGgzX3JVMFZqRURKS1dDQy1mRDZFbWVqMDJOLUoxYU1KazRxWkZTbFQ3bVVGNEZhcmFFdWVMNlQ1STZianR5a05OSUd0MF9IQndsdUtfRFNqb3FLQjM1eVR3TjZBZkQ4VmJxeHdVYUZBRDVSUUVBTmFuc1pxdmVzLVRfcVJzTW5RLUJvdzdvWEhieDJDZXlENW9tQTBwRDdCcThGQkxuUGdoenI1dTR5dg?oc=5"
-      ]
-    },
-    {
-      "title": "OpenAI talks with SB Energy for 300 MW data center lease",
-      "score": 25.8,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMkF6OXVRZkVyQ0VUTlJuVlZNVUZOOWJvdFEyV0t1SzVvQkhSQm5OZWNrWFRvZURzNjRqNG5OQkJ2aWItX0E5MDgxckRGeFVENURBWjhjbU5jNkw2OEZ4Y2RVc18yUDhvODFjRTFwZ2YyN0hzbFkzUVIzcm5vYVk3ZHdQUV96UFVnMDNmSzhXeVN1aXAxbk5vUVJOMGU5N1J6Z2pnek52STZ3cEhIWWZGSEh4QjRQQVlJOVVoTnF5WjRBOEt6bUpDaTZsSDhNcEZDNGhBRlVmcjlTeW5QclZB0gHkAUFVX3lxTE9JZ2RGME9HTnBmZXoxYkNlRjVqZE96MGJobzg2RUNrZDlXeU1Tajl3aTNPbGEwUHJMa0NTQS1qUjIwMUxiMlpwU3JJUENuT2FacU94NjhOUWRiaVYwd2tsbDJjRmRsUGdfWUR2bXNfVFN5dDZ2eENxQm5oaVh5WVA5amJsSHZlMzV3TTlOaXNQTEhES3VwM3FNcDFXbU9tNlR5X2N3cFlWZ19XRElxMnVSdnhlMnEzaW5fWmtGQjQyOXVZNHRNT0M2NWcyMjNzbnZnT054YjNObjJtc1FKRUxuS2RLQw?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSVlqaW83VUpNYndmTG13SGlwNHdPU01rZG10SXNVaXRobEpyV012U1BVUlN4SnlHWjJ4Z0NKdXhWV2R1eDhYNy1PZmY0M2h2MG43VDlnLTd4Q1F5aDVUUWNrcnNCZk9YclNHX2MxQ3NJVUVjVzNmVkZ2cklHUFpEMEpnRm1meGRmZS13QThTd1FZanE1SU9xcUdRVnBsd2lxQko4dGY2UFVnRERsOUVsTTRBUEFUV2g2MTBWemtYUXNjVm44bnZPUtIBzgFBVV95cUxPT21GVzN2cVhKckdJN0d1NU1RbkhOZFVhaE1VOENXWlM3bFdBNTE0ejQzT05rLXl2YU9YYkEzTEVmN1dYU3M5dzk3dWRkZkprN2x4N3cxbkF5ZWpyQTRsY1E4SzdBV0tsQUVIMVVjR204MVZlekZpeW1OdWo0VTgwSndNaVl6bndhTkZuMnRpX2FuRzd5Zi16b29NNG55THN6V285dmo3UUFBSnJ6S1lTTHpaNjY4aTA1S2QtakdwS3I0LTI5Y0hMWkxuUmhwQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFVPUGo4U2Q4cWVzcXl2WWpRSlRhYm43cVljNG9GaDA0NGM5REJpZk5hN2Z6NGMzVVJfd2FlMWlFTk1PZ3FtSnRsWFBKR3RQRlBLRGhvUTdkZmwwR25PYzJ6U0hjbFRNWEdzdXNTQ2EwMVgyWVVEZE9XTGoxXzV0QUhEdF9HSEJwWHQzY19VNmlnby0ydUtxTGdLV2gtaHhZQWw2RUNqNXgycHlrb2M4WXRVMWlvYmdfOWY3cldOZ3pQdG1XU2toMjdTaGx3T1UtaWp6Tg?oc=5"
-      ]
-    },
-    {
       "title": "Android’s strictest security mode gets a three-hour timeout",
-      "score": 19.9,
+      "score": 19.42,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -67,96 +70,94 @@
       ]
     },
     {
-      "title": "Smartphones launching in India in December: Motorola Signature 27, iQOO 16 and more",
-      "score": 21.69,
+      "title": "Could America’s AI backlash redirect capital flows towards India - CNBC TV18",
+      "score": 21.21,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZanRmakQ1dVJTcG9faE1pZWdNN2JjSU9KUFRsSHctSGxrMWtZSTJKUVFEUHlkaDZpdVpmbmlWeTBPUGg0TXZoNUhkQVRscFJoNWhRVEJrNXl3MGRfUTRHdXFZcnJzR2FWNjNmenFYdGcxY2hLUUU3ZE4xdU7SAYIBQVVfeXFMTUVYUGJ4Q1RWaF9kNnJwS1RBVjd3QTlTWTVwVXdMYUtYNm1DT2FIc3ZyeU1pMkJtS0lhaUxJUm8wZXlpVnd0S0tzc1hTYi1LYk1xT2hVX0tzUmdUMzI1cmZ0TDVkdUdPaTB3enYtUXVoeWRhUWJKYW40RkN1TFIyUjY0Zw?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3o3YThjcEtQLXhWRmxKVGlIc1FnZFcybmdQdlV6NmFwR1lIQXZ5US1ZREtqNWcwQlNQX2tCMUpWQ0w0S0hLQTIweVFLZDE5Ri0xS2V0SHBnTVJITTlQMU1XakFOUW1fa0YwbEV2REJuMlVuMG1faXR0Z1B1X1BOMlFSNFZSaWlXeGRENW5mVThVa0lTRENnZ3ktSEw3OHVpY2pCenNleERxT1IzamlzZ3VVVlotSENUcC1CRTJHNDdwLWRK?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZanRmakQ1dVJTcG9faE1pZWdNN2JjSU9KUFRsSHctSGxrMWtZSTJKUVFEUHlkaDZpdVpmbmlWeTBPUGg0TXZoNUhkQVRscFJoNWhRVEJrNXl3MGRfUTRHdXFZcnJzR2FWNjNmenFYdGcxY2hLUUU3ZE4xdU7SAYIBQVVfeXFMTUVYUGJ4Q1RWaF9kNnJwS1RBVjd3QTlTWTVwVXdMYUtYNm1DT2FIc3ZyeU1pMkJtS0lhaUxJUm8wZXlpVnd0S0tzc1hTYi1LYk1xT2hVX0tzUmdUMzI1cmZ0TDVkdUdPaTB3enYtUXVoeWRhUWJKYW40RkN1TFIyUjY0Zw?oc=5"
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSy1MZWk3TWdzRWg2eUVNS2Z6QkpQSVdVVHVvWEJycWlzTEM1bi1kMXY2S25rWC02SnpyakU1Rm9OREhvSWZvNU1kcmJJcDVVaHRURDA5VGFjVV9QcldjYkRFSndQS1JzOVFkTFdPeEZvUFJVczBmcGcyOERvUEpzSEk1Zno0bWpkTjJmSjVRQXE4ZFQtbGxNVDVNR2lZVkZkWXlaZjRJUXdYOWRvRUZMMFZkdDhDekdycUE?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3VwcG45RTZkaEcybFVvTzBXRmxqbHU5STVEVUc3bUVVOEZ4WHdRQWpHTUFIdWVReGpCQWtrX1JzWF9fNFQwM19fc2J3a2gwb2hycEJIX0ZRQjI1UTliX0NQUEh0MmlCNEg0d2lfZGhGRnlsRnd0cXVqZUo0ZDBYZ2dicnVpOXZ2dlVNdGx5b21sdHZpNUQ5U01vdnVxdGJnNjV2VGFNYUZrc0tWQzBn0gG0AUFVX3lxTE5KR2xqNGgzX3JVMFZqRURKS1dDQy1mRDZFbWVqMDJOLUoxYU1KazRxWkZTbFQ3bVVGNEZhcmFFdWVMNlQ1STZianR5a05OSUd0MF9IQndsdUtfRFNqb3FLQjM1eVR3TjZBZkQ4VmJxeHdVYUZBRDVSUUVBTmFuc1pxdmVzLVRfcVJzTW5RLUJvdzdvWEhieDJDZXlENW9tQTBwRDdCcThGQkxuUGdoenI1dTR5dg?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSy1MZWk3TWdzRWg2eUVNS2Z6QkpQSVdVVHVvWEJycWlzTEM1bi1kMXY2S25rWC02SnpyakU1Rm9OREhvSWZvNU1kcmJJcDVVaHRURDA5VGFjVV9QcldjYkRFSndQS1JzOVFkTFdPeEZvUFJVczBmcGcyOERvUEpzSEk1Zno0bWpkTjJmSjVRQXE4ZFQtbGxNVDVNR2lZVkZkWXlaZjRJUXdYOWRvRUZMMFZkdDhDekdycUE?oc=5"
       ]
     },
     {
-      "title": "Xiaomi shares fall after hiking smartphone prices on rising memory costs",
-      "score": 19.2,
+      "title": "Google Faces Lawsuit From Parents Over AI in Schools",
+      "score": 25.72,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1MzZnhkSXhjOVJkZTBUem5jZGhrTXc0VnFQVnpyaXBoWlh5cURWcGEtbmpOTl9adnk4dGVIRXc2dzVhRHZ3cEZoVG1uR0g0YndBd1FzMjNjVmoxOFdxWi16REJkc3RsdVZmYkdIWlc0RmVDN2s4YUhNOHhCd3BzVHZ1UnV5N2hLbTRYdlh3?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1MzZnhkSXhjOVJkZTBUem5jZGhrTXc0VnFQVnpyaXBoWlh5cURWcGEtbmpOTl9adnk4dGVIRXc2dzVhRHZ3cEZoVG1uR0g0YndBd1FzMjNjVmoxOFdxWi16REJkc3RsdVZmYkdIWlc0RmVDN2s4YUhNOHhCd3BzVHZ1UnV5N2hLbTRYdlh3?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1MzZnhkSXhjOVJkZTBUem5jZGhrTXc0VnFQVnpyaXBoWlh5cURWcGEtbmpOTl9adnk4dGVIRXc2dzVhRHZ3cEZoVG1uR0g0YndBd1FzMjNjVmoxOFdxWi16REJkc3RsdVZmYkdIWlc0RmVDN2s4YUhNOHhCd3BzVHZ1UnV5N2hLbTRYdlh3?oc=5"
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQelZKdXFOZV92aS0wZ0VJU3F1VXRYckpsX2dnZVhGalVocXlnQnRvQ1BPTEExQzlTOVh1YkZjUWlpMUYxWDRVUGxPaGhXbGpIaXNWX1lxRFI4alZHMkNSZ25KbnBvanhDa3h0N0laeHE2U2VvdUhsRnFzYlo3TE5tcFhjTUE0Yzdya0k4WUd3cnlQWVZ6bkN1bU8yVEV0eS1Rd0M1WjdqcWlhUWV3Njl0NThsRnFKdG56dzM2MtIBvAFBVV95cUxQelZKdXFOZV92aS0wZ0VJU3F1VXRYckpsX2dnZVhGalVocXlnQnRvQ1BPTEExQzlTOVh1YkZjUWlpMUYxWDRVUGxPaGhXbGpIaXNWX1lxRFI4alZHMkNSZ25KbnBvanhDa3h0N0laeHE2U2VvdUhsRnFzYlo3TE5tcFhjTUE0Yzdya0k4WUd3cnlQWVZ6bkN1bU8yVEV0eS1Rd0M1WjdqcWlhUWV3Njl0NThsRnFKdG56dzM2Mg?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZXMxb3k1c1BaMzNfRkVPU0h0RnRfQmlTWi1zMXIwZTViMzc1Yzd3ODV6Snpqbmd0cjlFa2ZOTXN0d1RFUHNTXzF6T2N1TXFLYWFZMzlLRFozZnZoSGl3TGZtWS1fRWh5MWlmQ1hqY2FnWWQ3Y3FiYnllRVZjaDRMQUFpS0w0dw?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjlTTERVeWFXd2ZUZTY4MVVvbDI2bFlpZWZXcDd6SEVWQWRzRE5HMGNHWlUtV0doTUNLYkk4SFhLWmZxRG5kNVdnWHI1N1pXVDZjZS02cVVjWGVLdmRaRHZldzJIMGZsLVYxS1FWOERQVjlKcVpZV0VVMTNBVHRGLUsyOU02bS1jeGVFekxxS3FJVVlJMk5VZlRpMDlSN3drRklTNHhFU0FuUU5oTS1HRjlkRm9DNEg2SkxXUGlib01wX1FP0gHEAUFVX3lxTE5WOVNMRFV5YVd3ZlRlNjgxVW9sMjZsWWllZldwN3pIRVZBZHNETkcwY0daVS1XR2hNQ0tiSThIWEtaZnFEbmQ1V2dYcjU3WldUNmNlLTZxVWNYZUt2ZFpEdmV3MkgwZmwtVjFLUVY4RFBWOUpxWllXRVUxM0FUdEYtSzI5TTZtLWN4ZUV6THFLcUlVWUkyTlVmVGkwOVI3d2tGSVM0eEVTQW5RTmhNLUdGOWRGb0M0SDZKTFdQaWJvTXBfUU8?oc=5"
       ]
     },
     {
-      "title": "Motorola Signature price hiked by Rs 15,000 ahead of the Signature 27 launch in India",
-      "score": 21.0,
+      "title": "Auren names Jaime Viñuelas AI and digital chief",
+      "score": 19.82,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnhoUHBtZ0F5RW9CUGVtdkpaWEFrUkNSd0NqcUlEcEZCRlpRVFp6NFBWSVZTazNsdVZpTlRkUTJyQy1yaE9TUWhYVUtVcFZZQzhMRjc3SXd0ZmJ5SENoRXBRVlNRNFVvblIwMmN0eFc3cnljc3hqVzhYSVlNbVhyZEdLRUFFQdIBiwFBVV95cUxOS2NWVl80Sk9tb0NwRXRRdzhpcWVHTmoxYXh3YURmam03Q1h1OS1GQjRWbzlpek9HVXRkaC15dWRPUmJlc1RMRExwcDJpZ2ZydjQzVnVvbWozdjdwRXdFTjEwVnpNdGlBT09YQmZxZ3NHRjQ4ZGh6UTFsTEhEN2VjNHNhTEtadHU3OXlZ?oc=5",
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalVmUkhTa1drSkZvNmVYYl9UTl85T2dlR3pyajAxeFNzU1JCLWpRUVZYZ2h4Z0xHSlBRSkJlOGNPeXhSeUpXb2hndkE3SzZLSUtfbFFLV2dadVMxWEk3QXlwQVB3eGNjNWZQbnVpejU4azJpd2h5NkVwQ3E2TnItVENfRkFHSzJxa0hkUGFzTWM4N0hQS2ZBLUpOWkZ3a0xNSmc?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMkNrV1dHeGh2WE0xS1lIczZxWHZVbmNvNkpEb1RMRXF5ZXA3YVZUYlVGMF9KX01Ud19XWDdEQzVKWnpGbWNDOEtHM2dMeHZvR3docWZIRVVadk50TFpMeVQ1OF9BenFwSVZMT3ZfTWlIcjlnZnZxdUNwWXgtdw?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMkNrV1dHeGh2WE0xS1lIczZxWHZVbmNvNkpEb1RMRXF5ZXA3YVZUYlVGMF9KX01Ud19XWDdEQzVKWnpGbWNDOEtHM2dMeHZvR3docWZIRVVadk50TFpMeVQ1OF9BenFwSVZMT3ZfTWlIcjlnZnZxdUNwWXgtdw?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMkNrV1dHeGh2WE0xS1lIczZxWHZVbmNvNkpEb1RMRXF5ZXA3YVZUYlVGMF9KX01Ud19XWDdEQzVKWnpGbWNDOEtHM2dMeHZvR3docWZIRVVadk50TFpMeVQ1OF9BenFwSVZMT3ZfTWlIcjlnZnZxdUNwWXgtdw?oc=5"
+      ]
+    },
+    {
+      "title": "Motorola Signature price hiked by Rs 15,000 ahead of launch of its successor",
+      "score": 27.53,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGd4ZlBnX3lMY1g1dm9MTXdWR2F4dThycUc4QjdWenpta1dicU5ZUC04NERhaTlqSnR1dDEtdTk0N0tYVnl0RzI4VUZTQUpSZkNuV0VLLUNJSnowSk5GY2dQd0NsZVJFQ2w1SVF0Y3ZzLS1DS2VIbDRDQ2pyZTVlNU82dHdBS2lDVl9ZRVN6eUpEeFRwaU5uWEJ1YXZNTkt6NFZvMzVIcGIzRmdJWEE?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVUtZbWlwUEFRQm93S3R4YWYzWUJBZmRldkE1M3diR1NVYXJtdERfRl9ta05ydUtPTU54RkJYLXMyZ0FsMnNxeDZfM3N1d1BQc1hOMUpWcTlQUVQ0RVN5dS1TbG16a2I0enQ4UjJEODNneHdLUGlrR2UtWTZ3a3JfN1FleEFORUlMQkE5djVSaE9PdEpHUGdwTmowS0ZRcGlKZGY2NFNOMHhhTWN0Znd4bm5KTm8wZEhxbnQ5cmx1d1NhNUk?oc=5",
         "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa2FqMkd4SVgtb2d1bkR5YVJzeVZ1TExaSFVFZXFHNWlMMWlFRXUzOHhsQU9DdHNud0lPX2RuZkNEeGg5VjNCVUlTdWRKY3JsamlNQW1NbTNFOTdpd3FqYmVYaHQwdDJfdXMyQzhXV2xnV1hqa0tObThsa21PdXdwQi1pLWpYaE1lVHlNWG42RW9FMkttNWVxU1dValNrU3NHVk44Um5YLVRRV1p0MlJR?oc=5"
       ]
     },
     {
-      "title": "UPI transactions eases from festive high to Rs 31.13 lakh cr in Nov",
-      "score": 23.41,
+      "title": "HMD Rise Goes on First Sale in India Today via Flipkart at a Day 1 Price of Rs 9,999: Specs, Features, and Launch Offer Details",
+      "score": 19.72,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVC1WeWw2VWV1VldVYUx0ZlFaMTNHbDVnanJzUnF6NV9YT2hzRzlDVG5USExoTHptYlhhS2dTYU1tRTFuNzYwN0NBdkxhTFJTM1Bnby04WlQwN2YxSGlnWVRpeXlKZ0tkSWlxRXlndVY5WjRkZEVqZkhZQnJoSVU0SHo1TzJTUmNTa1A4RW5JNEsxeXIzck9KSDdaaV9kdTNhek56dDJjMXF5NXZYdFJ4OXl5LS1qdHhmWFhZNGhyZnREZkNVT0p3dm9hSzFCQjZjNUJSbkxaS0ZxZkFfamJMVWY4alBDRElGRU5SVHN30gHuAUFVX3lxTFBULVZ5bDZVZXVWV1VhTHRmUVoxM0dsNWdqcnNScXo1X1hPaHNHOUNUblRITGhMem1iWGFLZ1NhTW1FMW43NjA3Q0F2TGFMUlMzUGdvLThaVDA3ZjFIaWdZVGl5eUpnS2RJaXFFeWd1VjlaNGRkRWpmSFlCcmhJVTRIejVPMlNSY1NrUDhFbkk0SzF5cjNyT0pIN1ppX2R1M2F6Tnp0MmMxcXk1dlh0Ung5eXktLWp0eGZYWFk0aHJmdERmQ1VPSnd2b2FLMUJCNmM1QlJuTFpLRnFmQV9qYkxVZjhqUENESUZFTlJUc3c?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMnBLZHc5RnI2bjFhd19pTUMyQk85bGQ0Y2dXOER6MkN1RFpNN3VjcktJT3ZlMVJqSzNwSnFFV0hYUVUxUEV6dFU3WUFfbjZDWXFheDl4ZEUwcng0RWhyc1REQTRkUFpPWjJQMjBlNHhsZmlMQnFqbWl4Vjh1Z0dfRzZtODlOZw?oc=5"
+      ]
+    },
+    {
+      "title": "Motorola Signature 27 To iQOO 16: Every Major Phone Launching In December 2026",
+      "score": 21.21,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX1Bqb0JNZHlaNkh0Q2xKSmpuazQwQ0pEaXN0M3lZbFJDNVZfcS1SdTdkMVYzY1VHTFpuaTNTbnNsM1VMb2d4Z2xvbE1kLXpRS1JjN0p0TEsxcWhBZUQzaXNQYkdjek9qZXNPdE1NZWxYcG1hSGJRVlNTUk4xcC1lWlJ0TGx6Vk56Y0lFWjR5dE5nbVdjbzQzSWpUUHNrOF9qV1RSMDdtX1hMZVN0V1ZyRGZqOGM2ZkVrSEJqRXdKOEhMcnhCYl96eEc1VnVJdDA1WThvQnNB0gHbAUFVX3lxTE52VG5OVTFaY1BGOFQtcG9RWU1ZSndDUjFzZlFlQVFTclE2QWRjTWZPZVF1cnoyOExyTjNrWnZSTWRzcEVwRGZZNldvSFRPQk1ZMHpCSV9oeGlHM3gtNmd0cGJKUVR6Z3ZoVGN2N3l4WkgwYVM1LU1qaGJDTHBXaUhHeEtPSUtvRm1QY2EyYzBTNDEwWENoSi1XOXBGaG1BQ2MzNXBpZ1BlZ1JoQXkwX1VFdUMtV01yTTZmUzRsVlJhdjY4LXEyM25jTHN2U3Z2MTdEVHU5c1lEdlJHRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkU4QUlBVE5uc0MtLXVtNU9TWUlSRy0xTFlZTDRYVXJfWlNCS2tRa21saW1MVFc3RFZPcGVlbEtVY2N5Q0N1cnEycVgzaFlaTk8wWUhzbUhQNGNoU3Nxb2dUeVRJS1pMTTZaT1h2MlJzZHNqUU1SanMxV3l1OGFpZ01neEFmU1JjcHJILTVFRFZiYmxsRnVRelV6OFFmZExGeEp5ZjZNdlhRZw?oc=5",
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmpLY2RGSVRiTTRGZTlSREU3YTBuQy1qdlBQOWFDUmI0ajhJYnVqcmFmRGFoYzlab0NBYl8xOTlKUGhBd3h5eXRxRkN3SG9ncEh1eGttaUZILVhQeFBlM044MmFWb0V5bjNXYkFsbHdCSlVCZ3pxZl9PV01MMXhMYkhyelZkcXBJZUI1VmgtU0M2c3ZJNlRvTWdDX2ZVaDd6bVlreTlxNGp4bDBqRlVjc09HM2t6X3cxRG5mRzl4blNsRmhjeVJIcHZlS0_SAdMBQVVfeXFMTS1xUnVzQ1RlVlFueWpaekVNSDg1SWpKS0tVaDJaMW1wZEZGVThhX2V0REVLazRYZ3NqMEkxZDlldlg0ejdzVVpsN0FKLVlGTmthbmVNQjl1aE1mNHN1bTdnSmJramNBaTFZNXlXN2NDVDVTR3pVSWpLV2VqRlNqellidklleTlJYnlIQ0o5S3d1cXFLbmxFVlZDXzMxNmZFS0trclBtVVVqWXJrNGRlT1NVV3FKbnc5dnVzMUtYQUVkNnRjVlptYi1MeGY2SmtXeGpkZw?oc=5"
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNei10bkhmMlFiRWdNSUhoeWpSZXVITGtTUVBxS29rRXRXeHJIZHMzWmdxZ3pDWGFNb2FrdlE2OWtUNlVud3drel9SY1NGYWdseFRTdmxsV29LME9ZSXZpMlRaVUJodE83QVl2dmhUSG5LemNfdXRndWM2XzZBeEM4NjZDQVFNVjZqeTM3YkVhczVKSmNOaW9wd3NfblVhMGxYUWgwOUZGbEVuM3NWUlplR0V2YnFONWx6NXNWMkVHenh4UWtGMEJNdzhR0gHKAUFVX3lxTE16LXRuSGYyUWJFZ01JSGh5alJldUhMa1NRUHFLb2tFdFd4ckhkczNaZ3FnekNYYU1vYWt2UTY5a1Q2VW53d2t6X1JjU0ZhZ2x4VFN2bGxXb0swT1lJdmkyVFpVQmh0TzdBWXZ2aFRIbkt6Y191dGd1YzZfNkF4Qzg2NkNBUU1WNmp5MzdiRWFzNUpKY05pb3B3c19uVWEwbFhRaDA5RkZsRW4zc1ZSWmVHRXZicU41bHo1c1YyRUd6eHhRa0YwQk13OFE?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZanRmakQ1dVJTcG9faE1pZWdNN2JjSU9KUFRsSHctSGxrMWtZSTJKUVFEUHlkaDZpdVpmbmlWeTBPUGg0TXZoNUhkQVRscFJoNWhRVEJrNXl3MGRfUTRHdXFZcnJzR2FWNjNmenFYdGcxY2hLUUU3ZE4xdU7SAYIBQVVfeXFMTUVYUGJ4Q1RWaF9kNnJwS1RBVjd3QTlTWTVwVXdMYUtYNm1DT2FIc3ZyeU1pMkJtS0lhaUxJUm8wZXlpVnd0S0tzc1hTYi1LYk1xT2hVX0tzUmdUMzI1cmZ0TDVkdUdPaTB3enYtUXVoeWRhUWJKYW40RkN1TFIyUjY0Zw?oc=5"
       ]
     },
     {
-      "title": "Singapore Airlines Provides S$1.21 Billion Funding to Air India",
-      "score": 21.8,
+      "title": "Singapore Airlines, Tata Sons To Inject $3.2 Billion Into Loss-Making Air India",
+      "score": 19.83,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT09GeXhXWjc1U20zQ0ljd21jTlBnSUU3V2hjT0xUUDkwaWNBNE45OTBkczl2Y3VnbGV5OW93Tll0MEwxM3Yta2RlR3RQdUFDMktLejFjQXEtank0WE5qUVNYZjRFeUdSM1lIVnFZdE5Zdk1uRXByQ0N0VlgyYjNRREZUeU85MGJrdm0tZFZRR0Q4VldKOEc0NU54ZGU2OElXVnl4dTZYVGJycWVwOHhJSmNQSms?oc=5",
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1A1bk9YX2MzTmQwY3c3OWU2dVZtcE5HU0preXdaeGt1UVBOeVZ3UE0yUlZzWnNDREJDQ21TWHpFTzZTX1JpMmNmSF8wSjBCOHp5eE9scXAwd19LaEw5NXNCbDNzZ0w0ckc0YUFGOXpvYzc0R0JBaUJQQkRqYjIwZVF3?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVR0WVFkZlFNUnk2S0VFbExMU0czdnN5MkR1REFNV29BWkdsZ05pTjBtb3FlcmJsY3VFc01Za2daSjNyaG44SG53enRscTg1aFA1Z1RDTGl6ZjVDWE5lVnJCN1JWMFRVdUVXYzJWekV3LXhOWHhqU2NZdXREckNzaDVhcnlJaGYtc0I1azYtV1k0TXhrLUHSAZ4BQVVfeXFMTU53VnotN19yc0t5YW9RQmRIblZCYUxLUllnSlZyeUxFXzZGcjM5VmFra29lTnhQeHdNeXlhSy04ajFFR0hFUDJ1Q3VWUXNKbFpHV2p3YXFnM190WHdOaUxKdW9VUEVHcmdhWEt3czIyeFdhVUF0V2EzeGRjM2pMbWZXWnJ4N1I2T2VfWkhsRkRaNk9HUjdLR19EclpzWHc?oc=5"
-      ]
-    },
-    {
-      "title": "More than a quarter of Australian gamers now ‘hardcore’",
-      "score": 20.63,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUGhabnV4NXd3QVJqRWVseTVWcnlQQlh0WUlMQXhSNE1ERUd1U0RjVXBIZm8tN2tBOE9qUFFMVzVva0lra0lDd2dJQTRjUFhvTGJ0amgyWlVKc0RUTE9tbFAxc3E4TGxXQnZDLXV2Skx5TGpXUmgwdV84MHlDNEVrLXhqbWVZTFE?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNkI3V2pJa1lzT0JxUU91XzdIa1RoMHk1TFh0MlBhWkEyTldaNURpLVRSdGE1RFFsVVpiTFZJNGstZGFUVUtrVWtwZFdpZVRyNWRkdTcwR2V2ZTlwalgxUDNCX0Jjand1ZVp3cXFRTk15bkVwV0RmS0JyRUJwOGM2alpsMFlCczhpQzRDMm1iS2RLcnR6YmVpV19TN1lKYTd0d3BCVA?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNkI3V2pJa1lzT0JxUU91XzdIa1RoMHk1TFh0MlBhWkEyTldaNURpLVRSdGE1RFFsVVpiTFZJNGstZGFUVUtrVWtwZFdpZVRyNWRkdTcwR2V2ZTlwalgxUDNCX0Jjand1ZVp3cXFRTk15bkVwV0RmS0JyRUJwOGM2alpsMFlCczhpQzRDMm1iS2RLcnR6YmVpV19TN1lKYTd0d3BCVA?oc=5"
-      ]
-    },
-    {
-      "title": "Google faces lawsuit from parents over AI in schools",
-      "score": 25.77,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZXMxb3k1c1BaMzNfRkVPU0h0RnRfQmlTWi1zMXIwZTViMzc1Yzd3ODV6Snpqbmd0cjlFa2ZOTXN0d1RFUHNTXzF6T2N1TXFLYWFZMzlLRFozZnZoSGl3TGZtWS1fRWh5MWlmQ1hqY2FnWWQ3Y3FiYnllRVZjaDRMQUFpS0w0dw?oc=5",
-        "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSYUxnM2VCRFBucnJURzg2S2RZUHRSNjVTMlBDelgwMHM0LWNrTFkzYXVLa29JWGsxVEtkYzZSbFgybU1wNXVEbGxkV205elF6clFDYVl3U3dVeXkwYUN3?oc=5",
-        "https://news.google.com/rss/articles/CBMiugJBVV95cUxNc1RhZHJ2Q2JGRXJTVmVfeEEwQTNRaFVNRlVod09EamJNOFNLRlVZazhablF6OGd2Z0ZidE9qN3dEOFhaYUlpVV9ld2dTSFVmS2M1RlBJd0RiRjU2X0EwV3l6Mmw3eHo4ZDhVUms3ekNJWXdDb1pxWUVOT1lfc2F0dUtZM1JoUVh6Wk5BSG9SQ1NIUl9uTk9hQW9tT2NnbFZmYVByVi1mQjRXZ2swTXA4MGVXMUlyQlRmVFgtQmxsSno3YmtSUnRYMEFHOUxaUFR0eUtrbC1ORl9CcUJlTkZ4d1dIczdJR0lhSWJoMmZnUEVPN2RabTZPdGFkVVR1THRrRFd1aHI3ZGVfWS02Nm04SlRCOUhGOEdIeVJPcTU4dVc1NkNYOWZqdFdEUUJqa1NTNWVFeGRlV2xQUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWU9nZ0o4LThZR0NKejNWWjBGMHkwbmIyMjRaNDRrVHdpZEg1SEltWWlDV09mZFkybWFSeE1zcDF1UG1XR1BxNmhaMU41bURpRWhwaGVMMVBiNFVDblc1VUZzZ0hVb3MwY1g3NHhsM3F2OVREdjR4VnZZaHVfWi1vanVtZjFHZlRzSU5haTlkRC1sQkFsRlBaQXByZmFfYWxjTHpqSUN3THBXS2FKQTJFdDRlUF9fLWtvanZ1LXZ6X1lTX1NTNDF6cnVB?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1A1bk9YX2MzTmQwY3c3OWU2dVZtcE5HU0preXdaeGt1UVBOeVZ3UE0yUlZzWnNDREJDQ21TWHpFTzZTX1JpMmNmSF8wSjBCOHp5eE9scXAwd19LaEw5NXNCbDNzZ0w0ckc0YUFGOXpvYzc0R0JBaUJQQkRqYjIwZVF3?oc=5"
       ]
     }
   ]
