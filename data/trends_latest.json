@@ -1,50 +1,38 @@
 {
-  "job_id": "2026-12-02-evening-1644",
-  "chosen": "Amazon introduces open-weight AI model Ergo to take on OpenAI, Anthropic",
-  "reason": "Amazon's launch of its new open-weight AI model Ergo gives developers and tech enthusiasts a powerful open alternative to challenge OpenAI and Anthropic.",
+  "job_id": "2026-12-02-evening-1704",
+  "chosen": "India's Jio to form $480 million enterprise AI venture with Accenture",
+  "reason": "Jio's massive $480 million partnership with Accenture marks a huge leap for enterprise AI adoption and digital transformation across India.",
   "candidates": [
     {
-      "title": "Amazon introduces open-weight AI model Ergo to take on OpenAI, Anthropic",
-      "score": 19.68,
+      "title": "India's Jio to form $480 million enterprise AI venture with Accenture",
+      "score": 21.95,
       "kinds": [
-        "launch",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeDRRSklfTlJXZE1Hc0dpeHAxNDZXZUFJdUVReEhKVE0yVDNLTnRUZ3RrcTdBYVI4a2wwLTA3eFo4UmdnYldQa0xsVmFwa1VZNi1sNy1UcjJhMXVDdHRqSHhqN000TmVfRjFEVU8wNWE1Mk56X0p0LV83UnpBaFFTRGY1Q2FnZ2pwU05tRUZxR21vRmM2NnZmWW02dzZxNHRUNE50SmQ2ay1Bal9ZdDVMQmdMaVA5YkpGNTB5Mk5XdDFzLUNlZjJMS1lKYjFJdm1aMjlXNFlTSVJoTGpSY282dV9wZ9IB4wFBVV95cUxNeDRRSklfTlJXZE1Hc0dpeHAxNDZXZUFJdUVReEhKVE0yVDNLTnRUZ3RrcTdBYVI4a2wwLTA3eFo4UmdnYldQa0xsVmFwa1VZNi1sNy1UcjJhMXVDdHRqSHhqN000TmVfRjFEVU8wNWE1Mk56X0p0LV83UnpBaFFTRGY1Q2FnZ2pwU05tRUZxR21vRmM2NnZmWW02dzZxNHRUNE50SmQ2ay1Bal9ZdDVMQmdMaVA5YkpGNTB5Mk5XdDFzLUNlZjJMS1lKYjFJdm1aMjlXNFlTSVJoTGpSY282dV9wZw?oc=5",
-        "https://www.producthunt.com/products/amazon-ergo"
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmY4ZkZiMm5RTEFMbVprekFuWUxvcEFaTklGU1VRWU5WQUlwY3h1RlZCN1Rqa1R3TENmYmhSbUJvR2JWeWZ2YjdtOEZON1BzMWw3RE1VeHpETHpNR2Q2dHczaHJwMjFmcWtTMlB0M1JsUmhENloyRDV1MFRiQjVRNUdDV2hYQ1ZqWUVTOXc3X1VfS3AtbVcyODJqMC1jMzJxejVFV0p0akhIMTBTX0ExMUNzQ1BOUmlEQVE?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnZfMGtCY2JzcjI1SkowVWc5enVTYW5LTnduSVpuN3YyYzZBQnd4eGs2ZDkzTzR4S2FtQ2hWbDE1RDJYdjFBZXRLeG9kWWxwV1hGRzFzdHFBaGlVOE53MXhuWGhuWElxOV9sQUpTaE9jS2x6eHRCWlk5Yl9RaUZPMEZoRGJJeFE5V2hPX0FidmRMd3o5Q1R5TnI5cWE0anNqN3c?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlM4QzNEUng3T1ZJUDh2S3RZOWNjOFZjLWliWUgyMEhKaHo4VUZELVVmUVZBZ0tLMFA5NDJDYjY2YThsVGJ1T25NYW5Za2NoU0dYSUVWMlNsalp2enp0RVZmNFVmRUlPTG5idERwZ2JKamNlVkl3aXdLWUNHWS1LalFkay0xaVpfSjkzd2ZEcXZpVVlMN1E?oc=5"
       ]
     },
     {
       "title": "Soket AI raises $27 mn seed funding led by IndiaAI Mission",
-      "score": 23.23,
+      "score": 21.14,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbmtSSXB3bUV2UkVRWTRjQWNaRF9zamROc2FueXMyMGQ2OE5PZ1p2QmJCWU9zTFQ0ZTNRMFl2WHZQdXJoWUV2LVRuM3RvMUVSSlRZQmxfWktEOXNRdnVzM3lyWmtFWFVGdUt2WVdGMUdHZEpOa21VVVNUOW8xaGJmZVRMd1NyNzZRVENWcmVzSW8wS0NCOXRSU2ZKX1N0ekdBZWJ2Z0dYX1BibFJrcE1zeTlLY2VCRTl3emhiWVlIQ1hWSXN3RjRvOTFXcGw0czNKWGdzLWhYNUNmb1YwWXZ3TkpZYmQ1TmRZemF4WU9wa1FkVkU3MkNrQkViTXJVVVZxTVZZ0gHPAUFVX3lxTE5fUVdXX0ZfOTBsMEwxQ2dHQ2ZzcmVsalQ1NE4yTUFPZS1PdjhDSE5xektQLTBldkZZNWQyU2FxaW1ySW5VNnJ5bExLMEFHbGY4blBfM2JmN3RfQkl1VFdYX3Npbl9jUUV5LVdraloxVXRzSDZMV0VVNGJ1UGJhUE9lLVUxbnp3VGtaeFM2UmNoNlJzUVU2bHM1VVp1SjBSTlJoZ3VfdU5UcVJZbVFoSno1UkJCWjYzSkpBWE04WTladEZ2LWxaWV8wdnBubFRIbw?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMENhS1lWYUh0RW5qZGVuUm5iYk1UNllscW5PeGNxNng2NC1WSllVcVJMTHhHLXhtdW0yOVV4QUd0UnRIZU5KaEhYTzA2cmZmSnFGT0l5Rl96U1dmSU90Q19zSlhlNU1wMm1teDg5X1JGRDhwcm4ydkxIV2JwOEhxcHBQeG0ySFhOaVdIdk43Nk5MQW5NOGxmYTRHSzVJUVdwRW15S1dndzVnMFd5ZWw4Zg?oc=5",
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUGxfUnRWSjllanRXNld4OGtGRDVEUWlBVEtMZXdUblBBYjdhMi10T2V1VGVmZGhyS19oWTItOFk1TmJfLXRBR0hpcXpOTzJCQlIzU2p1aUNfWGQ2X1NxdC1McTJTdW5YMmJzNnpiVHlVSU91cmxXbWhBbmlCVVd6VGwzcHA?oc=5"
-      ]
-    },
-    {
-      "title": "Amazon cloud chief insists AI no replacement for entry-level recruits",
-      "score": 19.86,
-      "kinds": [
-        "launch",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TRVctWE5xb2FwSzdEUUJiYTR6ZG5xQmRCXzRuWlNKdXBkQjhya2dvRTllZW1VY2QtX3FzYkdrakFMWXdnSC1kdm82ZkRQWTkwb1l1Q1gwVGU0S0g1N1lMWWZSaWhMbWJmVXl6VFpIMGtpYUkxRW1sRHp3?oc=5",
-        "https://www.producthunt.com/products/better-stack"
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV0ZGX3Z2VTJPekdQVXZzRTJCcXp5QUZKbk9ibjVLUTNTcjFEOFdlSWZ2SlpxQ19GeFZjRDJVTm55eVdJTTVFSnQ2VjNvT28xYy1ZaWJYY3B0NThvZlpKR2luN2Zxd0s5UWJacXJBcDFmQy1RSThPUndyMEx3Y0txM0F4NFc5eUtwU1NzRlFHTFBUUGIzWkw5T3VmRlY1dVJxYTJETzJFVGlxczZBbV9zbnpENXZaZThsQmczaUFONGwtYmU3U19BVnJjTlA?oc=5",
+        "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbmtSSXB3bUV2UkVRWTRjQWNaRF9zamROc2FueXMyMGQ2OE5PZ1p2QmJCWU9zTFQ0ZTNRMFl2WHZQdXJoWUV2LVRuM3RvMUVSSlRZQmxfWktEOXNRdnVzM3lyWmtFWFVGdUt2WVdGMUdHZEpOa21VVVNUOW8xaGJmZVRMd1NyNzZRVENWcmVzSW8wS0NCOXRSU2ZKX1N0ekdBZWJ2Z0dYX1BibFJrcE1zeTlLY2VCRTl3emhiWVlIQ1hWSXN3RjRvOTFXcGw0czNKWGdzLWhYNUNmb1YwWXZ3TkpZYmQ1TmRZemF4WU9wa1FkVkU3MkNrQkViTXJVVVZxTVZZ0gHPAUFVX3lxTE5fUVdXX0ZfOTBsMEwxQ2dHQ2ZzcmVsalQ1NE4yTUFPZS1PdjhDSE5xektQLTBldkZZNWQyU2FxaW1ySW5VNnJ5bExLMEFHbGY4blBfM2JmN3RfQkl1VFdYX3Npbl9jUUV5LVdraloxVXRzSDZMV0VVNGJ1UGJhUE9lLVUxbnp3VGtaeFM2UmNoNlJzUVU2bHM1VVp1SjBSTlJoZ3VfdU5UcVJZbVFoSno1UkJCWjYzSkpBWE04WTladEZ2LWxaWV8wdnBubFRIbw?oc=5"
       ]
     },
     {
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "score": 20.52,
+      "score": 20.43,
       "kinds": [
         "backlog",
         "official"
@@ -57,7 +45,7 @@
     },
     {
       "title": "Android’s strictest security mode gets a three-hour timeout",
-      "score": 19.42,
+      "score": 19.34,
       "kinds": [
         "backlog",
         "news"
@@ -70,8 +58,23 @@
       ]
     },
     {
+      "title": "Amazon cloud chief insists AI no replacement for entry-level recruits",
+      "score": 21.77,
+      "kinds": [
+        "backlog",
+        "launch",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TRVctWE5xb2FwSzdEUUJiYTR6ZG5xQmRCXzRuWlNKdXBkQjhya2dvRTllZW1VY2QtX3FzYkdrakFMWXdnSC1kdm82ZkRQWTkwb1l1Q1gwVGU0S0g1N1lMWWZSaWhMbWJmVXl6VFpIMGtpYUkxRW1sRHp3?oc=5",
+        "https://www.producthunt.com/products/better-stack",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TRVctWE5xb2FwSzdEUUJiYTR6ZG5xQmRCXzRuWlNKdXBkQjhya2dvRTllZW1VY2QtX3FzYkdrakFMWXdnSC1kdm82ZkRQWTkwb1l1Q1gwVGU0S0g1N1lMWWZSaWhMbWJmVXl6VFpIMGtpYUkxRW1sRHp3?oc=5"
+      ]
+    },
+    {
       "title": "Could America’s AI backlash redirect capital flows towards India - CNBC TV18",
-      "score": 21.21,
+      "score": 21.13,
       "kinds": [
         "backlog",
         "news"
@@ -84,36 +87,21 @@
       ]
     },
     {
-      "title": "Google Faces Lawsuit From Parents Over AI in Schools",
-      "score": 25.72,
+      "title": "UPI transactions eases from festive high to Rs 31.13 lakh cr in Nov",
+      "score": 18.85,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQelZKdXFOZV92aS0wZ0VJU3F1VXRYckpsX2dnZVhGalVocXlnQnRvQ1BPTEExQzlTOVh1YkZjUWlpMUYxWDRVUGxPaGhXbGpIaXNWX1lxRFI4alZHMkNSZ25KbnBvanhDa3h0N0laeHE2U2VvdUhsRnFzYlo3TE5tcFhjTUE0Yzdya0k4WUd3cnlQWVZ6bkN1bU8yVEV0eS1Rd0M1WjdqcWlhUWV3Njl0NThsRnFKdG56dzM2MtIBvAFBVV95cUxQelZKdXFOZV92aS0wZ0VJU3F1VXRYckpsX2dnZVhGalVocXlnQnRvQ1BPTEExQzlTOVh1YkZjUWlpMUYxWDRVUGxPaGhXbGpIaXNWX1lxRFI4alZHMkNSZ25KbnBvanhDa3h0N0laeHE2U2VvdUhsRnFzYlo3TE5tcFhjTUE0Yzdya0k4WUd3cnlQWVZ6bkN1bU8yVEV0eS1Rd0M1WjdqcWlhUWV3Njl0NThsRnFKdG56dzM2Mg?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZXMxb3k1c1BaMzNfRkVPU0h0RnRfQmlTWi1zMXIwZTViMzc1Yzd3ODV6Snpqbmd0cjlFa2ZOTXN0d1RFUHNTXzF6T2N1TXFLYWFZMzlLRFozZnZoSGl3TGZtWS1fRWh5MWlmQ1hqY2FnWWQ3Y3FiYnllRVZjaDRMQUFpS0w0dw?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjlTTERVeWFXd2ZUZTY4MVVvbDI2bFlpZWZXcDd6SEVWQWRzRE5HMGNHWlUtV0doTUNLYkk4SFhLWmZxRG5kNVdnWHI1N1pXVDZjZS02cVVjWGVLdmRaRHZldzJIMGZsLVYxS1FWOERQVjlKcVpZV0VVMTNBVHRGLUsyOU02bS1jeGVFekxxS3FJVVlJMk5VZlRpMDlSN3drRklTNHhFU0FuUU5oTS1HRjlkRm9DNEg2SkxXUGlib01wX1FP0gHEAUFVX3lxTE5WOVNMRFV5YVd3ZlRlNjgxVW9sMjZsWWllZldwN3pIRVZBZHNETkcwY0daVS1XR2hNQ0tiSThIWEtaZnFEbmQ1V2dYcjU3WldUNmNlLTZxVWNYZUt2ZFpEdmV3MkgwZmwtVjFLUVY4RFBWOUpxWllXRVUxM0FUdEYtSzI5TTZtLWN4ZUV6THFLcUlVWUkyTlVmVGkwOVI3d2tGSVM0eEVTQW5RTmhNLUdGOWRGb0M0SDZKTFdQaWJvTXBfUU8?oc=5"
-      ]
-    },
-    {
-      "title": "Auren names Jaime Viñuelas AI and digital chief",
-      "score": 19.82,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMkNrV1dHeGh2WE0xS1lIczZxWHZVbmNvNkpEb1RMRXF5ZXA3YVZUYlVGMF9KX01Ud19XWDdEQzVKWnpGbWNDOEtHM2dMeHZvR3docWZIRVVadk50TFpMeVQ1OF9BenFwSVZMT3ZfTWlIcjlnZnZxdUNwWXgtdw?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMkNrV1dHeGh2WE0xS1lIczZxWHZVbmNvNkpEb1RMRXF5ZXA3YVZUYlVGMF9KX01Ud19XWDdEQzVKWnpGbWNDOEtHM2dMeHZvR3docWZIRVVadk50TFpMeVQ1OF9BenFwSVZMT3ZfTWlIcjlnZnZxdUNwWXgtdw?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMkNrV1dHeGh2WE0xS1lIczZxWHZVbmNvNkpEb1RMRXF5ZXA3YVZUYlVGMF9KX01Ud19XWDdEQzVKWnpGbWNDOEtHM2dMeHZvR3docWZIRVVadk50TFpMeVQ1OF9BenFwSVZMT3ZfTWlIcjlnZnZxdUNwWXgtdw?oc=5"
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX1Bqb0JNZHlaNkh0Q2xKSmpuazQwQ0pEaXN0M3lZbFJDNVZfcS1SdTdkMVYzY1VHTFpuaTNTbnNsM1VMb2d4Z2xvbE1kLXpRS1JjN0p0TEsxcWhBZUQzaXNQYkdjek9qZXNPdE1NZWxYcG1hSGJRVlNTUk4xcC1lWlJ0TGx6Vk56Y0lFWjR5dE5nbVdjbzQzSWpUUHNrOF9qV1RSMDdtX1hMZVN0V1ZyRGZqOGM2ZkVrSEJqRXdKOEhMcnhCYl96eEc1VnVJdDA1WThvQnNB0gHbAUFVX3lxTE52VG5OVTFaY1BGOFQtcG9RWU1ZSndDUjFzZlFlQVFTclE2QWRjTWZPZVF1cnoyOExyTjNrWnZSTWRzcEVwRGZZNldvSFRPQk1ZMHpCSV9oeGlHM3gtNmd0cGJKUVR6Z3ZoVGN2N3l4WkgwYVM1LU1qaGJDTHBXaUhHeEtPSUtvRm1QY2EyYzBTNDEwWENoSi1XOXBGaG1BQ2MzNXBpZ1BlZ1JoQXkwX1VFdUMtV01yTTZmUzRsVlJhdjY4LXEyM25jTHN2U3Z2MTdEVHU5c1lEdlJHRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkU4QUlBVE5uc0MtLXVtNU9TWUlSRy0xTFlZTDRYVXJfWlNCS2tRa21saW1MVFc3RFZPcGVlbEtVY2N5Q0N1cnEycVgzaFlaTk8wWUhzbUhQNGNoU3Nxb2dUeVRJS1pMTTZaT1h2MlJzZHNqUU1SanMxV3l1OGFpZ01neEFmU1JjcHJILTVFRFZiYmxsRnVRelV6OFFmZExGeEp5ZjZNdlhRZw?oc=5"
       ]
     },
     {
       "title": "Motorola Signature price hiked by Rs 15,000 ahead of launch of its successor",
-      "score": 27.53,
+      "score": 23.45,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
@@ -124,8 +112,20 @@
       ]
     },
     {
+      "title": "Smartphones launching in India in December: Motorola Signature 27, iQOO 16 and more",
+      "score": 19.12,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZanRmakQ1dVJTcG9faE1pZWdNN2JjSU9KUFRsSHctSGxrMWtZSTJKUVFEUHlkaDZpdVpmbmlWeTBPUGg0TXZoNUhkQVRscFJoNWhRVEJrNXl3MGRfUTRHdXFZcnJzR2FWNjNmenFYdGcxY2hLUUU3ZE4xdU7SAYIBQVVfeXFMTUVYUGJ4Q1RWaF9kNnJwS1RBVjd3QTlTWTVwVXdMYUtYNm1DT2FIc3ZyeU1pMkJtS0lhaUxJUm8wZXlpVnd0S0tzc1hTYi1LYk1xT2hVX0tzUmdUMzI1cmZ0TDVkdUdPaTB3enYtUXVoeWRhUWJKYW40RkN1TFIyUjY0Zw?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNei10bkhmMlFiRWdNSUhoeWpSZXVITGtTUVBxS29rRXRXeHJIZHMzWmdxZ3pDWGFNb2FrdlE2OWtUNlVud3drel9SY1NGYWdseFRTdmxsV29LME9ZSXZpMlRaVUJodE83QVl2dmhUSG5LemNfdXRndWM2XzZBeEM4NjZDQVFNVjZqeTM3YkVhczVKSmNOaW9wd3NfblVhMGxYUWgwOUZGbEVuM3NWUlplR0V2YnFONWx6NXNWMkVHenh4UWtGMEJNdzhR0gHKAUFVX3lxTE16LXRuSGYyUWJFZ01JSGh5alJldUhMa1NRUHFLb2tFdFd4ckhkczNaZ3FnekNYYU1vYWt2UTY5a1Q2VW53d2t6X1JjU0ZhZ2x4VFN2bGxXb0swT1lJdmkyVFpVQmh0TzdBWXZ2aFRIbkt6Y191dGd1YzZfNkF4Qzg2NkNBUU1WNmp5MzdiRWFzNUpKY05pb3B3c19uVWEwbFhRaDA5RkZsRW4zc1ZSWmVHRXZicU41bHo1c1YyRUd6eHhRa0YwQk13OFE?oc=5"
+      ]
+    },
+    {
       "title": "HMD Rise Goes on First Sale in India Today via Flipkart at a Day 1 Price of Rs 9,999: Specs, Features, and Launch Offer Details",
-      "score": 19.72,
+      "score": 19.63,
       "kinds": [
         "news"
       ],
@@ -136,21 +136,22 @@
       ]
     },
     {
-      "title": "Motorola Signature 27 To iQOO 16: Every Major Phone Launching In December 2026",
-      "score": 21.21,
+      "title": "Auren names Jaime Viñuelas AI and digital chief",
+      "score": 21.73,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNei10bkhmMlFiRWdNSUhoeWpSZXVITGtTUVBxS29rRXRXeHJIZHMzWmdxZ3pDWGFNb2FrdlE2OWtUNlVud3drel9SY1NGYWdseFRTdmxsV29LME9ZSXZpMlRaVUJodE83QVl2dmhUSG5LemNfdXRndWM2XzZBeEM4NjZDQVFNVjZqeTM3YkVhczVKSmNOaW9wd3NfblVhMGxYUWgwOUZGbEVuM3NWUlplR0V2YnFONWx6NXNWMkVHenh4UWtGMEJNdzhR0gHKAUFVX3lxTE16LXRuSGYyUWJFZ01JSGh5alJldUhMa1NRUHFLb2tFdFd4ckhkczNaZ3FnekNYYU1vYWt2UTY5a1Q2VW53d2t6X1JjU0ZhZ2x4VFN2bGxXb0swT1lJdmkyVFpVQmh0TzdBWXZ2aFRIbkt6Y191dGd1YzZfNkF4Qzg2NkNBUU1WNmp5MzdiRWFzNUpKY05pb3B3c19uVWEwbFhRaDA5RkZsRW4zc1ZSWmVHRXZicU41bHo1c1YyRUd6eHhRa0YwQk13OFE?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZanRmakQ1dVJTcG9faE1pZWdNN2JjSU9KUFRsSHctSGxrMWtZSTJKUVFEUHlkaDZpdVpmbmlWeTBPUGg0TXZoNUhkQVRscFJoNWhRVEJrNXl3MGRfUTRHdXFZcnJzR2FWNjNmenFYdGcxY2hLUUU3ZE4xdU7SAYIBQVVfeXFMTUVYUGJ4Q1RWaF9kNnJwS1RBVjd3QTlTWTVwVXdMYUtYNm1DT2FIc3ZyeU1pMkJtS0lhaUxJUm8wZXlpVnd0S0tzc1hTYi1LYk1xT2hVX0tzUmdUMzI1cmZ0TDVkdUdPaTB3enYtUXVoeWRhUWJKYW40RkN1TFIyUjY0Zw?oc=5"
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMkNrV1dHeGh2WE0xS1lIczZxWHZVbmNvNkpEb1RMRXF5ZXA3YVZUYlVGMF9KX01Ud19XWDdEQzVKWnpGbWNDOEtHM2dMeHZvR3docWZIRVVadk50TFpMeVQ1OF9BenFwSVZMT3ZfTWlIcjlnZnZxdUNwWXgtdw?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMkNrV1dHeGh2WE0xS1lIczZxWHZVbmNvNkpEb1RMRXF5ZXA3YVZUYlVGMF9KX01Ud19XWDdEQzVKWnpGbWNDOEtHM2dMeHZvR3docWZIRVVadk50TFpMeVQ1OF9BenFwSVZMT3ZfTWlIcjlnZnZxdUNwWXgtdw?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMkNrV1dHeGh2WE0xS1lIczZxWHZVbmNvNkpEb1RMRXF5ZXA3YVZUYlVGMF9KX01Ud19XWDdEQzVKWnpGbWNDOEtHM2dMeHZvR3docWZIRVVadk50TFpMeVQ1OF9BenFwSVZMT3ZfTWlIcjlnZnZxdUNwWXgtdw?oc=5"
       ]
     },
     {
       "title": "Singapore Airlines, Tata Sons To Inject $3.2 Billion Into Loss-Making Air India",
-      "score": 19.83,
+      "score": 19.75,
       "kinds": [
         "news"
       ],
