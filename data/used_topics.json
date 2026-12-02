@@ -1,20 +1,5 @@
 [
   {
-    "title": "OpenAI Confirms One Shared Usage Limit for ChatGPT and Codex From December",
-    "category": "Breaking AI News",
-    "date": "2026-11-01"
-  },
-  {
-    "title": "India’s Sovereign AI: 20 Models, 38,000 GPUs [2026]",
-    "category": "Trending Technology",
-    "date": "2026-11-01"
-  },
-  {
-    "title": "Google runs AI model on satellite chip, advancing orbital data center ambitions",
-    "category": "Future of Technology",
-    "date": "2026-11-01"
-  },
-  {
     "title": "Royally Launches Cloud Platform for Managing WordPress Sites Through AI Agents",
     "category": "AI Tools You Should Know",
     "date": "2026-11-02"
@@ -578,5 +563,10 @@
     "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
     "category": "Build With AI",
     "date": "2026-12-01"
+  },
+  {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "category": "Breaking AI News",
+    "date": "2026-12-02"
   }
 ]

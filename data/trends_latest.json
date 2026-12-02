@@ -1,153 +1,162 @@
 {
-  "job_id": "2026-12-01-evening-1801",
-  "chosen": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-  "reason": "NVIDIA has launched GeoNeMo, a new framework enabling developers to easily build AI agents that analyze satellite and geospatial data for mapping and environmental monitoring.",
+  "job_id": "2026-12-02-evening-1448",
+  "chosen": "OpenAI and AWS expand partnership at re:Invent",
+  "reason": "The major expansion of OpenAI's partnership with AWS announced at re:Invent significantly impacts cloud infrastructure and developer accessibility to industry-leading AI models.",
   "candidates": [
     {
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "score": 22.37,
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "score": 25.94,
       "kinds": [
-        "backlog",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-        "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmR6SmRnSXQ4WEloVGozMHNMWEFSX214LXNsSTVwRHJBRkYzS2JvaTYxc0cyNnNRLVNjLXBsUU5NSWc0NVY4YUtkUXFTNzFFc0xaNDhEUUN2T3pxZmx1NUdCVWcyNVdFRld3WFVaaUlVZTJSZzFuOW85eW1HbkJCTExLbkpFVldEb0J6M1dTX2pmeDFRWmtZWk44cC00MUtROHozLTBQQXFud2pyemJvTw?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGNlYXFZTFpsQ1ljYkdPbDJTOUhsdHJfTW9oaklKbDFKU2VvakxLSDBvZGJJVFVjSk0wRXVfeFhQMzhsQTlSdVBIY3VxR3RIR0hiOEdwWnFtd25rLVBJUG1WaVViWDlfX0k2RjQ3R0ltdVpBcmQ3aDAxU0NTMXpjLTNISWt1bHZIazRrMVh6QU9veXRlZWtIV1hZSG41UQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5"
       ]
     },
     {
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "score": 22.37,
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "score": 19.0,
       "kinds": [
-        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-        "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
+        "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+      ]
+    },
+    {
+      "title": "Could America’s AI backlash redirect capital flows towards India - CNBC TV18",
+      "score": 19.7,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSy1MZWk3TWdzRWg2eUVNS2Z6QkpQSVdVVHVvWEJycWlzTEM1bi1kMXY2S25rWC02SnpyakU1Rm9OREhvSWZvNU1kcmJJcDVVaHRURDA5VGFjVV9QcldjYkRFSndQS1JzOVFkTFdPeEZvUFJVczBmcGcyOERvUEpzSEk1Zno0bWpkTjJmSjVRQXE4ZFQtbGxNVDVNR2lZVkZkWXlaZjRJUXdYOWRvRUZMMFZkdDhDekdycUE?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3VwcG45RTZkaEcybFVvTzBXRmxqbHU5STVEVUc3bUVVOEZ4WHdRQWpHTUFIdWVReGpCQWtrX1JzWF9fNFQwM19fc2J3a2gwb2hycEJIX0ZRQjI1UTliX0NQUEh0MmlCNEg0d2lfZGhGRnlsRnd0cXVqZUo0ZDBYZ2dicnVpOXZ2dlVNdGx5b21sdHZpNUQ5U01vdnVxdGJnNjV2VGFNYUZrc0tWQzBn0gG0AUFVX3lxTE5KR2xqNGgzX3JVMFZqRURKS1dDQy1mRDZFbWVqMDJOLUoxYU1KazRxWkZTbFQ3bVVGNEZhcmFFdWVMNlQ1STZianR5a05OSUd0MF9IQndsdUtfRFNqb3FLQjM1eVR3TjZBZkQ4VmJxeHdVYUZBRDVSUUVBTmFuc1pxdmVzLVRfcVJzTW5RLUJvdzdvWEhieDJDZXlENW9tQTBwRDdCcThGQkxuUGdoenI1dTR5dg?oc=5"
+      ]
+    },
+    {
+      "title": "OpenAI talks with SB Energy for 300 MW data center lease",
+      "score": 25.8,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMkF6OXVRZkVyQ0VUTlJuVlZNVUZOOWJvdFEyV0t1SzVvQkhSQm5OZWNrWFRvZURzNjRqNG5OQkJ2aWItX0E5MDgxckRGeFVENURBWjhjbU5jNkw2OEZ4Y2RVc18yUDhvODFjRTFwZ2YyN0hzbFkzUVIzcm5vYVk3ZHdQUV96UFVnMDNmSzhXeVN1aXAxbk5vUVJOMGU5N1J6Z2pnek52STZ3cEhIWWZGSEh4QjRQQVlJOVVoTnF5WjRBOEt6bUpDaTZsSDhNcEZDNGhBRlVmcjlTeW5QclZB0gHkAUFVX3lxTE9JZ2RGME9HTnBmZXoxYkNlRjVqZE96MGJobzg2RUNrZDlXeU1Tajl3aTNPbGEwUHJMa0NTQS1qUjIwMUxiMlpwU3JJUENuT2FacU94NjhOUWRiaVYwd2tsbDJjRmRsUGdfWUR2bXNfVFN5dDZ2eENxQm5oaVh5WVA5amJsSHZlMzV3TTlOaXNQTEhES3VwM3FNcDFXbU9tNlR5X2N3cFlWZ19XRElxMnVSdnhlMnEzaW5fWmtGQjQyOXVZNHRNT0M2NWcyMjNzbnZnT054YjNObjJtc1FKRUxuS2RLQw?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSVlqaW83VUpNYndmTG13SGlwNHdPU01rZG10SXNVaXRobEpyV012U1BVUlN4SnlHWjJ4Z0NKdXhWV2R1eDhYNy1PZmY0M2h2MG43VDlnLTd4Q1F5aDVUUWNrcnNCZk9YclNHX2MxQ3NJVUVjVzNmVkZ2cklHUFpEMEpnRm1meGRmZS13QThTd1FZanE1SU9xcUdRVnBsd2lxQko4dGY2UFVnRERsOUVsTTRBUEFUV2g2MTBWemtYUXNjVm44bnZPUtIBzgFBVV95cUxPT21GVzN2cVhKckdJN0d1NU1RbkhOZFVhaE1VOENXWlM3bFdBNTE0ejQzT05rLXl2YU9YYkEzTEVmN1dYU3M5dzk3dWRkZkprN2x4N3cxbkF5ZWpyQTRsY1E4SzdBV0tsQUVIMVVjR204MVZlekZpeW1OdWo0VTgwSndNaVl6bndhTkZuMnRpX2FuRzd5Zi16b29NNG55THN6V285dmo3UUFBSnJ6S1lTTHpaNjY4aTA1S2QtakdwS3I0LTI5Y0hMWkxuUmhwQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFVPUGo4U2Q4cWVzcXl2WWpRSlRhYm43cVljNG9GaDA0NGM5REJpZk5hN2Z6NGMzVVJfd2FlMWlFTk1PZ3FtSnRsWFBKR3RQRlBLRGhvUTdkZmwwR25PYzJ6U0hjbFRNWEdzdXNTQ2EwMVgyWVVEZE9XTGoxXzV0QUhEdF9HSEJwWHQzY19VNmlnby0ydUtxTGdLV2gtaHhZQWw2RUNqNXgycHlrb2M4WXRVMWlvYmdfOWY3cldOZ3pQdG1XU2toMjdTaGx3T1UtaWp6Tg?oc=5"
+      ]
+    },
+    {
+      "title": "Android’s strictest security mode gets a three-hour timeout",
+      "score": 19.9,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0h5bzZJeWpiRlhzWEVfOEJqbU1CSUJXSVhkSVVXd0ZaVmZuYkxUTWdvYVEwVC01U0hYbEYyUXlpeHo4eVNGMHBIYWlydDlRWDZ6bmxQNkN3TDRBdllCY1BtX0xOMThoX2xiWDhUN0tjSWN2RlRtSk9pd1hEVzNHcGtfdXVod0VEQk5iUUVvbEQ?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0h5bzZJeWpiRlhzWEVfOEJqbU1CSUJXSVhkSVVXd0ZaVmZuYkxUTWdvYVEwVC01U0hYbEYyUXlpeHo4eVNGMHBIYWlydDlRWDZ6bmxQNkN3TDRBdllCY1BtX0xOMThoX2xiWDhUN0tjSWN2RlRtSk9pd1hEVzNHcGtfdXVod0VEQk5iUUVvbEQ?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0h5bzZJeWpiRlhzWEVfOEJqbU1CSUJXSVhkSVVXd0ZaVmZuYkxUTWdvYVEwVC01U0hYbEYyUXlpeHo4eVNGMHBIYWlydDlRWDZ6bmxQNkN3TDRBdllCY1BtX0xOMThoX2xiWDhUN0tjSWN2RlRtSk9pd1hEVzNHcGtfdXVod0VEQk5iUUVvbEQ?oc=5"
       ]
     },
     {
       "title": "Smartphones launching in India in December: Motorola Signature 27, iQOO 16 and more",
-      "score": 23.71,
+      "score": 21.69,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZanRmakQ1dVJTcG9faE1pZWdNN2JjSU9KUFRsSHctSGxrMWtZSTJKUVFEUHlkaDZpdVpmbmlWeTBPUGg0TXZoNUhkQVRscFJoNWhRVEJrNXl3MGRfUTRHdXFZcnJzR2FWNjNmenFYdGcxY2hLUUU3ZE4xdU7SAYIBQVVfeXFMTUVYUGJ4Q1RWaF9kNnJwS1RBVjd3QTlTWTVwVXdMYUtYNm1DT2FIc3ZyeU1pMkJtS0lhaUxJUm8wZXlpVnd0S0tzc1hTYi1LYk1xT2hVX0tzUmdUMzI1cmZ0TDVkdUdPaTB3enYtUXVoeWRhUWJKYW40RkN1TFIyUjY0Zw?oc=5",
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zaUZCMnltR3h1WmNyZ3hzOTNUS2pWVGlXcXNLWkp3UUQyQ1MwOHdWVXpDcERZRHFCbmN2eGlLZDhRQms2MUZ6Wm9kdnFXUGhLeExqa0xsWXYwbENJanFnUlJQdm80MEpoZGJ1enZoM1k5cm1ZYURZQWNR?oc=5",
-        "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUzUtU1JUZFRlYjBQSFNkZXJCVUVkblAzZmVtZnFnTmlaVDV3bVN1b0F2aUFRQjBCX192SHM3LWJuak9CeWVaMnAxSEQ5UVNxS0lUU2dld0V0Y0E3NGVLRU1lTUJRQkJjN2JyN2lPX3VzNW1SRmVURnBsdFBqcDJUX3V1alo3XzRZaWdTY09oeWFleG5UYnVIYTJUaER2S1N2cXR4cGI5V2RXcXpyNUgwSzNnTGlZREFRYXhwQnlab0RIb3RwN3Bzdkd5Wk41cU5VN1RaTHgxTzZxYnVDVDJ4TEFVY2pzTHNYTGpCVjgwZGJmWFRBTjM4cWZESFRoRWNwelBhTnR5dE9ZTnFEamM4NWIyUmtKcEnSAZwCQVVfeXFMTTNDX2ZmYl9ZVzFWaTEzSG54Sm9PSGZDQmFWVUo5azU0blp1V1V5TWFCbTRvbHVySEFYeHFYTEZ2aENKQkxiUmlubW1CN2ZBOVMwcUFDbUZwN045blBMUDhPVlVZMTI1NGxuUGNnOVl3M2hBOEdYUDA4QlVoaHBjQzRBME9xUHozYXJlQ1RKLVprSm0taHNKbFNsU1RfVGZyYng4ZGk1aDhCTV92NUNyNWVrSDZsVmM2SkZ4M2FCTHpUNnZyWFZrOGxqSFlhXzI0cWIxOEM3eEJJWWY3a1hkZnc0Rk9sWEtEZXNSdEpoZnd6TklDN2Y5ME82THY2Tm9BUGJ0WGx5M2VVa0ljUi1HaWhuREtocnZfb1dnVnY?oc=5"
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3o3YThjcEtQLXhWRmxKVGlIc1FnZFcybmdQdlV6NmFwR1lIQXZ5US1ZREtqNWcwQlNQX2tCMUpWQ0w0S0hLQTIweVFLZDE5Ri0xS2V0SHBnTVJITTlQMU1XakFOUW1fa0YwbEV2REJuMlVuMG1faXR0Z1B1X1BOMlFSNFZSaWlXeGRENW5mVThVa0lTRENnZ3ktSEw3OHVpY2pCenNleERxT1IzamlzZ3VVVlotSENUcC1CRTJHNDdwLWRK?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZanRmakQ1dVJTcG9faE1pZWdNN2JjSU9KUFRsSHctSGxrMWtZSTJKUVFEUHlkaDZpdVpmbmlWeTBPUGg0TXZoNUhkQVRscFJoNWhRVEJrNXl3MGRfUTRHdXFZcnJzR2FWNjNmenFYdGcxY2hLUUU3ZE4xdU7SAYIBQVVfeXFMTUVYUGJ4Q1RWaF9kNnJwS1RBVjd3QTlTWTVwVXdMYUtYNm1DT2FIc3ZyeU1pMkJtS0lhaUxJUm8wZXlpVnd0S0tzc1hTYi1LYk1xT2hVX0tzUmdUMzI1cmZ0TDVkdUdPaTB3enYtUXVoeWRhUWJKYW40RkN1TFIyUjY0Zw?oc=5"
       ]
     },
     {
-      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "score": 20.37,
+      "title": "Xiaomi shares fall after hiking smartphone prices on rising memory costs",
+      "score": 19.2,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1MzZnhkSXhjOVJkZTBUem5jZGhrTXc0VnFQVnpyaXBoWlh5cURWcGEtbmpOTl9adnk4dGVIRXc2dzVhRHZ3cEZoVG1uR0g0YndBd1FzMjNjVmoxOFdxWi16REJkc3RsdVZmYkdIWlc0RmVDN2s4YUhNOHhCd3BzVHZ1UnV5N2hLbTRYdlh3?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1MzZnhkSXhjOVJkZTBUem5jZGhrTXc0VnFQVnpyaXBoWlh5cURWcGEtbmpOTl9adnk4dGVIRXc2dzVhRHZ3cEZoVG1uR0g0YndBd1FzMjNjVmoxOFdxWi16REJkc3RsdVZmYkdIWlc0RmVDN2s4YUhNOHhCd3BzVHZ1UnV5N2hLbTRYdlh3?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1MzZnhkSXhjOVJkZTBUem5jZGhrTXc0VnFQVnpyaXBoWlh5cURWcGEtbmpOTl9adnk4dGVIRXc2dzVhRHZ3cEZoVG1uR0g0YndBd1FzMjNjVmoxOFdxWi16REJkc3RsdVZmYkdIWlc0RmVDN2s4YUhNOHhCd3BzVHZ1UnV5N2hLbTRYdlh3?oc=5"
       ]
     },
     {
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "score": 20.37,
+      "title": "Motorola Signature price hiked by Rs 15,000 ahead of the Signature 27 launch in India",
+      "score": 21.0,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnhoUHBtZ0F5RW9CUGVtdkpaWEFrUkNSd0NqcUlEcEZCRlpRVFp6NFBWSVZTazNsdVZpTlRkUTJyQy1yaE9TUWhYVUtVcFZZQzhMRjc3SXd0ZmJ5SENoRXBRVlNRNFVvblIwMmN0eFc3cnljc3hqVzhYSVlNbVhyZEdLRUFFQdIBiwFBVV95cUxOS2NWVl80Sk9tb0NwRXRRdzhpcWVHTmoxYXh3YURmam03Q1h1OS1GQjRWbzlpek9HVXRkaC15dWRPUmJlc1RMRExwcDJpZ2ZydjQzVnVvbWozdjdwRXdFTjEwVnpNdGlBT09YQmZxZ3NHRjQ4ZGh6UTFsTEhEN2VjNHNhTEtadHU3OXlZ?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalVmUkhTa1drSkZvNmVYYl9UTl85T2dlR3pyajAxeFNzU1JCLWpRUVZYZ2h4Z0xHSlBRSkJlOGNPeXhSeUpXb2hndkE3SzZLSUtfbFFLV2dadVMxWEk3QXlwQVB3eGNjNWZQbnVpejU4azJpd2h5NkVwQ3E2TnItVENfRkFHSzJxa0hkUGFzTWM4N0hQS2ZBLUpOWkZ3a0xNSmc?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa2FqMkd4SVgtb2d1bkR5YVJzeVZ1TExaSFVFZXFHNWlMMWlFRXUzOHhsQU9DdHNud0lPX2RuZkNEeGg5VjNCVUlTdWRKY3JsamlNQW1NbTNFOTdpd3FqYmVYaHQwdDJfdXMyQzhXV2xnV1hqa0tObThsa21PdXdwQi1pLWpYaE1lVHlNWG42RW9FMkttNWVxU1dValNrU3NHVk44Um5YLVRRV1p0MlJR?oc=5"
       ]
     },
     {
-      "title": "Frontier AI and Cybersecurity",
-      "score": 33.92,
+      "title": "UPI transactions eases from festive high to Rs 31.13 lakh cr in Nov",
+      "score": 23.41,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUEJ0RFBxdjBoeHVSMk5EN1dMMFlnbTBUc3NpTmNDU0VPQ2V0VVdleTBsblV3blNXel8xYVc4WVZYaVVNSFNUNENKUS1Jd3FYSDRZak1aSXdYcnlQTW0ybmw1QU15eDZlSlAxRmw1bF9fbzhwS1Ntc0Y5bk9kU0ctMG1MSlExMl9IWFZwQlpra19fUVBR?oc=5",
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmJBcTRCalRJSmE5WG9iZVY2aGJsUjlYM2szdHc4Ny1TTnBZaWQwRkRkOUJVZFdwQVg4NGZkSGNpR2NlRTVQVE40d0s2SzF2Yi1EQU41bGJidkFKSk1MdEZPOXBrZ1Q0VnVpSUkyZ0xfQkZJWXVkYzV3VmwxbFQwb3pMU0RZbC1EWVVYWTR5dUZSVDMzZkhuTTRwVmlfdzhVZ1VFdVprbGRHWS0xV2Q5eThOZVlGN05xd2RLcGNHY25xNWcwY1hsUVJvRdIB0gFBVV95cUxObkxpOFVxeFRTZzlxeUNZTEI4Z2V5SVVDcjRmZWM2bkYxRnctMGFkcjRwMS1GU0VZWl9iUHJGM0xIVEt4Z0hJXy1aTzJZNEtCNDNWWHdHM1ZUVmNELUNCRWtHYXVQUVpRYnFzNTJxdVowOU85aWpaSFNRVDYtZm9EMFlzMjVHRVJSUTF5QzFJVGtNOW15OFVGbk5XUEtuLTJaR3VJdUVTTmhSVDlLb2pIRURDeHFMcGRVTDJaVTlvbURVdlF3YkVjMS1NLUV0UmRKTWc?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUEJ0RFBxdjBoeHVSMk5EN1dMMFlnbTBUc3NpTmNDU0VPQ2V0VVdleTBsblV3blNXel8xYVc4WVZYaVVNSFNUNENKUS1Jd3FYSDRZak1aSXdYcnlQTW0ybmw1QU15eDZlSlAxRmw1bF9fbzhwS1Ntc0Y5bk9kU0ctMG1MSlExMl9IWFZwQlpra19fUVBR?oc=5"
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX1Bqb0JNZHlaNkh0Q2xKSmpuazQwQ0pEaXN0M3lZbFJDNVZfcS1SdTdkMVYzY1VHTFpuaTNTbnNsM1VMb2d4Z2xvbE1kLXpRS1JjN0p0TEsxcWhBZUQzaXNQYkdjek9qZXNPdE1NZWxYcG1hSGJRVlNTUk4xcC1lWlJ0TGx6Vk56Y0lFWjR5dE5nbVdjbzQzSWpUUHNrOF9qV1RSMDdtX1hMZVN0V1ZyRGZqOGM2ZkVrSEJqRXdKOEhMcnhCYl96eEc1VnVJdDA1WThvQnNB0gHbAUFVX3lxTE52VG5OVTFaY1BGOFQtcG9RWU1ZSndDUjFzZlFlQVFTclE2QWRjTWZPZVF1cnoyOExyTjNrWnZSTWRzcEVwRGZZNldvSFRPQk1ZMHpCSV9oeGlHM3gtNmd0cGJKUVR6Z3ZoVGN2N3l4WkgwYVM1LU1qaGJDTHBXaUhHeEtPSUtvRm1QY2EyYzBTNDEwWENoSi1XOXBGaG1BQ2MzNXBpZ1BlZ1JoQXkwX1VFdUMtV01yTTZmUzRsVlJhdjY4LXEyM25jTHN2U3Z2MTdEVHU5c1lEdlJHRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkU4QUlBVE5uc0MtLXVtNU9TWUlSRy0xTFlZTDRYVXJfWlNCS2tRa21saW1MVFc3RFZPcGVlbEtVY2N5Q0N1cnEycVgzaFlaTk8wWUhzbUhQNGNoU3Nxb2dUeVRJS1pMTTZaT1h2MlJzZHNqUU1SanMxV3l1OGFpZ01neEFmU1JjcHJILTVFRFZiYmxsRnVRelV6OFFmZExGeEp5ZjZNdlhRZw?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmpLY2RGSVRiTTRGZTlSREU3YTBuQy1qdlBQOWFDUmI0ajhJYnVqcmFmRGFoYzlab0NBYl8xOTlKUGhBd3h5eXRxRkN3SG9ncEh1eGttaUZILVhQeFBlM044MmFWb0V5bjNXYkFsbHdCSlVCZ3pxZl9PV01MMXhMYkhyelZkcXBJZUI1VmgtU0M2c3ZJNlRvTWdDX2ZVaDd6bVlreTlxNGp4bDBqRlVjc09HM2t6X3cxRG5mRzl4blNsRmhjeVJIcHZlS0_SAdMBQVVfeXFMTS1xUnVzQ1RlVlFueWpaekVNSDg1SWpKS0tVaDJaMW1wZEZGVThhX2V0REVLazRYZ3NqMEkxZDlldlg0ejdzVVpsN0FKLVlGTmthbmVNQjl1aE1mNHN1bTdnSmJramNBaTFZNXlXN2NDVDVTR3pVSWpLV2VqRlNqellidklleTlJYnlIQ0o5S3d1cXFLbmxFVlZDXzMxNmZFS0trclBtVVVqWXJrNGRlT1NVV3FKbnc5dnVzMUtYQUVkNnRjVlptYi1MeGY2SmtXeGpkZw?oc=5"
       ]
     },
     {
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "score": 20.37,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
-      ]
-    },
-    {
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "score": 20.37,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
-      ]
-    },
-    {
-      "title": "UPI records 24.72 bn transactions in November, average daily volume edges up to 824 mn",
-      "score": 22.92,
+      "title": "Singapore Airlines Provides S$1.21 Billion Funding to Air India",
+      "score": 21.8,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZTlnRUY4T2g3VDUwZW52UnA1Vkw3N1NlX2hydW5uX2M3SUxBOUJKNV9SdTFMNUdQWUw5ZHowcE84VTNna1BBYkNsVnc5a0ZMcUdrMzBWNFNIaDZ2TlNtOHpHeWZCei1yQ0JMdWNqSzVUVzUtX01WeGVuNmJSMlNIUmEzSk9laEhQaERNQXl5STFwT1M3LVpUQnBCTlktSHI1UFYwRnlGSXZFdm5UbnBVVmppbEc0QTN4WFJzTnVMelNSZW9DRXVkZVZPaTdLUTFORUV1VzRoQ0ctazVEOU1F0gHkAUFVX3lxTE9XVEItM2ZoVHN4U0dtak9vQXpCQ2dVV3VXdDlVVm1xcVFtMWt2djFKWVQxUkdKRGxuUW1IUFg1d2dLbmFRMmN3NjJhaGN3R0VsSG1temFmckhJUnQyS241OV96V2JmdlpmcUFxNnFrR2FkNkRMN1ZsMnYxV1Z1LXJWRWl0dS1kSUdyYVd6WXBRbDBicUxqVmQzZ0FaejJpWFB2VjJ4aXhteHdwaHVDYlJsUXhhODZzekh4T2tDaDdETk9aUFVFSkVzR2t0T1BGMGlYWkRpWnNHcnVGUnFiZHlLa1oxOQ?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXk4UHZIU2oyTDFobUhQeXdlSnljRDM2NnBhbWtjV0lMVldQeDBiN3hBa050aTN5VEQ3UU1hYzNGcGtZSkNRSlE0a0k3RER5VTN1bUFEWVdDVk1zOU5ZbDNMRi00MXBZYWduVEF1bEhJcG9hUVV4V2p1emRKTFRpbnc4U1BHVHk1blhjMDd0dHk4N09wNzlHWXdlTl9yb2ZGWnZsaTN5aGZJNTZRNV9wNmdKelQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjRMMXB4U2FSekE5eFpVX05lNVVLQ0VGZ3g4TTNFeGZPdWJfeDJPTi1WVUtST0Q5Y0VGcldvdFZZTEdDWDFMNEVPU0VVREJLVDJ0SndmRGZRVTBFRkR6d3VZQktOVHNhdEFBdjlpMXFHYlJFbTV6VWEtcHg0YXhtUFNPTVVXWGN4UmVWVjY4VVlZSzBNd3lYajJVYjNIWmxtd241Q1gyVXNtZUJHN2c0MUdLN1JOSU9Ybnc5aVpmcWvSAcABQVVfeXFMTzY0TDFweFNhUnpBOXhaVV9OZTVVS0NFRmd4OE0zRXhmT3ViX3gyT04tVlVLUk9EOWNFRnJXb3RWWUxHQ1gxTDRFT1NFVURCS1QydEp3ZkRmUVUwRUZEend1WUJLTlRzYXRBQXY5aTFxR2JSRW01elVhLXB4NGF4bVBTT01VV1hjeFJlVlY2OFVZWUswTXd5WGoyVWIzSFpsbXduNUNYMlVzbWVCRzdnNDFHSzdSTklPWG53OWlaZnFr?oc=5"
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT09GeXhXWjc1U20zQ0ljd21jTlBnSUU3V2hjT0xUUDkwaWNBNE45OTBkczl2Y3VnbGV5OW93Tll0MEwxM3Yta2RlR3RQdUFDMktLejFjQXEtank0WE5qUVNYZjRFeUdSM1lIVnFZdE5Zdk1uRXByQ0N0VlgyYjNRREZUeU85MGJrdm0tZFZRR0Q4VldKOEc0NU54ZGU2OElXVnl4dTZYVGJycWVwOHhJSmNQSms?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1A1bk9YX2MzTmQwY3c3OWU2dVZtcE5HU0preXdaeGt1UVBOeVZ3UE0yUlZzWnNDREJDQ21TWHpFTzZTX1JpMmNmSF8wSjBCOHp5eE9scXAwd19LaEw5NXNCbDNzZ0w0ckc0YUFGOXpvYzc0R0JBaUJQQkRqYjIwZVF3?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVR0WVFkZlFNUnk2S0VFbExMU0czdnN5MkR1REFNV29BWkdsZ05pTjBtb3FlcmJsY3VFc01Za2daSjNyaG44SG53enRscTg1aFA1Z1RDTGl6ZjVDWE5lVnJCN1JWMFRVdUVXYzJWekV3LXhOWHhqU2NZdXREckNzaDVhcnlJaGYtc0I1azYtV1k0TXhrLUHSAZ4BQVVfeXFMTU53VnotN19yc0t5YW9RQmRIblZCYUxLUllnSlZyeUxFXzZGcjM5VmFra29lTnhQeHdNeXlhSy04ajFFR0hFUDJ1Q3VWUXNKbFpHV2p3YXFnM190WHdOaUxKdW9VUEVHcmdhWEt3czIyeFdhVUF0V2EzeGRjM2pMbWZXWnJ4N1I2T2VfWkhsRkRaNk9HUjdLR19EclpzWHc?oc=5"
       ]
     },
     {
-      "title": "UPI transactions ease from festive high to ₹31.13 lakh crore in November",
-      "score": 22.71,
+      "title": "More than a quarter of Australian gamers now ‘hardcore’",
+      "score": 20.63,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmpLY2RGSVRiTTRGZTlSREU3YTBuQy1qdlBQOWFDUmI0ajhJYnVqcmFmRGFoYzlab0NBYl8xOTlKUGhBd3h5eXRxRkN3SG9ncEh1eGttaUZILVhQeFBlM044MmFWb0V5bjNXYkFsbHdCSlVCZ3pxZl9PV01MMXhMYkhyelZkcXBJZUI1VmgtU0M2c3ZJNlRvTWdDX2ZVaDd6bVlreTlxNGp4bDBqRlVjc09HM2t6X3cxRG5mRzl4blNsRmhjeVJIcHZlS0_SAdMBQVVfeXFMTS1xUnVzQ1RlVlFueWpaekVNSDg1SWpKS0tVaDJaMW1wZEZGVThhX2V0REVLazRYZ3NqMEkxZDlldlg0ejdzVVpsN0FKLVlGTmthbmVNQjl1aE1mNHN1bTdnSmJramNBaTFZNXlXN2NDVDVTR3pVSWpLV2VqRlNqellidklleTlJYnlIQ0o5S3d1cXFLbmxFVlZDXzMxNmZFS0trclBtVVVqWXJrNGRlT1NVV3FKbnc5dnVzMUtYQUVkNnRjVlptYi1MeGY2SmtXeGpkZw?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLWd2T0ZiZ3Z2WHRyS25Ea0toSnlETzVOSjVfSEZhQkliRm1iZzdYQlFpMGM1OFU4ZEhwaERVSDk3VnprYlNPby1QckM0RzRGTTNaRkNEVzd1bmpYckI2Y2cyaGtRN2I0NTVpc29BdVRCSXdSNTgyaDZsNFNYcHZpVXlHOA?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaEFhZVFiN0Fab1c4VXRpOURIaG15Zk1meXRDc01JNlBCaHAwWFNfNGNicDNNUnkwWnE4ZFdCMzFCR0FsdGZDRENTR1BxMHljMHFjUnljWEpleDR6LW9EMklHU1h4RWVPR1VESTZ4aGpjd3NmT2tyaGZpcXFSQ3ZTX245SHpkakZZYVdpUDBudU0tMWdqSWRDV19oVGlocVVOc3BpTldR0gGoAUFVX3lxTE1mYmJGVEJQcVYyTUJNOUxYLVZtS0RrX2NvR2x3akRUbXg5d3UtOEJGbDZRTHl1UzRkc21tei1fVE40bUdqNDh2X1BOY0FKd245MVlsQVN0dlNJd2czbjV3UTBSQjhlLV9mVWVKdGdzUHlfRDJ1dlBEUVgyRnNoM25SMTNhLUttQUs4MXFlOUx6aVpsUEM2TkxTVWJkUnVCRUw3VW03Qlo5VA?oc=5"
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUGhabnV4NXd3QVJqRWVseTVWcnlQQlh0WUlMQXhSNE1ERUd1U0RjVXBIZm8tN2tBOE9qUFFMVzVva0lra0lDd2dJQTRjUFhvTGJ0amgyWlVKc0RUTE9tbFAxc3E4TGxXQnZDLXV2Skx5TGpXUmgwdV84MHlDNEVrLXhqbWVZTFE?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNkI3V2pJa1lzT0JxUU91XzdIa1RoMHk1TFh0MlBhWkEyTldaNURpLVRSdGE1RFFsVVpiTFZJNGstZGFUVUtrVWtwZFdpZVRyNWRkdTcwR2V2ZTlwalgxUDNCX0Jjand1ZVp3cXFRTk15bkVwV0RmS0JyRUJwOGM2alpsMFlCczhpQzRDMm1iS2RLcnR6YmVpV19TN1lKYTd0d3BCVA?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNkI3V2pJa1lzT0JxUU91XzdIa1RoMHk1TFh0MlBhWkEyTldaNURpLVRSdGE1RFFsVVpiTFZJNGstZGFUVUtrVWtwZFdpZVRyNWRkdTcwR2V2ZTlwalgxUDNCX0Jjand1ZVp3cXFRTk15bkVwV0RmS0JyRUJwOGM2alpsMFlCczhpQzRDMm1iS2RLcnR6YmVpV19TN1lKYTd0d3BCVA?oc=5"
       ]
     },
     {
-      "title": "Capria Ventures’ Rs 800 Cr India Fund III Secures Anchor Commitment From SIDBI",
-      "score": 23.16,
+      "title": "Google faces lawsuit from parents over AI in schools",
+      "score": 25.77,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0txeG5vNDVlNWRpb3hYdDROa0N6TXFFVGNmRmVNdWU0Z010elBnYWljMV9NNEFxRm5rUzRyMTNQSFB5T2Vla0RLbTFuRGIxYlc3OHBXbEpNWTVhTEFIU0ZjR2t6R1VHQk5WTjdNTXNueE14XzRaM2d5cGFzNFZvZl9uWnVIQzU4VTI5MnFUeDBvazE5RmN1bHBZVEZEbFg3Q2ZOYXNrUTFxZVB6MzVGNFFpUjQxT2VlckE?oc=5",
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdFY3Uzk5ZDRvNC1iNjFRWmRKTkR4RExwZzVtYU0zQzVLMncxWmpreEhEeUpmTktIcXRyNWFDM2JNaHM0NkI1RkMtczdBUXpNQTVWRnJJZy1UQjNMNFhMMEpWZUc0MHY5OGtYUTlBVS1uRXpUd3Bsb1hmOHl1LWo2M2xwZmdzaFZBVjJDY0prc04wR0hhVHFvZXN4NU12UTlGalVwd1Q5QldXOGtqc0pVWndiR2Z0RGYyamx2RXMtMUcxZFJNeW04cVlDbnJ6a05OZHM4V3IwUm1EWVVGQzYyN25R0gHnAUFVX3lxTE1CQWVxOFpad3UwSG1VS1BVdW5ha3hKekxZVW0weV9pTkZjellmOWIzZlhaT0x5aWZxd3VRbHBjQWU1YUFfcm9UcWt0cGdIZUl6a1dfUlhRSGhnNzVMcWVpS003UXJTR1BwMGFnaFE4cVJIaFdEOGdnTHdzdjdYTzkwTGZTNFJfVGlkY3hZblFJR1d4aUJTc3lqZENtUnBfNHhPN1NRNDlJWnd2eVFLSm10UGZzT05EUGhEY3g0SEJJc0lwbDdKbTQxMXUtUU9Td3pxZzRtR1ZDNThlTFNvaVFNTUhVNHgxdw?oc=5",
-        "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZUx3bnlOM05Kcm5Ob1Z2UDhyb1lvYmtFT3VUR3c4WWtxRDcxTlZVTF9fWFNaYzEtU05oMHVNNUFjYkZYLXY5WURDd25XWDkwRXlHbUFvVm1VbXd0QjZyaGpVWXJ0T3J1OUx3alRxVktQdmZEV2tQMWdYUHdVcFBDcWtIRmhVY0ZYNnhCRE5fZmtlT3ZxUDVraFNsXzFjRWRpMy1vS0o3QzFxWFlmWkJ1R0lWS0JZVEVEb1hwV0o2d21IMmNneWkySzVWV1JUdmlDUmVRTzRUNlY1bmNON0lsVWlDOURNQkZZRDRGbXpfTmx6a2pBM1EzSlR3MmJ2eXB5Uy0zY2ZkcXd6Wl9jZzlER9IBngJBVV95cUxQbERVTUgzaU8zV29QdkZISndBNkx3SWg0YWkta0I3RG5ENXpBMEFTYjlSVjNodW81WkV6bGtrZm9ueTUzUm9BMGU1Nk9qa3h5NHZDbWtFM1U5ZFFOVUFYaGIzSWVrZDRnd1NBZ0lBLWJVbU9ZWW9sb055djlwcGliMF81NUtwQVo2ZzcydUxySlppYjdhc01kdTd5aTlMcV82cGdBUEw5UFR0c014UlJ6QXRHNlpuY0hub1B5TDNyeHRPcEdMbldVQmtSZ2pQbnk2cmlQQzV4WDhLMmtuVWhzc2R2R0RnN2RFa3hMcXVqai0zOXVzMWdnRm5ESmlJYzFwRUE4VUtJWUU1RHpjbEV4S05HOVZGNEJoY2NrX2VB?oc=5"
-      ]
-    },
-    {
-      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "score": 20.37,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/"
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZXMxb3k1c1BaMzNfRkVPU0h0RnRfQmlTWi1zMXIwZTViMzc1Yzd3ODV6Snpqbmd0cjlFa2ZOTXN0d1RFUHNTXzF6T2N1TXFLYWFZMzlLRFozZnZoSGl3TGZtWS1fRWh5MWlmQ1hqY2FnWWQ3Y3FiYnllRVZjaDRMQUFpS0w0dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSYUxnM2VCRFBucnJURzg2S2RZUHRSNjVTMlBDelgwMHM0LWNrTFkzYXVLa29JWGsxVEtkYzZSbFgybU1wNXVEbGxkV205elF6clFDYVl3U3dVeXkwYUN3?oc=5",
+        "https://news.google.com/rss/articles/CBMiugJBVV95cUxNc1RhZHJ2Q2JGRXJTVmVfeEEwQTNRaFVNRlVod09EamJNOFNLRlVZazhablF6OGd2Z0ZidE9qN3dEOFhaYUlpVV9ld2dTSFVmS2M1RlBJd0RiRjU2X0EwV3l6Mmw3eHo4ZDhVUms3ekNJWXdDb1pxWUVOT1lfc2F0dUtZM1JoUVh6Wk5BSG9SQ1NIUl9uTk9hQW9tT2NnbFZmYVByVi1mQjRXZ2swTXA4MGVXMUlyQlRmVFgtQmxsSno3YmtSUnRYMEFHOUxaUFR0eUtrbC1ORl9CcUJlTkZ4d1dIczdJR0lhSWJoMmZnUEVPN2RabTZPdGFkVVR1THRrRFd1aHI3ZGVfWS02Nm04SlRCOUhGOEdIeVJPcTU4dVc1NkNYOWZqdFdEUUJqa1NTNWVFeGRlV2xQUQ?oc=5"
       ]
     }
   ]
