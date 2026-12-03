@@ -1,16 +1,5 @@
 [
   {
-    "title": "Momentic builds software tests that adapt as products change",
-    "link": "https://openai.com/business/customer-stories/momentic",
-    "source": "OpenAI",
-    "kind": "official",
-    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-    "country": "GLOBAL",
-    "published": "2026-12-02T00:00:00+00:00",
-    "engagement": 0,
-    "saved": "2026-12-03T12:39:57.359784+00:00"
-  },
-  {
     "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "link": "https://github.com/wrong-nebula/forma",
     "source": "GitHub",
@@ -18,62 +7,73 @@
     "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "country": "GLOBAL",
     "published": "2026-12-02T18:09:07+00:00",
-    "engagement": 2888,
-    "saved": "2026-12-03T12:39:57.359784+00:00"
+    "engagement": 3144,
+    "saved": "2026-12-03T13:46:59.883050+00:00"
   },
   {
-    "title": "Per-model token breakdown in the AI usage REST API",
-    "link": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-    "source": "GitHub Changelog",
-    "kind": "official",
-    "summary": " You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: \n The post  Per-model token breakdown in the AI usage REST API  appeared first on  The GitHub Blog . ",
-    "country": "GLOBAL",
-    "published": "2026-12-02T18:22:05+00:00",
+    "title": "Karnataka to establish dedicated AI university with Rs 200 crore investment",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPR1lWX21HRmxTZnZoNjdleTRCUFc3aHpYTlpLT3piYUluc21WSGZmdnowbUhFMUFmbUpxVjl1aG9sTm00dVJhcHZ6VjJMRDhWbEJMSVlKQ3pQaEVlN2w4QTBkek1UU0ZUUzFDazB2VzU3RmRMVjcybUdiMDZ1Q3pyTFJkMmhISmlvMHY0cGo3R2dKZFczZGJRcE1uM2wtY3NxQ2xOSEVxbW9Xc3JqRW1Jd0w2VUpxd0NZNVI0dzdvREE3dlhjNTBzeE5aMnJFSHZJeTFJQ21kWmxuQ2p6a19SY1RsVHEtTnpBcmtma2FoOUo4ZF9qN0dYVy1KaEVnbVpmbFE0dWFOZC15OHRiUnJ5YVBoUktEUmtuVlc40gHkAUFVX3lxTE5LUS00bXpnZHd2T295WUVFWjI0Yjl4empieUk0TWVLYTlacWh5NDZ0VDVTdXl0N1NpdF9TX1hjc1RzMWV2M2dSczJGT3JnbU9GQTl2STYwR0tjX2dfZlpMZGU4NjFVNVE4UFVWNDY2VHEyNVhkM1hycmh2TVdYMVdyVDMwVkVMaE5sT1VQREFJSGEzNlFiaWI4NHZoQnhLbXg0OXdRZEY2ZUFiMzlPT0lLcHozZ29vRUhPT1h3dWtWUlhMWFkwMTU2eUp6c2wxc2NfdWdrWjU1Y0szWlVlZ1hHM1hydQ?oc=5",
+    "source": "ET Education",
+    "kind": "news",
+    "summary": " Karnataka to establish dedicated AI university with Rs 200 crore investment &nbsp;&nbsp; ET Education ",
+    "country": "IN",
+    "published": "2026-12-03T09:47:09+00:00",
     "engagement": 0,
-    "saved": "2026-12-03T12:39:57.359784+00:00"
+    "saved": "2026-12-03T13:46:59.883050+00:00"
   },
   {
-    "title": "Billing usage report API limited to the past 24 months",
-    "link": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
-    "source": "GitHub Changelog",
-    "kind": "official",
-    "summary": " Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… \n The post  Billing usage report API limited to the past 24 months  appeared first on  The GitHub Blog . ",
-    "country": "GLOBAL",
-    "published": "2026-12-02T16:31:54+00:00",
+    "title": "Bengaluru to get Rs 997.5-crore robotics and AI innovation hub near Devanahalli",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWGVhUlNCOXIwWTBBOEMtLXhndzIzVjA3SF9Fak02TUY3Nk1KNkQ2T3NVb2UyblR4UDhsVkhZYkQ2WDY5YlRnWW5ORS1MZmZqWkZDSUNxVEp6YkNvUnhJcEg5RlRGN0lmcXNObWQ1M0swU0owaHRxZE9HR3NZa3E1eExtcTN3RnZ6eEEzaEwzM3d4aTVEQ3hwbzZjSlFyWjBsRzBnY204dHZ5aVRPRGU2X2dZb1l5bDR3U3RjRHpmRGZpRzc4MlhUcC0wN3F1cHRXRzBETnNWTGhoZ3F0N0NPc9IB4AFBVV95cUxOWGVhUlNCOXIwWTBBOEMtLXhndzIzVjA3SF9Fak02TUY3Nk1KNkQ2T3NVb2UyblR4UDhsVkhZYkQ2WDY5YlRnWW5ORS1MZmZqWkZDSUNxVEp6YkNvUnhJcEg5RlRGN0lmcXNObWQ1M0swU0owaHRxZE9HR3NZa3E1eExtcTN3RnZ6eEEzaEwzM3d4aTVEQ3hwbzZjSlFyWjBsRzBnY204dHZ5aVRPRGU2X2dZb1l5bDR3U3RjRHpmRGZpRzc4MlhUcC0wN3F1cHRXRzBETnNWTGhoZ3F0N0NPcw?oc=5",
+    "source": "India Today",
+    "kind": "news",
+    "summary": " Bengaluru to get Rs 997.5-crore robotics and AI innovation hub near Devanahalli &nbsp;&nbsp; India Today ",
+    "country": "IN",
+    "published": "2026-12-02T21:56:11+00:00",
     "engagement": 0,
-    "saved": "2026-12-03T12:39:57.359784+00:00"
+    "saved": "2026-12-03T13:46:59.883050+00:00"
   },
   {
-    "title": "Usage reports now include a user ID column",
-    "link": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
-    "source": "GitHub Changelog",
-    "kind": "official",
-    "summary": " Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us… \n The post  Usage reports now include a user ID column  appeared first on  The GitHub Blog . ",
-    "country": "GLOBAL",
-    "published": "2026-12-02T16:07:21+00:00",
+    "title": "Momentic builds software tests that adapt as products change",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ONmtzX1dhalRwRklLRVhOTTItRzRBRHNRRU1ETHZtVkE0UWZpMUpDUXJLTzhUVm8zR3U0MVlrd0NLUEs2aEFMUnBqY1BDWTQ4UnRpLV9vRlIwelFZck05UGkycXI?oc=5",
+    "source": "OpenAI",
+    "kind": "news",
+    "summary": " Momentic builds software tests that adapt as products change &nbsp;&nbsp; OpenAI ",
+    "country": "IN",
+    "published": "2026-12-03T01:14:45+00:00",
     "engagement": 0,
-    "saved": "2026-12-03T12:39:57.359784+00:00"
+    "saved": "2026-12-03T13:46:59.883050+00:00"
   },
   {
     "title": "Joint statement on transition to post-quantum cryptography",
-    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "source": "OpenAI",
-    "kind": "official",
-    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-    "country": "GLOBAL",
-    "published": "2026-12-02T08:00:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5",
+    "source": "National Security Agency (NSA) (.gov)",
+    "kind": "news",
+    "summary": " NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems &nbsp;&nbsp; National Security Agency (NSA) (.gov) ",
+    "country": "IN",
+    "published": "2026-12-02T14:34:14+00:00",
     "engagement": 0,
-    "saved": "2026-12-03T12:39:57.359784+00:00"
+    "saved": "2026-12-03T13:46:59.883050+00:00"
   },
   {
-    "title": "Bringing dots to more people in ChatGPT",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WktmQmxMTUNKcHhrN2dTZ3NVMm5FSVh3ZEN1UXFKMW0xX2lCZ1FORi1KR2dYTkRLLTBHeHl4OUp5M2FDM0p2TUlfOVV0MVJTLXVNb0xSQWhMMVFmQk4wZ3A4UXgtVGhtSFE?oc=5",
     "source": "OpenAI",
-    "kind": "official",
-    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "country": "GLOBAL",
-    "published": "2026-12-02T00:00:00+00:00",
+    "kind": "news",
+    "summary": " How Leave a Nest’s CIO caught an outdated slide with his dot &nbsp;&nbsp; OpenAI ",
+    "country": "IN",
+    "published": "2026-12-03T00:23:08+00:00",
     "engagement": 0,
-    "saved": "2026-12-03T12:39:57.359784+00:00"
+    "saved": "2026-12-03T13:46:59.883050+00:00"
+  },
+  {
+    "title": "DICV Funds ₹1 Crore in Grants for 5 Social Impact Startups through the IIM Calcutta Innovation Park Programme",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qSGZhSjJ4aExPblpCci1NNWN5aE9kUDdJMlRtd1NNNDA4ejE4SjFGSW9yb2hlZ1lBb092djdtaEMzYkc0SWZ3Qzd5ZUVLczZEWXVLTTVXX3BNb0VwMFJ0NUhrQ1R0YTFXODE0Q3JJckdpbU9OVHA5NXRTbWoxOUk?oc=5",
+    "source": "Indianweb2.com",
+    "kind": "news",
+    "summary": " DICV Funds ₹1 Crore in Grants for 5 Social Impact Startups through the IIM Calcutta Innovation Park Programme &nbsp;&nbsp; Indianweb2.com ",
+    "country": "IN",
+    "published": "2026-12-03T10:24:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-03T13:46:59.883050+00:00"
   }
 ]

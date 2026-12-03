@@ -1,37 +1,37 @@
 {
-  "job_id": "2026-12-03-evening-1802",
-  "chosen": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-  "reason": "VisionPsy2 showcases a sub‑1 billion‑parameter on‑device vision‑language model that lets Indian mobile users run powerful visual AI locally, cutting latency and data costs.",
+  "job_id": "2026-12-03-evening-1912",
+  "chosen": "Anthropic to set up applied frontier AI lab in India",
+  "reason": "Anthropic setting up an applied frontier AI lab in India is major breaking news that directly impacts developers and the tech ecosystem in the region.",
   "candidates": [
     {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "score": 21.11,
+      "title": "Anthropic to set up applied frontier AI lab in India",
+      "score": 39.97,
       "kinds": [
-        "backlog",
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://huggingface.co/blog/qvac/visionpsy2-blog",
-        "https://huggingface.co/blog/qvac/visionpsy2-blog"
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzhuTW9vdldsanZJdEFuUElUSmI4N1pkMWVyaDVBT1Q2aU50ZkNEdzdzY2FmVFpZTXJsYWJoQVNLaTJ5OWNGeG1pTjZSOHl4OEo4TGJRU1M3UVhZOTRKYlB4Z05UMTZ2SDQ4c2NDTWVMNGhFY0RYcTYwTHdia3RmYURWS0VuczZ6V2c?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYWxyOTRWcnk4Z0RJTHZpUW42Njc0S3owRDBXaXFhSTI5Z0tSQlBfdXBhRDlZN25iSVE0ZVI4OXNaM041N2FWOXBJaWltRmdWa3QxRllxTkVBeER0TmJTc0NXSWZtX3k4RVM5cGlHMVg1aVRvU2FFb2wyNThNVHpfWU40NllSRWh5T1JLaFdOUXpnZ01ZdW1naFZESXJqbDByeW9YQVNna2c?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmxTYW5tNTN1M3VaSjFUcDl5R1Rua2t4bHFaeFE3elg3SFhJMXdsYmVlSk5fSVpIWDh0QjIxYzl2ZVNMQVFaLTZEa3p3ZHBJRGV3d1NtQmtCX21ZelplWDFtYjk3Zmktdl9VNXF6SHA3UjJRV3ZWZkRIQUlVUnNEQXAzR0VxUWROMGFGZm1WN0g3RXdWNk5pbG9WX25Ca05yTkh1VERXaUdqTnM?oc=5"
       ]
     },
     {
-      "title": "Momentic builds software tests that adapt as products change",
-      "score": 22.17,
+      "title": "Anthropic to Open AI Lab in India to Work With Government",
+      "score": 21.78,
       "kinds": [
-        "backlog",
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://openai.com/business/customer-stories/momentic",
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ONmtzX1dhalRwRklLRVhOTTItRzRBRHNRRU1ETHZtVkE0UWZpMUpDUXJLTzhUVm8zR3U0MVlrd0NLUEs2aEFMUnBqY1BDWTQ4UnRpLV9vRlIwelFZck05UGkycXI?oc=5"
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnVrdS00N1FmQU9zUGtJaFkxMjkyVTJQM2tmRFVCaU4xTFd4N3BTZ2ZkWU12OEloUzRYbEdURVRTempBZ1hNdXdCUXBqYU12MWY2ME1jRHlka2dkb1VHUmdpRDF1R2hCMjlwNFFXYjQtSkh5eDJlTmdZZFRMeTNjcmp5c2h5UjRWOG9jdnkxcHF2elFZV29id3RkOHJUeFE5TUdicVMyemZGdXM5?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVTdHRDlIMU1nRG1BT3lTeDVQLUYzLVpybWUybVJHUE9iN0VYdk1lWVJCdEhGMW5xS1BwNlAydGlwM3NJZ2tjVlNoazRXczlBMjY3bS03VnVCVl92N3kyejhybWdlVjlsSVFnNGlOUnBrdjBNeXplQU1wUlVGbkx0eHlBRFlOdnNlQk84YXVVTTlQZEhtTWwyVlg1Q3lSQ21qVE1UQUNiei1NMlVhaDJmNGFTSXZCdFVkd0oydUIxenNlMzVJSy0yTDBCcld3eDJnS09XcmdmQlJPTTlmaW5Wc9IB5gFBVV95cUxNUU1JUHBQR1RjVU81b3dObWk4RWpqZjJKS0dFTDFBT25NV1RLNnMwSnRsaWpvRTdPMUQtdWtIaXp2VEdUWHZIWEUteFpZcnl3ZlNIak9oY2tMUVZ5NmFMMU9Gd2pxMlJ5cE1DZXZHa0laNTg5RlA2RFJGbWtzdzZpUVZFNVFQTlotdG5keHVPQkRCS01naHhxXzVLY3NaM2luY2Y3Z2Q2aXF4YURUQjJfZG5rWnpTZkUxdFA0MTBwT19xTGY0WXo3WmNKOWFIWndTbGJiQU5YRGtlU1pOTHBBWk5hSWlSQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tYVBjMDFXQmM0dndtMVN2aG9GclF3VV9uTDB3aHZLRjc2RmlCbUJRbnFNd0R6Ulp0cERWVDc4UjJGQWctLTJyNTdsenpYTnhCRVJKMWJIM3pYT25JSXdoTExIUUw4TmZMbVc5LU1pRU94Q3V1NnNOdkVxY3DSAYIBQVVfeXFMUFZ1dEpfallfWkpoSnBNcndtOGx2cWhWY1JkVllmZ2tPaE5kZjJpV0sxSWRKdjlwRFY5YnFlS0d2ZkxHd29XWUN5cHRjV3lSUGd5MmhyT1JBMkxidnF5N2t3ZWlwV09zbGtDbVVBLUd0VEpZU3N5djk4OUxSdVhWSlhJdw?oc=5"
       ]
     },
     {
       "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "score": 21.39,
+      "score": 21.11,
       "kinds": [
         "backlog",
         "github"
@@ -43,108 +43,120 @@
       ]
     },
     {
-      "title": "Per-model token breakdown in the AI usage REST API",
-      "score": 16.45,
+      "title": "Karnataka to establish dedicated AI university with Rs 200 crore investment",
+      "score": 19.29,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
+        "https://news.google.com/rss/articles/CBMimwJBVV95cUxPR1lWX21HRmxTZnZoNjdleTRCUFc3aHpYTlpLT3piYUluc21WSGZmdnowbUhFMUFmbUpxVjl1aG9sTm00dVJhcHZ6VjJMRDhWbEJMSVlKQ3pQaEVlN2w4QTBkek1UU0ZUUzFDazB2VzU3RmRMVjcybUdiMDZ1Q3pyTFJkMmhISmlvMHY0cGo3R2dKZFczZGJRcE1uM2wtY3NxQ2xOSEVxbW9Xc3JqRW1Jd0w2VUpxd0NZNVI0dzdvREE3dlhjNTBzeE5aMnJFSHZJeTFJQ21kWmxuQ2p6a19SY1RsVHEtTnpBcmtma2FoOUo4ZF9qN0dYVy1KaEVnbVpmbFE0dWFOZC15OHRiUnJ5YVBoUktEUmtuVlc40gHkAUFVX3lxTE5LUS00bXpnZHd2T295WUVFWjI0Yjl4empieUk0TWVLYTlacWh5NDZ0VDVTdXl0N1NpdF9TX1hjc1RzMWV2M2dSczJGT3JnbU9GQTl2STYwR0tjX2dfZlpMZGU4NjFVNVE4UFVWNDY2VHEyNVhkM1hycmh2TVdYMVdyVDMwVkVMaE5sT1VQREFJSGEzNlFiaWI4NHZoQnhLbXg0OXdRZEY2ZUFiMzlPT0lLcHozZ29vRUhPT1h3dWtWUlhMWFkwMTU2eUp6c2wxc2NfdWdrWjU1Y0szWlVlZ1hHM1hydQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOek5FbU9NRE15d1lUazEtekdTZ2pJT1Zvdzcya1d4N0NyNjR1NTJXaG5TNmxnR2JIUUoyYmZzd3ZNcnNJeWtfYnhzVVJxcl93M0Q1WVF6UHBGQjNMbUVqbmwtY2hydzVIb3U2WHZpWGRnUFI3ak1sTklFRWpDeWVZSlA3NjNaanBHc3lId3pVc1psVUZiNG9EaU85WTRNQmtZS3MweUx1VVgwOEJUMjFGemY0S3ZNMlpadHdaNGh2M2l5OXI5bTZmVGZSX0YzYTAyRmVoMndoSXBrVVlxYVdFVC1iaGgyUdIB6wFBVV95cUxQZkl3cEVQTHBVMFdNNEd6T3BhU3pDc3U0U2lpSGVzZ0Q3NllNcWFPWDUtdG40N3VtMS12S1p6VjJRZDg0MmNhdkhEMldFX21uT2kwNnl3MTlaMHV3dDlRZExySDctM2VxSjhsbk81V1pmc0hBSHlJOE9adUtwc2psQTYxblZ2OWg1WXF2dkMtYTJOaWRHa0tFVHZfMktnTnFsVU1KUGdUVmdCRFJ4aURNYVpSU01VTVdXRFFEaXVXUXNOc3Bid284Vms2VEhqLVROYmw2YWVpXzFLbENDTVJWMWI5eWxrY01pNk5N?oc=5"
       ]
     },
     {
-      "title": "Billing usage report API limited to the past 24 months",
-      "score": 15.99,
+      "title": "Bengaluru to get Rs 997.5-crore robotics and AI innovation hub near Devanahalli",
+      "score": 19.17,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/"
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWGVhUlNCOXIwWTBBOEMtLXhndzIzVjA3SF9Fak02TUY3Nk1KNkQ2T3NVb2UyblR4UDhsVkhZYkQ2WDY5YlRnWW5ORS1MZmZqWkZDSUNxVEp6YkNvUnhJcEg5RlRGN0lmcXNObWQ1M0swU0owaHRxZE9HR3NZa3E1eExtcTN3RnZ6eEEzaEwzM3d4aTVEQ3hwbzZjSlFyWjBsRzBnY204dHZ5aVRPRGU2X2dZb1l5bDR3U3RjRHpmRGZpRzc4MlhUcC0wN3F1cHRXRzBETnNWTGhoZ3F0N0NPc9IB4AFBVV95cUxOWGVhUlNCOXIwWTBBOEMtLXhndzIzVjA3SF9Fak02TUY3Nk1KNkQ2T3NVb2UyblR4UDhsVkhZYkQ2WDY5YlRnWW5ORS1MZmZqWkZDSUNxVEp6YkNvUnhJcEg5RlRGN0lmcXNObWQ1M0swU0owaHRxZE9HR3NZa3E1eExtcTN3RnZ6eEEzaEwzM3d4aTVEQ3hwbzZjSlFyWjBsRzBnY204dHZ5aVRPRGU2X2dZb1l5bDR3U3RjRHpmRGZpRzc4MlhUcC0wN3F1cHRXRzBETnNWTGhoZ3F0N0NPcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX0I5OEx6SkUwUm5TRldpejlfVjVyS0JJU05tVlJnM3gtaURiNTdlc1ctTS1qSFRqTnRKeERrLW1MTC1NeXA2Nm9TeHBNRnZaODdfd3BkYU9KSlgtVnpScjZLeUNIR2phclNtQTlJVkVSN0NTQXZoNlVVRXlwLWxzeEp5c0dVVlI2QWU2QmNZajBnTTZieFF6TF96UXppRkZhX3BoeE5rZ1R5Z3NIN21Oc0NOTGRoVm40ckVUZklKQVBPNTlqZ0xfcQ?oc=5"
       ]
     },
     {
-      "title": "Usage reports now include a user ID column",
-      "score": 15.89,
+      "title": "Momentic builds software tests that adapt as products change",
+      "score": 23.88,
       "kinds": [
+        "backlog",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/"
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ONmtzX1dhalRwRklLRVhOTTItRzRBRHNRRU1ETHZtVkE0UWZpMUpDUXJLTzhUVm8zR3U0MVlrd0NLUEs2aEFMUnBqY1BDWTQ4UnRpLV9vRlIwelFZck05UGkycXI?oc=5",
+        "https://openai.com/business/customer-stories/momentic",
+        "https://openai.com/business/customer-stories/momentic"
       ]
     },
     {
       "title": "Joint statement on transition to post-quantum cryptography",
-      "score": 21.5,
+      "score": 23.21,
       "kinds": [
         "backlog",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5",
         "https://openai.com/index/joint-statement-post-quantum-cryptography",
-        "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5"
-      ]
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "score": 19.51,
-      "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5"
-      ]
-    },
-    {
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "score": 17.35,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
-      ]
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "score": 16.86,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/index/the-demand-for-frontier-intelligence"
+        "https://openai.com/index/joint-statement-post-quantum-cryptography"
       ]
     },
     {
       "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "score": 21.95,
+      "score": 21.67,
       "kinds": [
-        "backlog",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://openai.com/business/customer-stories/leave-a-nest",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WktmQmxMTUNKcHhrN2dTZ3NVMm5FSVh3ZEN1UXFKMW0xX2lCZ1FORi1KR2dYTkRLLTBHeHl4OUp5M2FDM0p2TUlfOVV0MVJTLXVNb0xSQWhMMVFmQk4wZ3A4UXgtVGhtSFE?oc=5"
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WktmQmxMTUNKcHhrN2dTZ3NVMm5FSVh3ZEN1UXFKMW0xX2lCZ1FORi1KR2dYTkRLLTBHeHl4OUp5M2FDM0p2TUlfOVV0MVJTLXVNb0xSQWhMMVFmQk4wZ3A4UXgtVGhtSFE?oc=5",
+        "https://openai.com/business/customer-stories/leave-a-nest"
       ]
     },
     {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "score": 15.98,
+      "title": "DICV Funds ₹1 Crore in Grants for 5 Social Impact Startups through the IIM Calcutta Innovation Park Programme",
+      "score": 19.17,
       "kinds": [
-        "community"
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qSGZhSjJ4aExPblpCci1NNWN5aE9kUDdJMlRtd1NNNDA4ejE4SjFGSW9yb2hlZ1lBb092djdtaEMzYkc0SWZ3Qzd5ZUVLczZEWXVLTTVXX3BNb0VwMFJ0NUhrQ1R0YTFXODE0Q3JJckdpbU9OVHA5NXRTbWoxOUk?oc=5",
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQUhkWkQ3YWFKWE16NzB6cm1rdUxGdm5RMk9PZE9lbkUzSDRkdmhUdEtURWNONTlHZkhNZzkxZXpqcXQ5SG5UYmNIYzNzZjFFekxYRVZ5cjh4Y0NMT2JHVW9Pc0x6QlNBZHZzN0xrVjFsTHdfSGN1eUEwN1EzbC1pNmxtaGdzelNHRFBDLXFxempJVWhtazF5MHEwQXlrUlF5MkRxeXdUdFNqVTRMVm5MUzRWUk1Nbko3OHdoNWVRQ0R3RWJwZUc4dXdLUi12WnZoSTFvWWNtUENxeTlHSHI5bGZJRGRnMTA?oc=5"
+      ]
+    },
+    {
+      "title": "Lava Bold N4 Pro, Bold N4 5G, Shark 3 5G, Virat V2 Power and Virat V2 5G to launch in India soon",
+      "score": 19.41,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1BvdGhHQllTa1VfUnNxLXZJaTZFRkFsQjVaOTFSdEdMRldsMzRkNmVBR0hiUHQ2Y2otQmVteVRvYjFuRkRoY1ZPa1l0Y2w5aWRLZEhyV1NzT0VtRURBVzhlV2VvbTBYaWUtc0p1dHFzY2JQTkNTZ2YxQ3dOS042cVVpUHpGWlNtNHlhMGRYbHhuSDd1aGZLN0tnSTMxLVdsNTBXck9VRVJFUkUzNnBwM2kyU3RGclM5MG8w0gHAAUFVX3lxTE15cHoyRUJCVlZDVVJXT0Itc0Y1WDUxdVp5WU5USnEzNE55MFZYOTNkaFdRWEZISnVSbE9uTWpTZDRVaEFyU3pWTDZJQWpwMlFEY1dXaE5nODd2d2xfbmwwT2ZVVDdkdjRBTUFDYlFIRF9KZVpjTmhYTmZZV2pmaGV5cThqcDdqWE1FODEtTU9QWDlSZHRuYXd1R1NNa25LVHRDZ09KRjZfZWgxUUxSTjdrQlY0WnhoenJPaXZXNWk2WQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcDYzbVlMMzV2em56MUk1dzJsLTNnSDRJR3dUV1p5eU1ieGVtZ0c5N18tNEhqVE02TUJDQnk2YW1yaWp0Y0taenRhc01NYUlkdUJkd2U4dzBiTkJpSDcxcnY2b2kxVk43TXRJTURyYWtDRFNZTmxQQV9pbVRXY29QZ2VpR0tJc3lETGVSV0k2T2xRUVFrZE5DSU1pZzVOdlJtckhiUG9JX1dZeXBVQ2FYdWNfMXlrRldLY2NWeXR1VWhfRlhfaEE1MzlLdFVlVFJ3N2JOZ0VRNmxLUnUzTjBWSExiS25sV1p5eHB0cFpORV9CS0lOQ3fSAfsBQVVfeXFMTnNyMkluSDNNQU9hMldOSHh5aVhyVUQzU3RYQmwxa0F2TUZqSHIyTUVPMklZQ2d5MlU5Wmg4S3pEUzBDdW1kRG1xZmN3QXNfWXh1bWZMT29MX1VKWTdhanVCdjFlRXdua0U0aGgwbTdWS0ZnYWlFZXlQeEVTRm1oUWM0Z2FZWFpoeUZ2RUtRQTVBWUZBU0twZnJ3SmlvYTREajlxOWs3RDJlUFRFUC1LbnBJV014M0t3TnI0anU3SmZ0VTVpa2JSREVEZ0JXaVRGR1YxQjZhSEVHbDJReXdiaWJPdl9MX01zdENybG5GOXZSVzVCMWxBRUg4Q1U?oc=5"
+      ]
+    },
+    {
+      "title": "vivo V80 FE tipped to launch in India in new Canyon Red color - GSMArena.com news",
+      "score": 19.58,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcW82SjVEQ1hsN2tJZ3JMR1F1Q1otT1ptb0x6LVZ5Y0I1VEZNTC0zSFZnYkNkdEw5a3Q0cjZpcjBJcHRIOUNBZ01EZWVHRWNWVXh5dDhsNXJvVk9MMjEwZjFpalc4WUpMbkFaczhsOUx3M1RUMnYxUjR2d3RFdFNSYzd2VkpYT3NsMlRUQjVTWThEWklJSUNtMGx2M0loZjN5ZkJ30gGfAUFVX3lxTE0wR3R3QktVb1Vpc2lqUmU1U0ZnN211VDFSZEhEVUx1b3NiSVBpb2QzMVZ2SHJWaGJCMm04X25VX0Q0bTZnaWFfNTdMUGhqMkNMOHNpa2x5VlZFYkdZS0NJNjROcTBheUlmUTgyUm9mX2F2ejJnNFZUYTVaTExRVTBEVHphdkxHcUZ3MTFLYW5GTjZieElOS09GTTVnUVVfRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcW82SjVEQ1hsN2tJZ3JMR1F1Q1otT1ptb0x6LVZ5Y0I1VEZNTC0zSFZnYkNkdEw5a3Q0cjZpcjBJcHRIOUNBZ01EZWVHRWNWVXh5dDhsNXJvVk9MMjEwZjFpalc4WUpMbkFaczhsOUx3M1RUMnYxUjR2d3RFdFNSYzd2VkpYT3NsMlRUQjVTWThEWklJSUNtMGx2M0loZjN5ZkJ30gGfAUFVX3lxTE0wR3R3QktVb1Vpc2lqUmU1U0ZnN211VDFSZEhEVUx1b3NiSVBpb2QzMVZ2SHJWaGJCMm04X25VX0Q0bTZnaWFfNTdMUGhqMkNMOHNpa2x5VlZFYkdZS0NJNjROcTBheUlmUTgyUm9mX2F2ejJnNFZUYTVaTExRVTBEVHphdkxHcUZ3MTFLYW5GTjZieElOS09GTTVnUVVfRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiogJBVV95cUxNWU9oUFB4ZmtyUlF5c2VBaFBXUTM2ZTctdDFvMl9TZ3F1dnh2a0IxWFBhTWJjZnU4NTh6M3FBMFRJUFpFbi1KNHBMaE9Oc2F0UTRuYVU3eG9sXzZOb0M4X1VFWVlrQUlkT25oTDJHR1o1MG9BajJRSW1YVTQ1Q1RkbE5KdUNkT2UtVkRqZkR5d3pKdUVtdERkZzFQcFVKU2ZBR0NIcUdvWXp4ZHB6Mm5qTGFfT1NrS24xM3ppN2ZRS3JsdEFON3ZoaWVFT3plc24tbG9UWUJXckt0YmlFd3BQZGtWN1QwVk1ZT3paQV9BSE5qTk9vOE9HQVJHTFJSTGp4bmt2VDRuekFOYUIxei1KT2ZkNmY3V2lHcVljOE9vb3ppdw?oc=5"
+      ]
+    },
+    {
+      "title": "Watch Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
+      "score": 19.49,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZWWpOV1owOW8yNUdlVTBUVWd1MmoxVWU0STJuRWhaVDhIVll0Nk9qN3kxTjd6YUU0OFgwejR0NFQ0SnhzNy1WcU5EMXNUeFNLUVVnZWJ1VnhOUnFmbkhNUTdUcGRxQWxHMzVSTzVCNS1RMGJvb3JzUXVpWmVNZ1k?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDNKUS1IU1hwWDFCRlNYaDdZN0NzeXR6M1BRMFlvd05QTURkd1VuR1RLSV93LVFSbEhBVkZOcFZ1aVVzUkZqYmJYd0tiWUJXSmVYNnY4RW9GdGtvaXIxOE1XV19uYk1GT0NrREcySWszYUt0MkJJUzMzOEhwX1hqWGV3Um9Ec1dGSVZwc0FoMjRTdUdzTHc1eTBWdlg?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVUlJbHI4YkpBaDFuamVocnZTR2pxQmhBZDdqMmFwdTZaeHVOMF9EdFh3cVU4U3FleHctcy1FUWlUMm1LbTI3TjZuU1JHNDkxLTRNN256QmJ1YjlWajdzeWFHSmU5S0FiWUhNRG5ub3lPcTJHbHJYTTFkUmJuaTlhUy1qallYWml6OUZVR0lGUVRIVFBGUUxjZEdzRW5jYnBwSHQxd1RRbDQxX2JPdjBPOFNzTUFXZ9IBuwFBVV95cUxPOWV0ZG9YTFM2bE1MNnphMnN5YV9wdVhPQlR0WTBwcDNBdDY4djZHQk1TT0lxSGFzaHFWdWotMXlVcW93LW9IajB5b0J2Wngzb0ljeVdkQUZmZERtM2gxbjZESkwxNjNJMHl6ZE5NVGRxWTVkS2RkcFVleDJSS3Q4bGVmanh0ZkFCMEkwMHY1SUZTWGswb2pYSGI4RG15VnJwc2ZQRHgxVDlWSDRwb0ZhUXpETm1hekdXMzVn?oc=5"
       ]
     }
   ]
