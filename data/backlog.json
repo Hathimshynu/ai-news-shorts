@@ -1,69 +1,14 @@
 [
   {
-    "title": "Bringing dots to more people in ChatGPT",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5",
-    "source": "OpenAI",
-    "kind": "news",
-    "summary": " Bringing dots to more people in ChatGPT &nbsp;&nbsp; OpenAI ",
-    "country": "IN",
-    "published": "2026-12-02T14:35:41+00:00",
-    "engagement": 0,
-    "saved": "2026-12-03T11:34:28.147001+00:00"
-  },
-  {
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "source": "Hugging Face",
-    "kind": "official",
-    "summary": "",
-    "country": "GLOBAL",
-    "published": "2026-12-03T05:01:31+00:00",
-    "engagement": 0,
-    "saved": "2026-12-03T11:34:28.147001+00:00"
-  },
-  {
     "title": "Momentic builds software tests that adapt as products change",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ONmtzX1dhalRwRklLRVhOTTItRzRBRHNRRU1ETHZtVkE0UWZpMUpDUXJLTzhUVm8zR3U0MVlrd0NLUEs2aEFMUnBqY1BDWTQ4UnRpLV9vRlIwelFZck05UGkycXI?oc=5",
+    "link": "https://openai.com/business/customer-stories/momentic",
     "source": "OpenAI",
-    "kind": "news",
-    "summary": " Momentic builds software tests that adapt as products change &nbsp;&nbsp; OpenAI ",
-    "country": "IN",
-    "published": "2026-12-03T01:14:45+00:00",
+    "kind": "official",
+    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "country": "GLOBAL",
+    "published": "2026-12-02T00:00:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-03T11:34:28.147001+00:00"
-  },
-  {
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WktmQmxMTUNKcHhrN2dTZ3NVMm5FSVh3ZEN1UXFKMW0xX2lCZ1FORi1KR2dYTkRLLTBHeHl4OUp5M2FDM0p2TUlfOVV0MVJTLXVNb0xSQWhMMVFmQk4wZ3A4UXgtVGhtSFE?oc=5",
-    "source": "OpenAI",
-    "kind": "news",
-    "summary": " How Leave a Nest’s CIO caught an outdated slide with his dot &nbsp;&nbsp; OpenAI ",
-    "country": "IN",
-    "published": "2026-12-03T00:23:08+00:00",
-    "engagement": 0,
-    "saved": "2026-12-03T11:34:28.147001+00:00"
-  },
-  {
-    "title": "Anthropic To Set Up Applied Frontier AI Lab In India By Early 2027",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmxTYW5tNTN1M3VaSjFUcDl5R1Rua2t4bHFaeFE3elg3SFhJMXdsYmVlSk5fSVpIWDh0QjIxYzl2ZVNMQVFaLTZEa3p3ZHBJRGV3d1NtQmtCX21ZelplWDFtYjk3Zmktdl9VNXF6SHA3UjJRV3ZWZkRIQUlVUnNEQXAzR0VxUWROMGFGZm1WN0g3RXdWNk5pbG9WX25Ca05yTkh1VERXaUdqTnM?oc=5",
-    "source": "BW Disrupt",
-    "kind": "news",
-    "summary": " Anthropic To Set Up Applied Frontier AI Lab In India By Early 2027 &nbsp;&nbsp; BW Disrupt ",
-    "country": "IN",
-    "published": "2026-12-03T10:58:56+00:00",
-    "engagement": 0,
-    "saved": "2026-12-03T11:34:28.147001+00:00"
-  },
-  {
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5",
-    "source": "National Security Agency (NSA) (.gov)",
-    "kind": "news",
-    "summary": " NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems &nbsp;&nbsp; National Security Agency (NSA) (.gov) ",
-    "country": "IN",
-    "published": "2026-12-02T14:34:14+00:00",
-    "engagement": 0,
-    "saved": "2026-12-03T11:34:28.147001+00:00"
+    "saved": "2026-12-03T12:39:57.359784+00:00"
   },
   {
     "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
@@ -73,7 +18,62 @@
     "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "country": "GLOBAL",
     "published": "2026-12-02T18:09:07+00:00",
-    "engagement": 2711,
-    "saved": "2026-12-03T11:34:28.147001+00:00"
+    "engagement": 2888,
+    "saved": "2026-12-03T12:39:57.359784+00:00"
+  },
+  {
+    "title": "Per-model token breakdown in the AI usage REST API",
+    "link": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+    "source": "GitHub Changelog",
+    "kind": "official",
+    "summary": " You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: \n The post  Per-model token breakdown in the AI usage REST API  appeared first on  The GitHub Blog . ",
+    "country": "GLOBAL",
+    "published": "2026-12-02T18:22:05+00:00",
+    "engagement": 0,
+    "saved": "2026-12-03T12:39:57.359784+00:00"
+  },
+  {
+    "title": "Billing usage report API limited to the past 24 months",
+    "link": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+    "source": "GitHub Changelog",
+    "kind": "official",
+    "summary": " Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… \n The post  Billing usage report API limited to the past 24 months  appeared first on  The GitHub Blog . ",
+    "country": "GLOBAL",
+    "published": "2026-12-02T16:31:54+00:00",
+    "engagement": 0,
+    "saved": "2026-12-03T12:39:57.359784+00:00"
+  },
+  {
+    "title": "Usage reports now include a user ID column",
+    "link": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+    "source": "GitHub Changelog",
+    "kind": "official",
+    "summary": " Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us… \n The post  Usage reports now include a user ID column  appeared first on  The GitHub Blog . ",
+    "country": "GLOBAL",
+    "published": "2026-12-02T16:07:21+00:00",
+    "engagement": 0,
+    "saved": "2026-12-03T12:39:57.359784+00:00"
+  },
+  {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "source": "OpenAI",
+    "kind": "official",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "country": "GLOBAL",
+    "published": "2026-12-02T08:00:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-03T12:39:57.359784+00:00"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "source": "OpenAI",
+    "kind": "official",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "country": "GLOBAL",
+    "published": "2026-12-02T00:00:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-03T12:39:57.359784+00:00"
   }
 ]

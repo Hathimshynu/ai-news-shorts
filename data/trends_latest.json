@@ -1,156 +1,150 @@
 {
-  "job_id": "2026-12-03-evening-1701",
-  "chosen": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-  "reason": "GoDaddy’s integration of OpenAI’s Daybreak into everyday security lets Indian businesses boost protection with AI‑powered insights, a practical tool viewers can start using now.",
+  "job_id": "2026-12-03-evening-1802",
+  "chosen": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "reason": "VisionPsy2 showcases a sub‑1 billion‑parameter on‑device vision‑language model that lets Indian mobile users run powerful visual AI locally, cutting latency and data costs.",
   "candidates": [
     {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "score": 22.67,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE41Tjk1a1EyV3g3RWRJMHhvVl9CUmtJWjdWVnl6bVQ2bzJqUUktM0w4ZUFNVXNDN1luNEpXcUw4MHdDTjlHNjFCbE5PTEktME5Xa09vVkstZ3NTNHdSb1VvWWhkSVkwZDJNcTNV?oc=5",
-        "https://openai.com/business/customer-stories/godaddy"
-      ]
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "score": 19.77,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5",
-        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-      ]
-    },
-    {
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "score": 19.37,
+      "score": 21.11,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://huggingface.co/blog/qvac/visionpsy2-blog",
         "https://huggingface.co/blog/qvac/visionpsy2-blog"
       ]
     },
     {
       "title": "Momentic builds software tests that adapt as products change",
-      "score": 22.43,
+      "score": 22.17,
       "kinds": [
-        "news",
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ONmtzX1dhalRwRklLRVhOTTItRzRBRHNRRU1ETHZtVkE0UWZpMUpDUXJLTzhUVm8zR3U0MVlrd0NLUEs2aEFMUnBqY1BDWTQ4UnRpLV9vRlIwelFZck05UGkycXI?oc=5",
-        "https://openai.com/business/customer-stories/momentic"
-      ]
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "score": 22.21,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WktmQmxMTUNKcHhrN2dTZ3NVMm5FSVh3ZEN1UXFKMW0xX2lCZ1FORi1KR2dYTkRLLTBHeHl4OUp5M2FDM0p2TUlfOVV0MVJTLXVNb0xSQWhMMVFmQk4wZ3A4UXgtVGhtSFE?oc=5",
-        "https://openai.com/business/customer-stories/leave-a-nest"
-      ]
-    },
-    {
-      "title": "Anthropic To Set Up Applied Frontier AI Lab In India By Early 2027",
-      "score": 21.9,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmxTYW5tNTN1M3VaSjFUcDl5R1Rua2t4bHFaeFE3elg3SFhJMXdsYmVlSk5fSVpIWDh0QjIxYzl2ZVNMQVFaLTZEa3p3ZHBJRGV3d1NtQmtCX21ZelplWDFtYjk3Zmktdl9VNXF6SHA3UjJRV3ZWZkRIQUlVUnNEQXAzR0VxUWROMGFGZm1WN0g3RXdWNk5pbG9WX25Ca05yTkh1VERXaUdqTnM?oc=5",
-        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOX3VGbUNRblAtVU1NNE4zSUJLVUdoNFNKbkFoTklMbnFvRGpVYktpU2x3ZGdOQWZRSWhmX3NXS0ZHTzZna2Q5X3lJeFQybVFZLTZTd2x4YlQyUWd4c3ZDYzBXcnRZSzA0amZyeVd4X29zZzgwSlo5bHF6UUVaS3VPZU5MTjA4dkJtNlQzTkttbDRNYnhYZENPbnhjSWJmSHEyeExweG9ka0lEbEZxR0ptbVFyQ2pPNTJTN3lnckl5RXFmb3lwRUVaU2Fxb05Wd0lhbFBXN0kzY1E4RFhKWG0xSGVCR3ZTSzhhNW5xa2FSRTNTdjJHdHoxN0NNc9IBgAJBVV95cUxNZ0pFVEthX1R1X2xXTVBZYm1tZzhPWHBXeU5xWEJmaXlvTFJHZ1dXWWhPRXhKeGZweWNsSEQwbkxOajlaZzBFY0RFU0lKYS01b0pkUmJhbkdkclFZV2ZBcEJCMlh2bkg3d3NaeXBHQWgwMjB4amR5cW5rZHJ0QTFXOWdFbi1MWi1LTVdyMWhsYlFLaGpIUkg3VV9PYkQwSTBXak9lOEtYc0ExbFk1R1RjYWZnZGhfOEFpcFdOQzRWYVJwc0lzNk9VMnVMNzVSeXBDMkExckdPS3gtWUhMYU1RVmdYY2xHaF9MRW9CZHpfb25uSGg0Mnp2SFd4ZGs4YVc1?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcEZCbUlNZHV3MWM5anlMRjc1VVNZS3YxNS1zWldlUi1JZ3gwT0xLY09PZVdjdS1IOTFEeE5WU3Z0aW1RS2ZOUV91ZTRhZXctWHhwUFMzWFdTdm9RUXBLdUtxZlBRdTFYZGpkTlFfNDZaV2NxbmVKX21TTExLc3l0T0lmUlZnNWpuby1PcW40Smh0TW9GTVhZcnR5eTc5cmxrU2d0RldOcjZiYWtGa0ZCNDNBRENkOU12TWRnSEJBZGZ2UQ?oc=5"
-      ]
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "score": 21.76,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5",
-        "https://openai.com/index/joint-statement-post-quantum-cryptography"
+        "https://openai.com/business/customer-stories/momentic",
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ONmtzX1dhalRwRklLRVhOTTItRzRBRHNRRU1ETHZtVkE0UWZpMUpDUXJLTzhUVm8zR3U0MVlrd0NLUEs2aEFMUnBqY1BDWTQ4UnRpLV9vRlIwelFZck05UGkycXI?oc=5"
       ]
     },
     {
       "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "score": 19.65,
+      "score": 21.39,
       "kinds": [
+        "backlog",
         "github"
       ],
       "primary": true,
       "links": [
+        "https://github.com/wrong-nebula/forma",
         "https://github.com/wrong-nebula/forma"
       ]
     },
     {
-      "title": "Motorola Signature 27 Microsite Goes Live on Flipkart Ahead of India Launch – 50MP Sony LYTIA L910 Camera and 200MP Periscope Telephoto Lens Revealed",
-      "score": 23.35,
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "score": 16.45,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
+      ]
+    },
+    {
+      "title": "Billing usage report API limited to the past 24 months",
+      "score": 15.99,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/"
+      ]
+    },
+    {
+      "title": "Usage reports now include a user ID column",
+      "score": 15.89,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/"
+      ]
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "score": 21.5,
       "kinds": [
         "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUHl6NEI0OUxWNmVSR2hiT3pCaU1HT3A5bmw0TExyNlk0Zm9XdzhIRTRpZW9XN29Ja0JTNHdCdS13bHBvellVajVJU3FBeWZiQ2hKUlZnM1dlSW05Wlh0ZzljeVg1bW10MGhkRTJpVFRRNEhLYXhLWE9sb0w2TV95Vl9zWmczUWJFMEJWY3pBWldkTXBZRDB3STE4Ny1aWWgtYkN4Q0RkLWJnb2ZqdDlDZTFXNUk4ekl5Q2pEOWJqWG9TTXhjeElWeEpLcE90M0k5WWIyell4djBVUE1SamEya1pwejFJRWpBZVJKclVON2VGNjd5SlN5Y3FSci1iMjFfWTJFTElYMjFZaGZEemx2UURWa0tleGdoWHJ1cTZwdXdVcWJVYjZ6S2VUdnkxaktHd1BNNGZ1M2RvQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN3ZEcmFvSmtRUWp3VWZrUmZaYnhxNzNLdExFU0pJeTJxWmdMNlFCTFNNRm1FcTRISjR0dlpGblpMY0VZVmtXV2ZIYm9ITlNXdkxuOU03NE12aEMtXzVXazMwYnFNWDRSTzMxNEp3TVFfaXFfUzRHOXpTUU1lU0ZxdFVGdDN3dGx3ekd5VQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVUtZbWlwUEFRQm93S3R4YWYzWUJBZmRldkE1M3diR1NVYXJtdERfRl9ta05ydUtPTU54RkJYLXMyZ0FsMnNxeDZfM3N1d1BQc1hOMUpWcTlQUVQ0RVN5dS1TbG16a2I0enQ4UjJEODNneHdLUGlrR2UtWTZ3a3JfN1FleEFORUlMQkE5djVSaE9PdEpHUGdwTmowS0ZRcGlKZGY2NFNOMHhhTWN0Znd4bm5KTm8wZEhxbnQ5cmx1d1NhNUk?oc=5"
+        "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5"
       ]
     },
     {
-      "title": "vivo V80 FE tipped to launch in India in new Canyon Red color - GSMArena.com news",
-      "score": 20.13,
+      "title": "Bringing dots to more people in ChatGPT",
+      "score": 19.51,
       "kinds": [
-        "news"
+        "backlog",
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcW82SjVEQ1hsN2tJZ3JMR1F1Q1otT1ptb0x6LVZ5Y0I1VEZNTC0zSFZnYkNkdEw5a3Q0cjZpcjBJcHRIOUNBZ01EZWVHRWNWVXh5dDhsNXJvVk9MMjEwZjFpalc4WUpMbkFaczhsOUx3M1RUMnYxUjR2d3RFdFNSYzd2VkpYT3NsMlRUQjVTWThEWklJSUNtMGx2M0loZjN5ZkJ30gGfAUFVX3lxTE0wR3R3QktVb1Vpc2lqUmU1U0ZnN211VDFSZEhEVUx1b3NiSVBpb2QzMVZ2SHJWaGJCMm04X25VX0Q0bTZnaWFfNTdMUGhqMkNMOHNpa2x5VlZFYkdZS0NJNjROcTBheUlmUTgyUm9mX2F2ejJnNFZUYTVaTExRVTBEVHphdkxHcUZ3MTFLYW5GTjZieElOS09GTTVnUVVfRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiogJBVV95cUxNWU9oUFB4ZmtyUlF5c2VBaFBXUTM2ZTctdDFvMl9TZ3F1dnh2a0IxWFBhTWJjZnU4NTh6M3FBMFRJUFpFbi1KNHBMaE9Oc2F0UTRuYVU3eG9sXzZOb0M4X1VFWVlrQUlkT25oTDJHR1o1MG9BajJRSW1YVTQ1Q1RkbE5KdUNkT2UtVkRqZkR5d3pKdUVtdERkZzFQcFVKU2ZBR0NIcUdvWXp4ZHB6Mm5qTGFfT1NrS24xM3ppN2ZRS3JsdEFON3ZoaWVFT3plc24tbG9UWUJXckt0YmlFd3BQZGtWN1QwVk1ZT3paQV9BSE5qTk9vOE9HQVJHTFJSTGp4bmt2VDRuekFOYUIxei1KT2ZkNmY3V2lHcVljOE9vb3ppdw?oc=5"
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5"
       ]
     },
     {
-      "title": "[Exclusive] Vivo V80 FE expected to launch in India in mid-December; Canyon Red colour leaked",
-      "score": 19.98,
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "score": 17.35,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2I0VjhPcEZQZDR0WWJwTjlCT0o2cmc2ajJpZDNMcHdTMzNZWk1uMFV2RnhGdVpOYXdxRmYzaks1THZlSmI4T25aUzl5QTR2cjlrUFNodFhabDlUZDkzQUJPZUxyeVBCdU5rVS0wY1BzRkJmMDA0aVRJSl9SZm9RLW9YVUdFMVFfMHR3bGd0anJacklsRmlteDRaeGlnd9IBowFBVV95cUxOSjhDZHlkYWpqM1V4cDFvYTNKR0FRXzJMLWEzNWpoT2dMNHJtMlJMd213Uk8tNE5OdFpuYWVSdU9SY0l0ZVB0NENnSHhuNWI5aVBQTFZESkhrRGdMLUVTZHd0VTdSZVBBa1JLM3JURlVxOC0zNGttZTN2dEpyeU5uaFdVa0laVlg2N1hLaUM5QUMxRXNlSFNseUg1TWFjbHhHZDg4?oc=5",
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeVpvY0twWHRuek8wNDAyODktNlZ0ZDgwN0M2cUUtOW9RZmI1bzFPYktLOFpIZVlFdUNxUzBqSG03ZTNwbjNzc2ZrbDhUUjVXRV8xajl3cU85b0x1ejg3RDF3UmlkZDJRanVpN1c4NTVoZjN0Wk9CYkVEVDFqV0kySHdkZU1kcHhOcE8xcVQxV1h0RkVVOTBBX1FoWDMwYmt0cTZ1bF9XRmhvQ1E?oc=5"
+        "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
       ]
     },
     {
-      "title": "Lava Bold N4 Pro, Bold N4 5G, Shark 3 5G, Virat V2 Power and Virat V2 5G to launch in India soon",
-      "score": 19.95,
+      "title": "The demand for frontier intelligence",
+      "score": 16.86,
       "kinds": [
-        "news"
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://openai.com/index/the-demand-for-frontier-intelligence"
+      ]
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "score": 21.95,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://openai.com/business/customer-stories/leave-a-nest",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WktmQmxMTUNKcHhrN2dTZ3NVMm5FSVh3ZEN1UXFKMW0xX2lCZ1FORi1KR2dYTkRLLTBHeHl4OUp5M2FDM0p2TUlfOVV0MVJTLXVNb0xSQWhMMVFmQk4wZ3A4UXgtVGhtSFE?oc=5"
+      ]
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "score": 15.98,
+      "kinds": [
+        "community"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1BvdGhHQllTa1VfUnNxLXZJaTZFRkFsQjVaOTFSdEdMRldsMzRkNmVBR0hiUHQ2Y2otQmVteVRvYjFuRkRoY1ZPa1l0Y2w5aWRLZEhyV1NzT0VtRURBVzhlV2VvbTBYaWUtc0p1dHFzY2JQTkNTZ2YxQ3dOS042cVVpUHpGWlNtNHlhMGRYbHhuSDd1aGZLN0tnSTMxLVdsNTBXck9VRVJFUkUzNnBwM2kyU3RGclM5MG8w0gHAAUFVX3lxTE15cHoyRUJCVlZDVVJXT0Itc0Y1WDUxdVp5WU5USnEzNE55MFZYOTNkaFdRWEZISnVSbE9uTWpTZDRVaEFyU3pWTDZJQWpwMlFEY1dXaE5nODd2d2xfbmwwT2ZVVDdkdjRBTUFDYlFIRF9KZVpjTmhYTmZZV2pmaGV5cThqcDdqWE1FODEtTU9QWDlSZHRuYXd1R1NNa25LVHRDZ09KRjZfZWgxUUxSTjdrQlY0WnhoenJPaXZXNWk2WQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcDYzbVlMMzV2em56MUk1dzJsLTNnSDRJR3dUV1p5eU1ieGVtZ0c5N18tNEhqVE02TUJDQnk2YW1yaWp0Y0taenRhc01NYUlkdUJkd2U4dzBiTkJpSDcxcnY2b2kxVk43TXRJTURyYWtDRFNZTmxQQV9pbVRXY29QZ2VpR0tJc3lETGVSV0k2T2xRUVFrZE5DSU1pZzVOdlJtckhiUG9JX1dZeXBVQ2FYdWNfMXlrRldLY2NWeXR1VWhfRlhfaEE1MzlLdFVlVFJ3N2JOZ0VRNmxLUnUzTjBWSExiS25sV1p5eHB0cFpORV9CS0lOQ3fSAfsBQVVfeXFMTnNyMkluSDNNQU9hMldOSHh5aVhyVUQzU3RYQmwxa0F2TUZqSHIyTUVPMklZQ2d5MlU5Wmg4S3pEUzBDdW1kRG1xZmN3QXNfWXh1bWZMT29MX1VKWTdhanVCdjFlRXdua0U0aGgwbTdWS0ZnYWlFZXlQeEVTRm1oUWM0Z2FZWFpoeUZ2RUtRQTVBWUZBU0twZnJ3SmlvYTREajlxOWs3RDJlUFRFUC1LbnBJV014M0t3TnI0anU3SmZ0VTVpa2JSREVEZ0JXaVRGR1YxQjZhSEVHbDJReXdiaWJPdl9MX01zdENybG5GOXZSVzVCMWxBRUg4Q1U?oc=5"
+        "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
       ]
     }
   ]
