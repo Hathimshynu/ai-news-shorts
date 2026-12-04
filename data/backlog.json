@@ -8,29 +8,18 @@
     "country": "IN",
     "published": "2026-12-04T10:49:54+00:00",
     "engagement": 0,
-    "saved": "2026-12-04T11:34:31.292953+00:00"
+    "saved": "2026-12-04T12:37:44.676001+00:00"
   },
   {
-    "title": "Isro says NavIC positioning services restored as NVS-03 goes operational",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa1N5Z2F6ZGYya1NyZ2lkTzJyS3BucWdveC1NTFJ2WHAzX2tDMzA2ZFlwWWpEVm4wMnNfZnRwSHRkem9UN2xXd2xnTEZfcVlXaUlPRGk5QVc3MjdUQnZSR0cyN3QyV1BwTHRndVNKdzR3aUtpVUJ2ZF9fa2pYM255V1J3eFladTZyT3RRTDJlZkVIYm56cW1sdlJTQXgtanRLXzZtbUZuWWtqSzNDajVSYWtOa2s4T0xPUkh3Nm14SzhCUdIBxwFBVV95cUxNVk4ta2hwWVFiTWs0SHJMRkYxQVAzU1dTSjNHN05MUGpnNzlReFQtRE1JY3ItOWkzV0VZVS1UQjUyUGdYdi1CVWlacmdvbHNZcTM2bDBxeWlIcWlkQlNTeDBjeWw2LWFHSHFIdmdzOTA5NklYeDZoY2pidktIekFCWEprVHZrV1JUYkZ3ZVJLY2ozWmpGTUxFQzhhbnBCRl9KSTlGaHlIODBrNWs5Y0VtMWgyMnJmSksxWjByZlFLeWp1emRFbTRr?oc=5",
-    "source": "Business Standard",
-    "kind": "news",
-    "summary": " Isro says NavIC positioning services restored as NVS-03 goes operational &nbsp;&nbsp; Business Standard ",
-    "country": "IN",
-    "published": "2026-12-04T05:45:43+00:00",
-    "engagement": 0,
-    "saved": "2026-12-04T11:34:31.292953+00:00"
-  },
-  {
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "link": "https://openai.com/business/customer-stories/intuit",
-    "source": "OpenAI",
+    "title": "GitHub Copilot server-to-server authentication is now generally available",
+    "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+    "source": "GitHub Changelog",
     "kind": "official",
-    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "summary": " Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… \n The post  GitHub Copilot server-to-server authentication is now generally available  appeared first on  The GitHub Blog . ",
     "country": "GLOBAL",
-    "published": "2026-12-03T14:00:00+00:00",
+    "published": "2026-12-04T01:29:34+00:00",
     "engagement": 0,
-    "saved": "2026-12-04T11:34:31.292953+00:00"
+    "saved": "2026-12-04T12:37:44.676001+00:00"
   },
   {
     "title": "The latest AI news we announced in November 2026",
@@ -41,18 +30,29 @@
     "country": "IN",
     "published": "2026-12-03T22:02:14+00:00",
     "engagement": 0,
-    "saved": "2026-12-04T11:34:31.292953+00:00"
+    "saved": "2026-12-04T12:37:44.676001+00:00"
   },
   {
-    "title": "Jitendra Singh Lauds ISRO as India’s Indigenous Navigation System Becomes Fully Operational",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZTlEZW9fUkZmTE16TjJIUzktSlVoOTdrZ09EZVVxV0c4OG1JRWxlRlB2X0E0UlFDd3BlY0wtMkNDS2hVYjNXWFJfOXZ6QjE0NjNJcEppR2NEczg4LXFDWHVpTDRfSkx1MWtsU2dVZ0ZIbFJVaVo0SUtyVXhaWjI0QjlXb1pTVko4WTNwaWVOa2hEMDhINWtOd2xYTlk0aHZlcVJfN3hJRGg0ZnRZYjVvQXNfSERVQ0lfZGNmVkhtMEpoZw?oc=5",
-    "source": "Open Magazine",
-    "kind": "news",
-    "summary": " Jitendra Singh Lauds ISRO as India’s Indigenous Navigation System Becomes Fully Operational &nbsp;&nbsp; Open Magazine ",
-    "country": "IN",
-    "published": "2026-12-04T09:51:14+00:00",
+    "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+    "link": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+    "source": "GitHub Changelog",
+    "kind": "official",
+    "summary": " CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… \n The post  CodeQL 2.27.5/6 improves precision and updates bundled JDK  appeared first on  The GitHub Blog . ",
+    "country": "GLOBAL",
+    "published": "2026-12-04T09:57:29+00:00",
     "engagement": 0,
-    "saved": "2026-12-04T11:34:31.292953+00:00"
+    "saved": "2026-12-04T12:37:44.676001+00:00"
+  },
+  {
+    "title": "Pull request Overview updates for comments and reviews",
+    "link": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+    "source": "GitHub Changelog",
+    "kind": "official",
+    "summary": " You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. \n The post  Pull request Overview updates for comments and reviews  appeared first on  The GitHub Blog . ",
+    "country": "GLOBAL",
+    "published": "2026-12-04T00:30:02+00:00",
+    "engagement": 0,
+    "saved": "2026-12-04T12:37:44.676001+00:00"
   },
   {
     "title": "Lava Upcoming Phones: Bold N4 Pro, Bold N4 5G, Shark 3 5G and Virat V2 Launch Dates and Specs",
@@ -63,17 +63,17 @@
     "country": "IN",
     "published": "2026-12-03T12:42:33+00:00",
     "engagement": 0,
-    "saved": "2026-12-04T11:34:31.292953+00:00"
+    "saved": "2026-12-04T12:37:44.676001+00:00"
   },
   {
-    "title": "Momentic builds software tests that adapt as products change",
-    "link": "https://openai.com/business/customer-stories/momentic",
-    "source": "OpenAI",
-    "kind": "official",
-    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-    "country": "GLOBAL",
-    "published": "2026-12-02T00:00:00+00:00",
+    "title": "How to Stay Ahead of Cybersecurity Threats",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWE9zUklMU3k5UkVnemFPeDB0QWI4dzNkR1BGZUNZN0hYVWlpWWlnWklPU3k1SnVyaDZfRFlqYWJ3R09vSTFZNE83cW5ISnRUX094YU94enpNMDRuaWl5YWNzQ0d2cTFzN0gyQTlzT0pVN1RYLVV0a0hRdjNZZWJ2eVl1ZEFubUYzWjlYYlYyWENHOVhJbnVDMDFUcFVlMDFQTXpvcm5HU18?oc=5",
+    "source": "Clarivate",
+    "kind": "news",
+    "summary": " How to Stay Ahead of Cybersecurity Threats &nbsp;&nbsp; Clarivate ",
+    "country": "IN",
+    "published": "2026-12-03T20:03:40+00:00",
     "engagement": 0,
-    "saved": "2026-12-04T11:34:31.292953+00:00"
+    "saved": "2026-12-04T12:37:44.676001+00:00"
   }
 ]
