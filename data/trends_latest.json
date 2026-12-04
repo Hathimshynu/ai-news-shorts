@@ -1,22 +1,74 @@
 {
-  "job_id": "2026-12-05-morning-0121",
-  "chosen": "Ash: a leading Physical AI model built for the edge",
-  "reason": "Physical AI models for edge devices mark an exciting evolution toward real-world robotics and local intelligence without relying on cloud connectivity.",
+  "job_id": "2026-12-05-morning-0238",
+  "chosen": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "reason": "OpenAI and Intuit collaborating on NightFalcon introduces critical security infrastructure for autonomous AI workflows, which is vital as multi-agent systems become mainstream.",
   "candidates": [
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "score": 19.91,
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "score": 26.88,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxONmFLaUMzcUU4WHVVVmo2UHY3LXJ2YWd2SkVoQ2Fvc1ZiUnVpUUt5S0NldV9qOTV4WUpWdGZnZ1dKSkRBeUVEaUs2ZWVoVTk2NHNvSE9lZlBpcEhWYXN4Q2gyLXRvUGs0ZVBENDFNX1BlbTZUOVMyWkp3UFdSaWpGZVgyRzNRdEhibkZZVGdXN2pvSEwzNkZwMlRWY1Y?oc=5",
+        "https://openai.com/business/customer-stories/intuit"
+      ]
+    },
+    {
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "score": 20.94,
       "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
-        "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+      ]
+    },
+    {
+      "title": "India Asks Aadhaar, UPI Operator NPCI to Upgrade Encryption Against AI Threat",
+      "score": 19.46,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGhDYk10ZnNucVV3OHBCOTh2eXNDTXpPSjdaTU9aSE9uTlFzeEFLTHRHTHZpYmRBRVZCMDJWWlhnNnI5LV96emhRUk5EY0tlYjUyZ0x4RFJ6WG1JSmdNbkZQTXBqbVFWOE5PeWxDanhNcUxYSU4xSGttOWcyYWNtRk1FZENzaUFIZFRaWjEtWVFkSVYtc1ZaendaLWVCLXdOOTBITDhXOW44cVBORmw0MmJiYw?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGhDYk10ZnNucVV3OHBCOTh2eXNDTXpPSjdaTU9aSE9uTlFzeEFLTHRHTHZpYmRBRVZCMDJWWlhnNnI5LV96emhRUk5EY0tlYjUyZ0x4RFJ6WG1JSmdNbkZQTXBqbVFWOE5PeWxDanhNcUxYSU4xSGttOWcyYWNtRk1FZENzaUFIZFRaWjEtWVFkSVYtc1ZaendaLWVCLXdOOTBITDhXOW44cVBORmw0MmJiYw?oc=5"
+      ]
+    },
+    {
+      "title": "India has edge in physical AI, must build indigenous robotics: MeitY Secretary S Krishnan",
+      "score": 18.5,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYU1YMElVMkd5ZlhwZlVLYUdXV0U2RHF5VUZVc1RlbWdLWjdsVEtBZUdPYjlPSTZySDJHRG5DUGk0MjhIM3kzUnBkSDEyMnRUdnBkWllkcjRkTmc0NWdpODBDVmcwLTZUY0FPVlM0bUE2WnpZLXY0T1Fkc092RmNVSUhETWVEN1hlb0gwR0NUUzFTSU1CWFMwN003WmxBUDNCRG4wMW9kQy02Wk1mVUFtZmZGNFNtZGNSVTlyS1h1eXptZmwwcUprSVpKTjlIUVFmak94QTFrMzl6M2picV83SnU4WkpqQ21NTnpBVdIB7AFBVV95cUxPYU1YMElVMkd5ZlhwZlVLYUdXV0U2RHF5VUZVc1RlbWdLWjdsVEtBZUdPYjlPSTZySDJHRG5DUGk0MjhIM3kzUnBkSDEyMnRUdnBkWllkcjRkTmc0NWdpODBDVmcwLTZUY0FPVlM0bUE2WnpZLXY0T1Fkc092RmNVSUhETWVEN1hlb0gwR0NUUzFTSU1CWFMwN003WmxBUDNCRG4wMW9kQy02Wk1mVUFtZmZGNFNtZGNSVTlyS1h1eXptZmwwcUprSVpKTjlIUVFmak94QTFrMzl6M2picV83SnU4WkpqQ21NTnpBVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYU1YMElVMkd5ZlhwZlVLYUdXV0U2RHF5VUZVc1RlbWdLWjdsVEtBZUdPYjlPSTZySDJHRG5DUGk0MjhIM3kzUnBkSDEyMnRUdnBkWllkcjRkTmc0NWdpODBDVmcwLTZUY0FPVlM0bUE2WnpZLXY0T1Fkc092RmNVSUhETWVEN1hlb0gwR0NUUzFTSU1CWFMwN003WmxBUDNCRG4wMW9kQy02Wk1mVUFtZmZGNFNtZGNSVTlyS1h1eXptZmwwcUprSVpKTjlIUVFmak94QTFrMzl6M2picV83SnU4WkpqQ21NTnpBVdIB7AFBVV95cUxPYU1YMElVMkd5ZlhwZlVLYUdXV0U2RHF5VUZVc1RlbWdLWjdsVEtBZUdPYjlPSTZySDJHRG5DUGk0MjhIM3kzUnBkSDEyMnRUdnBkWllkcjRkTmc0NWdpODBDVmcwLTZUY0FPVlM0bUE2WnpZLXY0T1Fkc092RmNVSUhETWVEN1hlb0gwR0NUUzFTSU1CWFMwN003WmxBUDNCRG4wMW9kQy02Wk1mVUFtZmZGNFNtZGNSVTlyS1h1eXptZmwwcUprSVpKTjlIUVFmak94QTFrMzl6M2picV83SnU4WkpqQ21NTnpBVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMHRzVUlFR1hIc2UzMWNud01MUmwwZ1NhMHhadUxLQXhWbGtTTFdyc1VLT1BOMEJEODZod1hocUNsNHlnVTA3SEVKVkF6ZWJlUnRxQzNYMFU2U1U4LXp1VkdaQTNWWE90ZUdFRk1tcTBuWXBYcU1jaEN0TzVrQjR2eDgwTUdmWk5WRXlBQWFpTjF5aHl3WVFWLXhyblRHa2pDR3o5SzFPSk1EVlotZDNVdlo0eEFWWWpIcm40R01DQ09HLVZRQ2RySTRYVE5BU2thdUk1X1BHUVlPVERlUmNqRG5NM0dvT03SAecBQVVfeXFMUDB0c1VJRUdYSHNlMzFjbndNTFJsMGdTYTB4WnVMS0F4VmxrU0xXcnNVS09QTjBCRDg2aHdYaHFDbDR5Z1UwN0hFSlZBemViZVJ0cUMzWDBVNlNVOC16dVZHWkEzVlhPdGVHRUZNbXEwbllwWHFNY2hDdE81a0I0dng4ME1HZlpOVkV5QUFhaU4xeWh5d1lRVi14cm5UR2tqQ0d6OUsxT0pNRFZaLWQzVXZaNHhBVllqSHJuNEdNQ0NPRy1WUUNkckk0WFROQVNrYXVJNV9QR1FZT1REZVJjakRuTTNHb09N?oc=5"
+      ]
+    },
+    {
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "score": 18.09,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+        "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
       ]
     },
     {
       "title": "The latest AI news we announced in November 2026",
-      "score": 23.54,
+      "score": 23.22,
       "kinds": [
         "backlog",
         "news",
@@ -30,94 +82,60 @@
       ]
     },
     {
-      "title": "India Asks Aadhaar, UPI Operator NPCI to Upgrade Encryption Against AI Threat",
-      "score": 17.79,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGhDYk10ZnNucVV3OHBCOTh2eXNDTXpPSjdaTU9aSE9uTlFzeEFLTHRHTHZpYmRBRVZCMDJWWlhnNnI5LV96emhRUk5EY0tlYjUyZ0x4RFJ6WG1JSmdNbkZQTXBqbVFWOE5PeWxDanhNcUxYSU4xSGttOWcyYWNtRk1FZENzaUFIZFRaWjEtWVFkSVYtc1ZaendaLWVCLXdOOTBITDhXOW44cVBORmw0MmJiYw?oc=5"
-      ]
-    },
-    {
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "score": 18.41,
+      "title": "Repository code coverage view is now in public preview",
+      "score": 22.24,
       "kinds": [
         "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-        "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
-      ]
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "score": 20.04,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/index/expanding-ai-access-california-government"
-      ]
-    },
-    {
-      "title": "Repository code coverage view is now in public preview",
-      "score": 20.56,
-      "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
         "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
-        "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
+        "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+        "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/"
       ]
     },
     {
-      "title": "Pull request Overview updates for comments and reviews",
-      "score": 18.16,
+      "title": "Expanding AI access for California’s public servants",
+      "score": 21.71,
       "kinds": [
         "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
-        "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/"
+        "https://openai.com/index/expanding-ai-access-california-government",
+        "https://openai.com/index/expanding-ai-access-california-government"
       ]
     },
     {
-      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "score": 20.52,
-      "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
-        "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
-      ]
-    },
-    {
-      "title": "Lava to launch Bold N4 5G and Bold N4 Pro 4G smartphones on December 9",
-      "score": 19.3,
+      "title": "Only 6% of India’s new tech startups are profitable despite $88 bn funding: Report",
+      "score": 18.69,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lVHgyaFNzM3d0djdUY2lXWTVHbGpHNlN0Vi1iQ1RMUnFhOXlpT0FuSVI2cXZrVTNyM1I0VlRQZDFRZlVrY2I4UGtMZjlHNzU1QzV6ajkzVUVxdG4zZmRVYWcwX3hIbEFqbEE?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZEFJb0FlQnRBeHhmRHVqbXMyNmJJVkVxSzZfcG83SFJGWGZaNkJpVWdyN3dJVXB0Zzlfb2ZaX0RGVHByLXB0QWctbGx3TzJMVS1LRW03M2xGaXM2QVEzZE9TM3NSOHlZTUpyZG5kQW50VkJGTXgyZlZFa3VhSDliaVdGS0dpUDVOaklKMHlOWHRiR2doeVRFalkyNS1KejNUWmdaSnNreVEtQ0tySWdqTDdIY3d5dzQybDdSd1ZsaVUycmFCbEotOHN4SmNjbm9zMjhLX3V4bFZkWEJqWmVNS3A2dERWdHJRR3NPQzZvcVI3aDlHd1hyMGtiRVFiaVc0ZzJXWFBBQ2pQWkE2bHVya2RwcWZMWjZPOXdIdXhDWktKd1ZMbjZzamNmZWhVNUhVTzI3NmVBVGtaVTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0hISm9LTzlQc01FVi02ang2T2NPZXZtMzlhTEwwWkxYTUg2UDJTMHRXcHVpSVpyc3YzUDczUEg1WDY4bEM5cjJSXzVPSThIb0p0NjdWcFF0aG1PZE9WaTJpU2RLX0ZFa1pjVXdlNHlNNXhKSVR0aG5MRk1sRVQ4RThaQU5SNkhzSVE3ZVFDWHBRYl9PTFVud2RvUTNzTHc3Q09MZzE0T29mQXhEZGxyYVRLamVxUTY2LVZ0QmtpU1U3TE1kMnYyQXZKM0xKMzJXNFE?oc=5"
+        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSVdLSUFEZjgxTHQ1c0hlR1JfOFhLcklsVlQ0UE01VjJQOTBQUjhtSDFGQjBzODViQUJrUjVOQ2kyVFB3UHdnVXJtcF9UdzJJSVc1bXJQSHFyMDA5ZWZiTkdrUG4wMjZ2cVlXeTFiWXpCcjJxdm9CWXR3SEtPN1IzWmNEMW1EM2NwbGswaFRSZFc0UFZoUWlyd0VoeExId3FxXzhvRFkwdlNGYW1WZkJJNXp5Rm96UGwzcm45S0UxdGhqeHJVQlphOHFjMTh1bnRsU2FUMjlJYW45ZF93WHBjTFJDVzNFUXVKT2tVeTRFd3ZoQlBqREo40gH8AUFVX3lxTE5qWC00WHhoVW51RDQtMTBpckFKaGoyZzJ6emZENHoxXy1OVENUamdXQkNuWGZvOHZaVVFWQWUzNVVqTklENkpTeWtydFJGZko1MjdFNUxXWXVLUG9iNS1NSHZZLXI1TEZXNGN4NEhER1YzVmZFblJuVXB3Vm5zSlV4MFpGLVdyV3NaQU1kTXYtM3c1Um4za2RhZDdieDY3Wnl2VHc1ZTh6VHV3LTVqaGNZSHFGN2NfVnRtM2NlcTgwd0hzRDktUm02Mk1CbVlvS3RrWU1BYjNUd1d5cXQxRmpDV1hLU2k2TE5HY1NnQnVBQWZhbnVZYWNxMldGUg?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWlsVC1MU1dxRXNzZFBvVUNWTG9fdWhLTUxhUkdrNXBHRXJ3UlhjbHNYUi1wb0pjYTVQVEFIcHEwOE1TYVoxYnp0R2JLaWlHLWpJZ1VoT2dVM2w2WlQ0QWJRYWlwSzhNdGJGU3VfeXU5ZW9SMmtJM09IY2E3RzJNaWhkVmlhXzQ3eTRQNHI4WjF3Q3RyZUJyekVCSEc2T1l4QmFhUnQ0QWRBY0dUaFBEUVBB?oc=5"
+      ]
+    },
+    {
+      "title": "Top MarTech News From the Week of December 4th: Updates from Salesforce, Amazon, ZoomInfo, and More",
+      "score": 19.9,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ19kdGI1M1dfOWtFc2ZIVzd5aDVCUXA4YTZfS0ZnT1p4NGJiQk5nSVBJclVmTV8zd3JVOUY3OTQ4UkFUQmthQTdzcVZaeTdKTEFEdGUyY0hNSk4yWWJ4dzlBQmUxOW1SWDM5ZlBXZG9jNkFyMTAxUWZFNkRFdnpYdmk1dGVMSlRUb2o1eGJlUnN6YjJB?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ19kdGI1M1dfOWtFc2ZIVzd5aDVCUXA4YTZfS0ZnT1p4NGJiQk5nSVBJclVmTV8zd3JVOUY3OTQ4UkFUQmthQTdzcVZaeTdKTEFEdGUyY0hNSk4yWWJ4dzlBQmUxOW1SWDM5ZlBXZG9jNkFyMTAxUWZFNkRFdnpYdmk1dGVMSlRUb2o1eGJlUnN6YjJB?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ19kdGI1M1dfOWtFc2ZIVzd5aDVCUXA4YTZfS0ZnT1p4NGJiQk5nSVBJclVmTV8zd3JVOUY3OTQ4UkFUQmthQTdzcVZaeTdKTEFEdGUyY0hNSk4yWWJ4dzlBQmUxOW1SWDM5ZlBXZG9jNkFyMTAxUWZFNkRFdnpYdmk1dGVMSlRUb2o1eGJlUnN6YjJB?oc=5"
       ]
     },
     {
       "title": "Lava Bold N4 5G And Bold N4 Pro India Launch Date Confirmed: What Buyers Can Expect",
-      "score": 19.07,
+      "score": 18.74,
       "kinds": [
         "news"
       ],
@@ -128,29 +146,16 @@
       ]
     },
     {
-      "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes: Report",
-      "score": 17.83,
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "score": 20.2,
       "kinds": [
-        "news"
+        "backlog",
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYTBLb3I0Ulc5MkxGakVPTThLMm1sVEhKMWFaRXVWVDhaRUhZQllzMHFlWWZsbEI2X2pzWmRZVzVlcnRYUkExYlZwTDlKaGNXQU14aXVEelZRdFR0QnhPZ3BNR28wMzd2dUxqT0JfS0djWEg5RGxvZkJyVFNoSExOZlpqcEJQN3dyOWUzYnN1Q3V3QVNBV1FXa1JGOUxTMkZJRjBiMXp2UTQwY25rbnlQSVFfdG40UzhRSDQzU3FOdUI?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yYnJvOXdrYVFEX0RheGh5VjF4b2tyU2hOQW9oVHk3Y1RxZm42bFBBNlpGZjllZGlLRG5MRGRtTk9sRzVYUllUQTRUbjBKX3dFenlTc3NKUjRiQnpZY1NXdENlODltVW1oX0FhTnBwTGs1bTd3cEE?oc=5"
-      ]
-    },
-    {
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "score": 19.87,
-      "kinds": [
-        "community",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWtwQnVkMDYwdFo5a3VPN3ZkR25rMUxyMTFYOUR5Vk9IMVNwaUF0RGlnWHc2MEgyc2VpVnlpUTJFaWxCeldSVFFid3pxbzZFamJ2TnIzbFBhVW8wVVNQdjN0X0FUTXNNd3FLVTFuZ1pzZUx5QVdodHlhNlRObkVPekl5MldyY2VkeTJOUzlPX0VEb2RkdHVscElrSQ?oc=5",
-        "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+        "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+        "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
       ]
     }
   ]
