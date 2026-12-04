@@ -1,162 +1,160 @@
 {
-  "job_id": "2026-12-03-evening-2049",
-  "chosen": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-  "reason": "",
+  "job_id": "2026-12-04-evening-1701",
+  "chosen": "Introducing mid-conversation instructions in the Gemini API",
+  "reason": "Google has introduced mid-conversation instructions to the Gemini API, giving developers dynamic, real-time control over AI responses without resetting context.",
   "candidates": [
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "score": 24.67,
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "score": 22.71,
       "kinds": [
         "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWUm1xaGt3UV9iUUV0azVTSlFvTXBEWkFWcFVOS0RmblJBTDEwZVFLT3BpUUp4ZmNHcEowSXdEQlByVGlFU29DOTlnV0hubk5HenJXYjBOYWluTFhLZzFfalpR?oc=5",
-        "https://openai.com/business/customer-stories/intuit"
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmNUM0VoZXBMZTAxT2tycjJkZmM1c29YRGVkTkFCemJUWTJXalNxNFh0aDFHZ2o5c09RZHc1ZFp4TF9OLVpPQzBaVWZsLUdCMnhVT0FnWEd3NjFzNVBORHVZTTFKTkU1LWZCVHlEcGxjUWdwS0pfYU90Rk11aXVHUURlMkZZVEotbzV5bDctWEh5a2VkOHZXbDBmelJZVUd3Wk1FMw?oc=5",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
       ]
     },
     {
-      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "score": 20.71,
+      "title": "OpenAI expands Dots to ChatGPT Plus users worldwide, adds new features & integrations",
+      "score": 21.82,
+      "kinds": [
+        "launch",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMk1xWG8wcmxrbkpFbUsyY0VkdkYxQTh2QXF3ZENJVl9ZMkJpTEVBdUsxWUJ5MGMtSXg5ZkJrcnNHUGhQNjh0RV9lS3FqQzNQSW5BenhqRFlqRThkSFZ4SmhETG4yRHhZMWpFUHRqXzFhOTdwSzFoSTVuZ0l6TzBiWjNZTGpqSXZyR0tlbEFCVEJlcGhkN3daSW1IOEpXYWlUckRtU0h0LVp3SndKRi1ZYVhidmZRWXJERFHSAboBQVVfeXFMTzJNcVhvMHJsa25KRW1LMmNFZHZGMUE4dkFxd2RDSVZfWTJCaUxFQXVLMVlCeTBjLUl4OWZCa3JzR1BoUDY4dEVfZUtxakMzUEluQXp4akRZakU4ZEhWeEpoRExuMkR4WTFqRVB0al8xYTk3cEsxaEk1bmdJek8wYlozWUxqakl2ckdLZWxBQlRCZXBoZDd3WkltSDhKV2FpVHJEbVNIdC1ad0p3SkYtWWFYYnZmUVlyRERR?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWFQZmIwd1NiZi1sdXpUVlJHaEZhWGhOYjBNdDM5aHJ2TWFEckpYaDE4SGh3QTdRMUVBUUZKS3l2V2tkMW9keGF2ZjlOaU1tc3VwV0E1NmFTWDhCR1B1VE5Yb3g1MWdsb3ltQ1RJLTE1NjJIVzJwVHJ3ZTZObDl5TWFoZmFXLTFYOXpkZ2V4bkJWc2pJOVBMOGpOc2ZpTm9XYWJMUmJudHNMQUNmMzUwV25WZXQwVUk?oc=5",
+        "https://www.producthunt.com/products/dots-by-openai"
+      ]
+    },
+    {
+      "title": "Isro says NavIC positioning services restored as NVS-03 goes operational",
+      "score": 23.86,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa1N5Z2F6ZGYya1NyZ2lkTzJyS3BucWdveC1NTFJ2WHAzX2tDMzA2ZFlwWWpEVm4wMnNfZnRwSHRkem9UN2xXd2xnTEZfcVlXaUlPRGk5QVc3MjdUQnZSR0cyN3QyV1BwTHRndVNKdzR3aUtpVUJ2ZF9fa2pYM255V1J3eFladTZyT3RRTDJlZkVIYm56cW1sdlJTQXgtanRLXzZtbUZuWWtqSzNDajVSYWtOa2s4T0xPUkh3Nm14SzhCUdIBxwFBVV95cUxNVk4ta2hwWVFiTWs0SHJMRkYxQVAzU1dTSjNHN05MUGpnNzlReFQtRE1JY3ItOWkzV0VZVS1UQjUyUGdYdi1CVWlacmdvbHNZcTM2bDBxeWlIcWlkQlNTeDBjeWw2LWFHSHFIdmdzOTA5NklYeDZoY2pidktIekFCWEprVHZrV1JUYkZ3ZVJLY2ozWmpGTUxFQzhhbnBCRl9KSTlGaHlIODBrNWs5Y0VtMWgyMnJmSksxWjByZlFLeWp1emRFbTRr?oc=5",
+        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb29yX1BMNXhPTkFUQXFDaW56cHRZNzd4QU85cHhlVnNjSUhVZWRVdVdYUklqTXVrNVFhaENmd20tN0UwMURZVEduMktCTDMxd2I1eTFfck16RjlzMVZkTTZtcGRpY3pJa2RIbjhGdnlLaXlSQ1BqVENOaTBJa3ZoUnFsX0NBRG10ampLcldvZFkxSlFTdmRGWHRTazJhTV9nRU03dFVtM0NmNnJPYll4MzEzbHVXTzNHWVUyVTRvTGJRTmY3Zjd0QXM2MkhtcTFXVG0yUEltb21ZZndSTHhVb296eDduSGx6elNIMdIB8gFBVV95cUxNN0lDTldUc0FNOUVUWnZZcGtrYVd3YnJQNHFHcXBsZHowVUI2RWJtb3hYd3NORGxEbW51NzEtS05mMko0b0pLOHlXU0hoZk9lSWVzM2w3QmpvS3Z1S2xyOUN5UGVrWHBQeU9DUFRSeEJuZEVNZVAwb1daanc2UHdJRHdoa3p1U1hEc3VDM0ZlLXpJbWRGSjl2Rkp2amtOb0xNNi1BRHNWTTBEWGY5b0JfTFZLdjhLVkdNWUhHUGgwbW55WjJDY0lPWWpweTZCV1l4cGl2S0tidS0ybzRIa21kMFo3dElKeFVwNXFMeWNsdzBLdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHh4Rzd2T0Z3UVlrRVBoQUFjRkRFMmQxbURMalhqdzBVTk1YamRVTVRHYXJPTk5pWUFMM2JDd2E3VWlsOEpnQ0dPSGZSUGlhY0RoVzRlOWw4Q0dNUEdZeW43eElzZG8yUnN3YjRZaS1acWR6ZTctZmZyNExabzVtbjNhekNIUTlyQ1NWXzFOeTdIV09YY21XM2ktSUJiLTU5bkZqTm1sc2pHamZnNHQ4UGtTX1F3c0pVLTBxLW9nZW42ZXfSAcgBQVVfeXFMUGVaS2lsMTVVWnMydHpSRENHT2tadnFPYk5DWmh2NGJ2THVMV3dxZFBPcFVabGVvMnItaTlxQ2l2N0hjSVpaZXk5dDJCWTB5RG54dHU0YVYydkk2Z19tVEM5aVJnNlNBLXFPMlBpZEJTRmNUX3N1TWJUQ1Z6eW15SjI2YkxMXzUtQ1hiSi04MGtsc1d4OGh6NV9qbVdqdmJyVGR0NUsyWWRlUlJlOVJad2lLTGo1cmhFdWNUNUhQeGdlTk4xNXJ5XzU?oc=5"
+      ]
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "score": 19.62,
       "kinds": [
         "backlog",
-        "github"
+        "official"
       ],
       "primary": true,
       "links": [
-        "https://github.com/wrong-nebula/forma",
-        "https://github.com/wrong-nebula/forma"
+        "https://openai.com/business/customer-stories/intuit",
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWUm1xaGt3UV9iUUV0azVTSlFvTXBEWkFWcFVOS0RmblJBTDEwZVFLT3BpUUp4ZmNHcEowSXdEQlByVGlFU29DOTlnV0hubk5HenJXYjBOYWluTFhLZzFfalpR?oc=5"
+      ]
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "score": 23.63,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd09TXzl1bGkzcEtsZGdwa0FJTUljd1NwYVJmZ2FVMmhkRFJOUEZWVkxBcDlvVGotWms0VllGUWs3dHpNMGUtZmZuSjVsdE9wUXpHYVQtc3B6SUllLVlGMGtsWVNiSEpORks1MWtUQkZ4LVJNYnIxRDViNEZwTWN2VUhPQk5iNWR4aThUcA?oc=5",
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+      ]
+    },
+    {
+      "title": "Jitendra Singh Lauds ISRO as India’s Indigenous Navigation System Becomes Fully Operational",
+      "score": 19.71,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZTlEZW9fUkZmTE16TjJIUzktSlVoOTdrZ09EZVVxV0c4OG1JRWxlRlB2X0E0UlFDd3BlY0wtMkNDS2hVYjNXWFJfOXZ6QjE0NjNJcEppR2NEczg4LXFDWHVpTDRfSkx1MWtsU2dVZ0ZIbFJVaVo0SUtyVXhaWjI0QjlXb1pTVko4WTNwaWVOa2hEMDhINWtOd2xYTlk0aHZlcVJfN3hJRGg0ZnRZYjVvQXNfSERVQ0lfZGNmVkhtMEpoZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNclphZ184WURWMW1JS1NYZHBmUGczcUY2WUhQeU1maVhYQnJDbWdlYlZiaWQ1RjV1TXphdk1pa2tBZS1ENXlOSm01TTB6TG9xVThfVW91N0VtVzFOa1RKYkRITE5SVGJUZ3g1Y0FqbkRNXzBlZF8tcG9ITHkxWDJwOEZjYTJ5UjdrS3h0WmdlbGFPMXdudFZicjZueVQwcXdZbjY0TWVTVDNKTElaNDluWjB5SlVfcVR5M2Q4UHpWdnFPaEY4M29kbzVuN21UOW1lb3Ztb2pyYmYtZnRwZXpwc1ZvejNyN0duQkhVU2lTRGx5TWFjM1EzTGZ2dFk?oc=5"
+      ]
+    },
+    {
+      "title": "Lava Upcoming Phones: Bold N4 Pro, Bold N4 5G, Shark 3 5G and Virat V2 Launch Dates and Specs",
+      "score": 24.62,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzU0VLXzB5dUo4Y0JRZzFrWHljTlJINUtCdko2aEZKSWs0TnhqNnFZaTdMYVhhbVQ1NGhCUmZ1cDFEUzFCYXdOaFFzaXpjSkI3S1lXYWlZbXI0MFo5NUHSAV5BVV95cUxQc1NFS18weXVKOGNCUWcxa1h5Y05SSDVLQnZKNmhGSklrNE54ajZxWWk3TGFYYW1UNTRoQlJmdXAxRFMxQmF3TmhRc2l6Y0pCN0tZV2FpWW1yNDBaOTVB?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZEFJb0FlQnRBeHhmRHVqbXMyNmJJVkVxSzZfcG83SFJGWGZaNkJpVWdyN3dJVXB0Zzlfb2ZaX0RGVHByLXB0QWctbGx3TzJMVS1LRW03M2xGaXM2QVEzZE9TM3NSOHlZTUpyZG5kQW50VkJGTXgyZlZFa3VhSDliaVdGS0dpUDVOaklKMHlOWHRiR2doeVRFalkyNS1KejNUWmdaSnNreVEtQ0tySWdqTDdIY3d5dzQybDdSd1ZsaVUycmFCbEotOHN4SmNjbm9zMjhLX3V4bFZkWEJqWmVNS3A2dERWdHJRR3NPQzZvcVI3aDlHd1hyMGtiRVFiaVc0ZzJXWFBBQ2pQWkE2bHVya2RwcWZMWjZPOXdIdXhDWktKd1ZMbjZzamNmZWhVNUhVTzI3NmVBVGtaVTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0hISm9LTzlQc01FVi02ang2T2NPZXZtMzlhTEwwWkxYTUg2UDJTMHRXcHVpSVpyc3YzUDczUEg1WDY4bEM5cjJSXzVPSThIb0p0NjdWcFF0aG1PZE9WaTJpU2RLX0ZFa1pjVXdlNHlNNXhKSVR0aG5MRk1sRVQ4RThaQU5SNkhzSVE3ZVFDWHBRYl9PTFVud2RvUTNzTHc3Q09MZzE0T29mQXhEZGxyYVRLamVxUTY2LVZ0QmtpU1U3TE1kMnYyQXZKM0xKMzJXNFE?oc=5"
       ]
     },
     {
       "title": "Momentic builds software tests that adapt as products change",
-      "score": 23.48,
+      "score": 19.0,
       "kinds": [
         "backlog",
-        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ONmtzX1dhalRwRklLRVhOTTItRzRBRHNRRU1ETHZtVkE0UWZpMUpDUXJLTzhUVm8zR3U0MVlrd0NLUEs2aEFMUnBqY1BDWTQ4UnRpLV9vRlIwelFZck05UGkycXI?oc=5",
         "https://openai.com/business/customer-stories/momentic",
         "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ONmtzX1dhalRwRklLRVhOTTItRzRBRHNRRU1ETHZtVkE0UWZpMUpDUXJLTzhUVm8zR3U0MVlrd0NLUEs2aEFMUnBqY1BDWTQ4UnRpLV9vRlIwelFZck05UGkycXI?oc=5"
       ]
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "score": 21.0,
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "score": 20.61,
       "kinds": [
-        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://openai.com/index/joint-statement-post-quantum-cryptography",
-        "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5"
+        "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
       ]
     },
     {
-      "title": "Bengaluru Robotics AI Hub: Karnataka Clears BRAINZ Zone",
-      "score": 19.44,
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "score": 20.81,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VTE5XVFhsRmpZbVFnTlc0YWdJQjFXZFhUZF9YZ3FHNHpYLUU4eTdTM2FLUjVMWWlnVjBvZUptbGRPbmpOZm9MVktXSFhLTGNJM055ZWFTSElXdTFydjZULVpGYmJwQQ?oc=5",
+        "https://openai.com/business/customer-stories/pillsbury"
+      ]
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang testifies before Congress",
+      "score": 21.77,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGYydHhYbDB6R1VmV2xJOU9ZVEg3RVRDeE1oZHlfN0k2RFdQc0Qyal8yVnFFTWRDVWxlWXBjRU42WVJnLXRfQkFIRlBpU2I5UkZDLVdiOXBsb2dTV0ZpbFZhRE14LW5QbTZvelZWWlo2cy1UZjJnbGtVSWt0b0UtVHFiSUxSMWViSWRrMlNOU3k2UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX0I5OEx6SkUwUm5TRldpejlfVjVyS0JJU05tVlJnM3gtaURiNTdlc1ctTS1qSFRqTnRKeERrLW1MTC1NeXA2Nm9TeHBNRnZaODdfd3BkYU9KSlgtVnpScjZLeUNIR2phclNtQTlJVkVSN0NTQXZoNlVVRXlwLWxzeEp5c0dVVlI2QWU2QmNZajBnTTZieFF6TF96UXppRkZhX3BoeE5rZ1R5Z3NIN21Oc0NOTGRoVm40ckVUZklKQVBPNTlqZ0xfcQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+        "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZHR4QlNOVTRRdm5yd3ZBNU9ESFlRVHFUSDl4T2k2cGxyWmFnVVMteWhGVlNjMmFXQU96OEgzZE0xczV6SV9yUGwyT3lHeHZ5NGk0Ym1NRUFYVENuQUlQV0JQUHJ1eEpKd1hNTU4ya3NNSWRycFFqM3JWN3lndGxVR1Qzbnc4M0UzYnM4amRYTFh1TDMtX2l5S3JJNGUxQXRKZE1sZDc0S2RXc0p5R1IxTmRpSDdOQktXWUVicWFYNF9uUGFzdVBhZ08xWTdZRWdYYTgxWUVFb1UwbmVoS1I2TkdnTDZXQWVndGoyMnRXQ1pRQVpqeFVKdTk4WnY1YzYxeDJJQjhoX3EtQdIBjwJBVV95cUxNcTZ0SXpwc2hJMnBfSmhKM0pkaXVIUGFzTWhkbjgza0laV2QzQXd1U2taWG9CRTBDZWdvdzlocHpVNU8zM0Uyd3lBOWtNR0N0aFlGRE1kcGl4dlJaUDF3c0RpeEhpZEo3VjdaNUVCRUFJRVFuNV85c1RXcVNLRzNreTBBOU9XWElJdzZad3JYTnc0amlvZ3QyeWRTZmxzNEEtc1BPUGUzS2t0eXBCWjdNdzJOVFNsUGZfZGtXbkxYUEtITW5lak5QbnRiZ2R2XzNfNUZVMDk1RGRsa094RFdqMWxnU19YY1g1a2F5VWhhaF9wNWVhNEtpNEl5b21XVm1sUEVnbWVRVjluNmplZjhz?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0w4dkdtWDVGeV9YU0pkZVV1YmhveGJHMjgyM0FndUNJbEdYYUd3bFlDQXRYcnJpR1pUQTViSjdTME1TbWg3TFhtZVk1Z1AwTzg0cXNDQ2UxYjJkclVvSEptS1ZVUTVWTTZWRUpDNUtOYW5VN1FTcVNCcE9oU3c1Q2phdnJ5MS1uUlNvck5ZUi13UnNvQnRFQnNDbE5BUzlUM25UaUVhUlfSAa4BQVVfeXFMTk5NOVpKT1BpMFhobnBIeXltYTl3dnVxRzNCZXQySWZBMk5HSlpiSDQwZWpvZmtfelBPNloxeVVyNThPcEdJT2dVVk5OWlRJUkRKOGlBc195Ums0U2tRSkc4QUpWd1lTZjduTmFsb24tMkU3aWMwUlNzZkxOa0JWWGRSWjU3LWIyWmljRmpPLVp0VUxRa3ZSVXVVUjZDWG15c1BnTXJJQmg3NHJweFJ3?oc=5"
       ]
     },
     {
-      "title": "ITW Asia 2026: Why 10 million agent calls could break network API pricing",
-      "score": 19.42,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXY2ekdhQTd6N2NDMDZoRXZVakVkSDdVQkxpTXAzbmx6a1dDNTNXaXZyVDFqNFRhOXMzZ1VPZmpNNWF0eGVPVkhfa2t3czg5T0JOUlJwOVRFemlxcE82QjJfWEV3aGx5VDN5VFZocE5OcWRlVXdJQmJSMUF1RnFSRUg0bW9LV1BwZEpXejJnOFVvQVhTb3c?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXY2ekdhQTd6N2NDMDZoRXZVakVkSDdVQkxpTXAzbmx6a1dDNTNXaXZyVDFqNFRhOXMzZ1VPZmpNNWF0eGVPVkhfa2t3czg5T0JOUlJwOVRFemlxcE82QjJfWEV3aGx5VDN5VFZocE5OcWRlVXdJQmJSMUF1RnFSRUg0bW9LV1BwZEpXejJnOFVvQVhTb3c?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXY2ekdhQTd6N2NDMDZoRXZVakVkSDdVQkxpTXAzbmx6a1dDNTNXaXZyVDFqNFRhOXMzZ1VPZmpNNWF0eGVPVkhfa2t3czg5T0JOUlJwOVRFemlxcE82QjJfWEV3aGx5VDN5VFZocE5OcWRlVXdJQmJSMUF1RnFSRUg0bW9LV1BwZEpXejJnOFVvQVhTb3c?oc=5"
-      ]
-    },
-    {
-      "title": "Lava Bold N4 Pro, Bold N4 5G, Shark 3 5G, Virat V2 Power and Virat V2 5G to launch in India soon",
-      "score": 21.18,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1BvdGhHQllTa1VfUnNxLXZJaTZFRkFsQjVaOTFSdEdMRldsMzRkNmVBR0hiUHQ2Y2otQmVteVRvYjFuRkRoY1ZPa1l0Y2w5aWRLZEhyV1NzT0VtRURBVzhlV2VvbTBYaWUtc0p1dHFzY2JQTkNTZ2YxQ3dOS042cVVpUHpGWlNtNHlhMGRYbHhuSDd1aGZLN0tnSTMxLVdsNTBXck9VRVJFUkUzNnBwM2kyU3RGclM5MG8w0gHAAUFVX3lxTE15cHoyRUJCVlZDVVJXT0Itc0Y1WDUxdVp5WU5USnEzNE55MFZYOTNkaFdRWEZISnVSbE9uTWpTZDRVaEFyU3pWTDZJQWpwMlFEY1dXaE5nODd2d2xfbmwwT2ZVVDdkdjRBTUFDYlFIRF9KZVpjTmhYTmZZV2pmaGV5cThqcDdqWE1FODEtTU9QWDlSZHRuYXd1R1NNa25LVHRDZ09KRjZfZWgxUUxSTjdrQlY0WnhoenJPaXZXNWk2WQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcDYzbVlMMzV2em56MUk1dzJsLTNnSDRJR3dUV1p5eU1ieGVtZ0c5N18tNEhqVE02TUJDQnk2YW1yaWp0Y0taenRhc01NYUlkdUJkd2U4dzBiTkJpSDcxcnY2b2kxVk43TXRJTURyYWtDRFNZTmxQQV9pbVRXY29QZ2VpR0tJc3lETGVSV0k2T2xRUVFrZE5DSU1pZzVOdlJtckhiUG9JX1dZeXBVQ2FYdWNfMXlrRldLY2NWeXR1VWhfRlhfaEE1MzlLdFVlVFJ3N2JOZ0VRNmxLUnUzTjBWSExiS25sV1p5eHB0cFpORV9CS0lOQ3fSAfsBQVVfeXFMTnNyMkluSDNNQU9hMldOSHh5aVhyVUQzU3RYQmwxa0F2TUZqSHIyTUVPMklZQ2d5MlU5Wmg4S3pEUzBDdW1kRG1xZmN3QXNfWXh1bWZMT29MX1VKWTdhanVCdjFlRXdua0U0aGgwbTdWS0ZnYWlFZXlQeEVTRm1oUWM0Z2FZWFpoeUZ2RUtRQTVBWUZBU0twZnJ3SmlvYTREajlxOWs3RDJlUFRFUC1LbnBJV014M0t3TnI0anU3SmZ0VTVpa2JSREVEZ0JXaVRGR1YxQjZhSEVHbDJReXdiaWJPdl9MX01zdENybG5GOXZSVzVCMWxBRUg4Q1U?oc=5",
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTFByTF9XaFBlWGZYaXVud1RLZnFzdVRad3RLMUF2T2QwYVJlSkRkZTNJY3lwWFQxSk1yMS12TThBZlBWb1dOMW9zTTVwdjNTYWtnTHhUUzZMdmFmcll1OTRNOW1tdHJKeUV2UFJjeTF3?oc=5"
-      ]
-    },
-    {
-      "title": "UPI MDR Implementation From 2027: Check the Likely New Rollout Date for 0.4% Charges, Key Changes List",
-      "score": 19.9,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNXy1xdWU5XzhiemJRQ1d1VHJDUzA3U0RWVVpoVTE5TTdrTDhkNTNJOXBOWVNhd0xYZXZpX3FSUTBvYTlFbE5CYTZZdC1IMERjMG1GcFVWczk0RlVhVWVpdld3Tk5CbWtGZHdMSE45YWkzM3h5cFlMSGozSlZwTTBva0VQY196UVlualF4UmwyRnFsNy1YNGF4bF9Tbkg0S0ppWXNlYUYxQkNsdmpiU0VxbS1abGQyWk41VzJZZVBLWFpNUEFTY3pEckpmaXNHSzl1dzBHeEdjcEFubU0wMEJ6YzhueTHSAesBQVVfeXFMTWNETUdEemZ2MU8xSzRTeXByQ0UxT2YwM3BoRldNTU9hTXdWTzRRRG9aMnpYZlpIVFJKRkx6cUJpS2xqZ1MxUU9iN3hvM1JQNEFQcjYzdkdqSjRpOFplLWd6QlUyQzJGUXpSZjg3bEFPRE1ya3RScHVFZ2RaNlpjNElUWjlSOFV2NGk4YWxZZ2FSRnZuRlN2cTFleHA0NTVLTzkzSkNYNUlqSG5nOXJvYVcwSktVZ3A5RmVWWElEdGRyYW11cW9WNG1ieC1fNEx1VkVzWGNkN002NFdaUmVqWHYyNVdkSGJtNW1Mcw?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkt5TkhVbW53bUNWSGhXa0NJYUNHM3hiTGk5NFNscVk3Szh2OWVKTWRYYmsydkQ2VW5xVU8tc0x3Tk5OX0d6S0p0Y1lnTWduRk12NllqZVU4cmJ1YWViX2JaV29QUHV3WW12T2pxR1dnMTc4cEpUbzdjenVJdVliRmItNGtoTjJGaDVhS2JMUGJldEdTblhvVHdRbFRCZw?oc=5"
-      ]
-    },
-    {
-      "title": "FarMart Raises $35 Mn in Series C Funding Led by Impact Fund Denmark, Orios Capital and BIO",
+      "title": "Buzzing Stocks: India's Cybersecurity firms rally up to 20% after Wall Street surge - CNBC TV18",
       "score": 19.51,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeTA0SEd6czBUbUs2dzJwLXB4Q1lLQkpYWDE2QkpfRFZBQTVRa1Z1bDZhaGg0X1FmMHp2TjlZT2FOSUJhVnBtT2dYWFZyWjVZUDBnbk1NaGVtNHoxSXNVbmprdFRfY1dYS0M4dEZVMGdFZkxKWDYxZWRVS3FpTXVuMmtVLVFtWkFZLS02NWZGVzIweGRXQlJlMC01dkJBWVltMnVKN0tBeEhlUVFNWmlhSVZNWmJpdlVUMkdkaWN6TndvQUdSOGN6MXFB?oc=5",
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2d2OXVzVVRWejhpeFp5cmFPNmNVcmtIYXhWczRmR3QzeFExeGhLdXU5LU1RZXAxN0dXeGtYYllzenRFVGtJNFdJZkJXTEZpa28wVHIxXzZseUtWR3lDUmtEQldKVVlkaXJxYlN5RTYyVUdTNlR5RlRfVzhWTnBCSnJPTHRRYXZaUmxZdzBuQVFJWFdsTW5ONFVobVBSMFJmUU1PSXVSUERHWjEwelJ4OC1ucWdkTGNEczBCYWh5ZTZoR3NtaTFpQ21WVXlYaUNnLUJhTWh30gHWAUFVX3lxTE5DZ3Y5dXNVVFZ6OGl4WnlyYU82Y1Vya0hheFZzNGZHdDN4UTF4aEt1dTktTVFlcDE3R1d4a1hiWXN6dEVUa0k0V0lmQldMRmlrbzBUcjFfNmx5S1ZHeUNSa0RCV0pVWWRpcnFiU3lFNjJVR1M2VHlGVF9XOFZOcEJKck9MdFFhdlpSbFl3MG5BUUlYV2xNbk40VWhtUFIwUmZRTU9JdVJQREdaMTB6Ung4LW5xZ2RMY0RzMEJhaHllNmhHc21pMWlDbVZVeVhpQ2ctQmFNaHc?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVltYlpON0Z1d1F5SjhaRzhlTk1wSWpyUENmTGg0NnUyWERKRGRqbUVrbFhqVTd6bHpJMFVXQWxCczlpZ2hQRVVfejg0ekpDbDRXOXpFTEZHT0M2Z0VEaHNOMDAyZzRlLTdndUpGQUZwUEdzbDFLM2x3T09YMXF4WkwwYkh0Yl9zQlVZazR0WTBVRDZrN0ZTOWdUR1pSWU52WTZmajdLMnZZYm00cVAwc0RwZw?oc=5"
-      ]
-    },
-    {
-      "title": "DICV Funds ₹1 Crore in Grants for Five Social Impact Startups through the IIM Calcutta Innovation Park Programme",
-      "score": 20.77,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQUhkWkQ3YWFKWE16NzB6cm1rdUxGdm5RMk9PZE9lbkUzSDRkdmhUdEtURWNONTlHZkhNZzkxZXpqcXQ5SG5UYmNIYzNzZjFFekxYRVZ5cjh4Y0NMT2JHVW9Pc0x6QlNBZHZzN0xrVjFsTHdfSGN1eUEwN1EzbC1pNmxtaGdzelNHRFBDLXFxempJVWhtazF5MHEwQXlrUlF5MkRxeXdUdFNqVTRMVm5MUzRWUk1Nbko3OHdoNWVRQ0R3RWJwZUc4dXdLUi12WnZoSTFvWWNtUENxeTlHSHI5bGZJRGRnMTA?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qSGZhSjJ4aExPblpCci1NNWN5aE9kUDdJMlRtd1NNNDA4ejE4SjFGSW9yb2hlZ1lBb092djdtaEMzYkc0SWZ3Qzd5ZUVLczZEWXVLTTVXX3BNb0VwMFJ0NUhrQ1R0YTFXODE0Q3JJckdpbU9OVHA5NXRTbWoxOUk?oc=5"
-      ]
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "score": 21.27,
-      "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/business/customer-stories/leave-a-nest",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WktmQmxMTUNKcHhrN2dTZ3NVMm5FSVh3ZEN1UXFKMW0xX2lCZ1FORi1KR2dYTkRLLTBHeHl4OUp5M2FDM0p2TUlfOVV0MVJTLXVNb0xSQWhMMVFmQk4wZ3A4UXgtVGhtSFE?oc=5"
-      ]
-    },
-    {
-      "title": "Razorpay disclosed two cybersecurity incidents involving about ₹76.9 crore in diverted funds and financial losses across its Malaysian and Indian operations in October-November 2026, ahead of its planned IPO. The fintech’s UDRHP said unauthorized acces",
-      "score": 21.84,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhSnFwQjVUQzN2Sm1WTDNwTUdpOGN5bDJhcm53Mk5jdC1zN2Q0NUtEUEMybkV6aDdZOThtSVpHZzk1Z0V4dk5sbmxGZXNsRFNVbEE?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ncXRyUkZTS1JLM0dGMElZV3FQUlpUTHBocFdaZVBKWGN1aWw4VDBNWlduZmZKR3VOUS11dnBmaHRBekFETFFsSUNGRVdpZ3BTWWcwb1RUVVZIR1FiOThSdUZ3SDc3V1FkWG5CTGRmeTRuemM?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxONU4wSEhYWnFaa3pOOFpWakwyRTJtQ0RrZDVRSHcxaUlJdG5QWEZycEp2RGZFNmVkZnhqMTgtZmNjRjlZcGlHRTdOdlFlb2U1Y0lONHctWHRxdUFGNzNtQ1FHOTEyOVFmTDV6QnJOOGpoUTYzck5ibVo0S3lsMzJQRXprcnhDTVVhT2V4NVNXbnFiR0MtdGdEWDRiZkxvNkpSWlE3VWtB?oc=5"
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZkZGUlhRclFHQlAxQ19CajBJaDZaclVTZDNWcHZ1NnF6UVhMSGFnUHF2MW5aUHlIUHVaNHpKMFpjYm5icWozT1R0M1FrTEpzOEIxWm93elZTWlVMWFpqbllfRWpFVmVldHNnakZud1Q1TUZDNm1rMFk2Tkk4M1hGUDY1QjJjdlhoMU5hSjh0Q21pcDN3Nm4wWnBjb2ZaQlJyVTAtYjhmMlZJQVRyejZOVndBa1lnX1k?oc=5",
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNGpsdHVmazVpaFZxcU12VExhQ19YOWF3QWpHUDFDVm9qTFhnNGxFcFVkelMzOU1ON0FDYnNBc18wVVQzR19uQXpxUVRfb254aFFNSTNTNjA2UlptWEREX0QyLUxYenFjS0NmWHFvVXBFZTBiODdLZ25DZTl5YzdKMWE1Y2pRWXJjTEh2WkRfRFAyN0tQTTBYNEJsMm40bHBnZjduZ2dGNGl6U1VMUGNCZGRiMFhhYkFRb2NoOHA1Nmlmc09jRWppYUhVdkk0UkhuZzBxLTZ6bEdxbXhTTEhzYzNqcFZyRHPSAewBQVVfeXFMUGNoVW85UGd0LXdWT2dBNzdKUDRjYUxfZGdrYm9pYkFJT1luT00wNTVpSWw1LVRfSlo4bVVQX3VPSVU0dE1UT3p2eGpERlNoUGxoYXEwbW9DS3B6VUV5RTd0aTB2OVhic01LQUlWMXRvdWQ3b0ZDV3hEQk1hZTVTdmJMLTQtd0luM3c0UFIzY3BxcXptUGxRYl9EMWdGRXVkLXZIV21WOG1FLWxnMEVzRG9YeHRtNFFFVjkzUWtQZDFXMlROU1ZrNlRmeDJ1Y25wVXl6MlJ5aWFtdnJSWkluQllfRkN0ZGY5YzFjTnE?oc=5"
       ]
     }
   ]
