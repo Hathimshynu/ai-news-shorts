@@ -1,51 +1,22 @@
 {
-  "job_id": "2026-12-04-evening-1801",
-  "chosen": "Isro says NavIC positioning services restored as NVS-03 goes operational",
-  "reason": "ISRO making India's indigenous GPS alternative NavIC fully operational with the NVS-03 satellite is a massive tech milestone with major national and regional impact.",
+  "job_id": "2026-12-05-morning-0121",
+  "chosen": "Ash: a leading Physical AI model built for the edge",
+  "reason": "Physical AI models for edge devices mark an exciting evolution toward real-world robotics and local intelligence without relying on cloud connectivity.",
   "candidates": [
     {
-      "title": "Isro says NavIC positioning services restored as NVS-03 goes operational",
-      "score": 25.6,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa1N5Z2F6ZGYya1NyZ2lkTzJyS3BucWdveC1NTFJ2WHAzX2tDMzA2ZFlwWWpEVm4wMnNfZnRwSHRkem9UN2xXd2xnTEZfcVlXaUlPRGk5QVc3MjdUQnZSR0cyN3QyV1BwTHRndVNKdzR3aUtpVUJ2ZF9fa2pYM255V1J3eFladTZyT3RRTDJlZkVIYm56cW1sdlJTQXgtanRLXzZtbUZuWWtqSzNDajVSYWtOa2s4T0xPUkh3Nm14SzhCUdIBxwFBVV95cUxNVk4ta2hwWVFiTWs0SHJMRkYxQVAzU1dTSjNHN05MUGpnNzlReFQtRE1JY3ItOWkzV0VZVS1UQjUyUGdYdi1CVWlacmdvbHNZcTM2bDBxeWlIcWlkQlNTeDBjeWw2LWFHSHFIdmdzOTA5NklYeDZoY2pidktIekFCWEprVHZrV1JUYkZ3ZVJLY2ozWmpGTUxFQzhhbnBCRl9KSTlGaHlIODBrNWs5Y0VtMWgyMnJmSksxWjByZlFLeWp1emRFbTRr?oc=5",
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb29yX1BMNXhPTkFUQXFDaW56cHRZNzd4QU85cHhlVnNjSUhVZWRVdVdYUklqTXVrNVFhaENmd20tN0UwMURZVEduMktCTDMxd2I1eTFfck16RjlzMVZkTTZtcGRpY3pJa2RIbjhGdnlLaXlSQ1BqVENOaTBJa3ZoUnFsX0NBRG10ampLcldvZFkxSlFTdmRGWHRTazJhTV9nRU03dFVtM0NmNnJPYll4MzEzbHVXTzNHWVUyVTRvTGJRTmY3Zjd0QXM2MkhtcTFXVG0yUEltb21ZZndSTHhVb296eDduSGx6elNIMdIB8gFBVV95cUxNN0lDTldUc0FNOUVUWnZZcGtrYVd3YnJQNHFHcXBsZHowVUI2RWJtb3hYd3NORGxEbW51NzEtS05mMko0b0pLOHlXU0hoZk9lSWVzM2w3QmpvS3Z1S2xyOUN5UGVrWHBQeU9DUFRSeEJuZEVNZVAwb1daanc2UHdJRHdoa3p1U1hEc3VDM0ZlLXpJbWRGSjl2Rkp2amtOb0xNNi1BRHNWTTBEWGY5b0JfTFZLdjhLVkdNWUhHUGgwbW55WjJDY0lPWWpweTZCV1l4cGl2S0tidS0ybzRIa21kMFo3dElKeFVwNXFMeWNsdzBLdw?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHh4Rzd2T0Z3UVlrRVBoQUFjRkRFMmQxbURMalhqdzBVTk1YamRVTVRHYXJPTk5pWUFMM2JDd2E3VWlsOEpnQ0dPSGZSUGlhY0RoVzRlOWw4Q0dNUEdZeW43eElzZG8yUnN3YjRZaS1acWR6ZTctZmZyNExabzVtbjNhekNIUTlyQ1NWXzFOeTdIV09YY21XM2ktSUJiLTU5bkZqTm1sc2pHamZnNHQ4UGtTX1F3c0pVLTBxLW9nZW42ZXfSAcgBQVVfeXFMUGVaS2lsMTVVWnMydHpSRENHT2tadnFPYk5DWmh2NGJ2THVMV3dxZFBPcFVabGVvMnItaTlxQ2l2N0hjSVpaZXk5dDJCWTB5RG54dHU0YVYydkk2Z19tVEM5aVJnNlNBLXFPMlBpZEJTRmNUX3N1TWJUQ1Z6eW15SjI2YkxMXzUtQ1hiSi04MGtsc1d4OGh6NV9qbVdqdmJyVGR0NUsyWWRlUlJlOVJad2lLTGo1cmhFdWNUNUhQeGdlTk4xNXJ5XzU?oc=5"
-      ]
-    },
-    {
-      "title": "OpenAI expands Dots to ChatGPT Plus users worldwide, adds new features & integrations",
-      "score": 21.57,
-      "kinds": [
-        "backlog",
-        "launch",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMk1xWG8wcmxrbkpFbUsyY0VkdkYxQTh2QXF3ZENJVl9ZMkJpTEVBdUsxWUJ5MGMtSXg5ZkJrcnNHUGhQNjh0RV9lS3FqQzNQSW5BenhqRFlqRThkSFZ4SmhETG4yRHhZMWpFUHRqXzFhOTdwSzFoSTVuZ0l6TzBiWjNZTGpqSXZyR0tlbEFCVEJlcGhkN3daSW1IOEpXYWlUckRtU0h0LVp3SndKRi1ZYVhidmZRWXJERFHSAboBQVVfeXFMTzJNcVhvMHJsa25KRW1LMmNFZHZGMUE4dkFxd2RDSVZfWTJCaUxFQXVLMVlCeTBjLUl4OWZCa3JzR1BoUDY4dEVfZUtxakMzUEluQXp4akRZakU4ZEhWeEpoRExuMkR4WTFqRVB0al8xYTk3cEsxaEk1bmdJek8wYlozWUxqakl2ckdLZWxBQlRCZXBoZDd3WkltSDhKV2FpVHJEbVNIdC1ad0p3SkYtWWFYYnZmUVlyRERR?oc=5",
-        "https://www.producthunt.com/products/dots-by-openai",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMk1xWG8wcmxrbkpFbUsyY0VkdkYxQTh2QXF3ZENJVl9ZMkJpTEVBdUsxWUJ5MGMtSXg5ZkJrcnNHUGhQNjh0RV9lS3FqQzNQSW5BenhqRFlqRThkSFZ4SmhETG4yRHhZMWpFUHRqXzFhOTdwSzFoSTVuZ0l6TzBiWjNZTGpqSXZyR0tlbEFCVEJlcGhkN3daSW1IOEpXYWlUckRtU0h0LVp3SndKRi1ZYVhidmZRWXJERFHSAboBQVVfeXFMTzJNcVhvMHJsa25KRW1LMmNFZHZGMUE4dkFxd2RDSVZfWTJCaUxFQXVLMVlCeTBjLUl4OWZCa3JzR1BoUDY4dEVfZUtxakMzUEluQXp4akRZakU4ZEhWeEpoRExuMkR4WTFqRVB0al8xYTk3cEsxaEk1bmdJek8wYlozWUxqakl2ckdLZWxBQlRCZXBoZDd3WkltSDhKV2FpVHJEbVNIdC1ad0p3SkYtWWFYYnZmUVlyRERR?oc=5"
-      ]
-    },
-    {
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "score": 18.24,
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "score": 19.91,
       "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+        "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
       ]
     },
     {
       "title": "The latest AI news we announced in November 2026",
-      "score": 25.38,
+      "score": 23.54,
       "kinds": [
         "backlog",
         "news",
@@ -59,102 +30,127 @@
       ]
     },
     {
-      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "score": 20.36,
+      "title": "India Asks Aadhaar, UPI Operator NPCI to Upgrade Encryption Against AI Threat",
+      "score": 17.79,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGhDYk10ZnNucVV3OHBCOTh2eXNDTXpPSjdaTU9aSE9uTlFzeEFLTHRHTHZpYmRBRVZCMDJWWlhnNnI5LV96emhRUk5EY0tlYjUyZ0x4RFJ6WG1JSmdNbkZQTXBqbVFWOE5PeWxDanhNcUxYSU4xSGttOWcyYWNtRk1FZENzaUFIZFRaWjEtWVFkSVYtc1ZaendaLWVCLXdOOTBITDhXOW44cVBORmw0MmJiYw?oc=5"
+      ]
+    },
+    {
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "score": 18.41,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+        "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+      ]
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "score": 20.04,
       "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
+        "https://openai.com/index/expanding-ai-access-california-government"
+      ]
+    },
+    {
+      "title": "Repository code coverage view is now in public preview",
+      "score": 20.56,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+        "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
       ]
     },
     {
       "title": "Pull request Overview updates for comments and reviews",
-      "score": 17.99,
+      "score": 18.16,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
         "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/"
       ]
     },
     {
-      "title": "Jitendra Singh Lauds ISRO as India’s Indigenous Navigation System Becomes Fully Operational",
-      "score": 21.46,
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "score": 20.52,
       "kinds": [
         "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZTlEZW9fUkZmTE16TjJIUzktSlVoOTdrZ09EZVVxV0c4OG1JRWxlRlB2X0E0UlFDd3BlY0wtMkNDS2hVYjNXWFJfOXZ6QjE0NjNJcEppR2NEczg4LXFDWHVpTDRfSkx1MWtsU2dVZ0ZIbFJVaVo0SUtyVXhaWjI0QjlXb1pTVko4WTNwaWVOa2hEMDhINWtOd2xYTlk0aHZlcVJfN3hJRGg0ZnRZYjVvQXNfSERVQ0lfZGNmVkhtMEpoZw?oc=5",
-        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNclphZ184WURWMW1JS1NYZHBmUGczcUY2WUhQeU1maVhYQnJDbWdlYlZiaWQ1RjV1TXphdk1pa2tBZS1ENXlOSm01TTB6TG9xVThfVW91N0VtVzFOa1RKYkRITE5SVGJUZ3g1Y0FqbkRNXzBlZF8tcG9ITHkxWDJwOEZjYTJ5UjdrS3h0WmdlbGFPMXdudFZicjZueVQwcXdZbjY0TWVTVDNKTElaNDluWjB5SlVfcVR5M2Q4UHpWdnFPaEY4M29kbzVuN21UOW1lb3Ztb2pyYmYtZnRwZXpwc1ZvejNyN0duQkhVU2lTRGx5TWFjM1EzTGZ2dFk?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZTlEZW9fUkZmTE16TjJIUzktSlVoOTdrZ09EZVVxV0c4OG1JRWxlRlB2X0E0UlFDd3BlY0wtMkNDS2hVYjNXWFJfOXZ6QjE0NjNJcEppR2NEczg4LXFDWHVpTDRfSkx1MWtsU2dVZ0ZIbFJVaVo0SUtyVXhaWjI0QjlXb1pTVko4WTNwaWVOa2hEMDhINWtOd2xYTlk0aHZlcVJfN3hJRGg0ZnRZYjVvQXNfSERVQ0lfZGNmVkhtMEpoZw?oc=5"
+        "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+        "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
       ]
     },
     {
-      "title": "Lava Upcoming Phones: Bold N4 Pro, Bold N4 5G, Shark 3 5G and Virat V2 Launch Dates and Specs",
-      "score": 22.37,
+      "title": "Lava to launch Bold N4 5G and Bold N4 Pro 4G smartphones on December 9",
+      "score": 19.3,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzU0VLXzB5dUo4Y0JRZzFrWHljTlJINUtCdko2aEZKSWs0TnhqNnFZaTdMYVhhbVQ1NGhCUmZ1cDFEUzFCYXdOaFFzaXpjSkI3S1lXYWlZbXI0MFo5NUHSAV5BVV95cUxQc1NFS18weXVKOGNCUWcxa1h5Y05SSDVLQnZKNmhGSklrNE54ajZxWWk3TGFYYW1UNTRoQlJmdXAxRFMxQmF3TmhRc2l6Y0pCN0tZV2FpWW1yNDBaOTVB?oc=5",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lVHgyaFNzM3d0djdUY2lXWTVHbGpHNlN0Vi1iQ1RMUnFhOXlpT0FuSVI2cXZrVTNyM1I0VlRQZDFRZlVrY2I4UGtMZjlHNzU1QzV6ajkzVUVxdG4zZmRVYWcwX3hIbEFqbEE?oc=5",
         "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZEFJb0FlQnRBeHhmRHVqbXMyNmJJVkVxSzZfcG83SFJGWGZaNkJpVWdyN3dJVXB0Zzlfb2ZaX0RGVHByLXB0QWctbGx3TzJMVS1LRW03M2xGaXM2QVEzZE9TM3NSOHlZTUpyZG5kQW50VkJGTXgyZlZFa3VhSDliaVdGS0dpUDVOaklKMHlOWHRiR2doeVRFalkyNS1KejNUWmdaSnNreVEtQ0tySWdqTDdIY3d5dzQybDdSd1ZsaVUycmFCbEotOHN4SmNjbm9zMjhLX3V4bFZkWEJqWmVNS3A2dERWdHJRR3NPQzZvcVI3aDlHd1hyMGtiRVFiaVc0ZzJXWFBBQ2pQWkE2bHVya2RwcWZMWjZPOXdIdXhDWktKd1ZMbjZzamNmZWhVNUhVTzI3NmVBVGtaVTQ?oc=5",
         "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0hISm9LTzlQc01FVi02ang2T2NPZXZtMzlhTEwwWkxYTUg2UDJTMHRXcHVpSVpyc3YzUDczUEg1WDY4bEM5cjJSXzVPSThIb0p0NjdWcFF0aG1PZE9WaTJpU2RLX0ZFa1pjVXdlNHlNNXhKSVR0aG5MRk1sRVQ4RThaQU5SNkhzSVE3ZVFDWHBRYl9PTFVud2RvUTNzTHc3Q09MZzE0T29mQXhEZGxyYVRLamVxUTY2LVZ0QmtpU1U3TE1kMnYyQXZKM0xKMzJXNFE?oc=5"
       ]
     },
     {
-      "title": "How to Stay Ahead of Cybersecurity Threats",
-      "score": 18.26,
+      "title": "Lava Bold N4 5G And Bold N4 Pro India Launch Date Confirmed: What Buyers Can Expect",
+      "score": 19.07,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWE9zUklMU3k5UkVnemFPeDB0QWI4dzNkR1BGZUNZN0hYVWlpWWlnWklPU3k1SnVyaDZfRFlqYWJ3R09vSTFZNE83cW5ISnRUX094YU94enpNMDRuaWl5YWNzQ0d2cTFzN0gyQTlzT0pVN1RYLVV0a0hRdjNZZWJ2eVl1ZEFubUYzWjlYYlYyWENHOVhJbnVDMDFUcFVlMDFQTXpvcm5HU18?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa0laMjdncHM0bXNXdVdMd2hMZ0RPd0U2ZkE0ZkI4bHJjRjR0dUR3UV9aUW1ieVpPT19yZHpYY2JES3RhWnZvQzlZWnNkUlFabTBxZ1lEbGtsMERvdTA1M2Z4RzAwcGhORHV0UHhHYnVkMFZ4MElMN09EUGhUOTdKakxfS2VBTllnQTV2aWVCQkEtX2xnM0p6Q1N0WnEteU0tZ3l5MGxR?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xTGFsUTdJVkZQMTVNbjJlMTh6Z2RzdF9VbXZub1pJbEttUVBDOEhSVWpQeGpIX3JsUmgtbk0zTy0zbzk5eFBHaF9GU0xIdmJETHhXS3BQSmNCZUpCWGJGYmNGa2U5TkVJczdRYjh0eFFZdWd2UWc?oc=5"
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQXQtd0pDSkE4NXgzT2lWa18xTUMtb0dQZXI1UUd6S1FndEhyMjI2cmNfZFpwbzZ2ajRkUGdxQjVMaUJhVV9TMlZfUmgwWE80TFhUem9BOTc1YmVZeHFyYUV1N2ZXMWpxN3NyUC1iTWRUc3BrRnQ4SEhoeFNxbXlVS05sOFpIVDZ0dkx6WWtuOG5uS0lmNVlZek1ubUl2N3NDVEZqVFdxWXRsYUZ4OEZMQVd4dl9fUktaVFBBNmFBNWZaV2U2M3Rxd0FRQdIB0AFBVV95cUxPUDUzYmk4S3pKTWdFbUViZnhleGtYem1zbHpMLVFIMFN4NklNWDgwX3hySkstZVdHdXBray1FdnhiM1g5Tk4taUVkNWt5SEZ2RHFkY3RmSXM3R0lreDN4LWZENGhsSFFXaDhZQ2ZhbWZEVkRndU9Xc09ZcEVIX3dzamxvbHEwMzl1UEhwLXgxNkI2c0o5NzcyZkZETEpZTC1KbEI1UDN4UEtyOU5PTHhIeVdBdkpubWlZSnAyeGRvNjIwd3h1U195bUNnQU5rTlRo?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEN4NXhNclA2eWZXZjlaeENUWFVIRmhzVW9ldE5veG51U0JnUWdobWEwTld5eEJEc3ktNUd5Q09uWmQ5WVZhM01VaUtCelByMFJIRmpaVW9fNmJRelI1d0gtUGwzeTFHLXZsak5Kb2tsWFFKZGRwRlNlTktNUWQtdW1mVERBVjRBU3ZsX2pnQWRnUVJQT0RhT21TRm9Ta0pXVWkzOVVxQlhCbWhUSXR4QW13VkRaOEpzdGY5SEdzalVqUdIBwgFBVV95cUxPeEN4NXhNclA2eWZXZjlaeENUWFVIRmhzVW9ldE5veG51U0JnUWdobWEwTld5eEJEc3ktNUd5Q09uWmQ5WVZhM01VaUtCelByMFJIRmpaVW9fNmJRelI1d0gtUGwzeTFHLXZsak5Kb2tsWFFKZGRwRlNlTktNUWQtdW1mVERBVjRBU3ZsX2pnQWRnUVJQT0RhT21TRm9Ta0pXVWkzOVVxQlhCbWhUSXR4QW13VkRaOEpzdGY5SEdzalVqUQ?oc=5"
       ]
     },
     {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "score": 20.56,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VTE5XVFhsRmpZbVFnTlc0YWdJQjFXZFhUZF9YZ3FHNHpYLUU4eTdTM2FLUjVMWWlnVjBvZUptbGRPbmpOZm9MVktXSFhLTGNJM055ZWFTSElXdTFydjZULVpGYmJwQQ?oc=5",
-        "https://openai.com/business/customer-stories/pillsbury"
-      ]
-    },
-    {
-      "title": "Buzzing Stocks: India's Cybersecurity firms rally up to 20% after Wall Street surge - CNBC TV18",
-      "score": 19.26,
+      "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes: Report",
+      "score": 17.83,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZkZGUlhRclFHQlAxQ19CajBJaDZaclVTZDNWcHZ1NnF6UVhMSGFnUHF2MW5aUHlIUHVaNHpKMFpjYm5icWozT1R0M1FrTEpzOEIxWm93elZTWlVMWFpqbllfRWpFVmVldHNnakZud1Q1TUZDNm1rMFk2Tkk4M1hGUDY1QjJjdlhoMU5hSjh0Q21pcDN3Nm4wWnBjb2ZaQlJyVTAtYjhmMlZJQVRyejZOVndBa1lnX1k?oc=5",
-        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNGpsdHVmazVpaFZxcU12VExhQ19YOWF3QWpHUDFDVm9qTFhnNGxFcFVkelMzOU1ON0FDYnNBc18wVVQzR19uQXpxUVRfb254aFFNSTNTNjA2UlptWEREX0QyLUxYenFjS0NmWHFvVXBFZTBiODdLZ25DZTl5YzdKMWE1Y2pRWXJjTEh2WkRfRFAyN0tQTTBYNEJsMm40bHBnZjduZ2dGNGl6U1VMUGNCZGRiMFhhYkFRb2NoOHA1Nmlmc09jRWppYUhVdkk0UkhuZzBxLTZ6bEdxbXhTTEhzYzNqcFZyRHPSAewBQVVfeXFMUGNoVW85UGd0LXdWT2dBNzdKUDRjYUxfZGdrYm9pYkFJT1luT00wNTVpSWw1LVRfSlo4bVVQX3VPSVU0dE1UT3p2eGpERlNoUGxoYXEwbW9DS3B6VUV5RTd0aTB2OVhic01LQUlWMXRvdWQ3b0ZDV3hEQk1hZTVTdmJMLTQtd0luM3c0UFIzY3BxcXptUGxRYl9EMWdGRXVkLXZIV21WOG1FLWxnMEVzRG9YeHRtNFFFVjkzUWtQZDFXMlROU1ZrNlRmeDJ1Y25wVXl6MlJ5aWFtdnJSWkluQllfRkN0ZGY5YzFjTnE?oc=5"
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYTBLb3I0Ulc5MkxGakVPTThLMm1sVEhKMWFaRXVWVDhaRUhZQllzMHFlWWZsbEI2X2pzWmRZVzVlcnRYUkExYlZwTDlKaGNXQU14aXVEelZRdFR0QnhPZ3BNR28wMzd2dUxqT0JfS0djWEg5RGxvZkJyVFNoSExOZlpqcEJQN3dyOWUzYnN1Q3V3QVNBV1FXa1JGOUxTMkZJRjBiMXp2UTQwY25rbnlQSVFfdG40UzhRSDQzU3FOdUI?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yYnJvOXdrYVFEX0RheGh5VjF4b2tyU2hOQW9oVHk3Y1RxZm42bFBBNlpGZjllZGlLRG5MRGRtTk9sRzVYUllUQTRUbjBKX3dFenlTc3NKUjRiQnpZY1NXdENlODltVW1oX0FhTnBwTGs1bTd3cEE?oc=5"
       ]
     },
     {
-      "title": "Why Is Supriya Sule’s Account Flooded With Re 1 UPI Transfers?",
-      "score": 17.96,
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "score": 19.87,
       "kinds": [
+        "community",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVUF5ZllFR3ZoTVJZdTYxdFRIOGVLelBvWXlaQVFRRjRWcjRSZjlFRV95VWpJWDBNZEk2eE9leGp6VWJENGM1OGdLcnp5U2I3ZmtYTDloSnItWllWVi1jd25XUFdRTnFXdFcwSmpQWUEzMVl6dDNVOHdPQ0JKZWNCM2hoZ0VvbDRvcmpwMzFB0gGTAUFVX3lxTE1vRE8wRDFIWC1xYmxQS19NMmR3WXlCODV0WnhTVkJIRTF0NTE1dnA0aXViclowR05BNTh5V0t0TWhSYmp0R2lPOG5hUTNGbExQVUhvdV9BSTBXZEs4NG5tM2lnNndGbFZxS0gyUldmdXNmWmZMV1dKZmVWenBMcEhxNEwwQ0k5R0dtNnFSeHJGUFlDaw?oc=5"
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWtwQnVkMDYwdFo5a3VPN3ZkR25rMUxyMTFYOUR5Vk9IMVNwaUF0RGlnWHc2MEgyc2VpVnlpUTJFaWxCeldSVFFid3pxbzZFamJ2TnIzbFBhVW8wVVNQdjN0X0FUTXNNd3FLVTFuZ1pzZUx5QVdodHlhNlRObkVPekl5MldyY2VkeTJOUzlPX0VEb2RkdHVscElrSQ?oc=5",
+        "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
       ]
     }
   ]
