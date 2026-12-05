@@ -1,25 +1,5 @@
 [
   {
-    "title": "India's payments authority NPCI forms unit to push into AI, blockchain tech",
-    "category": "Breaking AI News",
-    "date": "2026-11-04"
-  },
-  {
-    "title": "Centre’s key cybersecurity agency secures access to Anthropic’s Mythos AI model",
-    "category": "Breaking AI News",
-    "date": "2026-11-04"
-  },
-  {
-    "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-    "category": "Breaking AI News",
-    "date": "2026-11-04"
-  },
-  {
-    "title": "Govt launches 3 new indigenous AI foundation models under IndiaAI Mission to strengthen homegrown AI capabilities",
-    "category": "New AI Models",
-    "date": "2026-11-04"
-  },
-  {
     "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
     "category": "New AI Models",
     "date": "2026-11-05"
@@ -583,5 +563,10 @@
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
     "category": "Build With AI",
     "date": "2026-12-04"
+  },
+  {
+    "title": "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture",
+    "category": "Trending Technology",
+    "date": "2026-12-05"
   }
 ]

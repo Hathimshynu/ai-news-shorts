@@ -1,89 +1,88 @@
 {
-  "job_id": "2026-12-05-morning-0238",
-  "chosen": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-  "reason": "OpenAI and Intuit collaborating on NightFalcon introduces critical security infrastructure for autonomous AI workflows, which is vital as multi-agent systems become mainstream.",
+  "job_id": "2026-12-05-evening-1702",
+  "chosen": "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture",
+  "reason": "OpenAI's breakthrough using advanced AI reasoning to tackle a historic mathematical conjecture provides a mind-blowing milestone that tech enthusiasts will be eager to discuss and share.",
   "candidates": [
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "score": 26.88,
+      "title": "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture",
+      "score": 22.05,
       "kinds": [
-        "news",
-        "official"
+        "community",
+        "news"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxONmFLaUMzcUU4WHVVVmo2UHY3LXJ2YWd2SkVoQ2Fvc1ZiUnVpUUt5S0NldV9qOTV4WUpWdGZnZ1dKSkRBeUVEaUs2ZWVoVTk2NHNvSE9lZlBpcEhWYXN4Q2gyLXRvUGs0ZVBENDFNX1BlbTZUOVMyWkp3UFdSaWpGZVgyRzNRdEhibkZZVGdXN2pvSEwzNkZwMlRWY1Y?oc=5",
-        "https://openai.com/business/customer-stories/intuit"
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOW93dDd5RVYxVDZKb1g1VEZwUGVNdWxZMk52SnU0VmpxeUR0OEJkSzU1OUh5cFFoMVc4QUYwMU9fWDFES1dxNEtuZXNCaGFmYjhUMzNEX2lCcnZ1Y0p5aHpDWkt5QUFxbExSZ2xqWC12VEVIQnFCOFdubG1tYy1LaXN0R09IakV1bW1mc052OW9oTllEN2c?oc=5",
+        "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
       ]
     },
     {
       "title": "GitHub Copilot in VS Code, November 2026 releases",
-      "score": 20.94,
+      "score": 19.34,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
         "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
       ]
     },
     {
-      "title": "India Asks Aadhaar, UPI Operator NPCI to Upgrade Encryption Against AI Threat",
-      "score": 19.46,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGhDYk10ZnNucVV3OHBCOTh2eXNDTXpPSjdaTU9aSE9uTlFzeEFLTHRHTHZpYmRBRVZCMDJWWlhnNnI5LV96emhRUk5EY0tlYjUyZ0x4RFJ6WG1JSmdNbkZQTXBqbVFWOE5PeWxDanhNcUxYSU4xSGttOWcyYWNtRk1FZENzaUFIZFRaWjEtWVFkSVYtc1ZaendaLWVCLXdOOTBITDhXOW44cVBORmw0MmJiYw?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGhDYk10ZnNucVV3OHBCOTh2eXNDTXpPSjdaTU9aSE9uTlFzeEFLTHRHTHZpYmRBRVZCMDJWWlhnNnI5LV96emhRUk5EY0tlYjUyZ0x4RFJ6WG1JSmdNbkZQTXBqbVFWOE5PeWxDanhNcUxYSU4xSGttOWcyYWNtRk1FZENzaUFIZFRaWjEtWVFkSVYtc1ZaendaLWVCLXdOOTBITDhXOW44cVBORmw0MmJiYw?oc=5"
-      ]
-    },
-    {
-      "title": "India has edge in physical AI, must build indigenous robotics: MeitY Secretary S Krishnan",
-      "score": 18.5,
+      "title": "TiEcon Delhi-NCR 2026 Highlights India's Physical AI and DeepTech Opportunities",
+      "score": 19.97,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYU1YMElVMkd5ZlhwZlVLYUdXV0U2RHF5VUZVc1RlbWdLWjdsVEtBZUdPYjlPSTZySDJHRG5DUGk0MjhIM3kzUnBkSDEyMnRUdnBkWllkcjRkTmc0NWdpODBDVmcwLTZUY0FPVlM0bUE2WnpZLXY0T1Fkc092RmNVSUhETWVEN1hlb0gwR0NUUzFTSU1CWFMwN003WmxBUDNCRG4wMW9kQy02Wk1mVUFtZmZGNFNtZGNSVTlyS1h1eXptZmwwcUprSVpKTjlIUVFmak94QTFrMzl6M2picV83SnU4WkpqQ21NTnpBVdIB7AFBVV95cUxPYU1YMElVMkd5ZlhwZlVLYUdXV0U2RHF5VUZVc1RlbWdLWjdsVEtBZUdPYjlPSTZySDJHRG5DUGk0MjhIM3kzUnBkSDEyMnRUdnBkWllkcjRkTmc0NWdpODBDVmcwLTZUY0FPVlM0bUE2WnpZLXY0T1Fkc092RmNVSUhETWVEN1hlb0gwR0NUUzFTSU1CWFMwN003WmxBUDNCRG4wMW9kQy02Wk1mVUFtZmZGNFNtZGNSVTlyS1h1eXptZmwwcUprSVpKTjlIUVFmak94QTFrMzl6M2picV83SnU4WkpqQ21NTnpBVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYU1YMElVMkd5ZlhwZlVLYUdXV0U2RHF5VUZVc1RlbWdLWjdsVEtBZUdPYjlPSTZySDJHRG5DUGk0MjhIM3kzUnBkSDEyMnRUdnBkWllkcjRkTmc0NWdpODBDVmcwLTZUY0FPVlM0bUE2WnpZLXY0T1Fkc092RmNVSUhETWVEN1hlb0gwR0NUUzFTSU1CWFMwN003WmxBUDNCRG4wMW9kQy02Wk1mVUFtZmZGNFNtZGNSVTlyS1h1eXptZmwwcUprSVpKTjlIUVFmak94QTFrMzl6M2picV83SnU4WkpqQ21NTnpBVdIB7AFBVV95cUxPYU1YMElVMkd5ZlhwZlVLYUdXV0U2RHF5VUZVc1RlbWdLWjdsVEtBZUdPYjlPSTZySDJHRG5DUGk0MjhIM3kzUnBkSDEyMnRUdnBkWllkcjRkTmc0NWdpODBDVmcwLTZUY0FPVlM0bUE2WnpZLXY0T1Fkc092RmNVSUhETWVEN1hlb0gwR0NUUzFTSU1CWFMwN003WmxBUDNCRG4wMW9kQy02Wk1mVUFtZmZGNFNtZGNSVTlyS1h1eXptZmwwcUprSVpKTjlIUVFmak94QTFrMzl6M2picV83SnU4WkpqQ21NTnpBVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMHRzVUlFR1hIc2UzMWNud01MUmwwZ1NhMHhadUxLQXhWbGtTTFdyc1VLT1BOMEJEODZod1hocUNsNHlnVTA3SEVKVkF6ZWJlUnRxQzNYMFU2U1U4LXp1VkdaQTNWWE90ZUdFRk1tcTBuWXBYcU1jaEN0TzVrQjR2eDgwTUdmWk5WRXlBQWFpTjF5aHl3WVFWLXhyblRHa2pDR3o5SzFPSk1EVlotZDNVdlo0eEFWWWpIcm40R01DQ09HLVZRQ2RySTRYVE5BU2thdUk1X1BHUVlPVERlUmNqRG5NM0dvT03SAecBQVVfeXFMUDB0c1VJRUdYSHNlMzFjbndNTFJsMGdTYTB4WnVMS0F4VmxrU0xXcnNVS09QTjBCRDg2aHdYaHFDbDR5Z1UwN0hFSlZBemViZVJ0cUMzWDBVNlNVOC16dVZHWkEzVlhPdGVHRUZNbXEwbllwWHFNY2hDdE81a0I0dng4ME1HZlpOVkV5QUFhaU4xeWh5d1lRVi14cm5UR2tqQ0d6OUsxT0pNRFZaLWQzVXZaNHhBVllqSHJuNEdNQ0NPRy1WUUNkckk0WFROQVNrYXVJNV9QR1FZT1REZVJjakRuTTNHb09N?oc=5"
+        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd1M4RXVYdmtqYlhhdVgtZGp0SjZjemJTNkotT2x3NERnak9wSmM5THBWdkxXZUdHaWJWRDJBZUstTEJiU2tqSUFYaXByVnBDRlppQ2xkZk1hanB2NG1LMVA4U2lWNjh6U09HbG9UUWxOU24xU1VCbnBPTUNTcUJuazFfVWp5MXE1N2gwN01wdXpvSG4wVmlyLWZXSjdwV3RZRzVwdldwc1MxQkRuaE5rb3ZoUVBoamZyYlkyTGZNTW5hbG1mdVVsVG5aNGwxb0FKNjdBNmdUUm1jc3VjQl83UENMcTBXM0RtU1RyR1lwTTdLVjk3b0t4TlhRbzFiS1ZhSk5VU21R?oc=5",
+        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd1M4RXVYdmtqYlhhdVgtZGp0SjZjemJTNkotT2x3NERnak9wSmM5THBWdkxXZUdHaWJWRDJBZUstTEJiU2tqSUFYaXByVnBDRlppQ2xkZk1hanB2NG1LMVA4U2lWNjh6U09HbG9UUWxOU24xU1VCbnBPTUNTcUJuazFfVWp5MXE1N2gwN01wdXpvSG4wVmlyLWZXSjdwV3RZRzVwdldwc1MxQkRuaE5rb3ZoUVBoamZyYlkyTGZNTW5hbG1mdVVsVG5aNGwxb0FKNjdBNmdUUm1jc3VjQl83UENMcTBXM0RtU1RyR1lwTTdLVjk3b0t4TlhRbzFiS1ZhSk5VU21R?oc=5",
+        "https://news.google.com/rss/articles/CBMimAJBVV95cUxQU29MZ1lrMzRQZXZvQ1JSUEhPQ0RaNmF5V0t1UGFBMnh4bEFVSm5BN2hQTHR0Q0dEbzFScWZObWJpX2JCRFF0c2J6ajZlS1gxMndCUW0teS1TRS0wVWl5S0xKUmM3UjFkV0pkcTR0eExiOGRrb01FWUo0XzRTbFFGSFBqSm92WWdXdjROZUZrS2g3M2F0NFNlTzdtbGc2N3V2MEhFMDBBSmdFNFhoeTNiMWh0V1ZRQm5NZHlGWm1DU1B2ajdPenVsUUJ1LTN0bnN0Zy14MGN5eC10YmlHV2hSc3pTLTM2RGEzWTA4N2FGaTNEQWIwU1lMRGZrYkZ0RE8yZDVNVzZEdTNycG1OakRsOVg0eGprME5s?oc=5"
       ]
     },
     {
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "score": 18.09,
+      "title": "Xiaomi 18 Pro Launch Confirmed in India",
+      "score": 22.84,
       "kinds": [
-        "backlog",
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-        "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE05TGhjYjVHUXE3djI5TlVodVFEaVAxbzU0MXlld3FTbEVrSjRQOEd1a0tWODI1NVRBNGlMNTBDb0U0RWVHRjJqS1lBeVlkcmpIN2dKUnYxMk8xZS1uQW5lX1AwS0ZJRkw3XzNDcWFIN3JlQ2M?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWRPMk9oVHIwTmV6eVgwWFRMdVotS29NUngxNklkeW9WN09QamQ0NEtSU0YzZUViTEZWMkx3eWZLR1VGZTBJYnZuUG1MUU5YZC1TTVFVcXpJaHhlbk1PZ1hiTFVRWjJ0emc1S1dvWXIxa01TSF9qSnR1cmFiSzZ5czRzMTFCck9LblUyYUtxeWRVSU9naUMwbUo5bElnQXM?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHd6WEJKaHE5cjBGV3N6YjA5NnBkM3loZDhLTWdRaTNaMTl6ZXN6dHpRbWtNcGgzWElWZlM5dUM3LUhoakZOM3BqN3F5azhkWW1DaUVnZTlnM3hRYTAybm1RT0tSYlFYaGZLR1hXaWR1d2p6MmdGYXZCQmVFNjdIN2dtMmpSSW55RG4xZkZMUQ?oc=5"
       ]
     },
     {
       "title": "The latest AI news we announced in November 2026",
-      "score": 23.22,
+      "score": 21.0,
       "kinds": [
         "backlog",
-        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd09TXzl1bGkzcEtsZGdwa0FJTUljd1NwYVJmZ2FVMmhkRFJOUEZWVkxBcDlvVGotWms0VllGUWs3dHpNMGUtZmZuSjVsdE9wUXpHYVQtc3B6SUllLVlGMGtsWVNiSEpORks1MWtUQkZ4LVJNYnIxRDViNEZwTWN2VUhPQk5iNWR4aThUcA?oc=5",
         "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
         "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd09TXzl1bGkzcEtsZGdwa0FJTUljd1NwYVJmZ2FVMmhkRFJOUEZWVkxBcDlvVGotWms0VllGUWs3dHpNMGUtZmZuSjVsdE9wUXpHYVQtc3B6SUllLVlGMGtsWVNiSEpORks1MWtUQkZ4LVJNYnIxRDViNEZwTWN2VUhPQk5iNWR4aThUcA?oc=5"
       ]
     },
     {
+      "title": "Acer Swift Air 14 Launched in India at ₹89,999: 1.19kg Design, 120Hz Display and 70Wh Battery",
+      "score": 18.78,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeGVOV3Nic1d0S1pxeEtCUE1DNW4xSThrWWpyTmdrT0c4c1B4eGJCTks2TTAxWnpvOUdvdnI0N0dHVGU3ZU5ZUkNjSEZGUVRwbGR2RXZZYjZBZXdFTzB0cTM4cjFxdDZNSW1SejlEX1A4OGtlLV9iRlR2NmNtUmR0d0FIOWtMNTltNlZhWW9LSi1LTlBGdjlYdXRROS1yY1ZfdXNqa3ZyOFpqM3M5Y3NVelJJWWpuVElHdzFLaVAtSXJpemhlY2lNbGVuUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DZmFtOU5wN2ZRcGp4S3JEQjJVc3I4N0QyZ3BGUjFEcWJNNjZYTkFuNjlUNU9lazR2OU52RDg2Q080QzAwbUViZFYwT1lfZkxPcDk1S3pBUUhfd28tVjhKYjZHamVsY3FQOEpnbzZfS21XSlRCVUsw?oc=5"
+      ]
+    },
+    {
       "title": "Repository code coverage view is now in public preview",
-      "score": 22.24,
+      "score": 18.64,
       "kinds": [
         "backlog",
         "official"
@@ -91,71 +90,70 @@
       "primary": true,
       "links": [
         "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
-        "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
         "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/"
       ]
     },
     {
       "title": "Expanding AI access for California’s public servants",
-      "score": 21.71,
+      "score": 22.55,
       "kinds": [
         "backlog",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kM3ZCUGdMWWRqS21aMXVndE5NaV80V3Qwc1NOc3VNMGdJVWZpUUVBb0NuZVJYTGdCdWlfWlhtVklxUkZNMElPYldvRkROa1lnNXZLc1kwX2ZVdHRzSzR2c2QtOFN3Uk5zQUN6MElOeUctaUtuN2c?oc=5",
         "https://openai.com/index/expanding-ai-access-california-government",
         "https://openai.com/index/expanding-ai-access-california-government"
       ]
     },
     {
-      "title": "Only 6% of India’s new tech startups are profitable despite $88 bn funding: Report",
-      "score": 18.69,
+      "title": "UPI: Transforming India's Payment Landscape",
+      "score": 19.29,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSVdLSUFEZjgxTHQ1c0hlR1JfOFhLcklsVlQ0UE01VjJQOTBQUjhtSDFGQjBzODViQUJrUjVOQ2kyVFB3UHdnVXJtcF9UdzJJSVc1bXJQSHFyMDA5ZWZiTkdrUG4wMjZ2cVlXeTFiWXpCcjJxdm9CWXR3SEtPN1IzWmNEMW1EM2NwbGswaFRSZFc0UFZoUWlyd0VoeExId3FxXzhvRFkwdlNGYW1WZkJJNXp5Rm96UGwzcm45S0UxdGhqeHJVQlphOHFjMTh1bnRsU2FUMjlJYW45ZF93WHBjTFJDVzNFUXVKT2tVeTRFd3ZoQlBqREo40gH8AUFVX3lxTE5qWC00WHhoVW51RDQtMTBpckFKaGoyZzJ6emZENHoxXy1OVENUamdXQkNuWGZvOHZaVVFWQWUzNVVqTklENkpTeWtydFJGZko1MjdFNUxXWXVLUG9iNS1NSHZZLXI1TEZXNGN4NEhER1YzVmZFblJuVXB3Vm5zSlV4MFpGLVdyV3NaQU1kTXYtM3c1Um4za2RhZDdieDY3Wnl2VHc1ZTh6VHV3LTVqaGNZSHFGN2NfVnRtM2NlcTgwd0hzRDktUm02Mk1CbVlvS3RrWU1BYjNUd1d5cXQxRmpDV1hLU2k2TE5HY1NnQnVBQWZhbnVZYWNxMldGUg?oc=5",
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWlsVC1MU1dxRXNzZFBvVUNWTG9fdWhLTUxhUkdrNXBHRXJ3UlhjbHNYUi1wb0pjYTVQVEFIcHEwOE1TYVoxYnp0R2JLaWlHLWpJZ1VoT2dVM2w2WlQ0QWJRYWlwSzhNdGJGU3VfeXU5ZW9SMmtJM09IY2E3RzJNaWhkVmlhXzQ3eTRQNHI4WjF3Q3RyZUJyekVCSEc2T1l4QmFhUnQ0QWRBY0dUaFBEUVBB?oc=5"
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZTTVwcGhBVzIyQV9jZzRhUnJ5MFNFNEdjV2JrUHhKbWxlbHdyTklQeTBFVnJTRVY5N1ZUbVRfNFFYeHVxRlBObnlmc0NodHlvcUkydGI3S29sazdFZFUyeEdzdTBCZ1BKU3I2NzZHMm5DWldVSUNB?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBReC1CZ2NIVGNWN3J1MGNmTEE0dzc3UFVJRGdWM196a053MTc0S1g5eS1WTllBNFVOa1lVbUtMMk85Y0RCa2lCdDBtQ29wRHF6VTVfVnhmb2NGREFVbGhfV21xWUk4YkJuNWctb2tER19NUjlaVl93?oc=5"
       ]
     },
     {
-      "title": "Top MarTech News From the Week of December 4th: Updates from Salesforce, Amazon, ZoomInfo, and More",
-      "score": 19.9,
+      "title": "Fragrance startup Blur India raises seed round from The Chennai Angels",
+      "score": 18.8,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ19kdGI1M1dfOWtFc2ZIVzd5aDVCUXA4YTZfS0ZnT1p4NGJiQk5nSVBJclVmTV8zd3JVOUY3OTQ4UkFUQmthQTdzcVZaeTdKTEFEdGUyY0hNSk4yWWJ4dzlBQmUxOW1SWDM5ZlBXZG9jNkFyMTAxUWZFNkRFdnpYdmk1dGVMSlRUb2o1eGJlUnN6YjJB?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ19kdGI1M1dfOWtFc2ZIVzd5aDVCUXA4YTZfS0ZnT1p4NGJiQk5nSVBJclVmTV8zd3JVOUY3OTQ4UkFUQmthQTdzcVZaeTdKTEFEdGUyY0hNSk4yWWJ4dzlBQmUxOW1SWDM5ZlBXZG9jNkFyMTAxUWZFNkRFdnpYdmk1dGVMSlRUb2o1eGJlUnN6YjJB?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ19kdGI1M1dfOWtFc2ZIVzd5aDVCUXA4YTZfS0ZnT1p4NGJiQk5nSVBJclVmTV8zd3JVOUY3OTQ4UkFUQmthQTdzcVZaeTdKTEFEdGUyY0hNSk4yWWJ4dzlBQmUxOW1SWDM5ZlBXZG9jNkFyMTAxUWZFNkRFdnpYdmk1dGVMSlRUb2o1eGJlUnN6YjJB?oc=5"
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkZleTNDbVM1d3hzeGh1enZSZTk4cnBzeDlwRE5nc1NNMnd5MXdFMlVMVEJ5QzZVMUYtMkhZZ2lvRWJtZHVLcDdta2hZcFd0bHdxNE1PTFJrbHJrY3VHeXJ5X09fSFAxZDlMOE54QkVfU0ZmekhSX3NubEtLbEZqNS16aUotdDRRdTBBTnJIa0w0bUJMNm1NTVYtSFJoNGtFTmpXTEpwUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40LWZfN2JJOTZHalVNQllkbHllYVB4OXBwYlJPMTB4Q1d4NzBNUDBrMU1VazhuRF9zRWtQc000WHN5dzdVNGU1Y3VXZ3F2Y3VlS0U2Y0xTTGZJVkd0RnFOVUNB?oc=5"
       ]
     },
     {
-      "title": "Lava Bold N4 5G And Bold N4 Pro India Launch Date Confirmed: What Buyers Can Expect",
-      "score": 18.74,
+      "title": "Billing contact email verification is now available",
+      "score": 17.92,
       "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQXQtd0pDSkE4NXgzT2lWa18xTUMtb0dQZXI1UUd6S1FndEhyMjI2cmNfZFpwbzZ2ajRkUGdxQjVMaUJhVV9TMlZfUmgwWE80TFhUem9BOTc1YmVZeHFyYUV1N2ZXMWpxN3NyUC1iTWRUc3BrRnQ4SEhoeFNxbXlVS05sOFpIVDZ0dkx6WWtuOG5uS0lmNVlZek1ubUl2N3NDVEZqVFdxWXRsYUZ4OEZMQVd4dl9fUktaVFBBNmFBNWZaV2U2M3Rxd0FRQdIB0AFBVV95cUxPUDUzYmk4S3pKTWdFbUViZnhleGtYem1zbHpMLVFIMFN4NklNWDgwX3hySkstZVdHdXBray1FdnhiM1g5Tk4taUVkNWt5SEZ2RHFkY3RmSXM3R0lreDN4LWZENGhsSFFXaDhZQ2ZhbWZEVkRndU9Xc09ZcEVIX3dzamxvbHEwMzl1UEhwLXgxNkI2c0o5NzcyZkZETEpZTC1KbEI1UDN4UEtyOU5PTHhIeVdBdkpubWlZSnAyeGRvNjIwd3h1U195bUNnQU5rTlRo?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEN4NXhNclA2eWZXZjlaeENUWFVIRmhzVW9ldE5veG51U0JnUWdobWEwTld5eEJEc3ktNUd5Q09uWmQ5WVZhM01VaUtCelByMFJIRmpaVW9fNmJRelI1d0gtUGwzeTFHLXZsak5Kb2tsWFFKZGRwRlNlTktNUWQtdW1mVERBVjRBU3ZsX2pnQWRnUVJQT0RhT21TRm9Ta0pXVWkzOVVxQlhCbWhUSXR4QW13VkRaOEpzdGY5SEdzalVqUdIBwgFBVV95cUxPeEN4NXhNclA2eWZXZjlaeENUWFVIRmhzVW9ldE5veG51U0JnUWdobWEwTld5eEJEc3ktNUd5Q09uWmQ5WVZhM01VaUtCelByMFJIRmpaVW9fNmJRelI1d0gtUGwzeTFHLXZsak5Kb2tsWFFKZGRwRlNlTktNUWQtdW1mVERBVjRBU3ZsX2pnQWRnUVJQT0RhT21TRm9Ta0pXVWkzOVVxQlhCbWhUSXR4QW13VkRaOEpzdGY5SEdzalVqUQ?oc=5"
-      ]
-    },
-    {
-      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "score": 20.2,
-      "kinds": [
-        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
-        "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
+        "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/"
+      ]
+    },
+    {
+      "title": "December 4, 2026",
+      "score": 25.16,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWZ0ZoeHVNNXRkSVpIcG5FdjdzSVhmY2VISmlzd2xtMkRVRzl5VkV0cDhnMmN6eGNhZjdxNTdYdkxwMktxaXIxcUlGMmVNd0o3TFpiNU90ZERxT2JHX0pyOHFuVWtwUWFlVlE4?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhENm5hSVFOLVA5TDFUYlhpdU83a2M0UnREazdjWXRIOGFJdjRrT0dXR2pfd2pjMnZUYkVHRkhWMDRLLVJCQjZtdDFud0xTWjZsWTl3eHVLQW9yMFlQTEFncDJkT2FnMFE3cFNpU1NyRzhpcTZkVGQ0ZXNnalVSTGRlZmJJaG5ub2c?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWZ0ZoeHVNNXRkSVpIcG5FdjdzSVhmY2VISmlzd2xtMkRVRzl5VkV0cDhnMmN6eGNhZjdxNTdYdkxwMktxaXIxcUlGMmVNd0o3TFpiNU90ZERxT2JHX0pyOHFuVWtwUWFlVlE4?oc=5"
       ]
     }
   ]
