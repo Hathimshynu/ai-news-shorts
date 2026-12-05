@@ -1,27 +1,40 @@
 {
-  "job_id": "2026-12-06-morning-0057",
-  "chosen": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-  "reason": "An unprecedented joint statement from AI rivals OpenAI and Anthropic marks a critical milestone for cryptographic security and the future of AI safety.",
+  "job_id": "2026-12-06-morning-0220",
+  "chosen": "Google DeepMind's Ishaan Dey Says Judgment Is the Last Job as AI Makes Building Free",
+  "reason": "It sparks an engaging debate for developers and students on how generative AI is making coding almost free, shifting the ultimate value to human taste and judgment.",
   "candidates": [
     {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "score": 30.79,
+      "title": "Google DeepMind's Ishaan Dey Says Judgment Is the Last Job as AI Makes Building Free",
+      "score": 18.57,
       "kinds": [
-        "community",
-        "news",
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
-        "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "https://www.anthropic.com/news/joint-statement-cryptography"
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nbExzeEZiNGFmYnQ4TGc2Uy1HU3RqWGpJZU9wRnpXSWFrUnZUbEpZejdYcHhYRl9CR09BTGJVbWgtVHlIcUM0V2JSdTRWcWZGNm50MWhNY3Bud2c?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nbExzeEZiNGFmYnQ4TGc2Uy1HU3RqWGpJZU9wRnpXSWFrUnZUbEpZejdYcHhYRl9CR09BTGJVbWgtVHlIcUM0V2JSdTRWcWZGNm50MWhNY3Bud2c?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nbExzeEZiNGFmYnQ4TGc2Uy1HU3RqWGpJZU9wRnpXSWFrUnZUbEpZejdYcHhYRl9CR09BTGJVbWgtVHlIcUM0V2JSdTRWcWZGNm50MWhNY3Bud2c?oc=5"
+      ]
+    },
+    {
+      "title": "India Must Build Domestic Physical AI, Robotics Capabilities to Lead in DeepTech: MeitY Secretary",
+      "score": 21.63,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnkxZ3RMWUJCLXZFYnI3MjRHR212a3Vza2dENWdDV29WRVVDNkRLVW55c25BcEFKYUkwdmVaX1V0Zl8yOFNUaklEUmdHY0xoM0k5LUxDdUhOYi1RU1UwOWotUV9vMUk4UkNsbXprYmFDOFZ3T3FZVTRySWVTZURJc055WEtTOVRFcnN0UTNSRGVCSDBmTXVuTGRybFRMN2RuaTZxcm94Y00xSlhPeEthM3J6Slkya1RUc1BkTnRnSEJqZHhYY05RWUFHNVR5bzVHakVPRlREZ3VaTVE?oc=5",
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnkxZ3RMWUJCLXZFYnI3MjRHR212a3Vza2dENWdDV29WRVVDNkRLVW55c25BcEFKYUkwdmVaX1V0Zl8yOFNUaklEUmdHY0xoM0k5LUxDdUhOYi1RU1UwOWotUV9vMUk4UkNsbXprYmFDOFZ3T3FZVTRySWVTZURJc055WEtTOVRFcnN0UTNSRGVCSDBmTXVuTGRybFRMN2RuaTZxcm94Y00xSlhPeEthM3J6Slkya1RUc1BkTnRnSEJqZHhYY05RWUFHNVR5bzVHakVPRlREZ3VaTVE?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLVByNHpETG5CblFrNk5DdVhpNDFLcDRzd0FGb0VUMHJSNUVLMnB0dFM5Uy1IcTk3b1F5OXB6OVRUaTlKRmdoeGYtZDBRdy1kTGlXUFl2WDJQdC0tX2xKOXFhRVhtdTJxRWZ1T0pqSUNxLTJWRGdYdzhuZWpiX05KYVZCYlJoUThRTzYxQU5ydkhxMUlWNmplbF9Bd05FVXc4ckl6OFpmRkJ2dmlGZW9OVnNxY3NULUVjN21wVmVQTkRpdXVGNjY1RUxpYW1nb2s?oc=5"
       ]
     },
     {
       "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices - GSMArena.com news",
-      "score": 18.16,
+      "score": 19.82,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -32,47 +45,22 @@
       ]
     },
     {
-      "title": "India Must Build Domestic Physical AI, Robotics Capabilities To Lead In Deeptech: Meity Secretary",
-      "score": 21.98,
+      "title": "NVS-03 and the NavIC navigation system",
+      "score": 21.65,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObDR2M0Q0TS1SWXVuQnZ1bUdNTzhOa1IzdDZhLWgyX01zUVdfU2ZJcURLeHJ5ZjZlZnFtU09xTUJIYy1RcGxORDlNWld2WURxdDd3WmhaeC1DUkpKdmF2SUR3OWtPLVd3MlhPNUl5dE9TYVZjajFsWXFoYWw4bF9mYTd1d3AybHRmaFNMTkRlcFZTbDRHY1ZxYmdxS0s1UTctVGlERVRJR1ZsWGhVUnpOeVRmU1ZxSTFIWlNRdmhNaXNZY0k?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLVByNHpETG5CblFrNk5DdVhpNDFLcDRzd0FGb0VUMHJSNUVLMnB0dFM5Uy1IcTk3b1F5OXB6OVRUaTlKRmdoeGYtZDBRdy1kTGlXUFl2WDJQdC0tX2xKOXFhRVhtdTJxRWZ1T0pqSUNxLTJWRGdYdzhuZWpiX05KYVZCYlJoUThRTzYxQU5ydkhxMUlWNmplbF9Bd05FVXc4ckl6OFpmRkJ2dmlGZW9OVnNxY3NULUVjN21wVmVQTkRpdXVGNjY1RUxpYW1nb2s?oc=5",
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnkxZ3RMWUJCLXZFYnI3MjRHR212a3Vza2dENWdDV29WRVVDNkRLVW55c25BcEFKYUkwdmVaX1V0Zl8yOFNUaklEUmdHY0xoM0k5LUxDdUhOYi1RU1UwOWotUV9vMUk4UkNsbXprYmFDOFZ3T3FZVTRySWVTZURJc055WEtTOVRFcnN0UTNSRGVCSDBmTXVuTGRybFRMN2RuaTZxcm94Y00xSlhPeEthM3J6Slkya1RUc1BkTnRnSEJqZHhYY05RWUFHNVR5bzVHakVPRlREZ3VaTVE?oc=5"
-      ]
-    },
-    {
-      "title": "Xiaomi 18 Pro Launch Confirmed in India",
-      "score": 18.86,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE05TGhjYjVHUXE3djI5TlVodVFEaVAxbzU0MXlld3FTbEVrSjRQOEd1a0tWODI1NVRBNGlMNTBDb0U0RWVHRjJqS1lBeVlkcmpIN2dKUnYxMk8xZS1uQW5lX1AwS0ZJRkw3XzNDcWFIN3JlQ2M?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWRPMk9oVHIwTmV6eVgwWFRMdVotS29NUngxNklkeW9WN09QamQ0NEtSU0YzZUViTEZWMkx3eWZLR1VGZTBJYnZuUG1MUU5YZC1TTVFVcXpJaHhlbk1PZ1hiTFVRWjJ0emc1S1dvWXIxa01TSF9qSnR1cmFiSzZ5czRzMTFCck9LblUyYUtxeWRVSU9naUMwbUo5bElnQXM?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObkNaREduUnByZ2diN0JmUGlZeHA0Ym1QLWF1ak0wVldKVGdSRkxaSzdGYU9ObmZnNEJIUHRyZHhFdm9SbzlGa19tSS1NMTBQWHRSS0Z6MW15MDQ3VW5seHZLNE92NUJqOVNjYmRKbWNZNTBESVRNd3ptQnhMdW5TUEU1c1pYZ3Rp?oc=5"
-      ]
-    },
-    {
-      "title": "NVS-03 and the NavIC navigation system",
-      "score": 19.61,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
         "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd21Ob3hJRVlQNDRKQ01WTG15SGRIV3FrLTZBSUhad2N5dVJ6TUxBSDY1cG9hb3FPTXhUckJxQkFoS05RRHRMUkV0cS0zaERBWlBwQUc3Q2d4TGtoTEJnRGpmWXNPUHlQUHNmSVFpUlRhb2pzaHF5T3lBVkFaX1Z5Yk40V1hkSjdCWnc?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVR3aUVfaWYxb2tLc1F1d0FqTzd4WnJoT2xUZmhZQTZscWd6M1E5bjBTall6RnJncGNJd1otSWFsMWIxVlktZWQtdTRWWmptakxhdTJSdWFsVFJHbzBoLVR2M2w5bTcydzVDaktqbUJ1LUU3YndobVNoZmtPRW5tTm9HY05GRnFoVHQ1Y3J6TjFLQjBs?oc=5"
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVR3aUVfaWYxb2tLc1F1d0FqTzd4WnJoT2xUZmhZQTZscWd6M1E5bjBTall6RnJncGNJd1otSWFsMWIxVlktZWQtdTRWWmptakxhdTJSdWFsVFJHbzBoLVR2M2w5bTcydzVDaktqbUJ1LUU3YndobVNoZmtPRW5tTm9HY05GRnFoVHQ1Y3J6TjFLQjBs?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd21Ob3hJRVlQNDRKQ01WTG15SGRIV3FrLTZBSUhad2N5dVJ6TUxBSDY1cG9hb3FPTXhUckJxQkFoS05RRHRMUkV0cS0zaERBWlBwQUc3Q2d4TGtoTEJnRGpmWXNPUHlQUHNmSVFpUlRhb2pzaHF5T3lBVkFaX1Z5Yk40V1hkSjdCWnc?oc=5"
       ]
     },
     {
       "title": "AI boom in India to benefit power equipment, data centre and chip testing firms: Top expert",
-      "score": 20.28,
+      "score": 17.93,
       "kinds": [
         "backlog",
         "news"
@@ -80,12 +68,12 @@
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3dTeU90ZHlFN0pDeEU3eDhqeXFTUHdDQ2owN0FEcG0ybmlaTi1BUXJkc1YwVzdlWTVkdWViY015alhnQU92WTFPZGhHcEJZNTctLVpTeEpObnF2R2ptZXNnUnBIWHJmS2VKMFBmSkVMTG9icGlRSXVrR3QyRE15VkdzaWV3WWRjdGMyZFZWdk9Ga1hINk1QUnNFQ21EdWZvMDUyMlVhMTZVUmZUNGc?oc=5",
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQU1XRW5vRWFhVHJuZnBPT19adW1ESm8tbmZfTU5sSHBLSzB3QjVQN0VNc3UzV3dWbGloVWF0NTVFYTNybHQxalNlSEV3WXFSNE1FYkVMbXIzdk0yLXVrcHhoYVdDZWFDSTlnR3F1ZWJJNm1FQVN3OUpzZEQ1S0Qyd01BVzMyRHRiaGtLYTl1eWFZUEJHUk1qemRYMW5SUmRBeU9sekxjckQ3SFlaT2tqWmlMVk9vV1BmUU4yWEhibk1XMG1Td2FyLTliY9IB0AFBVV95cUxQRTBDMlRQOUVqOE1Jam1JaXFVNGtSN3B0clFxdnRLLUVlSVhuS0JlTXFEekhnc3JpYU9XN1BTQUFkR09nZzJnb0pEVE5CQzRnUXdKdUJjRzB5c0RQRmJLUWI3T1YxRXZ4bnhEMWhxUXRLcjVxbGJDdDVSUUJXellMOXhtU1J6N2d5SHY0ZjdQUzVPQXF2YW0xMGF5cVVONmxkeGViNHd2a1MtcURiY0ZoTnAwZ21uOGh5SGlqeFh1Wk9wTFhmYUdhZV9QeHBOb04x?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3dTeU90ZHlFN0pDeEU3eDhqeXFTUHdDQ2owN0FEcG0ybmlaTi1BUXJkc1YwVzdlWTVkdWViY015alhnQU92WTFPZGhHcEJZNTctLVpTeEpObnF2R2ptZXNnUnBIWHJmS2VKMFBmSkVMTG9icGlRSXVrR3QyRE15VkdzaWV3WWRjdGMyZFZWdk9Ga1hINk1QUnNFQ21EdWZvMDUyMlVhMTZVUmZUNGc?oc=5"
       ]
     },
     {
       "title": "TiEcon Delhi-NCR 2026 Highlights India's Physical AI and DeepTech Opportunities",
-      "score": 17.99,
+      "score": 17.64,
       "kinds": [
         "backlog",
         "news"
@@ -99,44 +87,20 @@
     },
     {
       "title": "India's space sector in a privatisation flux",
-      "score": 17.91,
+      "score": 19.57,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFhhaUF6My1Hd1JjRmlMa0VxcFRTRTJpNkxyTi0xZkRLRTFUMXpFOHk3Umo5Nnh2OUUxcmJoOElJWWVCSHFMNktrWTJBa0tLOE1ySmhWZ1BfZndQSG1hRVZ4eGQxdUdXREp3b3RmTnlNRWUyX05KTDc5TVBkSS12OTg4MC1UT2VGZkRCZXhFN1hscndTb0h5QzhqV2xvQWFK0gGuAUFVX3lxTE94UDhpSDA3M1AzNjJUMnFjc1hBLUpPOVpYQl9ucG11SnNPYllFb2NHa2pDU0xGaTI2VmQzYWp2RkJvOTlFQVlvVkFGUXdlbWdyeFdYZ09mX0pqaE9TMHJJLWRqU04tZks1RG9UR05uVjVVT3hPclIxN251YzJZOTBnUm5ZMzBzcmg4RThoUDRiSEVhOHhRblFxY3A3RGNMeTU4TXZEMWhSb3BhWkxJQQ?oc=5",
         "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFhhaUF6My1Hd1JjRmlMa0VxcFRTRTJpNkxyTi0xZkRLRTFUMXpFOHk3Umo5Nnh2OUUxcmJoOElJWWVCSHFMNktrWTJBa0tLOE1ySmhWZ1BfZndQSG1hRVZ4eGQxdUdXREp3b3RmTnlNRWUyX05KTDc5TVBkSS12OTg4MC1UT2VGZkRCZXhFN1hscndTb0h5QzhqV2xvQWFK0gGuAUFVX3lxTE94UDhpSDA3M1AzNjJUMnFjc1hBLUpPOVpYQl9ucG11SnNPYllFb2NHa2pDU0xGaTI2VmQzYWp2RkJvOTlFQVlvVkFGUXdlbWdyeFdYZ09mX0pqaE9TMHJJLWRqU04tZks1RG9UR05uVjVVT3hPclIxN251YzJZOTBnUm5ZMzBzcmg4RThoUDRiSEVhOHhRblFxY3A3RGNMeTU4TXZEMWhSb3BhWkxJQQ?oc=5"
       ]
     },
     {
-      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-      "score": 18.01,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDFzR1pQN1IyUEl4dkxOX0ZXbmhoNXFsNVl6azY1MEJvVlZaUU1sQ3ZCZUZkMDU4Nk8yVW1WM2FNaTJEbXE1TWhwaUtwZ3VMbkhMWEU3ZUprYmdHVmxWaDRqNGRtVmV1Tkp1aTJiYVZWZWhoT1gyekZJaDBvMnJQbmRPYzAxNWxrRlZ5ZThvYV85NTV0WWNCVm4zbmZqVlQ3RTI0?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDFzR1pQN1IyUEl4dkxOX0ZXbmhoNXFsNVl6azY1MEJvVlZaUU1sQ3ZCZUZkMDU4Nk8yVW1WM2FNaTJEbXE1TWhwaUtwZ3VMbkhMWEU3ZUprYmdHVmxWaDRqNGRtVmV1Tkp1aTJiYVZWZWhoT1gyekZJaDBvMnJQbmRPYzAxNWxrRlZ5ZThvYV85NTV0WWNCVm4zbmZqVlQ3RTI0?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDFzR1pQN1IyUEl4dkxOX0ZXbmhoNXFsNVl6azY1MEJvVlZaUU1sQ3ZCZUZkMDU4Nk8yVW1WM2FNaTJEbXE1TWhwaUtwZ3VMbkhMWEU3ZUprYmdHVmxWaDRqNGRtVmV1Tkp1aTJiYVZWZWhoT1gyekZJaDBvMnJQbmRPYzAxNWxrRlZ5ZThvYV85NTV0WWNCVm4zbmZqVlQ3RTI0?oc=5"
-      ]
-    },
-    {
-      "title": "Quantum Gravity Deflects Matter Waves, Theory Suggests",
-      "score": 17.82,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTgtXzZGa0xkR3dPVll5OWN4VHdXOFY1UlI1Z3ZSY3R6SEs1VFdTWlZhSGVqY0plaXdidjcyRGxPd1FYcDdtVEtrN3U4QlpnOENWTFdjZ0xsVnIxVTZ6NUN5RHE2MV9IdEJMWEF0MFZ0YmxZaVV1dDVVRTkwb0RYVDlsRllSZw?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTgtXzZGa0xkR3dPVll5OWN4VHdXOFY1UlI1Z3ZSY3R6SEs1VFdTWlZhSGVqY0plaXdidjcyRGxPd1FYcDdtVEtrN3U4QlpnOENWTFdjZ0xsVnIxVTZ6NUN5RHE2MV9IdEJMWEF0MFZ0YmxZaVV1dDVVRTkwb0RYVDlsRllSZw?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTgtXzZGa0xkR3dPVll5OWN4VHdXOFY1UlI1Z3ZSY3R6SEs1VFdTWlZhSGVqY0plaXdidjcyRGxPd1FYcDdtVEtrN3U4QlpnOENWTFdjZ0xsVnIxVTZ6NUN5RHE2MV9IdEJMWEF0MFZ0YmxZaVV1dDVVRTkwb0RYVDlsRllSZw?oc=5"
-      ]
-    },
-    {
       "title": "Oppo Find X10 will get a new color in the UK next week - GSMArena.com news",
-      "score": 20.51,
+      "score": 20.17,
       "kinds": [
         "news"
       ],
@@ -148,16 +112,54 @@
       ]
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "score": 19.0,
+      "title": "Xiaomi 18 Pro India Launch in 2027: New Colours Revealed, Expected Price Up to ₹1.7 Lakh",
+      "score": 18.47,
       "kinds": [
         "backlog",
-        "official"
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWRPMk9oVHIwTmV6eVgwWFRMdVotS29NUngxNklkeW9WN09QamQ0NEtSU0YzZUViTEZWMkx3eWZLR1VGZTBJYnZuUG1MUU5YZC1TTVFVcXpJaHhlbk1PZ1hiTFVRWjJ0emc1S1dvWXIxa01TSF9qSnR1cmFiSzZ5czRzMTFCck9LblUyYUtxeWRVSU9naUMwbUo5bElnQXM?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE05TGhjYjVHUXE3djI5TlVodVFEaVAxbzU0MXlld3FTbEVrSjRQOEd1a0tWODI1NVRBNGlMNTBDb0U0RWVHRjJqS1lBeVlkcmpIN2dKUnYxMk8xZS1uQW5lX1AwS0ZJRkw3XzNDcWFIN3JlQ2M?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE05TGhjYjVHUXE3djI5TlVodVFEaVAxbzU0MXlld3FTbEVrSjRQOEd1a0tWODI1NVRBNGlMNTBDb0U0RWVHRjJqS1lBeVlkcmpIN2dKUnYxMk8xZS1uQW5lX1AwS0ZJRkw3XzNDcWFIN3JlQ2M?oc=5"
+      ]
+    },
+    {
+      "title": "rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology",
+      "score": 17.65,
+      "kinds": [
+        "github"
       ],
       "primary": true,
       "links": [
-        "https://openai.com/index/expanding-ai-access-california-government",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kM3ZCUGdMWWRqS21aMXVndE5NaV80V3Qwc1NOc3VNMGdJVWZpUUVBb0NuZVJYTGdCdWlfWlhtVklxUkZNMElPYldvRkROa1lnNXZLc1kwX2ZVdHRzSzR2c2QtOFN3Uk5zQUN6MElOeUctaUtuN2c?oc=5"
+        "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+      ]
+    },
+    {
+      "title": "Emery Model Realized In Optical Lattices",
+      "score": 17.5,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JbDY5V0lwczV5c01oVGY1amUtNFk0RUtqTTh0MXlEVWtrZE93WldsUUhyRHFsSDE1NGdzQ3A2NFlXbnltb0JvV1RtcTRCNkhDa1dWZHFnN3pKRE0ybldvS2kwbmU3aXJQUGNQVkI2VDZvR0UwUVgyY3pVVHc?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JbDY5V0lwczV5c01oVGY1amUtNFk0RUtqTTh0MXlEVWtrZE93WldsUUhyRHFsSDE1NGdzQ3A2NFlXbnltb0JvV1RtcTRCNkhDa1dWZHFnN3pKRE0ybldvS2kwbmU3aXJQUGNQVkI2VDZvR0UwUVgyY3pVVHc?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JbDY5V0lwczV5c01oVGY1amUtNFk0RUtqTTh0MXlEVWtrZE93WldsUUhyRHFsSDE1NGdzQ3A2NFlXbnltb0JvV1RtcTRCNkhDa1dWZHFnN3pKRE0ybldvS2kwbmU3aXJQUGNQVkI2VDZvR0UwUVgyY3pVVHc?oc=5"
+      ]
+    },
+    {
+      "title": "Recycling plastic waste into high-performance asphalt through RSM-optimized HDPE/PET hybrid modification for enhanced marshall and volumetric properties",
+      "score": 17.44,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42WHhzQnNsTTl6a0VDUDBvLWxhUmkyZmJiT0x4MjVKMzZfWUdGQ3hVNUZNbmVqM2dZSjZiVW43WTFmb1dsYWpXVjBlU1V1STg0WFFiaWhLTzNvNkZ1REZv?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42WHhzQnNsTTl6a0VDUDBvLWxhUmkyZmJiT0x4MjVKMzZfWUdGQ3hVNUZNbmVqM2dZSjZiVW43WTFmb1dsYWpXVjBlU1V1STg0WFFiaWhLTzNvNkZ1REZv?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42WHhzQnNsTTl6a0VDUDBvLWxhUmkyZmJiT0x4MjVKMzZfWUdGQ3hVNUZNbmVqM2dZSjZiVW43WTFmb1dsYWpXVjBlU1V1STg0WFFiaWhLTzNvNkZ1REZv?oc=5"
       ]
     }
   ]
