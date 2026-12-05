@@ -1,152 +1,163 @@
 {
-  "job_id": "2026-12-05-evening-1801",
-  "chosen": "GitHub Copilot in VS Code, November 2026 releases",
-  "reason": "GitHub Copilot's latest VS Code updates bring actionable productivity enhancements and workflows that developer viewers in India and Asia can implement immediately.",
+  "job_id": "2026-12-06-morning-0057",
+  "chosen": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "reason": "An unprecedented joint statement from AI rivals OpenAI and Anthropic marks a critical milestone for cryptographic security and the future of AI safety.",
   "candidates": [
     {
-      "title": "GitHub Copilot in VS Code, November 2026 releases",
-      "score": 19.09,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "score": 30.79,
       "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-        "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
-      ]
-    },
-    {
-      "title": "India Must Build Domestic Physical AI, Robotics Capabilities to Lead in DeepTech: MeitY Secretary",
-      "score": 21.71,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnkxZ3RMWUJCLXZFYnI3MjRHR212a3Vza2dENWdDV29WRVVDNkRLVW55c25BcEFKYUkwdmVaX1V0Zl8yOFNUaklEUmdHY0xoM0k5LUxDdUhOYi1RU1UwOWotUV9vMUk4UkNsbXprYmFDOFZ3T3FZVTRySWVTZURJc055WEtTOVRFcnN0UTNSRGVCSDBmTXVuTGRybFRMN2RuaTZxcm94Y00xSlhPeEthM3J6Slkya1RUc1BkTnRnSEJqZHhYY05RWUFHNVR5bzVHakVPRlREZ3VaTVE?oc=5",
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnkxZ3RMWUJCLXZFYnI3MjRHR212a3Vza2dENWdDV29WRVVDNkRLVW55c25BcEFKYUkwdmVaX1V0Zl8yOFNUaklEUmdHY0xoM0k5LUxDdUhOYi1RU1UwOWotUV9vMUk4UkNsbXprYmFDOFZ3T3FZVTRySWVTZURJc055WEtTOVRFcnN0UTNSRGVCSDBmTXVuTGRybFRMN2RuaTZxcm94Y00xSlhPeEthM3J6Slkya1RUc1BkTnRnSEJqZHhYY05RWUFHNVR5bzVHakVPRlREZ3VaTVE?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZndCYnk4ZWdoR2lnYU8wTFhzOFB4X3lBVG0xak5KU0lCdWJYUHk3OVNTRDdDdk9hMUF5RFVYWnlORklyUktkYTVfazVfVzE0WXJxSGJQX2Y2LW1pQ0ZqUkhSaWJYRTlWYkxSdjJ4UEh4b2hiR290dk5Kd0NIaXVPeU5hSlVnVVZoc1RzVkVXSlh3Y1BNb1p6TXlqd0dzWkp2bmNxN0llT3NkY3ZIWVE?oc=5"
-      ]
-    },
-    {
-      "title": "TiEcon Delhi-NCR 2026 Highlights India's Physical AI and DeepTech Opportunities",
-      "score": 21.72,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd1M4RXVYdmtqYlhhdVgtZGp0SjZjemJTNkotT2x3NERnak9wSmM5THBWdkxXZUdHaWJWRDJBZUstTEJiU2tqSUFYaXByVnBDRlppQ2xkZk1hanB2NG1LMVA4U2lWNjh6U09HbG9UUWxOU24xU1VCbnBPTUNTcUJuazFfVWp5MXE1N2gwN01wdXpvSG4wVmlyLWZXSjdwV3RZRzVwdldwc1MxQkRuaE5rb3ZoUVBoamZyYlkyTGZNTW5hbG1mdVVsVG5aNGwxb0FKNjdBNmdUUm1jc3VjQl83UENMcTBXM0RtU1RyR1lwTTdLVjk3b0t4TlhRbzFiS1ZhSk5VU21R?oc=5",
-        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd1M4RXVYdmtqYlhhdVgtZGp0SjZjemJTNkotT2x3NERnak9wSmM5THBWdkxXZUdHaWJWRDJBZUstTEJiU2tqSUFYaXByVnBDRlppQ2xkZk1hanB2NG1LMVA4U2lWNjh6U09HbG9UUWxOU24xU1VCbnBPTUNTcUJuazFfVWp5MXE1N2gwN01wdXpvSG4wVmlyLWZXSjdwV3RZRzVwdldwc1MxQkRuaE5rb3ZoUVBoamZyYlkyTGZNTW5hbG1mdVVsVG5aNGwxb0FKNjdBNmdUUm1jc3VjQl83UENMcTBXM0RtU1RyR1lwTTdLVjk3b0t4TlhRbzFiS1ZhSk5VU21R?oc=5",
-        "https://news.google.com/rss/articles/CBMimAJBVV95cUxQU29MZ1lrMzRQZXZvQ1JSUEhPQ0RaNmF5V0t1UGFBMnh4bEFVSm5BN2hQTHR0Q0dEbzFScWZObWJpX2JCRFF0c2J6ajZlS1gxMndCUW0teS1TRS0wVWl5S0xKUmM3UjFkV0pkcTR0eExiOGRrb01FWUo0XzRTbFFGSFBqSm92WWdXdjROZUZrS2g3M2F0NFNlTzdtbGc2N3V2MEhFMDBBSmdFNFhoeTNiMWh0V1ZRQm5NZHlGWm1DU1B2ajdPenVsUUJ1LTN0bnN0Zy14MGN5eC10YmlHV2hSc3pTLTM2RGEzWTA4N2FGaTNEQWIwU1lMRGZrYkZ0RE8yZDVNVzZEdTNycG1OakRsOVg0eGprME5s?oc=5"
-      ]
-    },
-    {
-      "title": "BITS Hyderabad-incubated startup launches post-quantum file encryption app",
-      "score": 17.81,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMnkyR0cxN3hsQ1Q2WUh2cm90d2ZaNm90cFJDcW5KUTFseFJpWTd2UG1hQ2d4RzFBWFRsYTZTdlgxOVlpNlBUNFdHRGtxanAtNnlrcDd3OE1BMU5UOEc2a2VTWXBzTUJfYnBYTnBxQ0FaUjkyVHY4a2tVcTFmOWRPUkEyX21PRTROX3VIdHR3UnVWWDFlUXJUUTdOU1pfeEk?oc=5"
-      ]
-    },
-    {
-      "title": "Power, data centre and chip testing firms among India's top AI beneficiaries: Top expert",
-      "score": 17.9,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQU1XRW5vRWFhVHJuZnBPT19adW1ESm8tbmZfTU5sSHBLSzB3QjVQN0VNc3UzV3dWbGloVWF0NTVFYTNybHQxalNlSEV3WXFSNE1FYkVMbXIzdk0yLXVrcHhoYVdDZWFDSTlnR3F1ZWJJNm1FQVN3OUpzZEQ1S0Qyd01BVzMyRHRiaGtLYTl1eWFZUEJHUk1qemRYMW5SUmRBeU9sekxjckQ3SFlaT2tqWmlMVk9vV1BmUU4yWEhibk1XMG1Td2FyLTliY9IB0AFBVV95cUxQRTBDMlRQOUVqOE1Jam1JaXFVNGtSN3B0clFxdnRLLUVlSVhuS0JlTXFEekhnc3JpYU9XN1BTQUFkR09nZzJnb0pEVE5CQzRnUXdKdUJjRzB5c0RQRmJLUWI3T1YxRXZ4bnhEMWhxUXRLcjVxbGJDdDVSUUJXellMOXhtU1J6N2d5SHY0ZjdQUzVPQXF2YW0xMGF5cVVONmxkeGViNHd2a1MtcURiY0ZoTnAwZ21uOGh5SGlqeFh1Wk9wTFhmYUdhZV9QeHBOb04x?oc=5"
-      ]
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "score": 22.3,
-      "kinds": [
-        "backlog",
+        "community",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kM3ZCUGdMWWRqS21aMXVndE5NaV80V3Qwc1NOc3VNMGdJVWZpUUVBb0NuZVJYTGdCdWlfWlhtVklxUkZNMElPYldvRkROa1lnNXZLc1kwX2ZVdHRzSzR2c2QtOFN3Uk5zQUN6MElOeUctaUtuN2c?oc=5",
-        "https://openai.com/index/expanding-ai-access-california-government",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kM3ZCUGdMWWRqS21aMXVndE5NaV80V3Qwc1NOc3VNMGdJVWZpUUVBb0NuZVJYTGdCdWlfWlhtVklxUkZNMElPYldvRkROa1lnNXZLc1kwX2ZVdHRzSzR2c2QtOFN3Uk5zQUN6MElOeUctaUtuN2c?oc=5"
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://www.anthropic.com/news/joint-statement-cryptography"
       ]
     },
     {
-      "title": "Repository code coverage view is now in public preview",
-      "score": 18.39,
+      "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices - GSMArena.com news",
+      "score": 18.16,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE5pUjlobE9ab1VybWg3SllobnlKc3BWVHZVbzJLWkxDY1EyRkRfaVdaNURMLWxobDZ3WFZwNmRYM01RdVJ6OGo2QVBRQnhueHZwUDIyanJhMEcwQk9KUnFqcVFqZUhRUDBhQ19jNmJkQTdKQdIBbkFVX3lxTFBKbENYdjBGQjcxTjlsbVM1V1R2c0RnQWNMMXprd3JoMnlSSHRHbjdZYjA0Z092cDVBZU5SMUNnSTUyM2FvdUFNUWJrb0FGT01yX0dMX1A2R2I5ekpWWDAxTGxUSDNRWU5EZk9NYWJR?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE5pUjlobE9ab1VybWg3SllobnlKc3BWVHZVbzJLWkxDY1EyRkRfaVdaNURMLWxobDZ3WFZwNmRYM01RdVJ6OGo2QVBRQnhueHZwUDIyanJhMEcwQk9KUnFqcVFqZUhRUDBhQ19jNmJkQTdKQdIBbkFVX3lxTFBKbENYdjBGQjcxTjlsbVM1V1R2c0RnQWNMMXprd3JoMnlSSHRHbjdZYjA0Z092cDVBZU5SMUNnSTUyM2FvdUFNUWJrb0FGT01yX0dMX1A2R2I5ekpWWDAxTGxUSDNRWU5EZk9NYWJR?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE5pUjlobE9ab1VybWg3SllobnlKc3BWVHZVbzJLWkxDY1EyRkRfaVdaNURMLWxobDZ3WFZwNmRYM01RdVJ6OGo2QVBRQnhueHZwUDIyanJhMEcwQk9KUnFqcVFqZUhRUDBhQ19jNmJkQTdKQdIBbkFVX3lxTFBKbENYdjBGQjcxTjlsbVM1V1R2c0RnQWNMMXprd3JoMnlSSHRHbjdZYjA0Z092cDVBZU5SMUNnSTUyM2FvdUFNUWJrb0FGT01yX0dMX1A2R2I5ekpWWDAxTGxUSDNRWU5EZk9NYWJR?oc=5"
+      ]
+    },
+    {
+      "title": "India Must Build Domestic Physical AI, Robotics Capabilities To Lead In Deeptech: Meity Secretary",
+      "score": 21.98,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObDR2M0Q0TS1SWXVuQnZ1bUdNTzhOa1IzdDZhLWgyX01zUVdfU2ZJcURLeHJ5ZjZlZnFtU09xTUJIYy1RcGxORDlNWld2WURxdDd3WmhaeC1DUkpKdmF2SUR3OWtPLVd3MlhPNUl5dE9TYVZjajFsWXFoYWw4bF9mYTd1d3AybHRmaFNMTkRlcFZTbDRHY1ZxYmdxS0s1UTctVGlERVRJR1ZsWGhVUnpOeVRmU1ZxSTFIWlNRdmhNaXNZY0k?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLVByNHpETG5CblFrNk5DdVhpNDFLcDRzd0FGb0VUMHJSNUVLMnB0dFM5Uy1IcTk3b1F5OXB6OVRUaTlKRmdoeGYtZDBRdy1kTGlXUFl2WDJQdC0tX2xKOXFhRVhtdTJxRWZ1T0pqSUNxLTJWRGdYdzhuZWpiX05KYVZCYlJoUThRTzYxQU5ydkhxMUlWNmplbF9Bd05FVXc4ckl6OFpmRkJ2dmlGZW9OVnNxY3NULUVjN21wVmVQTkRpdXVGNjY1RUxpYW1nb2s?oc=5",
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnkxZ3RMWUJCLXZFYnI3MjRHR212a3Vza2dENWdDV29WRVVDNkRLVW55c25BcEFKYUkwdmVaX1V0Zl8yOFNUaklEUmdHY0xoM0k5LUxDdUhOYi1RU1UwOWotUV9vMUk4UkNsbXprYmFDOFZ3T3FZVTRySWVTZURJc055WEtTOVRFcnN0UTNSRGVCSDBmTXVuTGRybFRMN2RuaTZxcm94Y00xSlhPeEthM3J6Slkya1RUc1BkTnRnSEJqZHhYY05RWUFHNVR5bzVHakVPRlREZ3VaTVE?oc=5"
+      ]
+    },
+    {
+      "title": "Xiaomi 18 Pro Launch Confirmed in India",
+      "score": 18.86,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE05TGhjYjVHUXE3djI5TlVodVFEaVAxbzU0MXlld3FTbEVrSjRQOEd1a0tWODI1NVRBNGlMNTBDb0U0RWVHRjJqS1lBeVlkcmpIN2dKUnYxMk8xZS1uQW5lX1AwS0ZJRkw3XzNDcWFIN3JlQ2M?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWRPMk9oVHIwTmV6eVgwWFRMdVotS29NUngxNklkeW9WN09QamQ0NEtSU0YzZUViTEZWMkx3eWZLR1VGZTBJYnZuUG1MUU5YZC1TTVFVcXpJaHhlbk1PZ1hiTFVRWjJ0emc1S1dvWXIxa01TSF9qSnR1cmFiSzZ5czRzMTFCck9LblUyYUtxeWRVSU9naUMwbUo5bElnQXM?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObkNaREduUnByZ2diN0JmUGlZeHA0Ym1QLWF1ak0wVldKVGdSRkxaSzdGYU9ObmZnNEJIUHRyZHhFdm9SbzlGa19tSS1NMTBQWHRSS0Z6MW15MDQ3VW5seHZLNE92NUJqOVNjYmRKbWNZNTBESVRNd3ptQnhMdW5TUEU1c1pYZ3Rp?oc=5"
+      ]
+    },
+    {
+      "title": "NVS-03 and the NavIC navigation system",
+      "score": 19.61,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd21Ob3hJRVlQNDRKQ01WTG15SGRIV3FrLTZBSUhad2N5dVJ6TUxBSDY1cG9hb3FPTXhUckJxQkFoS05RRHRMUkV0cS0zaERBWlBwQUc3Q2d4TGtoTEJnRGpmWXNPUHlQUHNmSVFpUlRhb2pzaHF5T3lBVkFaX1Z5Yk40V1hkSjdCWnc?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVR3aUVfaWYxb2tLc1F1d0FqTzd4WnJoT2xUZmhZQTZscWd6M1E5bjBTall6RnJncGNJd1otSWFsMWIxVlktZWQtdTRWWmptakxhdTJSdWFsVFJHbzBoLVR2M2w5bTcydzVDaktqbUJ1LUU3YndobVNoZmtPRW5tTm9HY05GRnFoVHQ1Y3J6TjFLQjBs?oc=5"
+      ]
+    },
+    {
+      "title": "AI boom in India to benefit power equipment, data centre and chip testing firms: Top expert",
+      "score": 20.28,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3dTeU90ZHlFN0pDeEU3eDhqeXFTUHdDQ2owN0FEcG0ybmlaTi1BUXJkc1YwVzdlWTVkdWViY015alhnQU92WTFPZGhHcEJZNTctLVpTeEpObnF2R2ptZXNnUnBIWHJmS2VKMFBmSkVMTG9icGlRSXVrR3QyRE15VkdzaWV3WWRjdGMyZFZWdk9Ga1hINk1QUnNFQ21EdWZvMDUyMlVhMTZVUmZUNGc?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQU1XRW5vRWFhVHJuZnBPT19adW1ESm8tbmZfTU5sSHBLSzB3QjVQN0VNc3UzV3dWbGloVWF0NTVFYTNybHQxalNlSEV3WXFSNE1FYkVMbXIzdk0yLXVrcHhoYVdDZWFDSTlnR3F1ZWJJNm1FQVN3OUpzZEQ1S0Qyd01BVzMyRHRiaGtLYTl1eWFZUEJHUk1qemRYMW5SUmRBeU9sekxjckQ3SFlaT2tqWmlMVk9vV1BmUU4yWEhibk1XMG1Td2FyLTliY9IB0AFBVV95cUxQRTBDMlRQOUVqOE1Jam1JaXFVNGtSN3B0clFxdnRLLUVlSVhuS0JlTXFEekhnc3JpYU9XN1BTQUFkR09nZzJnb0pEVE5CQzRnUXdKdUJjRzB5c0RQRmJLUWI3T1YxRXZ4bnhEMWhxUXRLcjVxbGJDdDVSUUJXellMOXhtU1J6N2d5SHY0ZjdQUzVPQXF2YW0xMGF5cVVONmxkeGViNHd2a1MtcURiY0ZoTnAwZ21uOGh5SGlqeFh1Wk9wTFhmYUdhZV9QeHBOb04x?oc=5"
+      ]
+    },
+    {
+      "title": "TiEcon Delhi-NCR 2026 Highlights India's Physical AI and DeepTech Opportunities",
+      "score": 17.99,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd1M4RXVYdmtqYlhhdVgtZGp0SjZjemJTNkotT2x3NERnak9wSmM5THBWdkxXZUdHaWJWRDJBZUstTEJiU2tqSUFYaXByVnBDRlppQ2xkZk1hanB2NG1LMVA4U2lWNjh6U09HbG9UUWxOU24xU1VCbnBPTUNTcUJuazFfVWp5MXE1N2gwN01wdXpvSG4wVmlyLWZXSjdwV3RZRzVwdldwc1MxQkRuaE5rb3ZoUVBoamZyYlkyTGZNTW5hbG1mdVVsVG5aNGwxb0FKNjdBNmdUUm1jc3VjQl83UENMcTBXM0RtU1RyR1lwTTdLVjk3b0t4TlhRbzFiS1ZhSk5VU21R?oc=5",
+        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd1M4RXVYdmtqYlhhdVgtZGp0SjZjemJTNkotT2x3NERnak9wSmM5THBWdkxXZUdHaWJWRDJBZUstTEJiU2tqSUFYaXByVnBDRlppQ2xkZk1hanB2NG1LMVA4U2lWNjh6U09HbG9UUWxOU24xU1VCbnBPTUNTcUJuazFfVWp5MXE1N2gwN01wdXpvSG4wVmlyLWZXSjdwV3RZRzVwdldwc1MxQkRuaE5rb3ZoUVBoamZyYlkyTGZNTW5hbG1mdVVsVG5aNGwxb0FKNjdBNmdUUm1jc3VjQl83UENMcTBXM0RtU1RyR1lwTTdLVjk3b0t4TlhRbzFiS1ZhSk5VU21R?oc=5",
+        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd1M4RXVYdmtqYlhhdVgtZGp0SjZjemJTNkotT2x3NERnak9wSmM5THBWdkxXZUdHaWJWRDJBZUstTEJiU2tqSUFYaXByVnBDRlppQ2xkZk1hanB2NG1LMVA4U2lWNjh6U09HbG9UUWxOU24xU1VCbnBPTUNTcUJuazFfVWp5MXE1N2gwN01wdXpvSG4wVmlyLWZXSjdwV3RZRzVwdldwc1MxQkRuaE5rb3ZoUVBoamZyYlkyTGZNTW5hbG1mdVVsVG5aNGwxb0FKNjdBNmdUUm1jc3VjQl83UENMcTBXM0RtU1RyR1lwTTdLVjk3b0t4TlhRbzFiS1ZhSk5VU21R?oc=5"
+      ]
+    },
+    {
+      "title": "India's space sector in a privatisation flux",
+      "score": 17.91,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFhhaUF6My1Hd1JjRmlMa0VxcFRTRTJpNkxyTi0xZkRLRTFUMXpFOHk3Umo5Nnh2OUUxcmJoOElJWWVCSHFMNktrWTJBa0tLOE1ySmhWZ1BfZndQSG1hRVZ4eGQxdUdXREp3b3RmTnlNRWUyX05KTDc5TVBkSS12OTg4MC1UT2VGZkRCZXhFN1hscndTb0h5QzhqV2xvQWFK0gGuAUFVX3lxTE94UDhpSDA3M1AzNjJUMnFjc1hBLUpPOVpYQl9ucG11SnNPYllFb2NHa2pDU0xGaTI2VmQzYWp2RkJvOTlFQVlvVkFGUXdlbWdyeFdYZ09mX0pqaE9TMHJJLWRqU04tZks1RG9UR05uVjVVT3hPclIxN251YzJZOTBnUm5ZMzBzcmg4RThoUDRiSEVhOHhRblFxY3A3RGNMeTU4TXZEMWhSb3BhWkxJQQ?oc=5"
+      ]
+    },
+    {
+      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+      "score": 18.01,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDFzR1pQN1IyUEl4dkxOX0ZXbmhoNXFsNVl6azY1MEJvVlZaUU1sQ3ZCZUZkMDU4Nk8yVW1WM2FNaTJEbXE1TWhwaUtwZ3VMbkhMWEU3ZUprYmdHVmxWaDRqNGRtVmV1Tkp1aTJiYVZWZWhoT1gyekZJaDBvMnJQbmRPYzAxNWxrRlZ5ZThvYV85NTV0WWNCVm4zbmZqVlQ3RTI0?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDFzR1pQN1IyUEl4dkxOX0ZXbmhoNXFsNVl6azY1MEJvVlZaUU1sQ3ZCZUZkMDU4Nk8yVW1WM2FNaTJEbXE1TWhwaUtwZ3VMbkhMWEU3ZUprYmdHVmxWaDRqNGRtVmV1Tkp1aTJiYVZWZWhoT1gyekZJaDBvMnJQbmRPYzAxNWxrRlZ5ZThvYV85NTV0WWNCVm4zbmZqVlQ3RTI0?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDFzR1pQN1IyUEl4dkxOX0ZXbmhoNXFsNVl6azY1MEJvVlZaUU1sQ3ZCZUZkMDU4Nk8yVW1WM2FNaTJEbXE1TWhwaUtwZ3VMbkhMWEU3ZUprYmdHVmxWaDRqNGRtVmV1Tkp1aTJiYVZWZWhoT1gyekZJaDBvMnJQbmRPYzAxNWxrRlZ5ZThvYV85NTV0WWNCVm4zbmZqVlQ3RTI0?oc=5"
+      ]
+    },
+    {
+      "title": "Quantum Gravity Deflects Matter Waves, Theory Suggests",
+      "score": 17.82,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTgtXzZGa0xkR3dPVll5OWN4VHdXOFY1UlI1Z3ZSY3R6SEs1VFdTWlZhSGVqY0plaXdidjcyRGxPd1FYcDdtVEtrN3U4QlpnOENWTFdjZ0xsVnIxVTZ6NUN5RHE2MV9IdEJMWEF0MFZ0YmxZaVV1dDVVRTkwb0RYVDlsRllSZw?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTgtXzZGa0xkR3dPVll5OWN4VHdXOFY1UlI1Z3ZSY3R6SEs1VFdTWlZhSGVqY0plaXdidjcyRGxPd1FYcDdtVEtrN3U4QlpnOENWTFdjZ0xsVnIxVTZ6NUN5RHE2MV9IdEJMWEF0MFZ0YmxZaVV1dDVVRTkwb0RYVDlsRllSZw?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTgtXzZGa0xkR3dPVll5OWN4VHdXOFY1UlI1Z3ZSY3R6SEs1VFdTWlZhSGVqY0plaXdidjcyRGxPd1FYcDdtVEtrN3U4QlpnOENWTFdjZ0xsVnIxVTZ6NUN5RHE2MV9IdEJMWEF0MFZ0YmxZaVV1dDVVRTkwb0RYVDlsRllSZw?oc=5"
+      ]
+    },
+    {
+      "title": "Oppo Find X10 will get a new color in the UK next week - GSMArena.com news",
+      "score": 20.51,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVFEd2g0N2NINzk2bEVaV1hURXd5VUQ3SmtFSGJrUW5ZblhUOGg1azlmU1RJS0k0S0xxeXFFTndYcWxGdVZXLW1zZnpVRGxfUnZuenpMbm1LTHVkalZuanhLZENaWTdIQnZqeWVybHpFcnBBaC1MX1hKQWtqa2NoQlRhOEhjYzTSAYMBQVVfeXFMTkNZU1Jac0RTcU5pUVlFRFZOaGtMaGNZc0JEaEZwRzlvUG00RHZUSWJOVW1qWEd3NWI4X2RTdVZsdXNsdXFuV0s4bFhHMXpxWjZYanZaalQzckxIdEFhaW9HM0hJRmVFTmpkUWtYOUtUbXRETlZzb20xMUt0N0xZUk9mT1k?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVFEd2g0N2NINzk2bEVaV1hURXd5VUQ3SmtFSGJrUW5ZblhUOGg1azlmU1RJS0k0S0xxeXFFTndYcWxGdVZXLW1zZnpVRGxfUnZuenpMbm1LTHVkalZuanhLZENaWTdIQnZqeWVybHpFcnBBaC1MX1hKQWtqa2NoQlRhOEhjYzTSAYMBQVVfeXFMTkNZU1Jac0RTcU5pUVlFRFZOaGtMaGNZc0JEaEZwRzlvUG00RHZUSWJOVW1qWEd3NWI4X2RTdVZsdXNsdXFuV0s4bFhHMXpxWjZYanZaalQzckxIdEFhaW9HM0hJRmVFTmpkUWtYOUtUbXRETlZzb20xMUt0N0xZUk9mT1k?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVFEd2g0N2NINzk2bEVaV1hURXd5VUQ3SmtFSGJrUW5ZblhUOGg1azlmU1RJS0k0S0xxeXFFTndYcWxGdVZXLW1zZnpVRGxfUnZuenpMbm1LTHVkalZuanhLZENaWTdIQnZqeWVybHpFcnBBaC1MX1hKQWtqa2NoQlRhOEhjYzTSAYMBQVVfeXFMTkNZU1Jac0RTcU5pUVlFRFZOaGtMaGNZc0JEaEZwRzlvUG00RHZUSWJOVW1qWEd3NWI4X2RTdVZsdXNsdXFuV0s4bFhHMXpxWjZYanZaalQzckxIdEFhaW9HM0hJRmVFTmpkUWtYOUtUbXRETlZzb20xMUt0N0xZUk9mT1k?oc=5"
+      ]
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "score": 19.0,
       "kinds": [
         "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
-        "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/"
-      ]
-    },
-    {
-      "title": "Infosys cofounder warns AI could push internet into dark ages, outages will happen daily",
-      "score": 17.81,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdXJKaUdPMFNWRk84bV9RY3dCZEstZU93M0Z3ZzFzWFV2T3hWYV9pQ3A5d25YM2wtRWVuWEZHSDhia1VUUEprWkJrTHp2THNVeF8waUNZZ1FCZEJxSjNWWWoxM1ZYOFBvMnFCZmc0eG8xcUtuR1pKaTBoM2djTmZsUkEzaHJ3Q09Pb29CdXJtR1JMOXpGdnJqYmFiVXJLYWh2Y0gtR1J1dTRad2o4NEVscEJZZ1U2cS1jcXBpX3prZFFBMlpRYkRlR1VvQnNCSGc0VmdPSklqWmY1bTRRUkZFR1NKU0lJREpxajRITzdOa9IB7wFBVV95cUxOdXJKaUdPMFNWRk84bV9RY3dCZEstZU93M0Z3ZzFzWFV2T3hWYV9pQ3A5d25YM2wtRWVuWEZHSDhia1VUUEprWkJrTHp2THNVeF8waUNZZ1FCZEJxSjNWWWoxM1ZYOFBvMnFCZmc0eG8xcUtuR1pKaTBoM2djTmZsUkEzaHJ3Q09Pb29CdXJtR1JMOXpGdnJqYmFiVXJLYWh2Y0gtR1J1dTRad2o4NEVscEJZZ1U2cS1jcXBpX3prZFFBMlpRYkRlR1VvQnNCSGc0VmdPSklqWmY1bTRRUkZFR1NKU0lJREpxajRITzdOaw?oc=5"
-      ]
-    },
-    {
-      "title": "The $1.2 billion loan that walked an Indian startup into a Delaware courtroom",
-      "score": 17.83,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQlpKM3UyeE9nTElLVlRBSHJkeG45YkRCUWFDNGdpMVVVSnh1R0FFenZnSl9XSGtkN3F3RzV6c01lNmhnenlWTzYtS1FWaDkwcF9nM2hCSzN1WXlVOVhrS2ZPVVN2SnA4LW5yUHFsa3YzSEV3ZGVUS1NSMVBqNVJYNDU3RmdFWEFWM2MzeTI2RUplVEVwcmpIUjNfRHJneGdmUUlPUWQxMUk2T05DeWxENXh0UmtMREk?oc=5"
-      ]
-    },
-    {
-      "title": "Fragrance startup Blur India raises seed round from The Chennai Angels",
-      "score": 18.55,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkZleTNDbVM1d3hzeGh1enZSZTk4cnBzeDlwRE5nc1NNMnd5MXdFMlVMVEJ5QzZVMUYtMkhZZ2lvRWJtZHVLcDdta2hZcFd0bHdxNE1PTFJrbHJrY3VHeXJ5X09fSFAxZDlMOE54QkVfU0ZmekhSX3NubEtLbEZqNS16aUotdDRRdTBBTnJIa0w0bUJMNm1NTVYtSFJoNGtFTmpXTEpwUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04RVdPV3o1c1hUdG1CWk1nZ2xwal9OeExQRy1sZkxrZi1ZT3Z3VnRINmFreGIzc1puY1pXaDV1MlpYMVlzb0xSNlFtZkV6VEhXamtEWlNla3VfQWxJLVU5YXVnSVc?oc=5"
-      ]
-    },
-    {
-      "title": "Video of EU Ambassador Making Critical Remarks About India Is AI-Manipulated",
-      "score": 17.85,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWklMU2w5X0RHb1BacG5mM3NrYVpNaExHTjNGVDMxZEhGVFNxc1RkdVhXdWQ5Vk5sM0h1VXlfOHA3RkFJUnAzTnRyckNzQU1hUzc0MGZOZDAxZVNmX0NaNmwyUWNKWkFvMGs2cjFfeUEtbUtyQnZoRzNQU3BjdGZKS1VoYmVIWHdBSGpNekdUTW5zYTZwYzN3ZE9uTUhmWkVwWEhSTmU2a9IBtAFBVV95cUxNeVh5QndyYTFjUUJ0QnI4Yk14ai1MampKUXhQbEtLNWg5NDk5eDdmLUo3WUpEVG1NTkJpdGlvRmd4bzV2dXE3eVJrMHp4TmJ0ck1LcnU0ZjRjdm0zR1RwVHdYWGljazFzU29SZnZuRzViM0Z0MUU0VUo3N3BJWEJIOU8zdzhnUmJxSXdodkhrbEJWdGFMV0NRR0ItdjRRS1kzaUpnRDhYQ2RvZ1dHa29JcFdlQWw?oc=5"
-      ]
-    },
-    {
-      "title": "Billing contact email verification is now available",
-      "score": 17.67,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/"
+        "https://openai.com/index/expanding-ai-access-california-government",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kM3ZCUGdMWWRqS21aMXVndE5NaV80V3Qwc1NOc3VNMGdJVWZpUUVBb0NuZVJYTGdCdWlfWlhtVklxUkZNMElPYldvRkROa1lnNXZLc1kwX2ZVdHRzSzR2c2QtOFN3Uk5zQUN6MElOeUctaUtuN2c?oc=5"
       ]
     }
   ]
