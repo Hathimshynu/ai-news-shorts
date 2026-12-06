@@ -1,36 +1,26 @@
 {
-  "job_id": "2026-12-06-evening-1701",
-  "chosen": "He left home at 15 for IIT Delhi. Today, his AI startup has raised Rs 615 crore",
-  "reason": "An inspiring story about an IIT alumnus raising ₹615 crore for his AI startup delivers strong local relevance and drives high viewer engagement for tech aspirants in India.",
+  "job_id": "2026-12-06-evening-1801",
+  "chosen": "Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems, raising security concern",
+  "reason": "Viewers will be fascinated by how next-generation frontier models from OpenAI and Anthropic are exposing critical vulnerabilities in encryption systems before public release.",
   "candidates": [
     {
-      "title": "He left home at 15 for IIT Delhi. Today, his AI startup has raised Rs 615 crore",
-      "score": 18.62,
+      "title": "Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems, raising security concern",
+      "score": 17.27,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORllDb1d1YnFSQTBzLWZJcVhmVmFLQmQ4QUxialNMb0dUMEM1MzRTM2h3X3prU2VabFA2ZXJtX2dHeVJiZ1FlNW41V0NiQVlPMFF0SW95NXNtdHU2Z3l6R0dEV3RhekRwZWpiZXZuU3pMZmptVEhGanNuTmJNYXF5UW1vVkcyMHZRSWtnNHJzNF84ZW55LU96V0ZfdFJET3dWQkhfUm1QLXpWLVpXRjY4N2k1Z2pRRWNrU0hrOW51ejlRV1NJV2xRRjc4TjkzM0JVdDBhYUVITlhEOEF4dkdtem02M2tNREswcnRFMVNiZzdOTXFELVHSAfsBQVVfeXFMTVB6RVFON0hQQkdxcDFXVDg0NWFsUUlTcmRraHhpQlNaRVoxRXJvNzRrVWtsbnN5T3B1QlJMb2tiQnBmeXhEZW5aWVFiVU9aMVZZeXAtdE5FdHNiaTgzb0JUYkotZzE2ZUZSV20xamZJMjNKZXRpU08yWVFHSjZRUGF2Y2M5RnZqbkQwV0ZBYktoTzM5TmM5RjlXMThRbGdqclljX1JZQWJKd2sxR1k1dk1kYUROWU0zXzZoUkdtejZ1ZDluME4zR2dOd1NUNmFXX0pZclhJQkl3M3pxaldnRlFLQXg5VzFVeC02TDEzeUFwdE1sWm01TWRiQjQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORllDb1d1YnFSQTBzLWZJcVhmVmFLQmQ4QUxialNMb0dUMEM1MzRTM2h3X3prU2VabFA2ZXJtX2dHeVJiZ1FlNW41V0NiQVlPMFF0SW95NXNtdHU2Z3l6R0dEV3RhekRwZWpiZXZuU3pMZmptVEhGanNuTmJNYXF5UW1vVkcyMHZRSWtnNHJzNF84ZW55LU96V0ZfdFJET3dWQkhfUm1QLXpWLVpXRjY4N2k1Z2pRRWNrU0hrOW51ejlRV1NJV2xRRjc4TjkzM0JVdDBhYUVITlhEOEF4dkdtem02M2tNREswcnRFMVNiZzdOTXFELVHSAfsBQVVfeXFMTVB6RVFON0hQQkdxcDFXVDg0NWFsUUlTcmRraHhpQlNaRVoxRXJvNzRrVWtsbnN5T3B1QlJMb2tiQnBmeXhEZW5aWVFiVU9aMVZZeXAtdE5FdHNiaTgzb0JUYkotZzE2ZUZSV20xamZJMjNKZXRpU08yWVFHSjZRUGF2Y2M5RnZqbkQwV0ZBYktoTzM5TmM5RjlXMThRbGdqclljX1JZQWJKd2sxR1k1dk1kYUROWU0zXzZoUkdtejZ1ZDluME4zR2dOd1NUNmFXX0pZclhJQkl3M3pxaldnRlFLQXg5VzFVeC02TDEzeUFwdE1sWm01TWRiQjQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjZ6cHIweXJKU1docjFGSmlUeTR4OVc5VmpINlQtWTdTN0t6Y3Qta2pmWHo4SmE5RndxSVViZUprMVRtei11LXV5TkdRNUxlNF82WWxwSkJBSG1MTld5dE9vZmlUZXNma05sSFRaVmhYX3VYTWQxMU5KdmxzUVluaHRuRHdQVU5LclpZcDl1QQ?oc=5"
-      ]
-    },
-    {
-      "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
-      "score": 17.88,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5"
+        "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRG9sZEVpOWw2WW5FQXBnUUZXYnpzS0twcXdGYWI5dmhfU3NuZDg1QnU5TFZQSC1PbW1GMTVTOWYyYzFFZHJtcnQxcm55ek9SWnphXzI3ckhqbDlvYmgzSUhMY2Y5eDgzcHV5MGZCNkF5b0hlcFZia0ctZmYxazZicTRIYUhTRlhRano2VElwbEVIcmNpeXVVWmVmYVd0UXVZbDY4T2tWLWtSSzI3djZWTzcwU1lmZ19mVjVVaUtIUEFZZUlkOTVuZ1EwRGRLbFRTOGF6REZrSTFTeW0zUFludVRxTlJVT2VpcklmZl92OEpmUUthVXFTb19weFQ4dXJpRlA1ZzV0ZjBOcXRyQ0U3M0YxQVJkMHZPQjh6VDhsdllocHZa0gGqAkFVX3lxTFBSSXlpeWYydVBvQUlMbzVXaklQQVdoblF4TWVOZ1o3RTdPVHZaTGdraUFKNkxYMUdXdzV1NkFDNjZmRFZYX2QyT1M5UWItMnVwZFZmTmFxdjFuUWdOV1NsQ2VBVkR2R18wNENCenZsZS05Q2N6dkpiQ0RIcDRzSkIySkZzUXB5OFF2eTBlNnRhUE5mc2dtUWZqd3VUQlc0N2VKNGNwWWEtOUR4aVBkaEMzNFpmdE1CVVJsTm5UbFpXWEFRb0NoZDh2V1NuUFhpR05TVnRFaURPYlpKZTdLVDJpNzkyNUF6VE5uN1lybU1IMERlcGVuYXBzV1YyQnFqWHdQTFFnU3lPZlpaa3JnVEFZTERkNzJBYks1WHMwdTY0M1JaRmwxaF9pcFE?oc=5",
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdVRoeXkzMThYRnVqbnRSNDltTUFTN1p2TmZkY194RVF0YkR3ZWtORDYwbVJGMnUtUUljSUROSndDNWhhbWdOcW4zbUJxZU1aUmMwXzBnY0NYX3kwS3Noa05lMHhibVhVNnlzWV9CSmx0T3VRS0t3Y1B5ZWlQLUI3ejBPNWVCNFFTRHNnWWt3Y0swXy1SVzRQajZwX0ZvRDMwU3VzcWtmTmxYRFhPRVJhYTZlRW84eFVfbl84YXpOdHZabG1UQmc0TkxQVGJlM1lRNmxVRG9vM1U4LWhQWEtz0gHsAUFVX3lxTFBkOHQ3UURYdmRFMElpSkJnYzQxZ2p5Q3BBZU9ibkVUWWhvUENJTjJnLV9XY1c4OGZvbFBSOG9HMmhKT0RTcUgxblhwTWFDNW9zb05EY1hTZDlpcF9mY3d2ZXpzb3VsMWxnVzNnUHFBZGhVYWpTSzRmM3htRzZSR1luZzFCNnF1MmJzOGxLUFYtUWpOaWY0dmlweFY2X3FRWC16VkdHSV91ZGNpak5hZGJYS1IxcmdlR05wSC12bUd1ako5SUl3SmhPZmxPcTNkUy1TRktwNGUxa3lNRGx0UFZ3VDFTTXVoNFJmaWhO?oc=5",
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZDZYRnNnd2dBWHlTV1hIS3k4OHpGa1JXNEduWnlqZ1A3eC1BeExrYUJlVU5oUjY1R1Q1Z0VETjFmOVVCQmY4cG5sYWhQaTNGbDdkT2dpQlhBVXJRQXQ0WVZGVUI3YlVLOTRWZmVkTEp2azNpYkc3U2xDZmg3bkJib1ZsM3hwRUhxNlY5bEZNVzA5QVMxakFEY1pPLU00bHlLM3FfbHZuV3BheUtBYktrLUZqMVpfUGtNVXVUUEVqQ0JJeTZ4Y0o1MU8zUExzQlBBdUhOeXF5U0YzdHB5SDBNdzI1eVAzNjTSAecBQVVfeXFMTmQ2WEZzZ3dnQVh5U1dYSEt5ODh6RmtSVzRHblp5amdQN3gtQXhMa2FCZVVOaFI2NUdUNWdFRE4xZjlVQkJmOHBubGFoUGkzRmw3ZE9naUJYQVVyUUF0NFlWRlVCN2JVSzk0VmZlZExKdmszaWJHN1NsQ2ZoN25CYm9WbDN4cEVIcTZWOWxGTVcwOUFTMWpBRGNaTy1NNGx5SzNxX2x2bldwYXlLQWJLay1GajFaX1BrTVV1VFBFakNCSXk2eGNKNTFPM1BMc0JQQXVITnlxeVNGM3RweUgwTXcyNXlQMzY0?oc=5"
       ]
     },
     {
       "title": "Cochin Shipyard Invests ₹14.47 Cr in 3 Deep-Tech Startups",
-      "score": 19.61,
+      "score": 21.36,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -42,8 +32,9 @@
     },
     {
       "title": "Microsoft Browsers Ship Post-quantum Crypto Algorithms Now",
-      "score": 17.75,
+      "score": 19.5,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -54,48 +45,23 @@
       ]
     },
     {
-      "title": "A new Oppo Find X10 is launching in the UK",
-      "score": 20.9,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDB5Q3l1SDlCUlBxNnktNzBuQm1jTkdoTlBXN1RGRTlmQnRGZzdyM2ZKWXhvOXBFYWRrR0FTS0NxMkdRMVJFaXBVTDlqclhLWmhYRXBuVGhsc01WWW5KYjR2VGpfejlGUXRPWVJNNjIwWFk2ZmxiLXNxZGNmT3FfT2lfczlXZ09JNnRLbE5uM18?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXBkM2xNa1pXcmY3cm9LRFZ4YWN3dHBENjd2TjNVTDBsNk14M01IRDhETGVDUXFKYkRSdnp2Mm9aQ3ljb21FZWF6d1VpWVdqa1ZTcW1WbWZwZW5vUEd3WUN3SVZINkNTRzY3TUpFWFNQNVhiMTlZazBRbTZMX3cwSGt4blBHdVZKUG4yOGxyTGItM2xXdjczaGJ0UklFdw?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVFEd2g0N2NINzk2bEVaV1hURXd5VUQ3SmtFSGJrUW5ZblhUOGg1azlmU1RJS0k0S0xxeXFFTndYcWxGdVZXLW1zZnpVRGxfUnZuenpMbm1LTHVkalZuanhLZENaWTdIQnZqeWVybHpFcnBBaC1MX1hKQWtqa2NoQlRhOEhjYzTSAYMBQVVfeXFMTkNZU1Jac0RTcU5pUVlFRFZOaGtMaGNZc0JEaEZwRzlvUG00RHZUSWJOVW1qWEd3NWI4X2RTdVZsdXNsdXFuV0s4bFhHMXpxWjZYanZaalQzckxIdEFhaW9HM0hJRmVFTmpkUWtYOUtUbXRETlZzb20xMUt0N0xZUk9mT1k?oc=5"
-      ]
-    },
-    {
-      "title": "Motorola Signature 27 roundup: India launch date, specifications, expected price, and more",
-      "score": 19.36,
+      "title": "Quantum Neutral Atoms Hit 99.9% Fidelity With ISWAP & Exchange Gates",
+      "score": 17.5,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3lmemlWdTF3UVFvbUN1MjNBM1VtRHJ4akVZM1BVVHFXRmVPaFlUNjdEUkVVZEcwWEE0dmRxSnZ6TjByNmVISmV0UGdnaGpCYWpXdHFBa3E0S19yQVItU2FaWmVQR0pPS2hrTmN0X2tMZmpYQTQ0ZWxRUXVnaDJ2LVBLTkxoRS1sNmpzQnpuS2d2RDBJWU9ZN3FIWGxVbG03TXotWdIBqgFBVV95cUxPZ3BLY2tWSU9CNnFrcFgxVmNsOFdPMXZXZk1pejlHNmJwN04xcnZNdkdxTjRVdUVpX3hCcV9sU2NVWHdIUzVRbE9LWGt4WUJpdHZsYi1Rb0w3N1dRckc2bXRBUjJVUVljcl9XcHB5NVVVekxfclloTGNhU0R4cE9uSnU5eVJ1OUEwT3phZVg4MVhJbjR6SDBadlpFTU9uV0pjajM0bmtpcjhqZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UZEZCNVhFdHpaelhUWE53Y1FBQXl2aVNkR1lvWU9TX2lZS2NEbzhlWnJwV0RXclNtYTRTZ3ZuTmx6eDJGTTd4NkxGR0ZhcVFXbExKUVZibXBMV18yQkwwdENmRHEyMUFhbmVlTEtjMmp1dUFaTHZFS1JR?oc=5"
-      ]
-    },
-    {
-      "title": "Perovskite Fluorescence Decays Ten Times Faster In Superlattices",
-      "score": 17.75,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZU9yT1pJX2dITmVqTmltNk1vZUJDM2pGQWwxc0htWXFULWN0TjFla2s4eVJhTm9HdmVERFhXYWprZlNxeEFsRkQ1ZS1zUGl4VFhFa0twU2xGZXlJOTdWZUNxOExNdG11czRISFZLTlotRExzNUdtYXpYSVlmUDF1UmR2UXl3b0VVLWk5WmVB?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZU9yT1pJX2dITmVqTmltNk1vZUJDM2pGQWwxc0htWXFULWN0TjFla2s4eVJhTm9HdmVERFhXYWprZlNxeEFsRkQ1ZS1zUGl4VFhFa0twU2xGZXlJOTdWZUNxOExNdG11czRISFZLTlotRExzNUdtYXpYSVlmUDF1UmR2UXl3b0VVLWk5WmVB?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZU9yT1pJX2dITmVqTmltNk1vZUJDM2pGQWwxc0htWXFULWN0TjFla2s4eVJhTm9HdmVERFhXYWprZlNxeEFsRkQ1ZS1zUGl4VFhFa0twU2xGZXlJOTdWZUNxOExNdG11czRISFZLTlotRExzNUdtYXpYSVlmUDF1UmR2UXl3b0VVLWk5WmVB?oc=5"
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBQlM1czhDQndNTUxoTWJHNVhONEpFS3U4V2ZQMGxVTEh6aVd1N3RNUmZqUWtFaUgzUlFVVjRzdFM3YV9BNkZ5bjZfUEsydXVybXZrelM0cVdxWFVmc0hXWFVaSHpvMDdHQ0ZCbzQ4TVZObVR0?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBQlM1czhDQndNTUxoTWJHNVhONEpFS3U4V2ZQMGxVTEh6aVd1N3RNUmZqUWtFaUgzUlFVVjRzdFM3YV9BNkZ5bjZfUEsydXVybXZrelM0cVdxWFVmc0hXWFVaSHpvMDdHQ0ZCbzQ4TVZObVR0?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBQlM1czhDQndNTUxoTWJHNVhONEpFS3U4V2ZQMGxVTEh6aVd1N3RNUmZqUWtFaUgzUlFVVjRzdFM3YV9BNkZ5bjZfUEsydXVybXZrelM0cVdxWFVmc0hXWFVaSHpvMDdHQ0ZCbzQ4TVZObVR0?oc=5"
       ]
     },
     {
       "title": "MEMS Device Shifts Diamond Qubit Resonance By 3.2 GHz",
-      "score": 17.75,
+      "score": 19.5,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -106,16 +72,43 @@
       ]
     },
     {
-      "title": "Quantum Neutral Atoms Hit 99.9% Fidelity With ISWAP & Exchange Gates",
-      "score": 17.75,
+      "title": "Perovskite Fluorescence Decays Ten Times Faster In Superlattices",
+      "score": 19.5,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZU9yT1pJX2dITmVqTmltNk1vZUJDM2pGQWwxc0htWXFULWN0TjFla2s4eVJhTm9HdmVERFhXYWprZlNxeEFsRkQ1ZS1zUGl4VFhFa0twU2xGZXlJOTdWZUNxOExNdG11czRISFZLTlotRExzNUdtYXpYSVlmUDF1UmR2UXl3b0VVLWk5WmVB?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZU9yT1pJX2dITmVqTmltNk1vZUJDM2pGQWwxc0htWXFULWN0TjFla2s4eVJhTm9HdmVERFhXYWprZlNxeEFsRkQ1ZS1zUGl4VFhFa0twU2xGZXlJOTdWZUNxOExNdG11czRISFZLTlotRExzNUdtYXpYSVlmUDF1UmR2UXl3b0VVLWk5WmVB?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZU9yT1pJX2dITmVqTmltNk1vZUJDM2pGQWwxc0htWXFULWN0TjFla2s4eVJhTm9HdmVERFhXYWprZlNxeEFsRkQ1ZS1zUGl4VFhFa0twU2xGZXlJOTdWZUNxOExNdG11czRISFZLTlotRExzNUdtYXpYSVlmUDF1UmR2UXl3b0VVLWk5WmVB?oc=5"
+      ]
+    },
+    {
+      "title": "Apple (AAPL) Is Running Short Of iPhone Duo Repair Parts",
+      "score": 17.16,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBQlM1czhDQndNTUxoTWJHNVhONEpFS3U4V2ZQMGxVTEh6aVd1N3RNUmZqUWtFaUgzUlFVVjRzdFM3YV9BNkZ5bjZfUEsydXVybXZrelM0cVdxWFVmc0hXWFVaSHpvMDdHQ0ZCbzQ4TVZObVR0?oc=5",
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBQlM1czhDQndNTUxoTWJHNVhONEpFS3U4V2ZQMGxVTEh6aVd1N3RNUmZqUWtFaUgzUlFVVjRzdFM3YV9BNkZ5bjZfUEsydXVybXZrelM0cVdxWFVmc0hXWFVaSHpvMDdHQ0ZCbzQ4TVZObVR0?oc=5",
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBQlM1czhDQndNTUxoTWJHNVhONEpFS3U4V2ZQMGxVTEh6aVd1N3RNUmZqUWtFaUgzUlFVVjRzdFM3YV9BNkZ5bjZfUEsydXVybXZrelM0cVdxWFVmc0hXWFVaSHpvMDdHQ0ZCbzQ4TVZObVR0?oc=5"
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3hmVDlFWkdYSU1BTW52Rl8xOTBMcEpZd1hsbFlMcTFCeV9xWC1fdmVBRzFFeHJFQUQ4Z2JJY3RPM3dvWFI5TXBUbWR5NzQtMzNYVEt3bFZfZVVoNXNFa2w1UlJadzJPMEVGVzdoLWM5UWpSekhNUF9udDZFbFZPVzhDcTV5WU94VDBTNWF4blVyZXo0WHFEU1lCQWlHVlVFSVhkb1lWN1dxd2RwbWhNYWZGNDPSAboBQVVfeXFMTUdOQkNKOVlkVW5BT1RsZHNzV0VjdWdxSkc2bTN4M2FkaU0yYS1yUzI0WUlHTWNmLXpNVnpqMml4RUpUR0NfaGJoUmxhUjMyYktINkFaNm1SMUt0TGFtT1FJYmlxSEtuZzd5YmE1ckJjY1hJbGNvQmI5cjRwbERSd20yV0V0NVQ3bHBJSUVsLU9lTVhxVWN2WHItNFhZWWF2NGFBSlpVV1pUUXlFZEdCbUZFenRNdzJndThn?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3hmVDlFWkdYSU1BTW52Rl8xOTBMcEpZd1hsbFlMcTFCeV9xWC1fdmVBRzFFeHJFQUQ4Z2JJY3RPM3dvWFI5TXBUbWR5NzQtMzNYVEt3bFZfZVVoNXNFa2w1UlJadzJPMEVGVzdoLWM5UWpSekhNUF9udDZFbFZPVzhDcTV5WU94VDBTNWF4blVyZXo0WHFEU1lCQWlHVlVFSVhkb1lWN1dxd2RwbWhNYWZGNDPSAboBQVVfeXFMTUdOQkNKOVlkVW5BT1RsZHNzV0VjdWdxSkc2bTN4M2FkaU0yYS1yUzI0WUlHTWNmLXpNVnpqMml4RUpUR0NfaGJoUmxhUjMyYktINkFaNm1SMUt0TGFtT1FJYmlxSEtuZzd5YmE1ckJjY1hJbGNvQmI5cjRwbERSd20yV0V0NVQ3bHBJSUVsLU9lTVhxVWN2WHItNFhZWWF2NGFBSlpVV1pUUXlFZEdCbUZFenRNdzJndThn?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3hmVDlFWkdYSU1BTW52Rl8xOTBMcEpZd1hsbFlMcTFCeV9xWC1fdmVBRzFFeHJFQUQ4Z2JJY3RPM3dvWFI5TXBUbWR5NzQtMzNYVEt3bFZfZVVoNXNFa2w1UlJadzJPMEVGVzdoLWM5UWpSekhNUF9udDZFbFZPVzhDcTV5WU94VDBTNWF4blVyZXo0WHFEU1lCQWlHVlVFSVhkb1lWN1dxd2RwbWhNYWZGNDPSAboBQVVfeXFMTUdOQkNKOVlkVW5BT1RsZHNzV0VjdWdxSkc2bTN4M2FkaU0yYS1yUzI0WUlHTWNmLXpNVnpqMml4RUpUR0NfaGJoUmxhUjMyYktINkFaNm1SMUt0TGFtT1FJYmlxSEtuZzd5YmE1ckJjY1hJbGNvQmI5cjRwbERSd20yV0V0NVQ3bHBJSUVsLU9lTVhxVWN2WHItNFhZWWF2NGFBSlpVV1pUUXlFZEdCbUZFenRNdzJndThn?oc=5"
+      ]
+    },
+    {
+      "title": "Apple ‘downgrades’ iPhone model to cut costs, leaker claims",
+      "score": 19.87,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxORko4ZG9nOENhZFN0Y1pQdmk4R1dYcEFTSjhKdU1hdzdxME1BNERIdklmZ1Bwdk1ETGs5YU5MX19JczdiVGx5X3Z3SDNDaHpRaUE0WUJsMVdXdUx1Nk1YX1FtOEdxaVdUY2QwLXAzZkx6RGRGT2J0TlAwVWQzUzR4YTI4eFF3TEttTzU3SlFNYUNWWWtqMU53elhuSVhyOG8yV0HSAbYBQVVfeXFMUFpaZElWaW90WVRWMnhlNFk2YlZMMnlfQVZGcGtVdVNrV2pZYWVvQ0x2b3dMM01hZ1laeWVRV01YYmNyNm1XZWFwNFByd05zbVk1MVdleXRGWWUtQTNQNUZHcmZJaWx2eHQwR0NNX2taNVlEaWplT3JDMGVGLUNjRHJyak5UME14MENXQ29FWDFkUTJhc2d2Wld1NTFtVzQyektPWWdGSG5ZdUxmT1E0Z2NqRU9DcEE?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxORko4ZG9nOENhZFN0Y1pQdmk4R1dYcEFTSjhKdU1hdzdxME1BNERIdklmZ1Bwdk1ETGs5YU5MX19JczdiVGx5X3Z3SDNDaHpRaUE0WUJsMVdXdUx1Nk1YX1FtOEdxaVdUY2QwLXAzZkx6RGRGT2J0TlAwVWQzUzR4YTI4eFF3TEttTzU3SlFNYUNWWWtqMU53elhuSVhyOG8yV0HSAbYBQVVfeXFMUFpaZElWaW90WVRWMnhlNFk2YlZMMnlfQVZGcGtVdVNrV2pZYWVvQ0x2b3dMM01hZ1laeWVRV01YYmNyNm1XZWFwNFByd05zbVk1MVdleXRGWWUtQTNQNUZHcmZJaWx2eHQwR0NNX2taNVlEaWplT3JDMGVGLUNjRHJyak5UME14MENXQ29FWDFkUTJhc2d2Wld1NTFtVzQyektPWWdGSG5ZdUxmT1E0Z2NqRU9DcEE?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxORko4ZG9nOENhZFN0Y1pQdmk4R1dYcEFTSjhKdU1hdzdxME1BNERIdklmZ1Bwdk1ETGs5YU5MX19JczdiVGx5X3Z3SDNDaHpRaUE0WUJsMVdXdUx1Nk1YX1FtOEdxaVdUY2QwLXAzZkx6RGRGT2J0TlAwVWQzUzR4YTI4eFF3TEttTzU3SlFNYUNWWWtqMU53elhuSVhyOG8yV0HSAbYBQVVfeXFMUFpaZElWaW90WVRWMnhlNFk2YlZMMnlfQVZGcGtVdVNrV2pZYWVvQ0x2b3dMM01hZ1laeWVRV01YYmNyNm1XZWFwNFByd05zbVk1MVdleXRGWWUtQTNQNUZHcmZJaWx2eHQwR0NNX2taNVlEaWplT3JDMGVGLUNjRHJyak5UME14MENXQ29FWDFkUTJhc2d2Wld1NTFtVzQyektPWWdGSG5ZdUxmT1E0Z2NqRU9DcEE?oc=5"
       ]
     },
     {
@@ -130,20 +123,34 @@
       ]
     },
     {
-      "title": "Air India Passenger Claims Pilot Was \"Not In Full Senses\" During Kolkata-Delhi Flight, Airline Responds",
-      "score": 18.85,
+      "title": "nanocatalyst for efficient oxytetracycline degradation in aqueous solutions",
+      "score": 17.84,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObTI4anFYcFBoWi10YVlQY3ZjS1F3ekl5ZWtUTGttQzZsSTlfb3dzeFE0YmlZUHZNNktDY0lDZjdtRXdUQUpMMmtTNVJseTF5djRMV2E0N05UMW1WUGtrRUdlMGctRU9aZ1FKWGtOeDdCUFU5Mnhld0FkOE1oQkdKcW94Z3lLcVN3eU56dTg2aFUzZkt4VUJYV1hJUGFuQm5pTWJwY0pOd2FncHZ6MlVsS0J2S0IxRlJTZGdEUWNmd3N2MjdEQVdHZXBGZV9SbU1EY0FudWZYdS3SAeABQVVfeXFMUGVmNTlfNHpwYzg2R0lkTEdZYk9iYmozQVVEdFo4dl9OUFpIeE56eWEwQ0FXRHBWN1NCa0FQTmo0ZWJLZ1kxcGFDNVdzVGFPelFuVktpcGxnZklFV01MNjQtc2ZYQVFkaGZXRFRlQU05akQ3d1QyZGlodlUzWDR0WjR0U3pJLS1NdUhpLURPMWhWU2xkbTB3TlAzaDZJZlZqaVV3aVVRTGhIdVdhelhPNVcxUllKSE9nZXFDNkh6UzE1bmN5cWFsM0hMV2hhNWg3LWRxUHdBMWZGUldiaVZ6WXI?oc=5",
-        "https://news.google.com/rss/articles/CBMitgJBVV95cUxQclNmc2k2RzM2Wkx3TG00RnlmWGFmYzNWWGlVdl8xa3FINEYxNlhHbzdRZDF3aEwzTy1YYWtNRmppMVJFa3lrLUhPNWhaalhYRTJ5TlNET3BOVnRuQzc0XzZ4OXN0c0l0UUQ5MVZWSjR2YS1KNXRPQkNqWU9hVjRIdzFMaFRCNU5hX19NX0FURkJoUjR2b0lrM2xYSG5IbmdDT3BsUHRIZFFFVkdVeW5fY0g2X0Z0U251S2xqWjlPMjhaM2Y3UEljcXVsaVF6MUU5RmpzZy1ITTRrSkxDWkk0NW13cGQzdGZ6T0xfR28tLVVuczdLcXVNenlUWklLSWlDRjhtZ19Gcy1NeWwxeUlXdVhNTm40VEVoS3lObC1GbUQyRmRtLTdnOUVlRmxoMVloRUs2Uzd30gG7AkFVX3lxTFB2SGVvNmdOZ2psTm1ncnpoWTJDbzNSYjBfYnB5d291OXFQVjVrLWRuZ1BRUGc1QzJIRGtfbW1WdEVGeVJ3RHp2cXpVa2pkN1oxakVPWXdiRDM5UTRTejdwbVJBSTJhM1J3dWJMN1pFNERKOU1VQnNqOVRfUjdNNGxubWRZc2NTaFRfYXZCUWE2OWFmbXljdTRobUZFNnI0LTdRNmlKYVVhSmRCR1AycklwQkFnN3hYQ3kzMFB0dTlCdThLd1NvVDlpUExPc2phMzkxRUk0UlRzblJ0bHRhaFFEN2ZwZ3R6d1huNnV2S3V3RG5UaW00aXMydjdCb3hObUpYcHdDdnlLOERsTFVUdmhyOUxlSU1wSWhaWGZGUndRbl90eGd4cU9uVmJPTXZmTUVOM0FKOHM3bUszMA?oc=5"
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WVVBEMHNkc3phT0FuQlktVkhLdTFZaFJoTDMtck1OcG9yNDllcGdIbDJZdUVHTGs1MGNzRWZ4Q294Y3BsVjkxU0JFaFM4dVZQcGVNeWZ3MmR5aTI3bmlB?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WVVBEMHNkc3phT0FuQlktVkhLdTFZaFJoTDMtck1OcG9yNDllcGdIbDJZdUVHTGs1MGNzRWZ4Q294Y3BsVjkxU0JFaFM4dVZQcGVNeWZ3MmR5aTI3bmlB?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WVVBEMHNkc3phT0FuQlktVkhLdTFZaFJoTDMtck1OcG9yNDllcGdIbDJZdUVHTGs1MGNzRWZ4Q294Y3BsVjkxU0JFaFM4dVZQcGVNeWZ3MmR5aTI3bmlB?oc=5"
+      ]
+    },
+    {
+      "title": "A Single Adolescent Dose of 4CMenB Effectively Boosts Immune Responses up to 19 Years after Priming in Infancy: Results from a Phase 3b, Open-Label, Multicenter Study",
+      "score": 17.18,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnJHN2lYUE5Gc1hfaUU3dlVrTlcwLUFORUk0ZzRzcUJXVF9sc2NTRzNPMEpReEs1NnNneDdDS2lGeUM4UDBIUEo1TkJpWjJxS1RDbnQtTXo5Z0hGTlpxVUs4UHlCQlgyUlhGb2xoUy11M0s1aExKNHR4S3hfWmRXci15ekZBY1doQ1IzandEUUdQTGdUTGc?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnJHN2lYUE5Gc1hfaUU3dlVrTlcwLUFORUk0ZzRzcUJXVF9sc2NTRzNPMEpReEs1NnNneDdDS2lGeUM4UDBIUEo1TkJpWjJxS1RDbnQtTXo5Z0hGTlpxVUs4UHlCQlgyUlhGb2xoUy11M0s1aExKNHR4S3hfWmRXci15ekZBY1doQ1IzandEUUdQTGdUTGc?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnJHN2lYUE5Gc1hfaUU3dlVrTlcwLUFORUk0ZzRzcUJXVF9sc2NTRzNPMEpReEs1NnNneDdDS2lGeUM4UDBIUEo1TkJpWjJxS1RDbnQtTXo5Z0hGTlpxVUs4UHlCQlgyUlhGb2xoUy11M0s1aExKNHR4S3hfWmRXci15ekZBY1doQ1IzandEUUdQTGdUTGc?oc=5"
       ]
     },
     {
       "title": "Today's Hurdle hints and answers for December 6, 2026",
-      "score": 22.76,
+      "score": 22.51,
       "kinds": [
         "news"
       ],
