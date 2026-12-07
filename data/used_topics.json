@@ -1,25 +1,5 @@
 [
   {
-    "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-    "category": "New AI Models",
-    "date": "2026-11-06"
-  },
-  {
-    "title": "India Aims to Become Global AI Application Capital, Says Ashwini Vaishnaw",
-    "category": "Breaking AI News",
-    "date": "2026-11-06"
-  },
-  {
-    "title": "Merge builds product and business tools with OpenAI technology",
-    "category": "AI Tools You Should Know",
-    "date": "2026-11-06"
-  },
-  {
-    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-    "category": "Breaking AI News",
-    "date": "2026-11-06"
-  },
-  {
     "title": "Measuring how AI agents handle everyday wet-lab science",
     "category": "AI Experiments",
     "date": "2026-11-07"
@@ -578,5 +558,10 @@
     "title": "LLM UI Smells and How to Avoid Them",
     "category": "AI Tips and Hidden Features",
     "date": "2026-12-06"
+  },
+  {
+    "title": "Google's Reported Plan to Turn Google Search Into a Personal AI Agent Will Upend How Businesses Win Customers, Says Brandi AI CEO Leah Nurik",
+    "category": "Breaking AI News",
+    "date": "2026-12-07"
   }
 ]

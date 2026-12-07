@@ -1,152 +1,158 @@
 {
-  "job_id": "2026-12-07-morning-0058",
-  "chosen": "LLM UI Smells and How to Avoid Them",
-  "reason": "It helps creators and developers spot common UI pitfalls in LLM-powered apps, boosting user experience and adoption.",
+  "job_id": "2026-12-07-evening-1701",
+  "chosen": "Google's Reported Plan to Turn Google Search Into a Personal AI Agent Will Upend How Businesses Win Customers, Says Brandi AI CEO Leah Nurik",
+  "reason": "Google transforming Search into a proactive personal AI agent fundamentally changes how millions of users and businesses interact with the web daily.",
   "candidates": [
     {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "score": 18.29,
-      "kinds": [
-        "community"
-      ],
-      "primary": true,
-      "links": [
-        "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
-      ]
-    },
-    {
-      "title": "Google Drive Cleanup Feature Tested: 340GB of Files Yield Only 19 Organization Suggestions",
-      "score": 18.03,
+      "title": "Google's Reported Plan to Turn Google Search Into a Personal AI Agent Will Upend How Businesses Win Customers, Says Brandi AI CEO Leah Nurik",
+      "score": 19.89,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTQjZqWmlTb19xVmc4ODdYVERkTlNlelplY3hOQnBqRGN3eUFidmNtaXBCbERDeUtxZF9rRjU0d2tZM2xLMzRLakp4Q3RUNzNtMnFlbjlYOU1QY3hPZnY1VWZMdVdUVUp0XzJrLWNNN3AxVWJtd2c?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTQjZqWmlTb19xVmc4ODdYVERkTlNlelplY3hOQnBqRGN3eUFidmNtaXBCbERDeUtxZF9rRjU0d2tZM2xLMzRLakp4Q3RUNzNtMnFlbjlYOU1QY3hPZnY1VWZMdVdUVUp0XzJrLWNNN3AxVWJtd2c?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTQjZqWmlTb19xVmc4ODdYVERkTlNlelplY3hOQnBqRGN3eUFidmNtaXBCbERDeUtxZF9rRjU0d2tZM2xLMzRLakp4Q3RUNzNtMnFlbjlYOU1QY3hPZnY1VWZMdVdUVUp0XzJrLWNNN3AxVWJtd2c?oc=5"
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTJaWXFxczdqRlFKMG1XamM0NS1mX3RIY2NCZ3RObWNIYmNFMm01Y1UtTFU3cEdIR3JubkFlWmhwS055VWh1X1lUR0lRTlF5NVJ6SEFiLWNzaVJRcnYxenZHbTQ5aUFJb2hiLUVUelRUX2pzTGV4N0hmUEFBT1lWaUhmeDFnaHNWZU1LOS1VRENPVmxpMFhFSGhIWmR6QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdm11clRaWVhMOEJsT3VVcGlVZGN6RThWVjJFTkplVHBGZkdTV0w1QnVyVE1Xc2NzVDQyU3pISnd3U2owdkFaU05qTmd6N1FXX1RrQUtPRkVTaGdZRWdibC03dXQ3elJOWVFoaU9mSldZcnFoZWFSLUx0NUlrZnA0X21QZzFSRG0taGQxdGZxZVNfRFlQakNnQ3g1R2UwMFpuOHRJQlJab0JwaFBQNF9KYmo1d2tDVC1ad0JtQkhPanRDb243UW5BLW42a2tpbC1sd19jSjJYb2ZtSzBjeFdWNlNEMmgycXpTZU44ckV1dlBodF80RllQMzFNTHZRZXpGNDdPREZhcm9GQjhPTmhrY20yVnBUOXYzbjBPNHFacw?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTJaWXFxczdqRlFKMG1XamM0NS1mX3RIY2NCZ3RObWNIYmNFMm01Y1UtTFU3cEdIR3JubkFlWmhwS055VWh1X1lUR0lRTlF5NVJ6SEFiLWNzaVJRcnYxenZHbTQ5aUFJb2hiLUVUelRUX2pzTGV4N0hmUEFBT1lWaUhmeDFnaHNWZU1LOS1VRENPVmxpMFhFSGhIWmR6QQ?oc=5"
       ]
     },
     {
-      "title": "Bloomberg’s Mark Gurman Says Apple Is a Year Behind on AI Agents",
-      "score": 18.83,
+      "title": "Indian Startups Must Capitalise on India's Advantage in Physical AI and Develop Indigenous Robotics Technologies, Says S. Krishnan at TiEcon Delhi-NCR 2026",
+      "score": 19.66,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemhzdHp1V3JxLVVmbWZjb2tTQkdEVzgzXzBRVEF5REVBX1VEbTBIOFZDd3pScTIwTGduM0dLS1B6eGpoNlhnNXVySnNJQnBPSHJJU3p6akg1aUFWdjFQS0UydXgtZ2J6aEFMNVpnYTBYaG5VSjFBcHg4X0VyZ0NUS2JhMmtlMmhWb3VmWmpMX01GbG1SWG9uLWRwdG8?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemhzdHp1V3JxLVVmbWZjb2tTQkdEVzgzXzBRVEF5REVBX1VEbTBIOFZDd3pScTIwTGduM0dLS1B6eGpoNlhnNXVySnNJQnBPSHJJU3p6akg1aUFWdjFQS0UydXgtZ2J6aEFMNVpnYTBYaG5VSjFBcHg4X0VyZ0NUS2JhMmtlMmhWb3VmWmpMX01GbG1SWG9uLWRwdG8?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemhzdHp1V3JxLVVmbWZjb2tTQkdEVzgzXzBRVEF5REVBX1VEbTBIOFZDd3pScTIwTGduM0dLS1B6eGpoNlhnNXVySnNJQnBPSHJJU3p6akg1aUFWdjFQS0UydXgtZ2J6aEFMNVpnYTBYaG5VSjFBcHg4X0VyZ0NUS2JhMmtlMmhWb3VmWmpMX01GbG1SWG9uLWRwdG8?oc=5"
+        "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcHBVdk1xM2FCeUdMZ1hnV2hEaEhtQ2JOLVhQRHJBdnA3bWRTUThOZmdtanBQZV8yVi1nQzRMT2d0eU95d2RaUzYxRVNvaDVtMzRmSm1PcWJNWmYtcWxjSVdVMF8wNlVSd0J0bi1YOFp4VTZubUl1MlJ5SXpTMW1oRmotc1U2VHUtMWV5WmoxdEdQdnM3czBNZUpINTJqQjFIaUFjOVlTU24tNExua2E2UTJja3JvZmRFUHVqa3p2MWR2cUNPVUhHa3N5NGkyeDdPMUV2bGNSLW5HVTFUbzl3UXduNlprbUt0dmQxczlhLTllS2duRElnbnFYZTFiNHRWbHFFVmpGUHhmZUtib3l5YkpR?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWotcVQ4MlhGcTkya2hseC1zdDZ3U29ILXV3cVBsSVR6MXBKQVVEa2dVN2xDWkpIT0hvV3pzdVNQbTQxZUJlQVk5NHVGYXRDWWQxbHJwbDN4eGVMVXBrTXRMaW5jWDNMWnRmYVE3UXBSZHdXc0VBTVB2enMtWk13Ug?oc=5"
       ]
     },
     {
-      "title": "Sergey Brin Returns to Google to Accelerate AI Development",
-      "score": 19.6,
+      "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+      "score": 22.17,
+      "kinds": [
+        "community",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+        "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+      ]
+    },
+    {
+      "title": "OnePlus Pad Go 2r confirmed to launch in India on 9th December; Key details revealed",
+      "score": 19.33,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaRnpUZ3E4ZDBqcjhPelp4SXd3RzRyRmdpcURURUtjbFRhM0dySWh1Q1E2eGpmbWt6d1JETDFRUDJXZ0hpbTRIZzBDUVBMYjV3SVE0ZEpkWmYwclREWGpHRw?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yMkRwd0ZVZlUyUDRRazVleEl5LTZRQ2RFQk9rLUt1d2VwZ2VNN1JmUXBKRTZjRUxRYXJWekZMLUdZdFk3QWFMWjB3eHVNVElreW9vcE9Kc19EQTVDaVc3anVvYnhaUjZZ?oc=5",
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zNmR4ZVFGYnc3aWxTdzRJSEFFQ3BWTjlVYjZGaHYwYXc2LU5tYUVqV053YVFOYkNmMWdIUDRfREhOeXR2VGFGX3BMTVM0OGczOVA3eFFVOWxuWDhLcmtCZEtDNUluVUJ3ZGRscw?oc=5"
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZXFkSk9KMXVnZHg3UWJKT0x0U05mX25Kd3FXZlhBOU9HZlZtV3lQUnNKUm1JTTlXUmg0OUU1SXN3TjJfODRKNFhqcTdJV0FndXpSQ0pZY3g4dkdLSUZpcGU2bHVZcmFlWTRIRWZXMGVzWHhmckFhYWhXOXpjSE40d25HVzZPRVJ5dElEUFJxaUwyYW1LSkRiaHk3cTBkUzVJQ0VfU21JLWZKTTVhUGhGc3BlejZvdzNYYzF5alFyUzRscHZCWkFsQTlBdExwSWY0MGI3MjZGamhWZ1E1ajg4RDllQTk?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFRTTVYyRUVYZjlNcDRCSnBNS2k1WjhPR1RMc0ZKOW5MZTUtRHFJSlBUZGQxNGNKODNndU40TDBPbzZjdzlCTUpYX1FhcVhMQlBTVFhhNEtuV25SN2p5SlRxTm1RWGVQYVlVcTBMcE1DTGwtdzl0NlRnVTkzRWgwUXlCMEJCR1dIdnd0LTBpYWNwVGRjWU5XT0h6SXVUbjIxMUVJc1djM1BsOVE?oc=5"
       ]
     },
     {
-      "title": "IIMA hosts third India management research conference with focus on AI-driven organisations",
-      "score": 17.78,
+      "title": "Android 18 beta adds safeguards against contactless payment fraud",
+      "score": 19.67,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa25qbXhVVjREUllLRTBPN0ljdUdJZHFWV1ZmcFk0WVBweTZGOVpvcTR6dFZ3T01nNXktTmJmMHc0U0JVVlFPb3FGeGxmMExOMnBMVHNwcVBMTzhRQzV2YkcyT0QtTHZJNWZBT3p5NjAzRWl0V0dCMjctUl9CU1lVRmVDUy00eFJDdjA3WHNNV2Q1U2ZyVm1MME5Dd3N2OW1qNXA3VkJEakZ3cXk4YnJfMDhFR2NpVXJ2SkNVUFFzSWdHMzBBYVg2MDRUVFVEVXQyYXZuTEtjM0RqeVJq0gHiAUFVX3lxTE1hZnpoRlJVQzB2VUgwb1FocEQ2ZlhCMXZVaklBaG5nNndkYjd1MnpmbXpJSFdGeUFmVTFrUHE1OFR1SEFGejN4NFJzV1ljdlUyTDN4UHBYbnljTmlJN19RQkxIaFJXYTRXWUlkRHVjYURjZ2t5VTRmZnZrX1ZrWlhjTThoUGE5MVBhWXA1djgyRzNhMmJXY214RXlPWFJWSFp2VXY1dmNEcjFoWjJmTl9wM2ppR01ERmdCeUpiektSM25LS0NNZjdSdFdpYU1JSlp4eHRZTGhXWkx6N1RTY0doaGc?oc=5"
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU2lnX1FnaFFzX3pSY285VTg3dnh3Y3dMZVFJTEwycExqZE1naUJqQkozTmRMLTFPWlRpQ3lWVG1rVGJmRFlGUmdqZlQ2M0xURU9yc3A3SWZZQjdpdy1jbHp2T3JudnVrN1FWYTNrZ3ZmTTg2RnhyUUY2bi1Wem1tdEt2OA?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU2lnX1FnaFFzX3pSY285VTg3dnh3Y3dMZVFJTEwycExqZE1naUJqQkozTmRMLTFPWlRpQ3lWVG1rVGJmRFlGUmdqZlQ2M0xURU9yc3A3SWZZQjdpdy1jbHp2T3JudnVrN1FWYTNrZ3ZmTTg2RnhyUUY2bi1Wem1tdEt2OA?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU2lnX1FnaFFzX3pSY285VTg3dnh3Y3dMZVFJTEwycExqZE1naUJqQkozTmRMLTFPWlRpQ3lWVG1rVGJmRFlGUmdqZlQ2M0xURU9yc3A3SWZZQjdpdy1jbHp2T3JudnVrN1FWYTNrZ3ZmTTg2RnhyUUY2bi1Wem1tdEt2OA?oc=5"
       ]
     },
     {
-      "title": "Motorola Signature 27 roundup: India launch date, specifications, expected price, and more",
-      "score": 19.36,
+      "title": "iQOO 16s chipset, display size and thickness officially revealed ahead of India launch",
+      "score": 19.8,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3lmemlWdTF3UVFvbUN1MjNBM1VtRHJ4akVZM1BVVHFXRmVPaFlUNjdEUkVVZEcwWEE0dmRxSnZ6TjByNmVISmV0UGdnaGpCYWpXdHFBa3E0S19yQVItU2FaWmVQR0pPS2hrTmN0X2tMZmpYQTQ0ZWxRUXVnaDJ2LVBLTkxoRS1sNmpzQnpuS2d2RDBJWU9ZN3FIWGxVbG03TXotWdIBqgFBVV95cUxPZ3BLY2tWSU9CNnFrcFgxVmNsOFdPMXZXZk1pejlHNmJwN04xcnZNdkdxTjRVdUVpX3hCcV9sU2NVWHdIUzVRbE9LWGt4WUJpdHZsYi1Rb0w3N1dRckc2bXRBUjJVUVljcl9XcHB5NVVVekxfclloTGNhU0R4cE9uSnU5eVJ1OUEwT3phZVg4MVhJbjR6SDBadlpFTU9uV0pjajM0bmtpcjhqZw?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3lmemlWdTF3UVFvbUN1MjNBM1VtRHJ4akVZM1BVVHFXRmVPaFlUNjdEUkVVZEcwWEE0dmRxSnZ6TjByNmVISmV0UGdnaGpCYWpXdHFBa3E0S19yQVItU2FaWmVQR0pPS2hrTmN0X2tMZmpYQTQ0ZWxRUXVnaDJ2LVBLTkxoRS1sNmpzQnpuS2d2RDBJWU9ZN3FIWGxVbG03TXotWdIBqgFBVV95cUxPZ3BLY2tWSU9CNnFrcFgxVmNsOFdPMXZXZk1pejlHNmJwN04xcnZNdkdxTjRVdUVpX3hCcV9sU2NVWHdIUzVRbE9LWGt4WUJpdHZsYi1Rb0w3N1dRckc2bXRBUjJVUVljcl9XcHB5NVVVekxfclloTGNhU0R4cE9uSnU5eVJ1OUEwT3phZVg4MVhJbjR6SDBadlpFTU9uV0pjajM0bmtpcjhqZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UZEZCNVhFdHpaelhUWE53Y1FBQXl2aVNkR1lvWU9TX2lZS2NEbzhlWnJwV0RXclNtYTRTZ3ZuTmx6eDJGTTd4NkxGR0ZhcVFXbExKUVZibXBMV18yQkwwdENmRHEyMUFhbmVlTEtjMmp1dUFaTHZFS1JR?oc=5"
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGZDa2JwZEhNUkJFQlpGbDJvV1l3N21KUDZjQnZNOHg1NFVpRjd6TUg0ek9SeTd0S2RTMFVXQUV6aXZaN0laUzgwYWRVVjg0SVN2UkJ3b2t5UGExcW5abDQwc3ZRSkJXOWlBMmxOZ19kVWlCNmptRnVWejJrVE9aeUE3Y2NTNVMwV0xYZ2FMdFZHUnowYzBZ0gGcAUFVX3lxTFAxSkFjUl95eVpaZEU1MFkzWk9PYXpGOFhSYmVlQ05RVkoxR0lIamROalNianZaclU5UmNsS1RMTklIQ3Q5NTBSRWhzRnV2bW8tSDY4cWlqNkZocEF1U0ZRTGRRT0hDSE5Wa2VfYmMybXIxbHlOQXlsVUhtNlhaUm16cGVQMGtnM1E2UEg1NWZlLVR6TGJsR2JiYXlNQw?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQTlJd1d5T19XQ21jZkhVQm9hOURaaUI1ODU1N0FVX0FHZjdyLWNVM3JkNm9VbmwxLVZXUnFISWdlNVBjTnBuSHBtbW81cHNQQUVJX1ZlYldCU3NPTExobGZKcjgxRFZwWjZFWGNrUmZnRGNRQkNKRjRWNHdjYTM5ZXFDa2tiMk1FdDB5V0hRblc?oc=5"
       ]
     },
     {
-      "title": "Xiaomi 18 Pro Could Arrive Soon, Colour Variants Teased Ahead Of Launch; Check Expected India Price",
-      "score": 18.4,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUY3bnpGVlV0UDhUeEQxVGtId3VWNXBxV2Z2cFhHUWdNbk5hZ3JHVWp0T214Wm9lbkFVY1dsWnl0ZnJTY3l5LTdhR2xjQnRRbE9QYW5uYlQzME9UZVpjVUU4TG1KS0l4YVBXampNbXJkMV9JYUtaQU5FczhtNWdldU5xSS16eWZob29tSnRLdUx5M3JQVFpHY0E5NFFsQVEySTZrOGF3UWRxNUdfWTdnRUVjOUZGMEpKZ3ppdklfSG0yaWRuOG5zMG5WVVh5UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUY3bnpGVlV0UDhUeEQxVGtId3VWNXBxV2Z2cFhHUWdNbk5hZ3JHVWp0T214Wm9lbkFVY1dsWnl0ZnJTY3l5LTdhR2xjQnRRbE9QYW5uYlQzME9UZVpjVUU4TG1KS0l4YVBXampNbXJkMV9JYUtaQU5FczhtNWdldU5xSS16eWZob29tSnRLdUx5M3JQVFpHY0E5NFFsQVEySTZrOGF3UWRxNUdfWTdnRUVjOUZGMEpKZ3ppdklfSG0yaWRuOG5zMG5WVVh5UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MWlBDZ0x4Nm1CRFhRRElxdzg4NkNrOVZmRDdWM3M4bHJxcGROV29MWmxmNmdnVDhDWnA3U2F1RGpUQkxVdE0wMlBJMFZ1eGhDanV2dzg4MHhYUjMzR1M1eGg5QWhRdm40dlhlaVFVMzlpZFUwVENHQWl0VDF2dw?oc=5"
-      ]
-    },
-    {
-      "title": "Corsair Halts NAUTILUS II AIO Shipments After Coolant Leaks Damage PC Components",
+      "title": "Vivo V80 FE officially teased to launch in India: here’s what to expect",
       "score": 19.5,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZjROYUN4QmZVX2dYQnd0eWkwQjZ3T0dlalF2VmZrb2I2bnhSQVlaeTFaS2gxcmkyV1lmVEoyd1NFbmxWQWtDbjlKS0gyRmJMMGx3OTBYNmNoR0NPOEJJcW9IcXVDU0EtbmliMUdfMXRmNGNFUUE?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZjROYUN4QmZVX2dYQnd0eWkwQjZ3T0dlalF2VmZrb2I2bnhSQVlaeTFaS2gxcmkyV1lmVEoyd1NFbmxWQWtDbjlKS0gyRmJMMGx3OTBYNmNoR0NPOEJJcW9IcXVDU0EtbmliMUdfMXRmNGNFUUE?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZjROYUN4QmZVX2dYQnd0eWkwQjZ3T0dlalF2VmZrb2I2bnhSQVlaeTFaS2gxcmkyV1lmVEoyd1NFbmxWQWtDbjlKS0gyRmJMMGx3OTBYNmNoR0NPOEJJcW9IcXVDU0EtbmliMUdfMXRmNGNFUUE?oc=5"
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uMGdGTWNQT29ybEFuMEdIVHlzejhtUHl3MDc3Sm9FYUNlamxfUXlrSXA5azFSN2ZkNE9CQUhCZWNHMVMzbXVkZnhybTRVbXFWaFgzV0g0V05DSmxtaXM3YXA4NkVEUFg5MGlTRmdBUW9sejNiOFFGWWJzb1ZlUdIBgwFBVV95cUxNQnhCQjFBU3ZQcFNqc0xoNDFZNllvS0xxSVdUNXVSUHBHeHEtVG9JVGc3Si1DdnVGSjdkWndzYkk1TkpZWFRkeTJCWTBTYlpQMTdwMG5LN1Jzd2hObzc3QnVtbmVaWXN0S003U19wdDg2R2NoSDU3NlU3TFdyNzNjUklIRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNmZpZGZkWktHMG1VZEhxRTIzd1JibWo5cGNnTnh4RmtOblBhU213allCdGRoNDJLeTd5eXVxWnU1MFpfeTFuaVhzN25LYlZIdFZ2SEFZdy01TnVYY20yVDRVZTZuczZ6OVZ2TTRRbVIzRjBfclF2WFV5S0tLdlVvN3NIM3NGenVlb3FWTUFRTnF5Tk5XQk9XdHVvQV9POWpGeUlNVGRZU3RfTVZxcmc?oc=5"
       ]
     },
     {
-      "title": "Apple (AAPL) Faces IPhone Duo Repair Part Shortages Six Weeks After Launch",
-      "score": 18.92,
+      "title": "Xiaomi 18 roundup: Check expected India price, launch timeline and specs",
+      "score": 20.71,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOblIyQUpZV2NXQUlDaUY5RmktdjFCSVdRYnhEX2pXWUJJMF9ocUZnZERTS2hCNUxhNTY2V2JjQVVwdTFoZlQ3Q3padUdZR1JfRlo1MzhzU3ZJbjk2M3M2TjFQOEhaTXFXeXVQbGlGSmo5Qm5LZWNKTVZyd0FIYkFSaVh6N1Fjd1dpM1BrcWdZd1ItTXdkaEV2a1hkNUdIV1N3ZVZBNUVVM2ZfekJ1N2RiQkdxOUFOd9IBvAFBVV95cUxPV2xsU1VONU5kczVkVlU1VzFRa3ZhZlV5Ulk0TzMyYkxCS08tUlA3dXBnSllqMDYtSVdfaWZEM0VLaExBRTVOOG1nbnQ3MWVKMGJ1SnZIdU5sNkVacmdXVVJXZzdpazlZbVJHNDBnMXpjcjlVcC12LVM4MEh2WEl5eGFmTDZiR250TXNrdVBzYlEwamthSFlkaGNuSU8yYVJZcVdBMnpUWU5raG1xTjNWWTdlUGV4QXExT1FPMw?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3lmemlWdTF3UVFvbUN1MjNBM1VtRHJ4akVZM1BVVHFXRmVPaFlUNjdEUkVVZEcwWEE0dmRxSnZ6TjByNmVISmV0UGdnaGpCYWpXdHFBa3E0S19yQVItU2FaWmVQR0pPS2hrTmN0X2tMZmpYQTQ0ZWxRUXVnaDJ2LVBLTkxoRS1sNmpzQnpuS2d2RDBJWU9ZN3FIWGxVbG03TXotWdIBqgFBVV95cUxPZ3BLY2tWSU9CNnFrcFgxVmNsOFdPMXZXZk1pejlHNmJwN04xcnZNdkdxTjRVdUVpX3hCcV9sU2NVWHdIUzVRbE9LWGt4WUJpdHZsYi1Rb0w3N1dRckc2bXRBUjJVUVljcl9XcHB5NVVVekxfclloTGNhU0R4cE9uSnU5eVJ1OUEwT3phZVg4MVhJbjR6SDBadlpFTU9uV0pjajM0bmtpcjhqZw?oc=5"
+      ]
+    },
+    {
+      "title": "Gen Z-Focused Investing Platform Trackk Raises $8 Million in Series A Led by Z47",
+      "score": 21.67,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ0JJYUk0eWdRNGlaYkZaeFlWNU11YkVPYVpLQVF4YmtUYW1WdUFNV3gzdGRoTF9Yb1lBaGg2b3ZVVHFOM2JVN3dwUUU2M1dUcG8zdkItZDBQNzZPTXpsbmVmUnR3Z0FnT2pjZFNBMWlGMHlqNWlzQk9PbnZtSGV4b3JoNm1pVGtMNDR0cTlBang4OGlQOVY4?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ0JJYUk0eWdRNGlaYkZaeFlWNU11YkVPYVpLQVF4YmtUYW1WdUFNV3gzdGRoTF9Yb1lBaGg2b3ZVVHFOM2JVN3dwUUU2M1dUcG8zdkItZDBQNzZPTXpsbmVmUnR3Z0FnT2pjZFNBMWlGMHlqNWlzQk9PbnZtSGV4b3JoNm1pVGtMNDR0cTlBang4OGlQOVY4?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ0JJYUk0eWdRNGlaYkZaeFlWNU11YkVPYVpLQVF4YmtUYW1WdUFNV3gzdGRoTF9Yb1lBaGg2b3ZVVHFOM2JVN3dwUUU2M1dUcG8zdkItZDBQNzZPTXpsbmVmUnR3Z0FnT2pjZFNBMWlGMHlqNWlzQk9PbnZtSGV4b3JoNm1pVGtMNDR0cTlBang4OGlQOVY4?oc=5"
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1Z0b1JtUG1LVWZPLThQZE0yYTZLVDAzN3NqdDVGUkhLVEpIU0dPZlQ2cVpMUEZpRTZ6cXllc1RCZnJLNWRMWGc5b0ZVRnlwcDhGekpqSjVuWWdjT0xoOWpfUXJQY0NLNkV5dFlnUVk5ZjhSNVVlVDdKbmdRbElqc1JHVHE1dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWXFJdldEdDdXcGYySkp6Vm56YmJPNy1rRUpGSUxFTU53aDlhVVhNRHJ6UGluaG5nUHl2UUtqQmNLbVpwWmY0YzF5dVNTU2FVUFR0YUpCc0RaVlBWdDR5SmZtOE5VXzgxTUZzeU5vdjFYQ0QwTHc5NUJKcmpVUzZIb2lOMUdyb1UzdGlxMEszUzY1WUYwY192RXNXZGlMelVkZmpSSWkyRk1rQThBMlZuMTBDeUhPVThyMFBGQ3YzcGpESFHSAcgBQVVfeXFMUDNGM0h0bGZyNmpJaVRTbnNMOWxmV1kwSFlPVXI5eWRobUY0QmZLeG9fT2ZNRldIMTEyQ1FhdTZsRkFfVlVBcFg0N2pXdjNUQ2FMd3lBNXNKYWVZRkNHMUUzTGZxNEFwUGN3SmpkR2d3OTVSVmFFeE5pRlRFdG1qOUFkSEpOcjVkX1pZaU55WXVjRm41b2lTVkVJUnZaSE0tSEYwM2dGTmJPZ0tERjlMdkFWbTVVSTV5LWh3Y2Q3WDgwMjFQcFN3ZmQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0pqeXhCWjlrdWdlTkY0Ni0tdEFYZTBuNVo4MV9TTkZYSU9RemZIZlZsMjhhM0ZxODB0cFVzVWxadktxWl9MMlJDdDlaMTBvYXM4QWhpTm9wUld2Y3RDQ2VzQlV3cVNHTURyWFFadmxCZEs2dmdpRDdQMkZwYXY0blJCQVlKYmc5dDkwTWhHT292UWZJbThtTXREN0lESGRQZ3B5c2REWWVXcG54NEE1aU1ZbFlZM3dyckg4RzZlRy1CeFBCaDY3YmdSQdIB0AFBVV95cUxOZmFFSVhTaXAyNE55NGVadkFlRzZfRWpCNE1TNmRCS083cllEZ29sS0xpMVF3Q1A0QjNvNE9WclhESXNidnFxUERpLWlwLUEzWXpTQWhyYy1PUmdCamFhRzlBRDlJbWdyc1NTNkxsLVJ6VkVSTGtIYWdMQ2hYcTZ1cjBGTTdLVE1tM1dFN2xabk00dFc3RXpzd1RtUlRJNWdqLXJEYXM5eDBybXpMU1VEZWNYb0p0U2o3SklEd3NvRWpZbTIyamZuRkFpYXFqWlM0?oc=5"
       ]
     },
     {
-      "title": "On the persistence of lachrymatory lupines in cryptography",
-      "score": 17.95,
+      "title": "CD Projekt RED plans to boost developer workforce to over 1,300 by end-2027",
+      "score": 19.18,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS0FNU3YyM0VwdlhoZEZEbFZrc1NfYVBVcExhWEdRYUs1Zm5FYU9UV01wem1STTVRR2NnNzVHTnlMRUJYWHVIYVdNMjRXcXZ4VnZmQWx5RTlGVHJtTmpvMXpuel94eDlrWDJBR0xBV1pvOXlad0FWRjRjUG1NeS1QWnBENWIwb2pwV2JMUXd5OGhyY0JjV05QWWQ3UUhyNTZWRVFnUmFwSTdiYm1KX3dvTklLVjh3Wnc2VTlxWUFPc29tTEw0a1lCdmdSRjBBN3QyMVprakdfWEtaaE5DM0FibGRib1ZRQkF1Smc?oc=5"
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXJsUU1STW83X2lMQ2FWX2NGejQ1eFhqczdhLUp4cDdjNzBnLUdRbENHbmJJZlMtSUpEUnNvSlJGTVZBTWV2SkF2aDRPQVg4dmtGRTNPdDV3ckxERDRpaTlMdmlMX0hjaTZtNlczay1NN2dkS1Y1Q3R4RDJXOHNSRHVVNnJqN1AyWU9PWDlvQlV6V3pBbFhyQTBZSHlXUjc4UGNaTmFRaEljeWR5YnNuRno1THo?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFJYMUdPb3VFODJRRkJjbVA3Y2RhWWZqWmE5X2NHVVdmSjNMOG1HMkV0cG1Sck0wNE50ZUhKMjRNU2QyTVNjNXFEWksyR3M2SVdzUTdTdHpEMzFseHF5M283QTNVSjVBb284dzZVVWJQOEZ2OFZ5QTBOYXpmSVFMRFdna0lmNS01TjlPTi1TdUd2cXRnQ0dveXVwUVZuTFVLemwzUmZuM2NEQWNhYzBJMUp3c3Axdw?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFJYMUdPb3VFODJRRkJjbVA3Y2RhWWZqWmE5X2NHVVdmSjNMOG1HMkV0cG1Sck0wNE50ZUhKMjRNU2QyTVNjNXFEWksyR3M2SVdzUTdTdHpEMzFseHF5M283QTNVSjVBb284dzZVVWJQOEZ2OFZ5QTBOYXpmSVFMRFdna0lmNS01TjlPTi1TdUd2cXRnQ0dveXVwUVZuTFVLemwzUmZuM2NEQWNhYzBJMUp3c3Axdw?oc=5"
       ]
     },
     {
-      "title": "Air India Gets Into Very Public War of Words With Prominent Passenger Over Claims the Captain Was Slurring His Words",
-      "score": 17.85,
+      "title": "Who Is Neal Katyal, Indian-Origin Lawyer Roped In By Nvidia To Defend Jensen Huang",
+      "score": 19.54,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNWp5TURRamh3eE9FTHBhQXBlWmNNZUVEaUJ2aU45SmU2RnJlTlRpSVdHMHhZa2tfSHNmUC1wVkVZbjJhZ3Nrek56QXpvLThDRXZ3WkdfR3VUUDJwa2FmTEFLb3RuaDNmVVFGdnFzTzhlWWdyUl90Z3FMdVp3TWIzOTNQcnl6VlVxeXFnX3pRemFHSU04eFVZLXlZckxCUy05WURHdDhCVm1oY1J4UHJscG9PQlFtMDFyT3ZGeGlWVXFDWGRxRnEwSTZFa0RGOFZZRUVPTENwWG9rOXBwUXpqSTZMSk9aY3FhTWF2b2dfT2R1NFJNa0E?oc=5"
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQWFSREJydlB0Zmc3OVFxWGtPSV83T2RsZzNoT2xEaTk0Um0zVFBXRXc1em8wWk1SV1JEbjlEeF9semk2S2p1VHZPRTQ1RXlDWUxhNEFyMkJwYjVHYmtqbl9wdlRPVkZ0OXQyZzBGUTVEcUNBN2FidzJYYXlkOS11UWE1WXB3ckI4M18yY2hoYllEVDVYcFIzOS1waTFOdkdfMjUxZmtuekdkVjAtOVZrdVJnMVkwaTdTZlVaQUpFRdIBxwFBVV95cUxObWhoZ3p5d0RGc0hGYjlnZFNDWkNjTW9tYW1ZZTRyeWRpYlJ1TDAxZkIwU0NZdEg1NVUzRUt6TFdaQ094VExKUmpCSGJjc1FQY2prX0ZxTDFmZ19aMWUtYmxoSDEwbHcxR3hkYjRNR3pJVG9qb3BWazM1b0RyZUxJTDVoV2RWbG1lWG1adjNBUzIzdDdwUTl3X09TYkFBZ2FkUlFmSF9UU2MxcU5lZzQxalV0eTRVNUxXYnZlT3RrakZLdGM0UDUw?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2p3MWdGVHJIR1hZdXlJRU5zd0hkcTdNSmxNSks1VkRFbFJFTU5tamxIV05QNzJQU1Q4TG5LUFFKM2kxYlJMUi1PTWo3cm8teG1tcFVtVGhtM2NPam45S1YyamJub3JZVmt5YWZ6ODJLODR5eHEtd2g2ZlpFVFNnLWpFREVXOTV3dE00NzdQMUwxUDZuaTZKQkRsaWtrTWpGdXROamJvSWJ2by1FSkFFRkRnNkZkLWtGZnpUUmloQUtYSXpOSkU1LU5NcEIxdjNaTXJTVENVWnl6bUNvVEJVSA?oc=5"
       ]
     },
     {
-      "title": "Air India rejects flyer’s claim of ‘unfit’ pilot, says all safety checks were cleared",
-      "score": 17.79,
+      "title": "Dynamic saturable absorber for low-pump-power, high-pulse-power mid-infrared Q -switched fibre lasers",
+      "score": 19.77,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVDZrWW41UVVBZTVJcDZOWWk5TmRueDR1SzJYQThoUTI5a3lTM1ZMTllZaEJJdXc3NkdwUVpqZmQ0SU1KVXltVGNLR1JyN2JfOXYzbGQwRTFhLWplcnlKWFJGMmNleVNMNnpkWU83eFhFblR0RzFNSFQyOHRfLVhzU0R4X3RxSXphNE1lTGxnaUdqSEM5TllnTWNObjBjeUFUaHExWFZ0QzZtaGtTMi1kTFpSQzBFVnNOa2l3MUNNYmhqeGUyUkNvaWRnUk_SAdoBQVVfeXFMT2xTa2toX2wyMUxJZzRSN2JIUmR0Qk9mMzQ5ci1pWW1ibXE5eklteVdVLUVYVWZuUzNGYmg4d1NGQURZNDg5M3BqS2c2WHJKLThEazdkM1RKeUxRaTRhTm10cnROYU5xaXRGQWlNb1YwbDZEUy13UmRuY0pGcThRd19idzQydVdXZ2NBanpmUEdYV1dQYjR3b1lhT2Z2WkFhSUF0MU1hLXZDQWlTR2VsQzBRLWJXWEMyYUJBWnRENUtiaEFIeWdnaDdsb1ZfTGpUMmcxSHdsS0U1UUE?oc=5"
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01V2ZESlRhOVlDRGRMUk42RWx3eVdPNDBxSmVtZTZDMHJwcWh6cWNQTGNqX2Z6U05DNGFYMDBTMUZmdjR1ZXhjX2FPMFF6dTkxZUx6ZVNzM1RDWWZWb2Vn?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01V2ZESlRhOVlDRGRMUk42RWx3eVdPNDBxSmVtZTZDMHJwcWh6cWNQTGNqX2Z6U05DNGFYMDBTMUZmdjR1ZXhjX2FPMFF6dTkxZUx6ZVNzM1RDWWZWb2Vn?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01V2ZESlRhOVlDRGRMUk42RWx3eVdPNDBxSmVtZTZDMHJwcWh6cWNQTGNqX2Z6U05DNGFYMDBTMUZmdjR1ZXhjX2FPMFF6dTkxZUx6ZVNzM1RDWWZWb2Vn?oc=5"
       ]
     }
   ]
