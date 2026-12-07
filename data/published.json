@@ -1,9 +1,4 @@
 {
-  "2026-11-13-evening-1801": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
   "2026-11-13-morning-0032": {
     "status": "expired",
     "platforms": {},
@@ -470,5 +465,32 @@
     "status": "expired",
     "platforms": {},
     "late_offer": true
+  },
+  "2026-12-07-evening-1701": {
+    "status": "published",
+    "platforms": {
+      "youtube": "https://youtube.com/shorts/riBgF-IgHWs",
+      "instagram": "https://www.instagram.com/reel/DgpaPFpPBL3/",
+      "facebook": "https://www.facebook.com/reel/28879618481716003"
+    },
+    "late": true,
+    "approved_at": "2026-12-07T12:17:12.930310+00:00",
+    "attempts": 1,
+    "last_try": "2026-12-07T12:17:14.916991+00:00",
+    "ids": {
+      "youtube": "riBgF-IgHWs",
+      "instagram": "18487018207118497",
+      "facebook": "28879618481716003"
+    },
+    "info": {
+      "title": "Google Personal AI Search Agent May Shift Business Marketing #Shorts",
+      "topic": "Google's Reported Plan to Turn Google Search Into a Personal AI Agent Will Upend How Businesses Win Customers, Says Brandi AI CEO Leah Nurik",
+      "category": "Breaking AI News",
+      "hook": "Google may turn Search into your personal AI assistant",
+      "seconds": 44.5,
+      "primary_keyword": "Google personal AI search agent",
+      "qa_passed": false,
+      "posted_at": "2026-12-07T12:18:48.282422+00:00"
+    }
   }
 }
