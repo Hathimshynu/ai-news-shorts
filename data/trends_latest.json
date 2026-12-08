@@ -1,77 +1,84 @@
 {
-  "job_id": "2026-12-09-morning-0402",
-  "chosen": "Nano Banana 3 brings precise creative control to your images",
-  "reason": "Google's new Nano Banana 3 image model introduces precise layer and transparency controls, giving digital creators and visual designers powerful new workflows to experiment with.",
+  "job_id": "2026-12-09-morning-0515",
+  "chosen": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "reason": "Google Analytics is introducing 'Ask Advisor', a conversational AI assistant that allows creators and businesses to query their traffic and performance data using plain English without complex reporting.",
   "candidates": [
     {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "score": 25.62,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5",
-        "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
-      ]
-    },
-    {
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "score": 21.2,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmNqMmQxS2hxclZlUXBydHhQeVd5VU1tUXp5N0VaZDZXR0g1Vy1yQkhLbE5sRXFFa2tfdFhTRHhvd29yekxQYjVnOGk4ek8zOUZQejMzWGttbXRxS25WeXhvOEFOT20yb21GZU0yYmw1VVRyNTdWX1pvTVBpOGMyWHBhRkNQcGxhbVNYb2FfNGtPUXZueTJsMXVTb1ZsemNuanA0a3RzUnJaOTh4WWhtSg?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmNqMmQxS2hxclZlUXBydHhQeVd5VU1tUXp5N0VaZDZXR0g1Vy1yQkhLbE5sRXFFa2tfdFhTRHhvd29yekxQYjVnOGk4ek8zOUZQejMzWGttbXRxS25WeXhvOEFOT20yb21GZU0yYmw1VVRyNTdWX1pvTVBpOGMyWHBhRkNQcGxhbVNYb2FfNGtPUXZueTJsMXVTb1ZsemNuanA0a3RzUnJaOTh4WWhtSg?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmNqMmQxS2hxclZlUXBydHhQeVd5VU1tUXp5N0VaZDZXR0g1Vy1yQkhLbE5sRXFFa2tfdFhTRHhvd29yekxQYjVnOGk4ek8zOUZQejMzWGttbXRxS25WeXhvOEFOT20yb21GZU0yYmw1VVRyNTdWX1pvTVBpOGMyWHBhRkNQcGxhbVNYb2FfNGtPUXZueTJsMXVTb1ZsemNuanA0a3RzUnJaOTh4WWhtSg?oc=5"
-      ]
-    },
-    {
-      "title": "Google Ads Is Getting Nano Banana 3, Google’s New Image Model",
-      "score": 21.19,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zalc2c1pJbkF4aVNmdG13dDdNUGVxUk95bVlqZTktQzVYZUYtdHJYMWdhdVBuaXJSblNyNEtLS1cxRFBReGR5cEFYejlsak40VU4tVUVFOUVIUXVSODQ1VzR6amFUU0U1SGdhTkZKLW9ybktpN1Nz?oc=5",
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE04YzU0TS15dXY0TmlpLVdvRk9ndkJ4b0RPSENtSmRwa091OGlXQVlXYi05ZXBnSkVnYXVDQUJTZ3lIUDByM1l1Z2tUMlk0cm83YWdnVktqN2k1SjRzcUhxeFgxODcxdlA0Q3BnTHFBMVliZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDRMUEUtX04zWFZhRDlMV1NuZW5zczYxTWh6bXptcEswbDRWZ0loaFNvVUFXN3VsLUtJb3pVSGlEb1ZaYzF4VXBaTUUydlN0anlWZkFDb29LUEpvbUZTelp3bTJpMWdLdGlQS094MzQxYjhsaXZOUTliMzFjdThsZGtNVENiZ1Nsc3dB?oc=5"
-      ]
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "score": 24.01,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNE5XMFFaVWhteUozTHhVNzR0WkFsTEFUTm1RQ3NSQ1FvVm85OHV6ZTBXbkswc2gyaFJCY1VPOXFoajNpVTk2VFZiLVp4Uml5SkNlVmtmdlBvR1F2c0pBRDRkQVI1VGtROHUzaUkyaVZKSlFGSHk3dUZSVHlnd0NLYlVYTUMxd0w3?oc=5",
-        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-      ]
-    },
-    {
       "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "score": 25.64,
+      "score": 27.34,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTFk3WFVfb19RQUJlV3d3d242UnZ2N2ViZ243UzFsWndvZ2pJZTExcW5MX2ZVei1ISktxSkVuMU9UVVNfTENGbnhmSWF0MVp0OE00YnhvTHFnbjI0aVU3RlktdjVhU0hCR1IzR1JSUlVuUlBaeWlMQzJaSnBNMm5fcU1nY2FlQQ?oc=5",
-        "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+        "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTFk3WFVfb19RQUJlV3d3d242UnZ2N2ViZ243UzFsWndvZ2pJZTExcW5MX2ZVei1ISktxSkVuMU9UVVNfTENGbnhmSWF0MVp0OE00YnhvTHFnbjI0aVU3RlktdjVhU0hCR1IzR1JSUlVuUlBaeWlMQzJaSnBNMm5fcU1nY2FlQQ?oc=5"
+      ]
+    },
+    {
+      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+      "score": 22.89,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTFETGVqNUFaWDZNZnBBOWtHUEJhTmlnV1F3Zm4ybVVnUURIRGRMMlAxZmVNRnNrVThMS29KZzgxMlpqalFhOUJHWmR4NFp5MHlLem1fb1J2aDN5eGh3WlNYUTNjQkp3N3RLVWJhTk10VmRCZk0wYWxSZlRtU1puNE9WTHRlRnlUMUVxS0xqQ3lrM0EyNkdYUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTFETGVqNUFaWDZNZnBBOWtHUEJhTmlnV1F3Zm4ybVVnUURIRGRMMlAxZmVNRnNrVThMS29KZzgxMlpqalFhOUJHWmR4NFp5MHlLem1fb1J2aDN5eGh3WlNYUTNjQkp3N3RLVWJhTk10VmRCZk0wYWxSZlRtU1puNE9WTHRlRnlUMUVxS0xqQ3lrM0EyNkdYUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE04YzU0TS15dXY0TmlpLVdvRk9ndkJ4b0RPSENtSmRwa091OGlXQVlXYi05ZXBnSkVnYXVDQUJTZ3lIUDByM1l1Z2tUMlk0cm83YWdnVktqN2k1SjRzcUhxeFgxODcxdlA0Q3BnTHFBMVliZw?oc=5"
+      ]
+    },
+    {
+      "title": "Google Nano Banana 3 Adds Layers and Editable Text",
+      "score": 22.9,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTW1WS1IycklubkxoTlJaUG1iUUJJM1J3WWctWUFHa1NtNUx1Uk9tQUdNRlpzWHdRazF0Rmdfczk1RDJtb1B5d1J4b05iQ01sZmgtQ2VQUHRvLVdDWHdjaTBydmNrRjR5YmVXRXNiNEdlMkIta0FnOGtmRDFtOEhfd3ZSUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZmxCOFJReHBzYjNZazBwMXNUclVybGNORGlNREVxMWNidF9TdGd2UG1rTG43Q09tTzhrZ0Jjb3l6QW5aSjc1blJkMDg1YVVKVERoUEIyT1Nfb1hUalE1VzVtYzdqbHdUZWxFQndQeXJzTFhiVXlkM0NTR1NZanY3NnJ1WUJVWDNCUFNlRA?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2gzRzZTR3U5QjltdnB3aG14emM3a0RFUncwWlJobmNIZk95Yk1OcjFTazJ1X0V0cEZDWndHNTNGNHJUSG1WT1dZTURWckpDSDlTX1Q0WVBXOElKejUyU2R0RHBZcTR0S0pfLWhGV0F3dFd1X21faDJRTjVEaFpJZ1Vha2lkdUJNbkdLR0xWekdoYnZPQmE5S3lHcjZEbDZWRzJuMUlsZ0E1NktLUUFXVDZOVHk5bUYzN2kyR2ZRWENWMDV4ZFN5dnVDYVk1QQ?oc=5"
+      ]
+    },
+    {
+      "title": "iQOO 16 and iQOO 16s India launch set for January 7, CEO Nipun Marya confirms",
+      "score": 27.78,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWQwR3JEb2lMaF94bXJKYTBsc1dYM1E5ckZ5T21DSUI2X1JvT1lhZ3MtQWNjeG95N2hzYnQ1SF9WdHRvRkVzZ0FHTTUwcXdTem9QVGNmRk5oWVpWTjYzbS02ZkhPUU51UkMyai1NSVZkZ3ZYSWl4MW5iaFZYbmtEeWtyRE5LUTE4c1hNVTJWc2NwTUx0bnZIWUFQMFdhajV0VWc1YnNYdDVSNkh4T2tWaGFoWDQydlQtVlBGbEYwbjVlRzI4TEVhajNHM3F4RXpkaVJaQtIB2gFBVV95cUxOM3lDeGxSc2xRcEsyR1lVaTNBWFhaZ21FaEdCYmhBM2ZtSmRkYWh2UzRhYTVmZDlUMEZKOE13aW92eXdLXzgyaFI2OE10ZGpDam5jNXVqcHJ2NEh2SWZGNDJzYkh4akxRME14WTlENTNRcjdWYmp4a1pWV08wMEktcFhEaW9nWWd3TGFYbTdyNlVmTGpDYVhmLW1PY0RpWjdVb0N2eHZFalQxckp0X3N5U2RHUGppX0FDb09EeTlaMmlBX2hlMWdSV0didUc1QldqV1hudWRtb1ZzZw?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWTgyaHYyNGZQVmQwRm5oM2NVZk45M3lweXhlNGJ3Z0VlclQ2T1ZKX0hGQTlmU2VLTEJLRk9BeXhSaWhCeXFGQzgyT1c0N205c0xlNllubkVSNENBZ0d0NXhuWHdPMHViSWVvREd1ZzBUWkXSAXhBVV95cUxPWFJ3NVdQV3FWMVlMRXgzMTRXeEduU3hlWXhsaDlmeTZVa2pCQ2ZDZm1zQXpXMnNNbHNJTUZNbEx2ZG5weTBmRnV6U3RuZ0pRRG5fZzVDOVo4TWZkUlE0R2dsLUIyYUU3VjVWbE9DOTlLeGs5X3d0NXU?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmtuUG5EOV9PcWc0VVQxR0o1R2dYVFJXZ09KSW5IX1JMOWxkZTZOYmpaY2FwWnhseVJUTUM1eE5yREJDYWpPQjFiRHpFcEkzbEthdHZCcXFYemNGb3BweDQwY0VwSjVTekpUcVZLVWhHZDEtbEk1OTZtRWg3cFFpcWZrekNNRzYyWXl5Zlp3Rkk1cDZtTGQ0X2w0ZEZxa25CV1VFdjlNLWFTNjhvMnF6TW85NlRxX0o0c1VRbHQyZmN1SWlqQ24tNGxJRmQyQQ?oc=5"
+      ]
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "score": 25.71,
+      "kinds": [
+        "backlog",
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNE5XMFFaVWhteUozTHhVNzR0WkFsTEFUTm1RQ3NSQ1FvVm85OHV6ZTBXbkswc2gyaFJCY1VPOXFoajNpVTk2VFZiLVp4Uml5SkNlVmtmdlBvR1F2c0pBRDRkQVI1VGtROHUzaUkyaVZKSlFGSHk3dUZSVHlnd0NLYlVYTUMxd0w3?oc=5",
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNE5XMFFaVWhteUozTHhVNzR0WkFsTEFUTm1RQ3NSQ1FvVm85OHV6ZTBXbkswc2gyaFJCY1VPOXFoajNpVTk2VFZiLVp4Uml5SkNlVmtmdlBvR1F2c0pBRDRkQVI1VGtROHUzaUkyaVZKSlFGSHk3dUZSVHlnd0NLYlVYTUMxd0w3?oc=5"
       ]
     },
     {
       "title": "Millennium expands access to OpenAI models and expertise",
-      "score": 26.65,
+      "score": 28.35,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
@@ -84,54 +91,33 @@
     },
     {
       "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-      "score": 20.81,
+      "score": 22.51,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
         "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
       ]
     },
     {
       "title": "Dependabot alerts now pause on inactive repositories",
-      "score": 20.85,
+      "score": 22.55,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
         "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/"
       ]
     },
     {
-      "title": "Manage custom pattern dry runs via REST API",
-      "score": 20.85,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/"
-      ]
-    },
-    {
-      "title": "iQOO 16 and iQOO 16s India launch set for January 7, CEO Nipun Marya confirms",
-      "score": 27.58,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWQwR3JEb2lMaF94bXJKYTBsc1dYM1E5ckZ5T21DSUI2X1JvT1lhZ3MtQWNjeG95N2hzYnQ1SF9WdHRvRkVzZ0FHTTUwcXdTem9QVGNmRk5oWVpWTjYzbS02ZkhPUU51UkMyai1NSVZkZ3ZYSWl4MW5iaFZYbmtEeWtyRE5LUTE4c1hNVTJWc2NwTUx0bnZIWUFQMFdhajV0VWc1YnNYdDVSNkh4T2tWaGFoWDQydlQtVlBGbEYwbjVlRzI4TEVhajNHM3F4RXpkaVJaQtIB2gFBVV95cUxOM3lDeGxSc2xRcEsyR1lVaTNBWFhaZ21FaEdCYmhBM2ZtSmRkYWh2UzRhYTVmZDlUMEZKOE13aW92eXdLXzgyaFI2OE10ZGpDam5jNXVqcHJ2NEh2SWZGNDJzYkh4akxRME14WTlENTNRcjdWYmp4a1pWV08wMEktcFhEaW9nWWd3TGFYbTdyNlVmTGpDYVhmLW1PY0RpWjdVb0N2eHZFalQxckp0X3N5U2RHUGppX0FDb09EeTlaMmlBX2hlMWdSV0didUc1QldqV1hudWRtb1ZzZw?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWTgyaHYyNGZQVmQwRm5oM2NVZk45M3lweXhlNGJ3Z0VlclQ2T1ZKX0hGQTlmU2VLTEJLRk9BeXhSaWhCeXFGQzgyT1c0N205c0xlNllubkVSNENBZ0d0NXhuWHdPMHViSWVvREd1ZzBUWkXSAXhBVV95cUxPWFJ3NVdQV3FWMVlMRXgzMTRXeEduU3hlWXhsaDlmeTZVa2pCQ2ZDZm1zQXpXMnNNbHNJTUZNbEx2ZG5weTBmRnV6U3RuZ0pRRG5fZzVDOVo4TWZkUlE0R2dsLUIyYUU3VjVWbE9DOTlLeGs5X3d0NXU?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmtuUG5EOV9PcWc0VVQxR0o1R2dYVFJXZ09KSW5IX1JMOWxkZTZOYmpaY2FwWnhseVJUTUM1eE5yREJDYWpPQjFiRHpFcEkzbEthdHZCcXFYemNGb3BweDQwY0VwSjVTekpUcVZLVWhHZDEtbEk1OTZtRWg3cFFpcWZrekNNRzYyWXl5Zlp3Rkk1cDZtTGQ0X2w0ZEZxa25CV1VFdjlNLWFTNjhvMnF6TW85NlRxX0o0c1VRbHQyZmN1SWlqQ24tNGxJRmQyQQ?oc=5"
-      ]
-    },
-    {
       "title": "French startup Alatyr targets first data centre in space by 2030",
-      "score": 21.18,
+      "score": 20.88,
       "kinds": [
         "news"
       ],
@@ -144,9 +130,8 @@
     },
     {
       "title": "ISRO’s RISAT-1 Satellite Linked to Surgical Strikes and Balakot Planning Re-enters Earth’s Atmosphere After 14 Years",
-      "score": 23.05,
+      "score": 20.75,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
@@ -154,6 +139,28 @@
         "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUWpaR3A2dUhBb05BNm5mN0VGX3NOSG45ODJtUldidHBIT1RCVlFrYTN5clJjeHJMbUV4YmxTdXVuZG5lWU9zbnRtdjVrdlRVVWJXajdNVUs4MHBTSDVhMXc5YlRsRks2bUxhbzVGMzNMWVQ2T0pTSEhHbC1XQTZsd0RZTlpUR2lNa1hmX1hMaDdHU00zNlJxRnZ4OFMzeEpkT3BIYU5aU1Z1dGx2eERNYjFRdmNzS0xHQV9BMExKcGpKMHhlT0x1YW5tQWZXRV8yaFhZVGZzdFdPaXpFX0pxNVJJeWtlYlE?oc=5",
         "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVN0Mk9Wc0hiYV85TTBBSmstX0F2dzVsczd1UUZFYzdoSXl1TjVnOEpmeS1sSDE3YmlETUhvWjdveWxpQjFRTGh3b0MtZ3pHaHZsT2MzamFsNGh0dml2Qk0zZW1OcmJBRHVtTEpjeDBiU0hJdzRxdGtvSDY2ai1Hcmw2NUZ0akJNMUg4dy1tRTJYZHRfNEJNYmtqSVdsZTIzUHJFNWtXUkRhM2lSWXRWN1VZMnplNWVyVXRDUldZU3dYOTVHaERLMk10bUQzZmlmZ04tazIzNnY?oc=5",
         "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSldBb3o4a0JKMVlXQUp4SG1FamtnUXBscVdNc0lrcG5HNXZEOFBLbW1JM1JFVmRla0pMSzk3OWdzUkRpVlVjNUIxSHRTZFRtVVMtbVBYclpQQlJOWk1hTUZZTnBEMFBQNFFJaWFROVRFMmtqY2hIeEg4Ujh4ZHlNZWw0bDV0dlFFRnlhSldEYS0ydG50SjMzMFZhbkQ0RWZKRkVSR3pZYXJVLVpKSE5VdDZLMWc1d3NCN1BkRUYwUW9DbW10QzQ5TERPazBrTGFLZTR2TmN4RVV6ZmJDZERNbEw5SmJEbEg0akZlM2FtSVJoSWxwcFE1ZjIwa0FKZ0t4cEJhX3ZtR29ZZ9IBjwJBVV95cUxOdUZUY2t2MWZ4VVY0VE91ZXhmTExLQjlnbTAzWmxaVmdkZWg1Z0hzeEJFbFJZWEp2dkJuMGdzVVk0WThkaVQ1X2dRcnd3cC1Yc1I3SHRPUjVWSHhlMGE0aXRkWk5scUNfbTVOYlROdlJwWTlvWlNxU053U2M2TFl2VkpyV3hEMFdLY0FHVDVaUVRjRTNSNFFPS1NHSkludndkZWRqVmQ5Ql9Lb1VuT2s1YmlCVHcwelFzVkpwS3hqdWRIWkRkYmZZLXBLZDJ5QUZZSDZJcHlTS0J1LXlHRlFCNDFtem9ZZnJmREV0NDd4RWlaTVZUanJhTDljekNjRndDazI3Rk5ZdERRaW9HR2JR?oc=5"
+      ]
+    },
+    {
+      "title": "Dependabot self-hosted runners will require Docker 23+",
+      "score": 20.65,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
+      ]
+    },
+    {
+      "title": "Manage custom pattern dry runs via REST API",
+      "score": 20.55,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/"
       ]
     }
   ]
