@@ -1,65 +1,152 @@
 {
-  "job_id": "2026-12-08-evening-1801",
-  "chosen": "How will Chandrayaan-4 pick up Moon soil? ISRO scientist demonstrates 4-metre robotic arm",
-  "reason": "It offers a compelling visual breakdown of the cutting-edge 4-metre robotic arm ISRO engineered for Chandrayaan-4's lunar sample return mission.",
+  "job_id": "2026-12-09-morning-0402",
+  "chosen": "Nano Banana 3 brings precise creative control to your images",
+  "reason": "Google's new Nano Banana 3 image model introduces precise layer and transparency controls, giving digital creators and visual designers powerful new workflows to experiment with.",
   "candidates": [
     {
-      "title": "How will Chandrayaan-4 pick up Moon soil? ISRO scientist demonstrates 4-metre robotic arm",
-      "score": 21.17,
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "score": 25.62,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5",
+        "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+      ]
+    },
+    {
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "score": 21.2,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmNqMmQxS2hxclZlUXBydHhQeVd5VU1tUXp5N0VaZDZXR0g1Vy1yQkhLbE5sRXFFa2tfdFhTRHhvd29yekxQYjVnOGk4ek8zOUZQejMzWGttbXRxS25WeXhvOEFOT20yb21GZU0yYmw1VVRyNTdWX1pvTVBpOGMyWHBhRkNQcGxhbVNYb2FfNGtPUXZueTJsMXVTb1ZsemNuanA0a3RzUnJaOTh4WWhtSg?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmNqMmQxS2hxclZlUXBydHhQeVd5VU1tUXp5N0VaZDZXR0g1Vy1yQkhLbE5sRXFFa2tfdFhTRHhvd29yekxQYjVnOGk4ek8zOUZQejMzWGttbXRxS25WeXhvOEFOT20yb21GZU0yYmw1VVRyNTdWX1pvTVBpOGMyWHBhRkNQcGxhbVNYb2FfNGtPUXZueTJsMXVTb1ZsemNuanA0a3RzUnJaOTh4WWhtSg?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmNqMmQxS2hxclZlUXBydHhQeVd5VU1tUXp5N0VaZDZXR0g1Vy1yQkhLbE5sRXFFa2tfdFhTRHhvd29yekxQYjVnOGk4ek8zOUZQejMzWGttbXRxS25WeXhvOEFOT20yb21GZU0yYmw1VVRyNTdWX1pvTVBpOGMyWHBhRkNQcGxhbVNYb2FfNGtPUXZueTJsMXVTb1ZsemNuanA0a3RzUnJaOTh4WWhtSg?oc=5"
+      ]
+    },
+    {
+      "title": "Google Ads Is Getting Nano Banana 3, Google’s New Image Model",
+      "score": 21.19,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zalc2c1pJbkF4aVNmdG13dDdNUGVxUk95bVlqZTktQzVYZUYtdHJYMWdhdVBuaXJSblNyNEtLS1cxRFBReGR5cEFYejlsak40VU4tVUVFOUVIUXVSODQ1VzR6amFUU0U1SGdhTkZKLW9ybktpN1Nz?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE04YzU0TS15dXY0TmlpLVdvRk9ndkJ4b0RPSENtSmRwa091OGlXQVlXYi05ZXBnSkVnYXVDQUJTZ3lIUDByM1l1Z2tUMlk0cm83YWdnVktqN2k1SjRzcUhxeFgxODcxdlA0Q3BnTHFBMVliZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDRMUEUtX04zWFZhRDlMV1NuZW5zczYxTWh6bXptcEswbDRWZ0loaFNvVUFXN3VsLUtJb3pVSGlEb1ZaYzF4VXBaTUUydlN0anlWZkFDb29LUEpvbUZTelp3bTJpMWdLdGlQS094MzQxYjhsaXZOUTliMzFjdThsZGtNVENiZ1Nsc3dB?oc=5"
+      ]
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "score": 24.01,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNE5XMFFaVWhteUozTHhVNzR0WkFsTEFUTm1RQ3NSQ1FvVm85OHV6ZTBXbkswc2gyaFJCY1VPOXFoajNpVTk2VFZiLVp4Uml5SkNlVmtmdlBvR1F2c0pBRDRkQVI1VGtROHUzaUkyaVZKSlFGSHk3dUZSVHlnd0NLYlVYTUMxd0w3?oc=5",
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+      ]
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "score": 25.64,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTFk3WFVfb19RQUJlV3d3d242UnZ2N2ViZ243UzFsWndvZ2pJZTExcW5MX2ZVei1ISktxSkVuMU9UVVNfTENGbnhmSWF0MVp0OE00YnhvTHFnbjI0aVU3RlktdjVhU0hCR1IzR1JSUlVuUlBaeWlMQzJaSnBNMm5fcU1nY2FlQQ?oc=5",
+        "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+      ]
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "score": 26.65,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySmZROU51czE2VnEtQWp4R0lZNE56bFpvQ01jY0lxellsdURGQUNVY2xVWXBPWXoxN195QlZyTjBxdHlzZ3UwQ2JTTVVSdlF0eFZZSmdTNmFreGh5VHdJZTE0Q09kQV9IMHc?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVluOXFPTkNIWkNxdW5jdFZqdExEeXBJRU1WTm5GaEctbWJQQzRjQkJkeWZsQmV0SENCaU9XbGpwbWIycGd4RmxJWVh3NllNUldFbTY4bEJ1VVlBWnFocUNWT2xWSnBZZ09pX01POGlHWENBUW5NVW9haHNzbXdkaGV4LV8xQUY3VmgxSUhIWmlsMGtUbjNFTUxURG9RT2NP?oc=5",
+        "https://openai.com/index/millennium-expands-openai-access"
+      ]
+    },
+    {
+      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+      "score": 20.81,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+      ]
+    },
+    {
+      "title": "Dependabot alerts now pause on inactive repositories",
+      "score": 20.85,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/"
+      ]
+    },
+    {
+      "title": "Manage custom pattern dry runs via REST API",
+      "score": 20.85,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/"
+      ]
+    },
+    {
+      "title": "iQOO 16 and iQOO 16s India launch set for January 7, CEO Nipun Marya confirms",
+      "score": 27.58,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdG5ESXdCSEtkS1phSlk3WjlzYzZXTkV6UWE1WkFQSUY2SHpESnh1emNrbnR1RlVCc3lvUzRQemctV1ZYZHdCMGJQYlFWZzBFN3RRRVFpdWhfdXhVU0FJajhFeWRHUDJBNHQwR2hYVDJXYkpKeV9LSU9jMFhOSU4yRzFrUVMxYkFSa0stUGFuMjFSeTAwbGlxaWNqeTZxSGNNWHNIekJZQkdFbVAxQzZndENYcWNBcnFEczBQV3lrZjNpUHU0dVhtWXpsM1JKanEtUzRDYWpVM0NoMUJVQlZBNtIB5gFBVV95cUxPcVNSZjRvQTZVbXdQSXZtNFViMFJ0aXZFazg0MGZkWVBiWUZwbzZvUHlJQmRoaWtmZlIxWjU4dmpfczVyMndVd1UxaVgwazRMejRQbTFiaGdkQU5GdHhyT2wzWlVGTkNCQWZibm5MYXdxQVItenNiNGNXZ0lzM0V2ejY5U3VMWDRvOTVvendEZ1UtS1VtRm9CTWJQQkVtNTNJMUJ5bUYtUG85U3ZtSk5iTnRMSU13d3dHWXo4Ni1WWDlEdlVGTVllM3loanh4ZHhnRHBJOGMxZEZHVGJXUlJKZTVfUU13dw?oc=5",
-        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdVpJZ3lDd3REczZjZFJqM3dlVkFSZkI4d2MxWnM2eDdmQVJGSjFIbFA0ZzNxM05aQ1QzUC1aT0V2UndSRklRQ0ZLSzYxSjNhLVNjeHlUa2RxOFdOdDhuLW1NMFUzTmUyaVZRMm42bkFKc2k1OGx1aUNsS01rRE9lTk9waGo2RjZrX0dxZ0ctQThEcVBLQnZrMlpPaXZZUDFXZTlJdFBYUlE0bGYyOUNXOGVabUFVSHJfUkY5YjZpaE44MzNXSWpCUW8yeTQ1eXoxaHF6X1d2WkZ0RGJ6Z21FZ2YzYlZEWTZ2cnFHVFgtZnlHYjdsN1V2btIB-AFBVV95cUxQdVpJZ3lDd3REczZjZFJqM3dlVkFSZkI4d2MxWnM2eDdmQVJGSjFIbFA0ZzNxM05aQ1QzUC1aT0V2UndSRklRQ0ZLSzYxSjNhLVNjeHlUa2RxOFdOdDhuLW1NMFUzTmUyaVZRMm42bkFKc2k1OGx1aUNsS01rRE9lTk9waGo2RjZrX0dxZ0ctQThEcVBLQnZrMlpPaXZZUDFXZTlJdFBYUlE0bGYyOUNXOGVabUFVSHJfUkY5YjZpaE44MzNXSWpCUW8yeTQ1eXoxaHF6X1d2WkZ0RGJ6Z21FZ2YzYlZEWTZ2cnFHVFgtZnlHYjdsN1V2bg?oc=5",
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdG5ESXdCSEtkS1phSlk3WjlzYzZXTkV6UWE1WkFQSUY2SHpESnh1emNrbnR1RlVCc3lvUzRQemctV1ZYZHdCMGJQYlFWZzBFN3RRRVFpdWhfdXhVU0FJajhFeWRHUDJBNHQwR2hYVDJXYkpKeV9LSU9jMFhOSU4yRzFrUVMxYkFSa0stUGFuMjFSeTAwbGlxaWNqeTZxSGNNWHNIekJZQkdFbVAxQzZndENYcWNBcnFEczBQV3lrZjNpUHU0dVhtWXpsM1JKanEtUzRDYWpVM0NoMUJVQlZBNtIB5gFBVV95cUxPcVNSZjRvQTZVbXdQSXZtNFViMFJ0aXZFazg0MGZkWVBiWUZwbzZvUHlJQmRoaWtmZlIxWjU4dmpfczVyMndVd1UxaVgwazRMejRQbTFiaGdkQU5GdHhyT2wzWlVGTkNCQWZibm5MYXdxQVItenNiNGNXZ0lzM0V2ejY5U3VMWDRvOTVvendEZ1UtS1VtRm9CTWJQQkVtNTNJMUJ5bUYtUG85U3ZtSk5iTnRMSU13d3dHWXo4Ni1WWDlEdlVGTVllM3loanh4ZHhnRHBJOGMxZEZHVGJXUlJKZTVfUU13dw?oc=5"
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWQwR3JEb2lMaF94bXJKYTBsc1dYM1E5ckZ5T21DSUI2X1JvT1lhZ3MtQWNjeG95N2hzYnQ1SF9WdHRvRkVzZ0FHTTUwcXdTem9QVGNmRk5oWVpWTjYzbS02ZkhPUU51UkMyai1NSVZkZ3ZYSWl4MW5iaFZYbmtEeWtyRE5LUTE4c1hNVTJWc2NwTUx0bnZIWUFQMFdhajV0VWc1YnNYdDVSNkh4T2tWaGFoWDQydlQtVlBGbEYwbjVlRzI4TEVhajNHM3F4RXpkaVJaQtIB2gFBVV95cUxOM3lDeGxSc2xRcEsyR1lVaTNBWFhaZ21FaEdCYmhBM2ZtSmRkYWh2UzRhYTVmZDlUMEZKOE13aW92eXdLXzgyaFI2OE10ZGpDam5jNXVqcHJ2NEh2SWZGNDJzYkh4akxRME14WTlENTNRcjdWYmp4a1pWV08wMEktcFhEaW9nWWd3TGFYbTdyNlVmTGpDYVhmLW1PY0RpWjdVb0N2eHZFalQxckp0X3N5U2RHUGppX0FDb09EeTlaMmlBX2hlMWdSV0didUc1QldqV1hudWRtb1ZzZw?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWTgyaHYyNGZQVmQwRm5oM2NVZk45M3lweXhlNGJ3Z0VlclQ2T1ZKX0hGQTlmU2VLTEJLRk9BeXhSaWhCeXFGQzgyT1c0N205c0xlNllubkVSNENBZ0d0NXhuWHdPMHViSWVvREd1ZzBUWkXSAXhBVV95cUxPWFJ3NVdQV3FWMVlMRXgzMTRXeEduU3hlWXhsaDlmeTZVa2pCQ2ZDZm1zQXpXMnNNbHNJTUZNbEx2ZG5weTBmRnV6U3RuZ0pRRG5fZzVDOVo4TWZkUlE0R2dsLUIyYUU3VjVWbE9DOTlLeGs5X3d0NXU?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmtuUG5EOV9PcWc0VVQxR0o1R2dYVFJXZ09KSW5IX1JMOWxkZTZOYmpaY2FwWnhseVJUTUM1eE5yREJDYWpPQjFiRHpFcEkzbEthdHZCcXFYemNGb3BweDQwY0VwSjVTekpUcVZLVWhHZDEtbEk1OTZtRWg3cFFpcWZrekNNRzYyWXl5Zlp3Rkk1cDZtTGQ0X2w0ZEZxa25CV1VFdjlNLWFTNjhvMnF6TW85NlRxX0o0c1VRbHQyZmN1SWlqQ24tNGxJRmQyQQ?oc=5"
       ]
     },
     {
-      "title": "Indian Enterprises Score 62 on Agentic AI Readines: Finds Deloitte-Google Cloud Study",
-      "score": 22.84,
-      "kinds": [
-        "launch",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzVkTWIxU0JkNnNITVlMTmhkbGtSdTFjVkxuVEh3YnF3MkRuVFFKZEd6RDdtdDZSNW9FVjNKaFJSTjVPRUoyTkhFWWFKMlpHWVpiMkZOVzFwU2hGTFdYUGk1QmR6ZjY1SDRfSUtJM2pzbjRrV1I1dFY3Q0ZpbnBZSWZWRzY3YlBtUEtMU01RaFE2RWs1eV9PTUxlVEV1bWtORG8telBPandVLTVMMHVhLXdvckxmdnVnWTQwN3BqRFlRUlJhSEFrZy0yay1ZdnBwc2tN?oc=5",
-        "https://www.producthunt.com/products/zo-computer"
-      ]
-    },
-    {
-      "title": "IFS appoints InfoConsulting to expand Industrial AI business in India",
-      "score": 19.59,
+      "title": "French startup Alatyr targets first data centre in space by 2030",
+      "score": 21.18,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRjdRT0M4RG9YVWdPSW9ka19LYm5iSXhjYWdUQXl0YkFJSFRpNEx2Rm00Y245bVlkakUtSy1LcXdYd3pYQVlYN1pNTUZHZ29pR19yWUdpdUludkhWbDdJQVFIR2JyRDN4MmRwUC1feHlYem5aUzdubm8teTQwdjN5MTZ3NHZvdHBLck84WThva2FPZF94QlNhVFlUQzlpTFBSbW1scUdidjJwa0k1QjRsdlNkNA?oc=5",
-        "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVThOQ3hvZ2VUaU5SNmNFRWh3aGpOdWZmWmEwSF9LRU0xMzdobUhBWXlJUFRQQVdOYVlnaGZJa0pvQTIzNlZtYW42N2pkTTVoZTBPVlNObHpYbTRNcEFncU9DdTY3NkhkODAwZTlIYjk4NmszcEVTb2tZdWwyZXk4YXZITlk5QVBOV0ZiRXp4QnJGc1RzUlRwUE8wSnNwUEM3VkFGd3E5RGtac1hoX2hqWTFhUnc2TmdiOTNrM1FKbExtQ2FlOTJ5ZUcxaUNMQndUMEZpMURSN1dzNE03X0xJa2hsUUN0aFpiaFFBRy05WFBfdGJTZUM3VVVMa3VmS3ktbjVaQWludXl0ZTNETThDQnVxU2ctRzBuYjJZ0gGgAkFVX3lxTE9keEx0S1J6SktPcko2QlFGeDhFZ3NiMkZzSE96eV9XSFFpa0Y1N0FhYkVjVU9TM2l3U0M1ZTFkZGhrbmVqN2p1VnFCTVlqbVdqdzk0Y3dHNmIyNV9JQzZudHplaXFTT1hPM2xiQWZhUm9ybG1BbG9kSWNYZlNnMDZMUnhnUWRpdm9UY2FUQTJPWmowYUM4NGNCQWhaNDlkVzY1ODFyLU16N2E5bk12VVhZTi16TXgwN2hZTFRwUWNWM0NacFU0TXYtVVBQRlpwc1JEODdKRTZjbWJYY2stTXBnVGdWWG5ZWHZHUTJRd0ZFTVVKdFV3a1BLWlJMeUxXNjJzWE52YmM2Rk9neWFEelB1VmV0VG5SSTRBRld6YmtSWg?oc=5"
-      ]
-    },
-    {
-      "title": "Shravin Bharti Mittal's Unbound closes $200 mn Fund III to invest in AI, fintech firms in India, US",
-      "score": 23.28,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTnd6eWlwclBMMmxfaGhsUE9iUEt2Sm9qR3VfSXBkNWMyLVJuRkZGeDd6d0JSRThKREQtbXNucTB1d0E3Z0FOYUlTQjZ1QUd1N2trWjI4aEVIRW96bGI4OXRPQkJVMWVYV0lvdUduLV9WTGpKQjJJVTJWR2ptYVFDRXVhZVR6M0UwRXhnUkRjcUZVaGlFMmtIWVplaGxzZEpwMTE2cTI2OTluTVg1VTJzTXMydFd2UFh0ZVVzNlF1cGV4ZGZGU1R4NzVQN2dLcEJQbHVoYy1tZngtd1ZJZmd6X05zcVJXS1hWVU52U204WHZ4ZXNzaV9B0gH3AUFVX3lxTE1Od3p5aXByUEwybF9oaGxQT2JQS3ZKb2pHdV9JcGQ1YzItUm5GRkZ4N3p3QlJFOEpERC1tc25xMHV3QTdnQU5hSVNCNnVBR3U3a2taMjhoRUhFb3psYjg5dE9CQlUxZVhXSW91R24tX1ZMakpCMklVMlZHam1hUUNFdWFlVHozRTBFeGdSRGNxRlVoaUUya0hZWmVobHNkSnAxMTZxMjY5OW5NWDVVMnNNczJ0V3ZQWHRlVXM2UXVwZXhkZkZTVHg3NVA3Z0twQlBsdWhjLW1meC13VklmZ3pfTnNxUldLWFZVTnZTbThYdnhlc3NpX0E?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGdxN2FtXzhhSzREZjNqNTRCUXItOHZsa0VNU0FWVERxWS1YX010TEhlLXRrai1DQ0I5U2h2R0Jzdlk3Wll6ZUs2MG0wNVZjSkN4WFY5cXp2T0FBSmdodnFBRmZFREhKOGI4YWhSTGg0aE1uZElhWWtZS1FxUk5WMkZYbmRxNDBKOVpWbkpNWDA2WUVqS1R3M3VRdE0yUlVEaDRzRHhSeUp0WXEzal9ZZ3pVWmNsU1JK?oc=5",
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOczhEeWkySjdjQ2NnZzJSNC1NdDNnbWs4cWF3cWI1WVNDcjlFQUlGbjdrZDY5ZUxHbHROd2F3cTVkUmJxTE1TMldzZW9xNDlYT0NSbDJDOVpLRFE1X1hvV2RMRXhwNEhNMWsxYmZOVjFRWUtFbld5NlJNQjd1RTVjUmpGYU5EdVFLd3I2S01QMWFuWlIyRmNkbW9xZFZkZE9UYmt4R214YlJuLUFiejNxSDZBNm90N044UWdqcTBPRnUyRGpvMks4dWZBSEhnZjcwTnJNbWlHZVo0VVBZaXfSAeMBQVVfeXFMT2Q4QThOOTdPTVNGZVFlRlEzZFNsazR1R1Z1MnZlNUpyME5vMUdhX0k1UmhvLW1qbUNDaVJ3dmJJQm5fRjJlbjBWSG44RnJual91SWRXRy1TcERoekQtbFo1NFR6Vl9pWmFRbmx1TFhKMnpETk50cTZmN1hTdzJ5T2liS3dsVWs5OUVMdTU0UkZJbFFsdjRkUUY4TDgzQkRhdFMtaXRlLUJhb3pTTURVbE4wbWVLUERMbTZKSW9hdGdJenhEdXhhNVlPcTRWUzdySTNaVmVDd1M4TTJ4b1l5Y1VXSjg?oc=5"
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVNkLWNXVEJnWE85eF9mb2w5MjlKaUFmR2ZZVG0wMlhkRW1fZmlReFBQWWhSbC1zdjdLTDlUQU10eTBKTmRkdkt5am1mVUtsaVA5Zjg2XzhYY2oxRnFOb0pZUV9fQ1B2dGEtTTVkTDZGTHFoMDA4R3UtYUJzT2VSeVo2a3BjTkVPVFNHMnlIeUdVMzk2VU5HQ0Jma2p2cXBISkNtRjJIMUdZbzNqUmRz?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2JpVTdvNWpLNmlTZENnOGpVc2FJQ2VUVEcxanVOSUx5NjRjZDBUZ0F1eVJoMWU2Yk9rXzMxR054Q3VDanQ2WU1QbFBUUm1lR3MtTmFuQy1iVXBwSlN4cHBjQ21CWjJVcGNsTkQxSlNMWUFKVDBiMkNfYWRzelFoZXNFR0QzZk44c1c3WVhSY2p1YXRCUElXTF95LUVyYVp1MmtkTVhEZFN6bjlsYTIwNUVWWXF3VGUxcm5rck1JYUJDdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2JpVTdvNWpLNmlTZENnOGpVc2FJQ2VUVEcxanVOSUx5NjRjZDBUZ0F1eVJoMWU2Yk9rXzMxR054Q3VDanQ2WU1QbFBUUm1lR3MtTmFuQy1iVXBwSlN4cHBjQ21CWjJVcGNsTkQxSlNMWUFKVDBiMkNfYWRzelFoZXNFR0QzZk44c1c3WVhSY2p1YXRCUElXTF95LUVyYVp1MmtkTVhEZFN6bjlsYTIwNUVWWXF3VGUxcm5rck1JYUJDdw?oc=5"
       ]
     },
     {
       "title": "ISRO’s RISAT-1 Satellite Linked to Surgical Strikes and Balakot Planning Re-enters Earth’s Atmosphere After 14 Years",
-      "score": 23.55,
+      "score": 23.05,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -67,93 +154,6 @@
         "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUWpaR3A2dUhBb05BNm5mN0VGX3NOSG45ODJtUldidHBIT1RCVlFrYTN5clJjeHJMbUV4YmxTdXVuZG5lWU9zbnRtdjVrdlRVVWJXajdNVUs4MHBTSDVhMXc5YlRsRks2bUxhbzVGMzNMWVQ2T0pTSEhHbC1XQTZsd0RZTlpUR2lNa1hmX1hMaDdHU00zNlJxRnZ4OFMzeEpkT3BIYU5aU1Z1dGx2eERNYjFRdmNzS0xHQV9BMExKcGpKMHhlT0x1YW5tQWZXRV8yaFhZVGZzdFdPaXpFX0pxNVJJeWtlYlE?oc=5",
         "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVN0Mk9Wc0hiYV85TTBBSmstX0F2dzVsczd1UUZFYzdoSXl1TjVnOEpmeS1sSDE3YmlETUhvWjdveWxpQjFRTGh3b0MtZ3pHaHZsT2MzamFsNGh0dml2Qk0zZW1OcmJBRHVtTEpjeDBiU0hJdzRxdGtvSDY2ai1Hcmw2NUZ0akJNMUg4dy1tRTJYZHRfNEJNYmtqSVdsZTIzUHJFNWtXUkRhM2lSWXRWN1VZMnplNWVyVXRDUldZU3dYOTVHaERLMk10bUQzZmlmZ04tazIzNnY?oc=5",
         "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSldBb3o4a0JKMVlXQUp4SG1FamtnUXBscVdNc0lrcG5HNXZEOFBLbW1JM1JFVmRla0pMSzk3OWdzUkRpVlVjNUIxSHRTZFRtVVMtbVBYclpQQlJOWk1hTUZZTnBEMFBQNFFJaWFROVRFMmtqY2hIeEg4Ujh4ZHlNZWw0bDV0dlFFRnlhSldEYS0ydG50SjMzMFZhbkQ0RWZKRkVSR3pZYXJVLVpKSE5VdDZLMWc1d3NCN1BkRUYwUW9DbW10QzQ5TERPazBrTGFLZTR2TmN4RVV6ZmJDZERNbEw5SmJEbEg0akZlM2FtSVJoSWxwcFE1ZjIwa0FKZ0t4cEJhX3ZtR29ZZ9IBjwJBVV95cUxOdUZUY2t2MWZ4VVY0VE91ZXhmTExLQjlnbTAzWmxaVmdkZWg1Z0hzeEJFbFJZWEp2dkJuMGdzVVk0WThkaVQ1X2dRcnd3cC1Yc1I3SHRPUjVWSHhlMGE0aXRkWk5scUNfbTVOYlROdlJwWTlvWlNxU053U2M2TFl2VkpyV3hEMFdLY0FHVDVaUVRjRTNSNFFPS1NHSkludndkZWRqVmQ5Ql9Lb1VuT2s1YmlCVHcwelFzVkpwS3hqdWRIWkRkYmZZLXBLZDJ5QUZZSDZJcHlTS0J1LXlHRlFCNDFtem9ZZnJmREV0NDd4RWlaTVZUanJhTDljekNjRndDazI3Rk5ZdERRaW9HR2JR?oc=5"
-      ]
-    },
-    {
-      "title": "Motorola Signature 27 Launches Tomorrow: Expected India Pricing, Specifications And Features",
-      "score": 18.96,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWENzMEVDZDZxcFBlaFRKdEZ2TERBemUyUk5FMlVldDN3MTdnOU16VjRnRDV0U09XV0pvSkZkLW50RGU4dXRhYnUyWXdlSWMwLW8wUlZyX3dqaXFmdmNvd3E1VXdqM2lHanlyMUxWLThCajl2bXIwMTEtaVNaUnVrSHVnSjBMR3J2YjF0ODZ6TFZfUU80MVJTNDl1X2ZLdzJ5V1N0aWN0ZGhMc1hVcU9yNVg3czFGVlc2d0dqRTBFby1VaUxYYXJ0MFdCR29RbHFXajZPTnRRUnRFMS10SWR3RXhhaWtxX3VxZ0ZOT9IB8gFBVV95cUxOTXNJcmFlVVlDd0cxOTVXWWtfc2wzd3NUODhkbU9MVmN4cEcwNXpUMGZaeUNIMWRHY2N1SEhDTTVGN0RZNjRnTV80SDY4WHZYSnR5Y05sWEtfN3l3MGI2NDlGUkxWR0Fmdm8zbzg1MXR1SGxrLUJXM0xWNFdjSFRxMjJhN1pkR3F2YlNFZnNxNTNYaktubF9yY0dhRUR0T3ZuTlAzUWNEOWVtVDZwYmlndWFYWWQtbFltZ2ZDaUdvTmY1MkF6YXk4dHJ0TWw1RHNXZHd0MmN3bExfX2xjczFsLVhrbzVwZDdybS02VUpOTWNiQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGM3LU0wSnptYUEtb3l2V01WZGtHY1dIbzhkamRpbk9hUFJiMTdjenVvQ041Tk15UHE4LW5Dc0pHQ2FYY0ItdFpfZm02bjhoVHBxVVlZNjdyVWNyTUlPUnpDcko1UjlxYlRjRnpaWlJVdnZJMzhaTFoyS3VPVkdJYVNNUzY5V2Y1MlJIVDd5MF9obWlPYzFGQW5KeW5vM2R6WEdEam5tMHlBTmxZaG1zQg?oc=5"
-      ]
-    },
-    {
-      "title": "iQOO 16, iQOO 16s confirmed to launch in India on January 7, 2027",
-      "score": 31.76,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWTgyaHYyNGZQVmQwRm5oM2NVZk45M3lweXhlNGJ3Z0VlclQ2T1ZKX0hGQTlmU2VLTEJLRk9BeXhSaWhCeXFGQzgyT1c0N205c0xlNllubkVSNENBZ0d0NXhuWHdPMHViSWVvREd1ZzBUWkXSAXhBVV95cUxPWFJ3NVdQV3FWMVlMRXgzMTRXeEduU3hlWXhsaDlmeTZVa2pCQ2ZDZm1zQXpXMnNNbHNJTUZNbEx2ZG5weTBmRnV6U3RuZ0pRRG5fZzVDOVo4TWZkUlE0R2dsLUIyYUU3VjVWbE9DOTlLeGs5X3d0NXU?oc=5",
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWQwR3JEb2lMaF94bXJKYTBsc1dYM1E5ckZ5T21DSUI2X1JvT1lhZ3MtQWNjeG95N2hzYnQ1SF9WdHRvRkVzZ0FHTTUwcXdTem9QVGNmRk5oWVpWTjYzbS02ZkhPUU51UkMyai1NSVZkZ3ZYSWl4MW5iaFZYbmtEeWtyRE5LUTE4c1hNVTJWc2NwTUx0bnZIWUFQMFdhajV0VWc1YnNYdDVSNkh4T2tWaGFoWDQydlQtVlBGbEYwbjVlRzI4TEVhajNHM3F4RXpkaVJaQtIB2gFBVV95cUxOM3lDeGxSc2xRcEsyR1lVaTNBWFhaZ21FaEdCYmhBM2ZtSmRkYWh2UzRhYTVmZDlUMEZKOE13aW92eXdLXzgyaFI2OE10ZGpDam5jNXVqcHJ2NEh2SWZGNDJzYkh4akxRME14WTlENTNRcjdWYmp4a1pWV08wMEktcFhEaW9nWWd3TGFYbTdyNlVmTGpDYVhmLW1PY0RpWjdVb0N2eHZFalQxckp0X3N5U2RHUGppX0FDb09EeTlaMmlBX2hlMWdSV0didUc1QldqV1hudWRtb1ZzZw?oc=5",
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeUJEa3pibUNuLWpCeWhEZGpiWUpMMnRQNTBtVEFNelRpS0s1ekhPZnloMWJwNWVwQkp3V3ZMWmVjcTVhSlNDOFBoSDZucnFPT1NWcFByRS1JYmphbVZqZzRNRloxM0pFSGhmVzB3b2RmemdJM3RBQkZXdnpjMng3NGFGQnVqcDY5S0NvQ0JxbmpJeFpCSWZUd2lBWDBScGhHUVFhSldhWDBEeFhmQjUzZXhtajdMMGFaQnBRczFHUWZXdlQzd29NcTE0RlcxdEotZ2RkRVhoWTQtaUpJWDM00gHfAUFVX3lxTE55QkRremJtQ24takJ5aERkamJZSkwydFA1MG1UQU16VGlLSzV6SE9meWgxYnA1ZXBCSndXdkxaZWNxNWFKU0M4UGhINm5ycU9PU1ZwUHJFLUliamFtVmpnNE1GWjEzSkVIaGZXMHdvZGZ6Z0kzdEFCRld2emMyeDc0YUZCdWpwNjlLQ29DQnFuakl4WkJJZlR3aUFYMFJwaEdRUWFKV2FYMER4WGZCNTNleG1qN0wwYVpCcFFzMUdRZld2VDN3b01xMTRGVzF0Si1nZGRFWGhZNC1pSklYMzQ?oc=5"
-      ]
-    },
-    {
-      "title": "iQOO 16 and iQOO 16s India Launch Date Officially Announced: Expected Price, Specifications, and Where to Buy",
-      "score": 19.23,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ0F3cW1zNWFaZ1lnVVFGSkFoOEl6X0NMQjF5ZC1IOGVQaTdBVHhYMEtGeVhiYTJkdHJXYmY2Uy01Y3hGOGtmbTV4RzZ6X0FxVFFsVVZhaUxIMGhDN1JISnBiOFEtTzVlTk0wTmFYRFZ1MU1rdUJPekhrNUE2b0w1Rm5veF9QdEt0OXVIam94djVZZVRIRTJJZTBwY0FCU2xQTnVQV3JKbnhOcDQ4NDFielJlbFNNdDdVVk5NT2ttQTYtdl9fRmctakV1YnJwd1lfa2pGY2hjUdIB1wFBVV95cUxPZ0F3cW1zNWFaZ1lnVVFGSkFoOEl6X0NMQjF5ZC1IOGVQaTdBVHhYMEtGeVhiYTJkdHJXYmY2Uy01Y3hGOGtmbTV4RzZ6X0FxVFFsVVZhaUxIMGhDN1JISnBiOFEtTzVlTk0wTmFYRFZ1MU1rdUJPekhrNUE2b0w1Rm5veF9QdEt0OXVIam94djVZZVRIRTJJZTBwY0FCU2xQTnVQV3JKbnhOcDQ4NDFielJlbFNNdDdVVk5NT2ttQTYtdl9fRmctakV1YnJwd1lfa2pGY2hjUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY2dXWHNiWmtIMjdHWVV0WkVaRzRSSmhDQ0NYQWtWZUR0bGxCSmo4Ym5pV3pPbTV0UmhfSTB6c0xIUWRmdVFHNjlxaG90MUZPY1pfcHkxU3I4UFdBZDU1a3FQNnZZZlJUVks1NUh1aTdCYXN6akNRV2x4WXBGVnhKSXZTM2ZkR1pfVllPd0RWODRUdFp2Q082ZEFaTG9lelRJXzFLX1RoN24tcmo5VnFKVGI2bThaUURES0d4M2pXdXBuS0p5WUZyeXNaOE9MY0p3YzdHa056OUg2czk4QmdhanVwMmNzUGlacGhr0gHyAUFVX3lxTE1UMkVXSllPZ0dzdDN4UnROeXZVMWN3RFM1Q2VvUXdCX3NBaEJLR2wwSmJBUDFWQWdaQUxQbVFkTzEwOVJoaFp6TW9aT3AyeEwwT2tTV1ozMmFMMnNsV2l6ZEszeExieTJOTFUzeVdYVmdtV3BqLXRRWTdnQ1RoTVVzM09QYlVUcmkwMW9rSVpMRVZYbGhjQ202TjhlblptZzc4U04zTlRUSDJsc2JqNXVYX0gtUF9EZFlPcHVCTGhEckRjRkYtaW1TTWswejlGVFBUUVNDUzN3MFo0TmRlTC1LTHBhQXJBc0VMdWhqbkNxU1BR?oc=5"
-      ]
-    },
-    {
-      "title": "LG launches Ladakh Startup Policy 2026 and Startup Portal",
-      "score": 21.42,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSTM1MkUxUWpxS0dvSFJBWW41RXh6WjR2ZWxaT0lFaGJULUpuMjFna2E2SWIwVUVURDhXTHNVekZTYXMwMFJVRjY4eFA0V3g4SFY1N2ItMUw5OF9NbmVsOEVDZWJ2RUo5Q3Q1WUxTeF83NHVvT0ZOcDhoc3Rhd25PODNjUlh3WDhfVVB6UEdQYnNkZkFJVFVz0gGXAUFVX3lxTFBJMzUyRTFRanFLR29IUkFZbjVFeHpaNHZlbFpPSUVoYlQtSm4yMWdrYTZJYjBVRVREOFdMc1V6RlNhczAwUlVGNjh4UDRXeDhIVjU3Yi0xTDk4X01uZWw4RUNlYnZFSjlDdDVZTFN4Xzc0dW9PRk5wOGhzdGF3bk84M2NSWHdYOF9VUHpQR1Bic2RmQUlUVXM?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Kakl1NG9qUG94V3JxMXdqUUxQejBnYnZ6WWwyVUFLTklOUE41OWkwNFFhU2JSZ0phRU5TV0x5bzJuTWdhcnhtdkt6YXFMTmJlYjV6UlJhNS1nNGU1VWdEaEtLTmVKSDNtX0hyRFNPX0ZjX1lCTmVaNXJWRQ?oc=5"
-      ]
-    },
-    {
-      "title": "India Accelerator launches Guwahati hub, announces Rs 100 Cr investment",
-      "score": 19.16,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYklBVzJKVkZXaTRhSFVMaFBoVkJBS0kyM0EyZWg1WWVSVk40ZjlXbkF1TmVHdnNESkZvWktJdkhMVHAtS0lZOW5CUXEzMEdKZm5VVnlaeVRwNnV3T0d0M2k5UGc2MEhhdjFBQTdyV2kxcTNRWVQ3bVFxZG9RNkF6anFXanZKblBnQUxZT0VFZUhid3VHMnJwUktXU2xXNEt6Y3B3WTNseFY2Rl9KSGfSAa4BQVVfeXFMTWJJQVcySlZGV2k0YUhVTGhQaFZCQUtJMjNBMmVoNVllUlZONGY5V25BdU5lR3ZzREpGb1pLSXZITFRwLUtJWTluQlFxMzBHSmZuVVZ5WnlUcDZ1d09HdDNpOVBnNjBIYXYxQUE3cldpMXEzUVlUN21RcWRvUTZBempxV2p2Sm5QZ0FMWU9FRWVIYnd1RzJycFJLV1NsVzRLemNwd1kzbHhWNkZfSkhn?oc=5",
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPY3FaVUQtSnFlWnE0RWZJY2k3cnNHUEpRM1BSQ18zUVVVci1jckgyRDhUZGpJdm9uMVpfZXI3R1dkZ254aWVPX21KX3h6VGJnOFNrV1p3NkpLX2MtNVBZMFJvNGFjNl9VdnBwejcyR3lIdmNONmRjMEQwREUzUnJjWTYwa0taTW16S3R5UG9zRl9nNFNqNE1UZU1VdHozWlN2WVUzdF9HTG5hUVN4RUlzUnJpdENKRXljTUQtX3MyZUY1R1A1UHVlSWdXRkpCcE5IT2otR1BuQlg1T3NpNkR3clQ0TGtJRHJ6SGdEdDliT21meEZ2RFHSAfYBQVVfeXFMT2NxWlVELUpxZVpxNEVmSWNpN3JzR1BKUTNQUkNfM1FVVXItY3JIMkQ4VGRqSXZvbjFaX2VyN0dXZGdueGllT19tSl94elRiZzhTa1dadzZKS19jLTVQWTBSbzRhYzZfVXZwcHo3Mkd5SHZjTjZkYzBEMERFM1JyY1k2MGtLWk1tekt0eVBvc0ZfZzRTajRNVGVNVXR6M1pTdllVM3RfR0xuYVFTeEVJc1JyaXRDSkV5Y01ELV9zMmVGNUdQNVB1ZUlnV0ZKQnBOSE9qLUdQbkJYNU9zaTZEd3JUNExrSURyekhnRHQ5Yk9tZnhGdkRR?oc=5"
-      ]
-    },
-    {
-      "title": "Vidyasagar University and NRSC-ISRO launch GPS radiosonde to 19.07 km",
-      "score": 18.76,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGc1MXg1VnN3R3c5UWlNenc5d1pTektoNGNHZWt3S3pzUlZud0UxelN3MmVVaGtueEk2M3RhRmRDcTh0LWgwYXVjQ1J5SXJzeExkZkZoUmpvaWhEbTZkOVdoMTg3eU1MVWxpRjBKanlRVlJsZWhkRzRRODZIVHRRdF9GX1hHX0FJMTF4dEtqSHRoWWJRVzIxdQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeWpHV0d4bEFwWllja0RweW1sOXRvRXQ3dkhLU3piRFNiNl92anpuYk1mTnNGWlVwZzJ4cW5yd1BLWXFaYkIyTjhJeWVRTENaYTZWaXNGQ3hnTGJyUkxDYlJGSUtJbTZvSzZjN3VydURSbWk3YmlIZ19USTRqM3pQOWNTUXh1S3RkQkJHZWtjU1R5a1ptVGlaTmo5bU9YTWNZTHN4UU80QdIBrAFBVV95cUxQUkxFeE5yUWVzSkt0Zm1aRjRvSE1oaXk0c2RtcUcwU0c1ODN4WkpWcDNWRXFwUHNCY2lfMmswTWVKWURHc2o2aWZtN3gwaTJJUTc3ZWhKZGtGb19mREdwSzdNU2lJajNDbG5BaEN2WUNIQ2c0U0J5M0VYanpKZm1XMk1xVnBKVzRVSkJUX2ttUldreTBHbE1JRVlBMlVDWkJKLXJISUlqdms3M09u?oc=5"
-      ]
-    },
-    {
-      "title": "Craev Foods Raises ₹10 Crore Seed Funding from OG Capital to Expand R&D and Manufacturing",
-      "score": 19.84,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZlRZckZDbG5xM0haWndXbTJpRmEwZ1JLU25Qam0wT3JOREpHZkl0UXFnaG5maUxpUkdmM0tEX0YtdWtlMGxlWHdBclNTX2ptTnZJVE9XYWJGdmoyN2pELXNxbWsxUm42TWJMVHVCTXZ4U1R5cV9nNElYM21jeUJjTHFWUU1tWnplUXBhQWgzYm1OSDRwWlowbHpfaGU1cjBpNjNXRlJjRWtHZTZ3YzZoeTFfRmRFalR1Vk9JejRUdFZ1bU9XRldvWUdGRTVsOV9rVk5z?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTEJCSHR6aDVSWVB1d0JpVTJUNVpUM2tqcGhYbFIxTE5OQi1mX3dUTFlTM1NTT185bVBGRlhaNWhYaVJ1VXhacXJ5ZnRxYXduTmNULWRhU3dYOE5fb2NDaDBfbVlOMTBCSG5ZN3Q0Z1dmQVpPTkZsUnA1R1ZaQkhRTw?oc=5"
       ]
     }
   ]
