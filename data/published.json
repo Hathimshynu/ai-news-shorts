@@ -1,19 +1,4 @@
 {
-  "2026-11-14-evening-1801": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
-  "2026-11-14-evening-2246": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
-  "2026-11-14-evening-2357": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
   "2026-11-14-morning-0010": {
     "status": "expired",
     "platforms": {},
@@ -488,6 +473,16 @@
     "platforms": {},
     "late_offer": true
   },
+  "2026-12-08-evening-1701": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
+  },
+  "2026-12-08-evening-1801": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
+  },
   "2026-12-08-morning-0611": {
     "status": "published",
     "platforms": {
@@ -511,5 +506,10 @@
       "primary_keyword": "kaggle ai evaluation intensive",
       "qa_passed": true
     }
+  },
+  "2026-12-08-morning-0800": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
   }
 }
