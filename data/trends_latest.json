@@ -1,59 +1,40 @@
 {
-  "job_id": "2026-12-08-morning-0611",
-  "chosen": "Join Google and Kaggle’s new AI Evaluation Intensive",
-  "reason": "This official Google and Kaggle initiative offers developers and AI enthusiasts a hands-on opportunity to learn critical AI evaluation techniques, giving viewers high actionable value to save and share.",
+  "job_id": "2026-12-08-morning-0800",
+  "chosen": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+  "reason": "NVIDIA is making powerful open AI models available across research and technical domains, giving developers and AI builders accessible open-weights tools to innovate with.",
   "candidates": [
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "score": 25.53,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ1RFMUZQRlE4WVRhRkREQjl6OUdRSTdzQ3BRblBYZXlRRlk1ZWhfNWJ3dmNuM213ZWZPMHN0S0FIY1J3c29FODN4VE9XTng4bWhpQngtT3Vzdmg2RUdpTU45Z1RrNXZhRkNWUU9DbjhUa0d5Ymphdjl5a1Z0Zkl1dFl2MDA5SXlvYWV6SXFaREFvaUFkRkpnSHN1dV95dnN5YjZyazItY2o1TkllV200aEN4YmZFaFFo?oc=5",
-        "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
-      ]
-    },
-    {
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "score": 20.37,
+      "score": 21.91,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://blogs.nvidia.com/blog/neurips-open-models-research/",
         "https://blogs.nvidia.com/blog/neurips-open-models-research/"
       ]
     },
     {
       "title": "Indian enterprises struggle to turn agentic AI investments into business gains despite strong technology readiness: Deloitte",
-      "score": 19.27,
+      "score": 20.81,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcnBaTThIVDFiWjNUcHdKZXZZcXlld1hXQjZiQXNIOVNhQmZ1cmRhek5lQ0hJMnllUGFTZzBnV0doYmI3LUJXa090UFlBVVl0dmN3dVVDa3d2RHU3Tkp2bDZuaVhTUG1Pa25mZ1l4RmlMNnp5WC10VGJyenFWWlZWUllaTlRjRDJnVDdWemJpTGtNYmJXM3B1UG9kUk1yWDlEM1ZVMnU0N2JHTlVpTzFLaGJYOURVVDNPR0RqM0JjVkV3YUdvZVFyS0JjRm1weEhiRGtYV2kwSXpLUUNZc3VPbW1BQ3A1eWk1SFpjZXdQblB3cGs2ZnRBT3c1VGRhUUHSAYwCQVVfeXFMT2VTeURhc2NWTmRxTHJRaEZNZUhmamVraEpQQk9xOUFjX091Wk9Yb0VSbmJ3MU5kOG91SnRyTm9iVU85aGpVSXZ3RTZfT0d5NWtKanFFYzdOY29fU0tscWZMYkQyWnV0bUQ3SDJUdF96bGl1SXpHUm1xalZ1WkhxRzdsS1dQTHBhWEhKd19JdUl0ZkxQUjlzN1RGcDI0dTdxNXJ5NHphVmxOekdnMnhNa05UNUE2dVpVUGFXaTJadE1iOHFFSnBIY2ZzVFhVZ1EwQ2lrTjFPekxJcUphZzFiZV9WY2JyaWR3NFhpUmQ3ZXB2a2dCWXZmNEZFQ3B2YnFaMnYtaDRsUzhNZGZ3UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQU5NV1dzME9tc2FQOFFfMXBwM2h1My1yLUpZQl9POWFmY0pvRjAyZXUybXFlZWtmNFNtSlpMcmt6NjhjMWhrdy1hUWF0VDJqMjQtaXR4Nk51YWVidmhyYVBtR1otQnpyamZBZmRFcThyRjl2MTU5S2xmdTY2UW1pODVMbG0tcndOOXFKZ1FpVUo0QTB2c0pHN18zNDk1QUdRS2F2c215N2tlWmMzci1IWWZPVEpCbVNtUlZKTzNDMEFOZw?oc=5"
-      ]
-    },
-    {
-      "title": "SiMa.ai chief sees India as alternative to China for physical AI",
-      "score": 17.95,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWlVIQjZRWi0yZ2xsZEkxN1FCV3hkVzRrNVJWQU9wLWo5OEprZU80dW55cm9oeWxwRjF6aEpnaXBqUWpOaUpkTi1RUjg1WEFtdDFBVmFLQnV6T1RXU1dNQXVOUHVBb1FHRXExaVQyWi1zVV81cHhMdHR4ckhza0ZHbU1zVGlOT3Iydk5EQW1FY3FQcE5iM2VEb2RxOTZLdXlHaWg2djJrSkdUYVpHem1HM0ZTbjFfVXpsNUNQVlY3blMyLUpScHdpUHYxaFQwSy0wSW9IUk9Sa3JUTnVuV1h4eNIB5gFBVV95cUxNX3JmenNVcUFlcnVpZ1pUWUJUU2FNS3RSdXA3SWhqNy1YTUh3VzR5eV9VTUNEMU81U25kUzZUS1N2X1A5ck1VenlyTnZVN1I2bUdFX3puaDQ1czhMN2p3QmNFVXVra3V0U05hdjYwS0JJa05LRzhWNmxPOHFVcEx4a3k1S0h2QU1lMm5vNDV2dnpBU2U4SFRIanZaNzF0SDJ3N1BYNU5qUVNYVFlkWU96WG81dWg5QXpnVEt5RWpVY3NZN016Y2lLdnZQbkVSTThkSkVacnpIc2duM3V6cG5NN19rNVpVZw?oc=5"
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQU5NV1dzME9tc2FQOFFfMXBwM2h1My1yLUpZQl9POWFmY0pvRjAyZXUybXFlZWtmNFNtSlpMcmt6NjhjMWhrdy1hUWF0VDJqMjQtaXR4Nk51YWVidmhyYVBtR1otQnpyamZBZmRFcThyRjl2MTU5S2xmdTY2UW1pODVMbG0tcndOOXFKZ1FpVUo0QTB2c0pHN18zNDk1QUdRS2F2c215N2tlWmMzci1IWWZPVEpCbVNtUlZKTzNDMEFOZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcnBaTThIVDFiWjNUcHdKZXZZcXlld1hXQjZiQXNIOVNhQmZ1cmRhek5lQ0hJMnllUGFTZzBnV0doYmI3LUJXa090UFlBVVl0dmN3dVVDa3d2RHU3Tkp2bDZuaVhTUG1Pa25mZ1l4RmlMNnp5WC10VGJyenFWWlZWUllaTlRjRDJnVDdWemJpTGtNYmJXM3B1UG9kUk1yWDlEM1ZVMnU0N2JHTlVpTzFLaGJYOURVVDNPR0RqM0JjVkV3YUdvZVFyS0JjRm1weEhiRGtYV2kwSXpLUUNZc3VPbW1BQ3A1eWk1SFpjZXdQblB3cGs2ZnRBT3c1VGRhUUHSAYwCQVVfeXFMT2VTeURhc2NWTmRxTHJRaEZNZUhmamVraEpQQk9xOUFjX091Wk9Yb0VSbmJ3MU5kOG91SnRyTm9iVU85aGpVSXZ3RTZfT0d5NWtKanFFYzdOY29fU0tscWZMYkQyWnV0bUQ3SDJUdF96bGl1SXpHUm1xalZ1WkhxRzdsS1dQTHBhWEhKd19JdUl0ZkxQUjlzN1RGcDI0dTdxNXJ5NHphVmxOekdnMnhNa05UNUE2dVpVUGFXaTJadE1iOHFFSnBIY2ZzVFhVZ1EwQ2lrTjFPekxJcUphZzFiZV9WY2JyaWR3NFhpUmQ3ZXB2a2dCWXZmNEZFQ3B2YnFaMnYtaDRsUzhNZGZ3UQ?oc=5"
       ]
     },
     {
       "title": "YourNest Venture Capital launches ₹1,500 crore Fund IV to back deeptech startups",
-      "score": 22.54,
+      "score": 24.09,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -64,43 +45,98 @@
       ]
     },
     {
-      "title": "Centre sets mandate to spend 15% of IT budgets on cybersecurity: MeitY Secretary",
-      "score": 18.1,
+      "title": "Govt departments mandated to spend 15% of IT budget on cybersecurity: MeitY Secretary",
+      "score": 23.93,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPM2syRWI4ZmdJYTFEUzNya29VNnAtZVRrc0xHZFo0RVh1QXNfRnpqZjJBbV8tUmdZZnBNLVR2cXhSM3RMQktyVnhDRDhJTUNWaHRNdmo2Rnd3ZTFWVnEzeUV6Y0gwSVFDejBqQWd0SnM0M09TSTcwRm9KUTBjbVMwZ2Ixa3BqeGZpV3hLVzVLUE9wTWJJQzU0bENBYVFZNEpUNmstTG5fZHFPTXZoUTE1T09jai1KQy1vQk53N3NiekY5R2FoQnY5M044V2hRLUd0akdraXJpUXZ6WFNLN0E?oc=5",
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVnJBM0JKWUxmQlh3eXNYaENhNXBUUnF1akhHcFd5M1owdVlQYTNKTDEyQVpJLVVpS2JPR0NjOUVVRi1nUXFqMk1ULVZTMFM0dFU0cHh2S05OeUpucjJqdVdlcG1rT2dNRjVWWnE2VGF1bE9SbTlIWktBbE5lVm1Mc3ZHOHhxZi1sazktR2NBbGlsUV9JMkY3d2dyUHFtMENxT2xLeXlMUFV6Ul9jZ2JvcnNxZ004R0NRMEdDeXlvdVdOOW1YdWZv0gHMAUFVX3lxTE00R0xvT2M2Z2VkbFlER3hEQ0ZBUVJBNXlxRng2eUg5eUVyZGtFZ1lLZHdGNXowTnJWUzNvUWQtbEJ1M1NBbUtneGFvTUZrR1psTi1RUV9hWThadzhIdmdGX2NaVHNwVnk0WXVfbTFCUk1Gb1BYUEtleDhJTng3UEwxM2d0Y1cxSGtkN3ozanJ6ME5JeDR6VjYwX2lvTEc0ZUxETUhwTEUxc1BLV2lQRHdYM0xzV1EyeDBnRlN4eTdUSV9vODV6NzlyNDlNUw?oc=5"
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ25XR1NJNlViZk9UVFd6V3A4bE50X0ZMSmZQWUN6ZFR5cWtlY2NiTVBCZUp0VUpnR2F6b01tazZyd0hSZG41WmdRTTdRM2pLSmtlZ295OU5Yc0RzM0VJd0Q1TzltWUhQMHp5YlppcTlBLW5HVjJQT0Z1VURXLV9VUklrZ1U0S2s4Tzk1dkRZX2M3N2JiZWpmUW9iN2dJY1NPelFwQUd4Tlk2N1lNSHlBY0NSUGVtYlUxdEww0gHIAUFVX3lxTE1ESnRRdkJBR2Y2amp5SldYQkU5bGpTalo2RFF5QTZMVVBady12eGI3MUx6Q1ZiV20xZDhIR01pZDNKbUtMY3RFZGtJZEY1MDlmWU11LVdXNmtwNU0weC1fT2ZFaS1KN1U1TGd5ZkJJTGgwREozWGZBTkV5b3c0UWFuSjBQVEItVHFValFuUUFoV1Npc3Ayc2ZpbU92aWpKeXZOY2Q3allnVkhHdUNWX3ZiMks0LV84QjNBeVlIVWNWOU43by14REdF?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkJRWTdDWDBaeGEwOVFmd2tkWEdjRlh6V2stRUV0dlJycHFGbmczNkJ2QW5NbjhZeVJiSkdhc3BxNk9TdERiMU9MU005SkcyTXBhTEY1X05LNEpDWkVuYWx2SXNnSnpBZ0hPYTNaTVo2WGlQbGQ4V3pJX2tsTGFZMzRGTzh4WE4xU0xTNTc5a3FONjJFZTZJWE1Ic1I2OVFQVS1GOQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPM2syRWI4ZmdJYTFEUzNya29VNnAtZVRrc0xHZFo0RVh1QXNfRnpqZjJBbV8tUmdZZnBNLVR2cXhSM3RMQktyVnhDRDhJTUNWaHRNdmo2Rnd3ZTFWVnEzeUV6Y0gwSVFDejBqQWd0SnM0M09TSTcwRm9KUTBjbVMwZ2Ixa3BqeGZpV3hLVzVLUE9wTWJJQzU0bENBYVFZNEpUNmstTG5fZHFPTXZoUTE1T09jai1KQy1vQk53N3NiekY5R2FoQnY5M044V2hRLUd0akdraXJpUXZ6WFNLN0E?oc=5"
       ]
     },
     {
       "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
-      "score": 18.0,
+      "score": 20.0,
       "kinds": [
+        "backlog",
         "github"
       ],
       "primary": true,
       "links": [
         "https://github.com/HKUDS/Game-Anything",
+        "https://github.com/HKUDS/Game-Anything",
         "https://github.com/HKUDS/Game-Anything"
       ]
     },
     {
-      "title": "Why India’s Bilateral UPI Linkages Need a Multilateral Regulatory and Settlement Architecture in ASEAN",
-      "score": 17.96,
+      "title": "L-G VK Saxena launches Ladakh Startup Policy 2026 and Startup Portal; ₹100-crore fund to boost entrepreneurship.",
+      "score": 19.89,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSFRyYVEzUVZGMlhqb2JFMkRtdlNGWFZURzlxTWhTVnhJbklFaUw0b3EyWndLclNKX3dkNTNXT2lCem1wM2RMV3RmSXZRSkNqRlZ6V3c0X1pGYmx2NWJIdjMtVDZoWU9mdUgxb252TXJ4ZDFGUWl3UWJ1TkhCSzZkMWVjbi1MV0hEMjd2UXBlSEpoYWM5M3RPMm04cmJSaGgtbk9hQUNPQnRwSnZQcklzUnRMZ3dHcXl4TUd1ZHBsb2Q2Y0FPVWNDQ3hWYm1xNTVrU3hiVTQ4eFg?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDhPQ0NCNzRWWEtoeWNFV3NXOVpfSnczXzZiVHY2cG9RTFlvMDVqNzR5cmtlSG51aDE0bWFINHdHTEVUZXYya0I5c01NbUxqSVBadjdnUmF3WGRRVFB0Wi0xaEItTFhxWVpCbkQ1X3FSLWY3TDVQWDVqVXNuRlU4S2RQeUJ2NjI4NG5Sa2lKcFVhc0FtbkJZeWVRa0xaV0hLOWJkQUh5THZGeEdHMHkzZWRtOA?oc=5"
+      ]
+    },
+    {
+      "title": "Why India’s Bilateral UPI Linkages Need a Multilateral Regulatory and Settlement Architecture in ASEAN",
+      "score": 19.51,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMkIwakRESWJqRHM1aXl2X3ZJX0R5U3BxeGFXaXZQY3J3MmJJc2VnNG9TS1ROblpTd1ZXOFdoZGk2cTVrS1NKbzNrODhPaXJlSVVkV0tuNEphVzNzQUlNUm1aV0YzRWR4YjNsWlpsUEhKWC1WWks1NDNMQ3F6TUtHMTNhMldtZ1NqR2tKSlAwcUFpdUJxLS1nRUdIQnBTZ2EwM2RnaEtHQ21qOGF3YzR5S3dJXzFkUDZIWThnM3ZTSGZTSEZmS1VXdTh5R1p6WUl6NWtxS1Jnb3I?oc=5",
         "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMkIwakRESWJqRHM1aXl2X3ZJX0R5U3BxeGFXaXZQY3J3MmJJc2VnNG9TS1ROblpTd1ZXOFdoZGk2cTVrS1NKbzNrODhPaXJlSVVkV0tuNEphVzNzQUlNUm1aV0YzRWR4YjNsWlpsUEhKWC1WWks1NDNMQ3F6TUtHMTNhMldtZ1NqR2tKSlAwcUFpdUJxLS1nRUdIQnBTZ2EwM2RnaEtHQ21qOGF3YzR5S3dJXzFkUDZIWThnM3ZTSGZTSEZmS1VXdTh5R1p6WUl6NWtxS1Jnb3I?oc=5"
       ]
     },
     {
+      "title": "UPI: Transforming India's Payment Landscape",
+      "score": 19.43,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBReC1CZ2NIVGNWN3J1MGNmTEE0dzc3UFVJRGdWM196a053MTc0S1g5eS1WTllBNFVOa1lVbUtMMk85Y0RCa2lCdDBtQ29wRHF6VTVfVnhmb2NGREFVbGhfV21xWUk4YkJuNWctb2tER19NUjlaVl93?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZTTVwcGhBVzIyQV9jZzRhUnJ5MFNFNEdjV2JrUHhKbWxlbHdyTklQeTBFVnJTRVY5N1ZUbVRfNFFYeHVxRlBObnlmc0NodHlvcUkydGI3S29sazdFZFUyeEdzdTBCZ1BKU3I2NzZHMm5DWldVSUNB?oc=5"
+      ]
+    },
+    {
+      "title": "ISRO Advances Cryogenic Technology Despite Foreign Restrictions",
+      "score": 19.96,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSVdKNnluTzVlZUw3Uko5US03eU40cmFTNlAzNVZfVXAxT295S2FBR2JWSUFXVENyR2dEVnloX1F3SGViQnI1bFljUVozNGdRVDhIS09WelZwTEc4d0ltc3RlYnlmTC1SdVJNRWxGZ0Iyc0JZLXFLaG5waklyN1dNYm9YNC1fTnF6Zzg5dGJjbUc?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSG5iNG43aFZ2VUkwSlUxQ09jRW9fMjVYaExNSWFNejl6LTBrbEsyTjU1ZzV6ZnEtVnVNNEdic0V6WUhPaDN3VDNSTmNIVzJzNXlWb3pBX2R6ejdfbkVHUlgzUncxckVEeEFRVm51Z1hFd0ljUDhVTWpHclhTVHQ0Yi02YjhYYXdKd29INkg4czJvNDVNTlNfbkgzbmxqel9vSGx6NXlXcXNzeGE3YlgyTjNYUlBPN0ZhMjJkX1dYaWZGRTlRQ0ZDWA?oc=5"
+      ]
+    },
+    {
+      "title": "CVS Health Is Using AI To Transform Patient Health And Experience",
+      "score": 20.75,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkFaOHRmckNVRm1qOE5Oc18zelYwR2ZKcEgyYW5KalMtb19LWWhRQUw3SWdxOWtmVHdfTFhNNGdxVnQ3M1lhZXBJNWxGcnRuSGItOFhJVEl5U2JCcHJ1QVdLek1ieDNORXpSXzR4M1cwU21ybk4wTE1fTkphUUxBQTFzeWk?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcHFkOVkxVlpuaWJjajh1ZUFJby1PU0lXdnFjeWV0SGpKdTFCNjU0S0xkaDY3SXpHd19lMnBGa2NJQnJ6Vl9XeTdOQ3BaUGdNelJzTWxhSlF5Nm9KV3ZHUnJYLVBVcUdSdVA3WGg5bWdDZjNUd1g1eEx3bDQwZXNJWFJfYW1nanI4UkFseTF1dndJUWpNV0F6dDF1bVVLQktqRWttSDBZaUJ2OXgxN1gxcU5yXzBLTGM?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcHFkOVkxVlpuaWJjajh1ZUFJby1PU0lXdnFjeWV0SGpKdTFCNjU0S0xkaDY3SXpHd19lMnBGa2NJQnJ6Vl9XeTdOQ3BaUGdNelJzTWxhSlF5Nm9KV3ZHUnJYLVBVcUdSdVA3WGg5bWdDZjNUd1g1eEx3bDQwZXNJWFJfYW1nanI4UkFseTF1dndJUWpNV0F6dDF1bVVLQktqRWttSDBZaUJ2OXgxN1gxcU5yXzBLTGM?oc=5"
+      ]
+    },
+    {
       "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "score": 20.6,
+      "score": 20.15,
       "kinds": [
         "official"
       ],
@@ -110,38 +146,16 @@
       ]
     },
     {
-      "title": "CVS Health Is Using AI To Transform Patient Health And Experience",
-      "score": 21.2,
+      "title": "How Xiaomi International Internet helps partners measure and sustain growth with UMIADS",
+      "score": 19.62,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkFaOHRmckNVRm1qOE5Oc18zelYwR2ZKcEgyYW5KalMtb19LWWhRQUw3SWdxOWtmVHdfTFhNNGdxVnQ3M1lhZXBJNWxGcnRuSGItOFhJVEl5U2JCcHJ1QVdLek1ieDNORXpSXzR4M1cwU21ybk4wTE1fTkphUUxBQTFzeWk?oc=5",
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkFaOHRmckNVRm1qOE5Oc18zelYwR2ZKcEgyYW5KalMtb19LWWhRQUw3SWdxOWtmVHdfTFhNNGdxVnQ3M1lhZXBJNWxGcnRuSGItOFhJVEl5U2JCcHJ1QVdLek1ieDNORXpSXzR4M1cwU21ybk4wTE1fTkphUUxBQTFzeWk?oc=5",
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcHFkOVkxVlpuaWJjajh1ZUFJby1PU0lXdnFjeWV0SGpKdTFCNjU0S0xkaDY3SXpHd19lMnBGa2NJQnJ6Vl9XeTdOQ3BaUGdNelJzTWxhSlF5Nm9KV3ZHUnJYLVBVcUdSdVA3WGg5bWdDZjNUd1g1eEx3bDQwZXNJWFJfYW1nanI4UkFseTF1dndJUWpNV0F6dDF1bVVLQktqRWttSDBZaUJ2OXgxN1gxcU5yXzBLTGM?oc=5"
-      ]
-    },
-    {
-      "title": "India Deal Review: Startup funding falls 19.5% to $893m in Nov",
-      "score": 17.98,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DTGJpVThpdnJEYWQwRzNlNnhfZVRCZWhjMXZoaFMyYlJfb3FjdnhqQTJ3b0xGRl9xekE3d3g3UFJlWExKdlpOTzFRVW1ocHRvRUMtQWdlNjJxRmtDdEFsTE5EblczZER4cnNlWGZVUWZmeHVkSHd5WWJRZEU?oc=5"
-      ]
-    },
-    {
-      "title": "RISAT-1 Re-Enters Earth: ISRO Spy Satellite Ends 14 Years",
-      "score": 17.86,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTkVpdkJHT0xqWUtoT1lyWWpNd2ZoYmZGQ1VjY25IZUhoQ1U4Y01HQUhpY1RSdkpCTk1nRFV6UjZmNHFCSG5OWjZrbzlQNEZ4b3Jxb2ozV2plMEZ4bmVTQ2FKclIzcDlDTGhrY2pmZHp3R0s5UkNDdF83LW9zU25GdGVEY2RXcWxt?oc=5"
+        "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcnpxQlJUbHFUUGY0R2hsekphT3NlajAzYkprelI5aFpKQmpaUkVNc3laR3RwakZUMUhQelppdl8wSkdOWFlBN21FVFg5RW05eEo2OG9Za2ZUTWZteTZrT1VWcHZWaUpWOXQ1cFNGSl8tVDZXRkJtTkdDbXdEYkJ2ZnBFSi1YYnhVV1gtTHJ3XzZqLUhaWjdvQ0NUVWJPQTlILWhqUXFEZnBLM0Zxa3pxeXVLZEZXQjVzY0pxV3RCYnlBYTItUUp5b0Q3bzgxRWFpMXlGQWpBYmZsZGtjdE1qRHdDUzFfckNUcEVCM1lhTENTVnBnSWZRd2VDWjdCMzgyMFNTVmY4MjRhZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcnpxQlJUbHFUUGY0R2hsekphT3NlajAzYkprelI5aFpKQmpaUkVNc3laR3RwakZUMUhQelppdl8wSkdOWFlBN21FVFg5RW05eEo2OG9Za2ZUTWZteTZrT1VWcHZWaUpWOXQ1cFNGSl8tVDZXRkJtTkdDbXdEYkJ2ZnBFSi1YYnhVV1gtTHJ3XzZqLUhaWjdvQ0NUVWJPQTlILWhqUXFEZnBLM0Zxa3pxeXVLZEZXQjVzY0pxV3RCYnlBYTItUUp5b0Q3bzgxRWFpMXlGQWpBYmZsZGtjdE1qRHdDUzFfckNUcEVCM1lhTENTVnBnSWZRd2VDWjdCMzgyMFNTVmY4MjRhZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcnpxQlJUbHFUUGY0R2hsekphT3NlajAzYkprelI5aFpKQmpaUkVNc3laR3RwakZUMUhQelppdl8wSkdOWFlBN21FVFg5RW05eEo2OG9Za2ZUTWZteTZrT1VWcHZWaUpWOXQ1cFNGSl8tVDZXRkJtTkdDbXdEYkJ2ZnBFSi1YYnhVV1gtTHJ3XzZqLUhaWjdvQ0NUVWJPQTlILWhqUXFEZnBLM0Zxa3pxeXVLZEZXQjVzY0pxV3RCYnlBYTItUUp5b0Q3bzgxRWFpMXlGQWpBYmZsZGtjdE1qRHdDUzFfckNUcEVCM1lhTENTVnBnSWZRd2VDWjdCMzgyMFNTVmY4MjRhZw?oc=5"
       ]
     }
   ]
