@@ -1,51 +1,50 @@
 {
-  "job_id": "2026-12-09-evening-1701",
-  "chosen": "Perplexity builds and secures AI search with Codex and Daybreak",
-  "reason": "It offers an inside look at how Perplexity architects, automates, and secures its popular AI search engine, providing valuable technical insights for developers and tech enthusiasts.",
+  "job_id": "2026-12-09-evening-1802",
+  "chosen": "OpenAI gives ChatGPT dots their own email with Dotmail",
+  "reason": "OpenAI giving ChatGPT agents their own email capabilities through Dotmail unlocks powerful new automation possibilities for everyday workflows.",
   "candidates": [
     {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "score": 22.77,
-      "kinds": [
-        "backlog",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNE5XMFFaVWhteUozTHhVNzR0WkFsTEFUTm1RQ3NSQ1FvVm85OHV6ZTBXbkswc2gyaFJCY1VPOXFoajNpVTk2VFZiLVp4Uml5SkNlVmtmdlBvR1F2c0pBRDRkQVI1VGtROHUzaUkyaVZKSlFGSHk3dUZSVHlnd0NLYlVYTUMxd0w3?oc=5",
-        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNE5XMFFaVWhteUozTHhVNzR0WkFsTEFUTm1RQ3NSQ1FvVm85OHV6ZTBXbkswc2gyaFJCY1VPOXFoajNpVTk2VFZiLVp4Uml5SkNlVmtmdlBvR1F2c0pBRDRkQVI1VGtROHUzaUkyaVZKSlFGSHk3dUZSVHlnd0NLYlVYTUMxd0w3?oc=5"
-      ]
-    },
-    {
-      "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
-      "score": 19.65,
+      "title": "OpenAI gives ChatGPT dots their own email with Dotmail",
+      "score": 19.49,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTA2aUhQX2MtS3BmZEdKUkFHUWFwU1lJQ2tUdXFXVGxCaTFOSlNSTkZPLWNscVJDUkZUOXBKSndienpZOU1lb05WU3hhWnlIOHQ3TV9yWXdjLTRUM2RIVFhFRXpLZ251N2tib0lOU05wSmVtaGt4M0hXSnN1RGJhZ2FFTmxSck0?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTA2aUhQX2MtS3BmZEdKUkFHUWFwU1lJQ2tUdXFXVGxCaTFOSlNSTkZPLWNscVJDUkZUOXBKSndienpZOU1lb05WU3hhWnlIOHQ3TV9yWXdjLTRUM2RIVFhFRXpLZ251N2tib0lOU05wSmVtaGt4M0hXSnN1RGJhZ2FFTmxSck0?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTA2aUhQX2MtS3BmZEdKUkFHUWFwU1lJQ2tUdXFXVGxCaTFOSlNSTkZPLWNscVJDUkZUOXBKSndienpZOU1lb05WU3hhWnlIOHQ3TV9yWXdjLTRUM2RIVFhFRXpLZ251N2tib0lOU05wSmVtaGt4M0hXSnN1RGJhZ2FFTmxSck0?oc=5"
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXZTY0pqOVQtLXF3T0oxSEoxRXhXTWRYQVNqZEM2eTJhODN4bThmdDVOZ1RqdGlYdWpKT3lsMDFZV0hsNDlvWGZiOVY3aUdlZjVtdy1DTi1uNXlicmliVEJQbTRTaFB4UXlOekF5TTVkanlZeUlOd1dBVUZnZmZaRFJuQ3plT2NxMzkwYTZ4VQ?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSmtRcjJYOU5NbXFRN1hSek9ITkYxd0FtSVRHX1MzS2ZaMVJIcUhJa2VKWUdqeWo5MHNIeGFDUGR4OGJ5MEt5Vm03UVR2VlR5NFNUeFhMaHdsWndWbjZPWTVYcjV6azhLTGpfV3FSczFwNi1ZVzlra3NudkVmNzVhRkJwdTJHUVViM1U1VmE5VnhrYmFHRmJLbV9RN3diU1A4QXJMUlhud0FrLWxNZ1pKNS0xbkJUVy1XdngtMdIBvAFBVV95cUxNSmtRcjJYOU5NbXFRN1hSek9ITkYxd0FtSVRHX1MzS2ZaMVJIcUhJa2VKWUdqeWo5MHNIeGFDUGR4OGJ5MEt5Vm03UVR2VlR5NFNUeFhMaHdsWndWbjZPWTVYcjV6azhLTGpfV3FSczFwNi1ZVzlra3NudkVmNzVhRkJwdTJHUVViM1U1VmE5VnhrYmFHRmJLbV9RN3diU1A4QXJMUlhud0FrLWxNZ1pKNS0xbkJUVy1XdngtMQ?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE15bWpDNE9tVHFMYzJXRUk0cjdOZUdRYUZpWXktQks4ZV9oOE5YZTg5RVhMaTdvaC1URzFkX1lJQ1ZTdjBGUjU5S3o4TGNndjcwTDVFdVowNFBRR2FwcTc0d1VQVjFCejF4UFlycXhIc0NGMTliVWo0?oc=5"
       ]
     },
     {
       "title": "RBI Proposes SETU Framework to Prepare Financial Sector for Quantum Era",
-      "score": 19.88,
+      "score": 21.63,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjVGWXR1LUNWb3BnWmE2TVRISlVnbVZONG4zZEs0Mk1SZnZndVdfaFoxRmZJdkVpQVdCNVRCMmRWUTBjbE9QZ1lneDl5YkNocUU0azJJb1JGbEl4c19ERmxvZmZfUVNpLXJWYnRKVlp0Q3B1XzJWYlMxYUh5dkxzNkFucDJMbFhHd0ZTcmtpT2NqREN3SmpnQXNPVG1uWjVyWWVsWklFOWIwNzZRX2c?oc=5",
-        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkNTbjlIU3RwQ2VEaU1UTGJBcUpqRDJnRm9RZTBDRzVaQzd0OUlfNDUyLVNCaUlXT0ZMclNFSW1IelBxRFBsNEZXYVBVQTBEVm52NzhpQWZjekJMVlhhYS1qRGVuMlB5dXQzcXY1QkROeWZ2SnVkdTdGdUs4dGV0YlA3WTM0RmdWekk1VWRlYTRoNjIxbldNMXFQTTJ5WFpFU0lwMUdXS3hwdkFEbzZNMWNnY0ZDT1drV1hZdDhVRVNGbTIzdVdPOG1ueXBEZlhha0QxTVdEamhOUTZBQzBiVFl5ekltcUNCaHItTk9R0gHuAUFVX3lxTE9WQ1NuOUhTdHBDZURpTVRMYkFxSmpEMmdGb1FlMENHNVpDN3Q5SV80NTItU0JpSVdPRkxyU0VJbUh6UHFEUGw0RldhUFVBMERWbnY3OGlBZmN6QkxWWGFhLWpEZW4yUHl1dDNxdjVCRE55ZnZKdWR1N0Z1Szh0ZXRiUDdZMzRGZ1Z6STVVZGVhNGg2MjFuV00xcVBNMnlYWkVTSXAxR1dLeHB2QURvNk0xY2djRkNPV2tXWFl0OFVFU0ZtMjN1V084bW55cERmWGFrRDFNV0RqaE5RNkFDMGJUWXl6SW1xQ0Joci1OT1E?oc=5"
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkNTbjlIU3RwQ2VEaU1UTGJBcUpqRDJnRm9RZTBDRzVaQzd0OUlfNDUyLVNCaUlXT0ZMclNFSW1IelBxRFBsNEZXYVBVQTBEVm52NzhpQWZjekJMVlhhYS1qRGVuMlB5dXQzcXY1QkROeWZ2SnVkdTdGdUs4dGV0YlA3WTM0RmdWekk1VWRlYTRoNjIxbldNMXFQTTJ5WFpFU0lwMUdXS3hwdkFEbzZNMWNnY0ZDT1drV1hZdDhVRVNGbTIzdVdPOG1ueXBEZlhha0QxTVdEamhOUTZBQzBiVFl5ekltcUNCaHItTk9R0gHuAUFVX3lxTE9WQ1NuOUhTdHBDZURpTVRMYkFxSmpEMmdGb1FlMENHNVpDN3Q5SV80NTItU0JpSVdPRkxyU0VJbUh6UHFEUGw0RldhUFVBMERWbnY3OGlBZmN6QkxWWGFhLWpEZW4yUHl1dDNxdjVCRE55ZnZKdWR1N0Z1Szh0ZXRiUDdZMzRGZ1Z6STVVZGVhNGg2MjFuV00xcVBNMnlYWkVTSXAxR1dLeHB2QURvNk0xY2djRkNPV2tXWFl0OFVFU0ZtMjN1V084bW55cERmWGFrRDFNV0RqaE5RNkFDMGJUWXl6SW1xQ0Joci1OT1E?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjVGWXR1LUNWb3BnWmE2TVRISlVnbVZONG4zZEs0Mk1SZnZndVdfaFoxRmZJdkVpQVdCNVRCMmRWUTBjbE9QZ1lneDl5YkNocUU0azJJb1JGbEl4c19ERmxvZmZfUVNpLXJWYnRKVlp0Q3B1XzJWYlMxYUh5dkxzNkFucDJMbFhHd0ZTcmtpT2NqREN3SmpnQXNPVG1uWjVyWWVsWklFOWIwNzZRX2c?oc=5"
+      ]
+    },
+    {
+      "title": "EY launches Techathon 7.0, challenging students to build voice-first AI solutions for India",
+      "score": 19.8,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOV9WT2VETUNlNXRFcWRGeVBDYnVvUjl2QUxRUjZfTVhwc3RrbXlVVXFjdk1iWHV5VWtQRmsyVzVfSW5TWlR4cllkUDQxX1FaRWlWN0tTSGlhTzU1QUp1b2gxRWlORndJazlaWUxXOVlKRlkxWHhWUTRZWmNsWG9WQmlLYk1GRXFOZFE5c1dIdER1S2xBVG0zTER4VWhrNFZWSTREbFBFNUFETTF3VWZrZnZwQW5rOVhaUXgwemk0THBuXzQtaWd6V3NR?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQU9tVU9HWGtCZzJHd2JXVF8tdU5NUEhlanUzMjZLSERYaEVaTXdwakpGVHMyNkFfZUstY0dPdnE1T3V4WUdqRE9IUmNIVkowbzlzby1pMk5tdnhfbUxUSXdaTkFWanlxT1dqT0V5ME9BYVoxWWNRS3BlSzlZcjhaVElwbzZ6VVNQUTVrZzJmcFlxcHZBMWZSZm85MUpRT2k0?oc=5"
       ]
     },
     {
       "title": "Millennium expands access to OpenAI models and expertise",
-      "score": 21.36,
+      "score": 21.11,
       "kinds": [
         "backlog",
         "news",
@@ -59,103 +58,108 @@
       ]
     },
     {
-      "title": "'Indian Navy focusing on rapid adoption of AI, emerging technologies': Navy Chief",
-      "score": 19.71,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkdHVE04VFM4WmZUQllXdWdPQ1Z3RHUzZDVOaFFlZzd4YnJ5bUFzNGd0dFRSeVVhYTk1NTNUM2pJS3R6Q3owbTRCRjQ2T1c0aExFS1k2T2NFTVZub21QdnVVRU8wWFhHVUgweTYya0FyNTNSTzFFcV9WS1JlSC1CYXFFQWI3VUtpVVhBLWpscU5TdmlMdy1feGNTbng1MVBtbl9yRXJ0WXBteUF5Y09ibHlzUXkxQWFZc2VaQUpVTHJxN0UyMF9N0gHUAUFVX3lxTE94RVFrWFRYbS1tM3FRWVo5YlM4VWxMcHM3b0dsLUNLS2lSa2FqQ2UwSXBHajY4cVIzSDJiQ3JLSVhLcTVYVWVIbVFreGtzMlJpTlZwb2VPZzNRbWdjY0hYSFcxZzZLbWN2QjJfRXU5a1RXLTVmVk45Y1ZNQm13TFFjLVBjWWhjY0hzZG9rZ19rbU1lT002R3ZKd210ZEVWaFdFYVpPZFZkYjNOU2F1SzYyalQ3N0x2RmNZallXMlk3cjB0MzFKWGlnb1hTMHpKZFNmbE56?oc=5",
-        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWjd6aVRUeGNXWHBjWGNlOFlQUUVIOWZZMHFpTXlXc2Q1elVZXy0tTEFYcFpVMnpJdTdQUEM3LWItMXlPeTU3RTY1bTBMaU5nazVsUkZReC01OVBhT1VlNXE4VTRXSk5acGQ5MFE2c0FSYmd5OWdqdncxN3MyWmFtNkNGQl9iS0xfcVpvOEQ3TDVpY0Q4RjJYS2lqV1VYSTI5aG5HOHNMZmhjc08zNmI5VndsVDhWQmhlT1NFMi1tQzNqTWZ0eS1BSU0wWkxhQnZXZF9OREtFcEo5bHpjajNFaDlmZUNoRzlIZTZwc183c1pnd9IB-AFBVV95cUxPVEpTUm5ub3lYN1JrcURrT29oVTl3OWdfY1lfSlJkNjE1NGdDUElHYmVnSDI2dFZRWkxva3lUdVBCZUUwQnpSVVhWV0kyNzRFT0p3ZXdkT1F5Nkw0a2h2TzZhUmFyRnVrbmZyYXh5VnVkbzViS09USzQyNlE5cmV5VWhJVkNjcllCT0pnMy1OY3loT0p6WUpSR3ZWSUhscUh5OG9lTl9iTlJfb0tlRjdkUnF2R1UtdUtKNU1sejFmd0Fsc2l5WE9Wc005cEFKVjFVWDJyVUxWOEFYaEJLa3BYUmJEdTAxYmlFWkM3OWp5RHEwWHdVX0hWdg?oc=5"
-      ]
-    },
-    {
       "title": "Shravin Bharti Mittal's Unbound closes $200 mn Fund III to invest in AI, fintech firms in India, US",
-      "score": 19.85,
+      "score": 21.6,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaU5VcS0xTmFVS2JBZk1razJ1X3AtenhCNW5jcnlSU3p0Y00yYVFEY2xLOFN5Z01scFNaZkRIWXp2djRWNkdKcjFMamx2NnVOTnh6Yzc1anNQVDFxOHdRZkowaG1sNXlpY1JQNWlXNGh0N29sT2N1YjZibHZQWVJ5UFc1NURnRl8yS2JPUW5zYjFtTjlobTJfTGk2Z3RMbzZRUE1SQ0N1cGVLMll3enRmUWV6dUNBTUxZYkRwcEcwb2diY3puc0dXR3Rta2F6QlNhdmJKdy13OHhmS1psN1B3Uk5UdjdsM1dMWTVjVXZZWkx4UdIB9wFBVV95cUxNTnd6eWlwclBMMmxfaGhsUE9iUEt2Sm9qR3VfSXBkNWMyLVJuRkZGeDd6d0JSRThKREQtbXNucTB1d0E3Z0FOYUlTQjZ1QUd1N2trWjI4aEVIRW96bGI4OXRPQkJVMWVYV0lvdUduLV9WTGpKQjJJVTJWR2ptYVFDRXVhZVR6M0UwRXhnUkRjcUZVaGlFMmtIWVplaGxzZEpwMTE2cTI2OTluTVg1VTJzTXMydFd2UFh0ZVVzNlF1cGV4ZGZGU1R4NzVQN2dLcEJQbHVoYy1tZngtd1ZJZmd6X05zcVJXS1hWVU52U204WHZ4ZXNzaV9B?oc=5",
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN19BRE45QkRVQVlYSjlpSGJIR2d5djI1S1Bpa2hxSEYzcDkwQjNYZlhRQXFlU2RDS2ZCMENkUEltTW16d0gyQnMtM2lIOXBDcDZmcHlxV3Zfengxc29zbnFOT3R2Nkh2enA2bm5oR2EtcFNObzdyOS1Od3ZlTzNnQWkwc1VqeXg2RnBqUjdUWTd4ZS1RUk4wUDN1RFNUeEVRamVURmV5Z0JHc1k1aF9PMXFrbFRUY2VPMkpPbFVnR2gxZVJ3dFRtS3ByTGl4S1V6QlNuUUpIb3pLOWRm0gHcAUFVX3lxTE03X0FETjlCRFVBWVhKOWlIYkhHZ3l2MjVLUGlraHFIRjNwOTBCM1hmWFFBcWVTZENLZkIwQ2RQSW1NbXp3SDJCcy0zaUg5cENwNmZweXFXdl96eDFzb3NucU5PdHY2SHZ6cDZubmhHYS1wU05vN3I5LU53dmVPM2dBaTBzVWp5eDZGcGpSN1RZN3hlLVFSTjBQM3VEU1R4RVFqZVRGZXlnQkdzWTVoX08xcWtsVFRjZU8ySk9sVWdHaDFlUnd0VG1LcHJMaXhLVXpCU25RSkhveks5ZGY?oc=5"
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN19BRE45QkRVQVlYSjlpSGJIR2d5djI1S1Bpa2hxSEYzcDkwQjNYZlhRQXFlU2RDS2ZCMENkUEltTW16d0gyQnMtM2lIOXBDcDZmcHlxV3Zfengxc29zbnFOT3R2Nkh2enA2bm5oR2EtcFNObzdyOS1Od3ZlTzNnQWkwc1VqeXg2RnBqUjdUWTd4ZS1RUk4wUDN1RFNUeEVRamVURmV5Z0JHc1k1aF9PMXFrbFRUY2VPMkpPbFVnR2gxZVJ3dFRtS3ByTGl4S1V6QlNuUUpIb3pLOWRm0gHcAUFVX3lxTE03X0FETjlCRFVBWVhKOWlIYkhHZ3l2MjVLUGlraHFIRjNwOTBCM1hmWFFBcWVTZENLZkIwQ2RQSW1NbXp3SDJCcy0zaUg5cENwNmZweXFXdl96eDFzb3NucU5PdHY2SHZ6cDZubmhHYS1wU05vN3I5LU53dmVPM2dBaTBzVWp5eDZGcGpSN1RZN3hlLVFSTjBQM3VEU1R4RVFqZVRGZXlnQkdzWTVoX08xcWtsVFRjZU8ySk9sVWdHaDFlUnd0VG1LcHJMaXhLVXpCU25RSkhveks5ZGY?oc=5",
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaU5VcS0xTmFVS2JBZk1razJ1X3AtenhCNW5jcnlSU3p0Y00yYVFEY2xLOFN5Z01scFNaZkRIWXp2djRWNkdKcjFMamx2NnVOTnh6Yzc1anNQVDFxOHdRZkowaG1sNXlpY1JQNWlXNGh0N29sT2N1YjZibHZQWVJ5UFc1NURnRl8yS2JPUW5zYjFtTjlobTJfTGk2Z3RMbzZRUE1SQ0N1cGVLMll3enRmUWV6dUNBTUxZYkRwcEcwb2diY3puc0dXR3Rta2F6QlNhdmJKdy13OHhmS1psN1B3Uk5UdjdsM1dMWTVjVXZZWkx4UdIB9wFBVV95cUxNTnd6eWlwclBMMmxfaGhsUE9iUEt2Sm9qR3VfSXBkNWMyLVJuRkZGeDd6d0JSRThKREQtbXNucTB1d0E3Z0FOYUlTQjZ1QUd1N2trWjI4aEVIRW96bGI4OXRPQkJVMWVYV0lvdUduLV9WTGpKQjJJVTJWR2ptYVFDRXVhZVR6M0UwRXhnUkRjcUZVaGlFMmtIWVplaGxzZEpwMTE2cTI2OTluTVg1VTJzTXMydFd2UFh0ZVVzNlF1cGV4ZGZGU1R4NzVQN2dLcEJQbHVoYy1tZngtd1ZJZmd6X05zcVJXS1hWVU52U204WHZ4ZXNzaV9B?oc=5"
+      ]
+    },
+    {
+      "title": "'Indian Navy focusing on rapid adoption of AI, emerging technologies': Navy Chief",
+      "score": 19.46,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkdHVE04VFM4WmZUQllXdWdPQ1Z3RHUzZDVOaFFlZzd4YnJ5bUFzNGd0dFRSeVVhYTk1NTNUM2pJS3R6Q3owbTRCRjQ2T1c0aExFS1k2T2NFTVZub21QdnVVRU8wWFhHVUgweTYya0FyNTNSTzFFcV9WS1JlSC1CYXFFQWI3VUtpVVhBLWpscU5TdmlMdy1feGNTbng1MVBtbl9yRXJ0WXBteUF5Y09ibHlzUXkxQWFZc2VaQUpVTHJxN0UyMF9N0gHUAUFVX3lxTE94RVFrWFRYbS1tM3FRWVo5YlM4VWxMcHM3b0dsLUNLS2lSa2FqQ2UwSXBHajY4cVIzSDJiQ3JLSVhLcTVYVWVIbVFreGtzMlJpTlZwb2VPZzNRbWdjY0hYSFcxZzZLbWN2QjJfRXU5a1RXLTVmVk45Y1ZNQm13TFFjLVBjWWhjY0hzZG9rZ19rbU1lT002R3ZKd210ZEVWaFdFYVpPZFZkYjNOU2F1SzYyalQ3N0x2RmNZallXMlk3cjB0MzFKWGlnb1hTMHpKZFNmbE56?oc=5",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkdHVE04VFM4WmZUQllXdWdPQ1Z3RHUzZDVOaFFlZzd4YnJ5bUFzNGd0dFRSeVVhYTk1NTNUM2pJS3R6Q3owbTRCRjQ2T1c0aExFS1k2T2NFTVZub21QdnVVRU8wWFhHVUgweTYya0FyNTNSTzFFcV9WS1JlSC1CYXFFQWI3VUtpVVhBLWpscU5TdmlMdy1feGNTbng1MVBtbl9yRXJ0WXBteUF5Y09ibHlzUXkxQWFZc2VaQUpVTHJxN0UyMF9N0gHUAUFVX3lxTE94RVFrWFRYbS1tM3FRWVo5YlM4VWxMcHM3b0dsLUNLS2lSa2FqQ2UwSXBHajY4cVIzSDJiQ3JLSVhLcTVYVWVIbVFreGtzMlJpTlZwb2VPZzNRbWdjY0hYSFcxZzZLbWN2QjJfRXU5a1RXLTVmVk45Y1ZNQm13TFFjLVBjWWhjY0hzZG9rZ19rbU1lT002R3ZKd210ZEVWaFdFYVpPZFZkYjNOU2F1SzYyalQ3N0x2RmNZallXMlk3cjB0MzFKWGlnb1hTMHpKZFNmbE56?oc=5"
       ]
     },
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",
-      "score": 21.24,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vQWUwZTd2Y2s2VnB0QXRLZHRwdlpuSnozQ0QtQWpITnlEMVc5MDh5bkRnd1UxSk96Y2U4MnY4VWhjVkJtay13b19OWWx3bkl1OHRkbkduTWotOWhzMzZaTTdWZFRLVzQ?oc=5",
-        "https://openai.com/index/vulnerability-response-with-ai"
-      ]
-    },
-    {
-      "title": "Dependabot alerts now pause on inactive repositories",
-      "score": 19.6,
+      "score": 20.99,
       "kinds": [
         "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
-        "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/"
+        "https://openai.com/index/vulnerability-response-with-ai",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vQWUwZTd2Y2s2VnB0QXRLZHRwdlpuSnozQ0QtQWpITnlEMVc5MDh5bkRnd1UxSk96Y2U4MnY4VWhjVkJtay13b19OWWx3bkl1OHRkbkduTWotOWhzMzZaTTdWZFRLVzQ?oc=5"
       ]
     },
     {
-      "title": "OpenAI gives ChatGPT dots their own email with Dotmail",
-      "score": 19.74,
+      "title": "Motorola Signature 27 launched in India - GSMArena.com news",
+      "score": 29.83,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXZTY0pqOVQtLXF3T0oxSEoxRXhXTWRYQVNqZEM2eTJhODN4bThmdDVOZ1RqdGlYdWpKT3lsMDFZV0hsNDlvWGZiOVY3aUdlZjVtdy1DTi1uNXlicmliVEJQbTRTaFB4UXlOekF5TTVkanlZeUlOd1dBVUZnZmZaRFJuQ3plT2NxMzkwYTZ4VQ?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSmtRcjJYOU5NbXFRN1hSek9ITkYxd0FtSVRHX1MzS2ZaMVJIcUhJa2VKWUdqeWo5MHNIeGFDUGR4OGJ5MEt5Vm03UVR2VlR5NFNUeFhMaHdsWndWbjZPWTVYcjV6azhLTGpfV3FSczFwNi1ZVzlra3NudkVmNzVhRkJwdTJHUVViM1U1VmE5VnhrYmFHRmJLbV9RN3diU1A4QXJMUlhud0FrLWxNZ1pKNS0xbkJUVy1XdngtMdIBvAFBVV95cUxNSmtRcjJYOU5NbXFRN1hSek9ITkYxd0FtSVRHX1MzS2ZaMVJIcUhJa2VKWUdqeWo5MHNIeGFDUGR4OGJ5MEt5Vm03UVR2VlR5NFNUeFhMaHdsWndWbjZPWTVYcjV6azhLTGpfV3FSczFwNi1ZVzlra3NudkVmNzVhRkJwdTJHUVViM1U1VmE5VnhrYmFHRmJLbV9RN3diU1A4QXJMUlhud0FrLWxNZ1pKNS0xbkJUVy1XdngtMQ?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE15bWpDNE9tVHFMYzJXRUk0cjdOZUdRYUZpWXktQks4ZV9oOE5YZTg5RVhMaTdvaC1URzFkX1lJQ1ZTdjBGUjU5S3o4TGNndjcwTDVFdVowNFBRR2FwcTc0d1VQVjFCejF4UFlycXhIc0NGMTliVWo0?oc=5"
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTFg3ZENWWi1Nak9aVnJXRGNXR0JOZU1Ha1B1aXFTOUd1WENrVy1uWXY2dFFVYzZRTkw4UEtEc1VoSzJGWTFkSGJCMVRGSFItVDgyVFNGc1VqZHRWY3pxbGZId2ltdkxzVTdjejJsYXRzemZJR2RHRUdKcTRCalA0Ny1aSUxKSmtydUxJ0gGHAUFVX3lxTE1GX2FBNndnekZnS0s3MUljdi1PSjZRYkJzVGk3RzlNZ2Y1blpUNk1BZlJLWEpBbnhzc19XdnlXSGYyVmVJZjFSMjk1cVd2S25GNE9sU2k3dUwta0RDSDh3WVZZS2p1Wk9IeGN1Z0toWjVVTk5iYnN6cmNja2FOeTVLbURrMWk4MA?oc=5",
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOalFiNDlMU29SSVZkT2g4N1NLNDFxX3NPSWZSZkMzb0xwb1J2SVZoQzIyTE9GU0tqZ3NuTjFzZHdJZUJKRXdsSDl3ekxQYUd2eUdISlViZFE5M2cwd1Z0NlFTMDNYVTlzQnNRUGo0M2xHZ211TzJwZTBQZ2xYNEhPVW42WGdmMUpQY1BBbEYtUmpjd0xzUUppUF9Sbk4ydjAyVElweGhhMTlwRWN1UFpNd1o3eHAxUFNadUZOSlZxR3E4aFdza1k5Z1k2TDF4ZXZkVHJ6YmljbnpiSFgzdnR5QTVfSmF1ZlgydGpKU3JSdXVPZ9IB9wFBVV95cUxQSlFld1ktUHZsa1hqY2J3elZtWnc3aFZJZDR1UUZvVXBVSkYtb2lJb19pNnlta1dWamNCNVA2cjVtU2ZHOTl2OFhCS2YzQVBiaVVIZG1OM25xSjhxYTQ3bzBZOUJjYjl1VUU3dzY0dWtYb0hjZWRuV0V2dVp1TXBTLW5XUXZrcjZYVVRCOS11Z3p2OUhSZDhlN3QybDZDYnhiSU1KNjR5dzRiUG13SE44UGFEVV9hOHZnWmFKT3BfbW83akVZXzZqcVZkNE15OGRnX0IxcGhGb0pVTGY1MVA5czBGMGpwdkdCRHNvMTZUX005dURGODVN?oc=5",
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51cGViME01azVEYTh5T0NYNjdNYjFfRDdFSHBlSGplWU5GX0VSc2JiZ0JDN3YwQ2g0MXA5TDFpdWFlY1ZCLWRNbGYyUnplZkItLU9fWGZFRUVqZk1QN20xV3VSbw?oc=5"
       ]
     },
     {
-      "title": "GTA 6 comes to Samsung smart TVs through Xbox Cloud Gaming: How to play",
-      "score": 21.68,
+      "title": "Motorola Signature 27 Launched in India: Price, 200MP Camera and 7000mAh Battery",
+      "score": 25.4,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZk9SVmdLS2w2N0YtY3JXQVhzSXR4bDI3MDRRQTc2YkQzTjRPMnVDcWxGXzA2NHYtX2RYZ2E5TDlZUGs4a2tQN3JDdDlaM0QxMnVKX0lHQWNoZDRiNHM1dmpZUmk4cHVXTzBDUmhTTGhwLU00Nnc4WGJoSWFTSHJ5RmRpUC1wOThXdU5ieE4xWUx0U1VRVlY0OXMyajI3Ulc5bThlaW5RaFozTnVGZXE3LUhkLXFNZ1JGYjJKbkhITUZpazV0RlHSAcsBQVVfeXFMTjhCOHVEaWo0X1IxLTRLSDgzUGxmQUxTTXlzVWZNWjZIZjhGSDRaTFBGNkl0ZW9aM09BYXk2bURSczMxa3BDb3dhX0xkc044SW9BRmxPMXI0UkxlS284bjgxZXBFazlNNGU3dXBrVXNlUDEwRTg4Nkl0ZlhHRW1zcXlmeHBvNXRDREtvelB5V0VuMEdYQnYxXy00Q0hjU2VPUTRHTkVKd2NfYi12bjNETU1FVjE4N3ZNMFNGcmxvOVh1UXVvVHVjcG9pX0E?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzBoSFNPbFNzdUQ3cW1NTDV0blZjWnNraUJnNHZzdnZWeEZEOE5vOENwR0Vta1l5MGZzU3V5aDdWRzBKLXhqTmdfV2lyZktQUzA4QnNrYm14ZVQzbFdpaWF4MkpRVDY4NUpJUDBSeEtRc0d2b3VkLVRPaG52TGlva3FPU3lRcUhfdG5FTnM1T1BMSmc?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzBoSFNPbFNzdUQ3cW1NTDV0blZjWnNraUJnNHZzdnZWeEZEOE5vOENwR0Vta1l5MGZzU3V5aDdWRzBKLXhqTmdfV2lyZktQUzA4QnNrYm14ZVQzbFdpaWF4MkpRVDY4NUpJUDBSeEtRc0d2b3VkLVRPaG52TGlva3FPU3lRcUhfdG5FTnM1T1BMSmc?oc=5"
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnbTNnWW94QXpsb3kteHY4TExkLVc0RGpFOGpXRy13WUstZm5QWVo3NXdCeU9xZmlYWXhVSFdwd1BkQkJJWjN1cHpKRDlLM295WjhkTzJpTWtVRGlUY1VXY29ZV3dSMW1CbXfSAW9BVV95cUxPcUVvcW5lZmFaajFhOVR5aEZqV1hfY1BpazhMZmFPS0t5STFTVjRtZDNJWTFwVzd1NFJPN2xUVFZ1X0VQalg3VDhpam1COTRrSlJwVElQZ3BEY0JlamN6b2RRS1BzVkdKT1RzZTBKWmM?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IQWVjN2ZoNzJPc2NvY0V4NkFxNE9Jc1QtWW84b0NNaWYwck5sTDRxQ1dhUnRkVzJvZXQ1ZFRDakxJN1UwNjFLQ01tUTVDTE9vY3NGNU9rWGxsNTlhbVpaVGZoVktsb3N0?oc=5",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdHhCN3JKZE1EOVMwaWI1VFU0V2diVEdWcm5neDh6LUo0WThRSk1JZW5KRnlLbTV2MTZobzk2QzFyRmJtampXSFdmbElDeWtnVXFZSEZnNXE0Yms3YXNwOXFGeFZhc2c4S3JEa084MXVLS2JjWWl1ZXRUYktFNGwxZVduZWNkSTJMZ0VLQ1l2TGFvN1ktZThXY2g5Wm1UMGZPcm5ycWhVVXBDQWljUzYyWnVmUFFMQm9VcEtsYjZn?oc=5"
       ]
     },
     {
-      "title": "Air India takes delivery of first A350-1000, becomes first Indian carrier to induct aircraft",
-      "score": 19.63,
+      "title": "iQOO 16s launches in Malaysia with a 7,650mAh battery, India launch set for January 7",
+      "score": 21.15,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNzBxTFN0d2FtQWRSOFlsbVMzU04zb0ozdW93S1cwd1JIc2J5SUNQU1JMZmI5b0FrS0o0cGRaa1RSVkt3YzQzVVlKcjlBNkg4akFETWRkYzB3Z3NpZTVZODE1cklRV19QTTVzY2pMQmVHelJuaGFPSnBVMEJWVC1RdlJidTRoZXpaN3RmX0c4SS0wRVZ0MHJVbE50aTl0cldqS0FwM01yUmd5U2ZpZnhwVmwxLThGSnpITG1rZlcxR0JMMFVCUVR1UVVQR0tydHF2YS1xaWpjQnfSAeYBQVVfeXFMTkJ0Ukc0VzJpWFItSFpIaUFoajdvS1kxY0ZWSVBUdFlYT1NOX1Q5aFVIQWRHSWZYdmotREVrTmp0aEhUb0FKdjRvSGtISm5DVTNpUmFtX1lkdW9lZ1hCVDVyX2gzQ1lpYjk0aDBiZkJPNDFPdWtnaUIwdXNxamZ2NmJIZF85aWZzWnE5T3BPNXphM3cxdHJCdks2OE9ReXB6b21zRXVPbHQ2VElsUkFPdGV4YzlQR2Z1dDl0M0lYMFZVUmZyZjJKaUVnQ3NLU1NHM0ZUdkxzT09CLUVWVnB1OURoZTBiN1E?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeml6WnM3RzJ1emVXU3N4Y200VUl4Sm9zcWRWa2l4bHZtOXZKZjZ6LUQ2cUl0emd6d19pMzJ5ZjVHVzVuYVM0SlhwREYwVTFJUTd1cEE2RmVqbHZLQnh5eFFvNG9iWTFzay1xSjE3R2l5VEV2T3VrN29YOUUxU2hWRE1NMlNfY0dRWnA5UmtXaXJVYXR3SXJOZzU5S2YtaGIyaW1hUURKU3luMXlQ0gGzAUFVX3lxTE41RXpFUDl1VHZrVjRmSC1KcUZLYUNPZmp3RTgtVjlXMHA1Vy0wdDdFN3J0NDhwM0JWZC1ERi1aSzh4SnhZT0hscXoyb2xEdmtqZFAzRzdaZ3d1RWVnMVVGLU8zSFVIT094dUp2QnpGV2VTSlBlLVBDSVpKam1hX01QTlVhRjdyeElkZGRDTmpUcFBKbXNvWm1xeFB2a3BYLVB2YzRiczBVbzBqSWZSLTFZUWVV?oc=5"
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QbjRPU210YkU5VzFsZVRyaDFrYjZJdmh4Y3JFeTlzT2t0UUIxclVPYWpNMXE2dWl4bjRGVjRQVWIxbnNOa0YtWnVob3M0Q0N1eHdOWFRpdnVuRkhuN3lHY0tWeV8wNW95MURGemhWdUNuckNtVUt2dTRWQjhrYjg?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWFB0RTl4SDNEdEwyNnhqVXYyZUlObVJSYjVWZkZfY2wtZ0FlRFE3X3FHQVp0UlRIcDZPa2Z2eXBVclhrczdQS3h0QmdWa3RZOFdWeDFEclQ2NmE1WUJad0M3WHg3b3NZNTNRWkotNWVjTURLUHh1UDJSMFlWSXdtSW5rVmttV3NXY0ZjUG8yMzJNRjBLVUdBVTQ0cUo?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVNqd19wc3VSMC1yT3puQVl3WDltVDEySnByNzhYWWcxRTM3QmFMQU5XdTdUYU92M2RRZWFzVnVIOG9mRlYzUmdXb2Iya2JsRTR2eHRpMksxcVU0cWx6ZlJTVzdfQUM0T01wQkZOWWFWbFZYZHVULWlxaUFfWTc3SjZ3?oc=5"
       ]
     },
     {
-      "title": "Euromoney, the London-based financial publication, has named Groww as India's Best Personal Investment Platform at its Awards for Excellence 2026. The recognition, which was announced in Bengaluru, comes as Groww continues to dominate India's stock",
-      "score": 19.64,
+      "title": "LAVA Bold N4 Pro and LAVA Bold N4 5G launched in India starting at ₹10,499 with upto 7000mAh battery",
+      "score": 21.58,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6M1BsYjkza0VwdzF1N1JMVzkwM1dpckZfQ3lodXdwM0VHNmZ2RGczVklFcFZaa240SWtfb1VaQ1JQYm9WbFhzWWdyQlF4MGpFWWc?oc=5",
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1RmV0tOQWlteWw3YmhiUHRCTHRUVGpxeHRCVTE1cE8zQlRHUWxKalRhVzdNMGxkV0pIdTVjNTgwUjhiNkd3YmJfR181S01Kc2V2OEFaRTBkWU5pNkRuZk93alE5YVRHbzhkVXhVZHVVS1lhZ3FKdV9PZTJfY2w4eGtsc1lDR1J0QXV2Rk4zRDRBWGVGTFdsSDRsSmxiUjE4Zzd3ZmtPeHZIRHdXSEEzaXFDVG1RTlg0RkdnVEQxZ9IBvwFBVV95cUxPT1RmV0tOQWlteWw3YmhiUHRCTHRUVGpxeHRCVTE1cE8zQlRHUWxKalRhVzdNMGxkV0pIdTVjNTgwUjhiNkd3YmJfR181S01Kc2V2OEFaRTBkWU5pNkRuZk93alE5YVRHbzhkVXhVZHVVS1lhZ3FKdV9PZTJfY2w4eGtsc1lDR1J0QXV2Rk4zRDRBWGVGTFdsSDRsSmxiUjE4Zzd3ZmtPeHZIRHdXSEEzaXFDVG1RTlg0RkdnVEQxZw?oc=5"
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE9GY3hWOXdPaThJdXhNcS1kX3o4Mlhya3JRVDVjV2V1eXFjQzVOcFpDTTYwb0I2R3Q5QzBBbjl5VFdlU2hoektGQzAwRjBDeDJvdzgtREV1MjVQQ3dkMjNYSlpSZ182TERvLTZVSkF3U2U3dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmRDc3AxWjUtcG1tQy1QdjVFSUxFMDF0QnZwYncxaDVUYUYzdVpQbjJKOHQwcjctMVlIR2pWc2ZLeWpQbHdGM0pCakU5MXNWcXdEQ3pfRTFab2psLWRwVDJfMHNtT0FIc3VOQTNLYXZiOTdpNlJTS3NPN3RqeENTbG0tZDJmX3FYNnRDYzQyU2xJWTYyNUFNTDcybzdVaTZkYldkS1pwX1Q4aGRqY0VEUEJ3bU85Znl3bWc1RGYydkM?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQendPTHRJdjVrWGxDaU5WcVZ4SmdJZWRDRDRudEt4TkNUeFctTjdwaXBZSFlJeWZPd3RVOFk5RTlGUnFHY1VKRWt6NC1wajVhQndRLWxpd2tTV0k0QTJXY3RldDdpdExudUYtazZJaW5oUjZRdHpmNEpEZy1sU3pfaXROcmJtdXhJRWE0?oc=5"
+      ]
+    },
+    {
+      "title": "Wordle today: The answer and hints for December 9, 2026",
+      "score": 19.86,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWmRaY0dkZUpubGY1TG1yYy0xMUVvR2NkS3o4YmNoS3pIVVhHcnd4NXF3NktFSU0xd2pMak9aRV9OaWNKR09vUk9DUjRNSG5jaHhuYVM2SWhIc3luZ2FvWGNINnpsTVJhRkVnQ2VpSUhraTMtelVpVG9n?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWmRaY0dkZUpubGY1TG1yYy0xMUVvR2NkS3o4YmNoS3pIVVhHcnd4NXF3NktFSU0xd2pMak9aRV9OaWNKR09vUk9DUjRNSG5jaHhuYVM2SWhIc3luZ2FvWGNINnpsTVJhRkVnQ2VpSUhraTMtelVpVG9n?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNVGUtZzZyUVdHRDVKUjZNc1NDQjlnNXhoOWZaM05YUGc5LTQ3MTRNaHZVaDRiWUx1djQ3ZDRxQjFaTF9SQ1VkM1pqVDlSZzA4dmJyRnVZYzlMdGlmY0RmZW9PT1FpbEdXTG1TQXU0Z2pEdFNaOVYtWA?oc=5"
       ]
     }
   ]
