@@ -1,67 +1,11 @@
 {
-  "job_id": "2026-12-09-morning-0515",
-  "chosen": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-  "reason": "Google Analytics is introducing 'Ask Advisor', a conversational AI assistant that allows creators and businesses to query their traffic and performance data using plain English without complex reporting.",
+  "job_id": "2026-12-09-evening-1701",
+  "chosen": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "reason": "It offers an inside look at how Perplexity architects, automates, and secures its popular AI search engine, providing valuable technical insights for developers and tech enthusiasts.",
   "candidates": [
     {
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "score": 27.34,
-      "kinds": [
-        "backlog",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTFk3WFVfb19RQUJlV3d3d242UnZ2N2ViZ243UzFsWndvZ2pJZTExcW5MX2ZVei1ISktxSkVuMU9UVVNfTENGbnhmSWF0MVp0OE00YnhvTHFnbjI0aVU3RlktdjVhU0hCR1IzR1JSUlVuUlBaeWlMQzJaSnBNMm5fcU1nY2FlQQ?oc=5",
-        "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTFk3WFVfb19RQUJlV3d3d242UnZ2N2ViZ243UzFsWndvZ2pJZTExcW5MX2ZVei1ISktxSkVuMU9UVVNfTENGbnhmSWF0MVp0OE00YnhvTHFnbjI0aVU3RlktdjVhU0hCR1IzR1JSUlVuUlBaeWlMQzJaSnBNMm5fcU1nY2FlQQ?oc=5"
-      ]
-    },
-    {
-      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
-      "score": 22.89,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTFETGVqNUFaWDZNZnBBOWtHUEJhTmlnV1F3Zm4ybVVnUURIRGRMMlAxZmVNRnNrVThMS29KZzgxMlpqalFhOUJHWmR4NFp5MHlLem1fb1J2aDN5eGh3WlNYUTNjQkp3N3RLVWJhTk10VmRCZk0wYWxSZlRtU1puNE9WTHRlRnlUMUVxS0xqQ3lrM0EyNkdYUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTFETGVqNUFaWDZNZnBBOWtHUEJhTmlnV1F3Zm4ybVVnUURIRGRMMlAxZmVNRnNrVThMS29KZzgxMlpqalFhOUJHWmR4NFp5MHlLem1fb1J2aDN5eGh3WlNYUTNjQkp3N3RLVWJhTk10VmRCZk0wYWxSZlRtU1puNE9WTHRlRnlUMUVxS0xqQ3lrM0EyNkdYUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE04YzU0TS15dXY0TmlpLVdvRk9ndkJ4b0RPSENtSmRwa091OGlXQVlXYi05ZXBnSkVnYXVDQUJTZ3lIUDByM1l1Z2tUMlk0cm83YWdnVktqN2k1SjRzcUhxeFgxODcxdlA0Q3BnTHFBMVliZw?oc=5"
-      ]
-    },
-    {
-      "title": "Google Nano Banana 3 Adds Layers and Editable Text",
-      "score": 22.9,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTW1WS1IycklubkxoTlJaUG1iUUJJM1J3WWctWUFHa1NtNUx1Uk9tQUdNRlpzWHdRazF0Rmdfczk1RDJtb1B5d1J4b05iQ01sZmgtQ2VQUHRvLVdDWHdjaTBydmNrRjR5YmVXRXNiNEdlMkIta0FnOGtmRDFtOEhfd3ZSUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZmxCOFJReHBzYjNZazBwMXNUclVybGNORGlNREVxMWNidF9TdGd2UG1rTG43Q09tTzhrZ0Jjb3l6QW5aSjc1blJkMDg1YVVKVERoUEIyT1Nfb1hUalE1VzVtYzdqbHdUZWxFQndQeXJzTFhiVXlkM0NTR1NZanY3NnJ1WUJVWDNCUFNlRA?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2gzRzZTR3U5QjltdnB3aG14emM3a0RFUncwWlJobmNIZk95Yk1OcjFTazJ1X0V0cEZDWndHNTNGNHJUSG1WT1dZTURWckpDSDlTX1Q0WVBXOElKejUyU2R0RHBZcTR0S0pfLWhGV0F3dFd1X21faDJRTjVEaFpJZ1Vha2lkdUJNbkdLR0xWekdoYnZPQmE5S3lHcjZEbDZWRzJuMUlsZ0E1NktLUUFXVDZOVHk5bUYzN2kyR2ZRWENWMDV4ZFN5dnVDYVk1QQ?oc=5"
-      ]
-    },
-    {
-      "title": "iQOO 16 and iQOO 16s India launch set for January 7, CEO Nipun Marya confirms",
-      "score": 27.78,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWQwR3JEb2lMaF94bXJKYTBsc1dYM1E5ckZ5T21DSUI2X1JvT1lhZ3MtQWNjeG95N2hzYnQ1SF9WdHRvRkVzZ0FHTTUwcXdTem9QVGNmRk5oWVpWTjYzbS02ZkhPUU51UkMyai1NSVZkZ3ZYSWl4MW5iaFZYbmtEeWtyRE5LUTE4c1hNVTJWc2NwTUx0bnZIWUFQMFdhajV0VWc1YnNYdDVSNkh4T2tWaGFoWDQydlQtVlBGbEYwbjVlRzI4TEVhajNHM3F4RXpkaVJaQtIB2gFBVV95cUxOM3lDeGxSc2xRcEsyR1lVaTNBWFhaZ21FaEdCYmhBM2ZtSmRkYWh2UzRhYTVmZDlUMEZKOE13aW92eXdLXzgyaFI2OE10ZGpDam5jNXVqcHJ2NEh2SWZGNDJzYkh4akxRME14WTlENTNRcjdWYmp4a1pWV08wMEktcFhEaW9nWWd3TGFYbTdyNlVmTGpDYVhmLW1PY0RpWjdVb0N2eHZFalQxckp0X3N5U2RHUGppX0FDb09EeTlaMmlBX2hlMWdSV0didUc1QldqV1hudWRtb1ZzZw?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWTgyaHYyNGZQVmQwRm5oM2NVZk45M3lweXhlNGJ3Z0VlclQ2T1ZKX0hGQTlmU2VLTEJLRk9BeXhSaWhCeXFGQzgyT1c0N205c0xlNllubkVSNENBZ0d0NXhuWHdPMHViSWVvREd1ZzBUWkXSAXhBVV95cUxPWFJ3NVdQV3FWMVlMRXgzMTRXeEduU3hlWXhsaDlmeTZVa2pCQ2ZDZm1zQXpXMnNNbHNJTUZNbEx2ZG5weTBmRnV6U3RuZ0pRRG5fZzVDOVo4TWZkUlE0R2dsLUIyYUU3VjVWbE9DOTlLeGs5X3d0NXU?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmtuUG5EOV9PcWc0VVQxR0o1R2dYVFJXZ09KSW5IX1JMOWxkZTZOYmpaY2FwWnhseVJUTUM1eE5yREJDYWpPQjFiRHpFcEkzbEthdHZCcXFYemNGb3BweDQwY0VwSjVTekpUcVZLVWhHZDEtbEk1OTZtRWg3cFFpcWZrekNNRzYyWXl5Zlp3Rkk1cDZtTGQ0X2w0ZEZxa25CV1VFdjlNLWFTNjhvMnF6TW85NlRxX0o0c1VRbHQyZmN1SWlqQ24tNGxJRmQyQQ?oc=5"
-      ]
-    },
-    {
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "score": 25.71,
+      "score": 22.77,
       "kinds": [
         "backlog",
         "news",
@@ -75,8 +19,33 @@
       ]
     },
     {
+      "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+      "score": 19.65,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTA2aUhQX2MtS3BmZEdKUkFHUWFwU1lJQ2tUdXFXVGxCaTFOSlNSTkZPLWNscVJDUkZUOXBKSndienpZOU1lb05WU3hhWnlIOHQ3TV9yWXdjLTRUM2RIVFhFRXpLZ251N2tib0lOU05wSmVtaGt4M0hXSnN1RGJhZ2FFTmxSck0?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTA2aUhQX2MtS3BmZEdKUkFHUWFwU1lJQ2tUdXFXVGxCaTFOSlNSTkZPLWNscVJDUkZUOXBKSndienpZOU1lb05WU3hhWnlIOHQ3TV9yWXdjLTRUM2RIVFhFRXpLZ251N2tib0lOU05wSmVtaGt4M0hXSnN1RGJhZ2FFTmxSck0?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTA2aUhQX2MtS3BmZEdKUkFHUWFwU1lJQ2tUdXFXVGxCaTFOSlNSTkZPLWNscVJDUkZUOXBKSndienpZOU1lb05WU3hhWnlIOHQ3TV9yWXdjLTRUM2RIVFhFRXpLZ251N2tib0lOU05wSmVtaGt4M0hXSnN1RGJhZ2FFTmxSck0?oc=5"
+      ]
+    },
+    {
+      "title": "RBI Proposes SETU Framework to Prepare Financial Sector for Quantum Era",
+      "score": 19.88,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjVGWXR1LUNWb3BnWmE2TVRISlVnbVZONG4zZEs0Mk1SZnZndVdfaFoxRmZJdkVpQVdCNVRCMmRWUTBjbE9QZ1lneDl5YkNocUU0azJJb1JGbEl4c19ERmxvZmZfUVNpLXJWYnRKVlp0Q3B1XzJWYlMxYUh5dkxzNkFucDJMbFhHd0ZTcmtpT2NqREN3SmpnQXNPVG1uWjVyWWVsWklFOWIwNzZRX2c?oc=5",
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkNTbjlIU3RwQ2VEaU1UTGJBcUpqRDJnRm9RZTBDRzVaQzd0OUlfNDUyLVNCaUlXT0ZMclNFSW1IelBxRFBsNEZXYVBVQTBEVm52NzhpQWZjekJMVlhhYS1qRGVuMlB5dXQzcXY1QkROeWZ2SnVkdTdGdUs4dGV0YlA3WTM0RmdWekk1VWRlYTRoNjIxbldNMXFQTTJ5WFpFU0lwMUdXS3hwdkFEbzZNMWNnY0ZDT1drV1hZdDhVRVNGbTIzdVdPOG1ueXBEZlhha0QxTVdEamhOUTZBQzBiVFl5ekltcUNCaHItTk9R0gHuAUFVX3lxTE9WQ1NuOUhTdHBDZURpTVRMYkFxSmpEMmdGb1FlMENHNVpDN3Q5SV80NTItU0JpSVdPRkxyU0VJbUh6UHFEUGw0RldhUFVBMERWbnY3OGlBZmN6QkxWWGFhLWpEZW4yUHl1dDNxdjVCRE55ZnZKdWR1N0Z1Szh0ZXRiUDdZMzRGZ1Z6STVVZGVhNGg2MjFuV00xcVBNMnlYWkVTSXAxR1dLeHB2QURvNk0xY2djRkNPV2tXWFl0OFVFU0ZtMjN1V084bW55cERmWGFrRDFNV0RqaE5RNkFDMGJUWXl6SW1xQ0Joci1OT1E?oc=5"
+      ]
+    },
+    {
       "title": "Millennium expands access to OpenAI models and expertise",
-      "score": 28.35,
+      "score": 21.36,
       "kinds": [
         "backlog",
         "news",
@@ -85,26 +54,50 @@
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySmZROU51czE2VnEtQWp4R0lZNE56bFpvQ01jY0lxellsdURGQUNVY2xVWXBPWXoxN195QlZyTjBxdHlzZ3UwQ2JTTVVSdlF0eFZZSmdTNmFreGh5VHdJZTE0Q09kQV9IMHc?oc=5",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVluOXFPTkNIWkNxdW5jdFZqdExEeXBJRU1WTm5GaEctbWJQQzRjQkJkeWZsQmV0SENCaU9XbGpwbWIycGd4RmxJWVh3NllNUldFbTY4bEJ1VVlBWnFocUNWT2xWSnBZZ09pX01POGlHWENBUW5NVW9haHNzbXdkaGV4LV8xQUY3VmgxSUhIWmlsMGtUbjNFTUxURG9RT2NP?oc=5",
-        "https://openai.com/index/millennium-expands-openai-access"
+        "https://openai.com/index/millennium-expands-openai-access",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySmZROU51czE2VnEtQWp4R0lZNE56bFpvQ01jY0lxellsdURGQUNVY2xVWXBPWXoxN195QlZyTjBxdHlzZ3UwQ2JTTVVSdlF0eFZZSmdTNmFreGh5VHdJZTE0Q09kQV9IMHc?oc=5"
       ]
     },
     {
-      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-      "score": 22.51,
+      "title": "'Indian Navy focusing on rapid adoption of AI, emerging technologies': Navy Chief",
+      "score": 19.71,
       "kinds": [
-        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkdHVE04VFM4WmZUQllXdWdPQ1Z3RHUzZDVOaFFlZzd4YnJ5bUFzNGd0dFRSeVVhYTk1NTNUM2pJS3R6Q3owbTRCRjQ2T1c0aExFS1k2T2NFTVZub21QdnVVRU8wWFhHVUgweTYya0FyNTNSTzFFcV9WS1JlSC1CYXFFQWI3VUtpVVhBLWpscU5TdmlMdy1feGNTbng1MVBtbl9yRXJ0WXBteUF5Y09ibHlzUXkxQWFZc2VaQUpVTHJxN0UyMF9N0gHUAUFVX3lxTE94RVFrWFRYbS1tM3FRWVo5YlM4VWxMcHM3b0dsLUNLS2lSa2FqQ2UwSXBHajY4cVIzSDJiQ3JLSVhLcTVYVWVIbVFreGtzMlJpTlZwb2VPZzNRbWdjY0hYSFcxZzZLbWN2QjJfRXU5a1RXLTVmVk45Y1ZNQm13TFFjLVBjWWhjY0hzZG9rZ19rbU1lT002R3ZKd210ZEVWaFdFYVpPZFZkYjNOU2F1SzYyalQ3N0x2RmNZallXMlk3cjB0MzFKWGlnb1hTMHpKZFNmbE56?oc=5",
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWjd6aVRUeGNXWHBjWGNlOFlQUUVIOWZZMHFpTXlXc2Q1elVZXy0tTEFYcFpVMnpJdTdQUEM3LWItMXlPeTU3RTY1bTBMaU5nazVsUkZReC01OVBhT1VlNXE4VTRXSk5acGQ5MFE2c0FSYmd5OWdqdncxN3MyWmFtNkNGQl9iS0xfcVpvOEQ3TDVpY0Q4RjJYS2lqV1VYSTI5aG5HOHNMZmhjc08zNmI5VndsVDhWQmhlT1NFMi1tQzNqTWZ0eS1BSU0wWkxhQnZXZF9OREtFcEo5bHpjajNFaDlmZUNoRzlIZTZwc183c1pnd9IB-AFBVV95cUxPVEpTUm5ub3lYN1JrcURrT29oVTl3OWdfY1lfSlJkNjE1NGdDUElHYmVnSDI2dFZRWkxva3lUdVBCZUUwQnpSVVhWV0kyNzRFT0p3ZXdkT1F5Nkw0a2h2TzZhUmFyRnVrbmZyYXh5VnVkbzViS09USzQyNlE5cmV5VWhJVkNjcllCT0pnMy1OY3loT0p6WUpSR3ZWSUhscUh5OG9lTl9iTlJfb0tlRjdkUnF2R1UtdUtKNU1sejFmd0Fsc2l5WE9Wc005cEFKVjFVWDJyVUxWOEFYaEJLa3BYUmJEdTAxYmlFWkM3OWp5RHEwWHdVX0hWdg?oc=5"
+      ]
+    },
+    {
+      "title": "Shravin Bharti Mittal's Unbound closes $200 mn Fund III to invest in AI, fintech firms in India, US",
+      "score": 19.85,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaU5VcS0xTmFVS2JBZk1razJ1X3AtenhCNW5jcnlSU3p0Y00yYVFEY2xLOFN5Z01scFNaZkRIWXp2djRWNkdKcjFMamx2NnVOTnh6Yzc1anNQVDFxOHdRZkowaG1sNXlpY1JQNWlXNGh0N29sT2N1YjZibHZQWVJ5UFc1NURnRl8yS2JPUW5zYjFtTjlobTJfTGk2Z3RMbzZRUE1SQ0N1cGVLMll3enRmUWV6dUNBTUxZYkRwcEcwb2diY3puc0dXR3Rta2F6QlNhdmJKdy13OHhmS1psN1B3Uk5UdjdsM1dMWTVjVXZZWkx4UdIB9wFBVV95cUxNTnd6eWlwclBMMmxfaGhsUE9iUEt2Sm9qR3VfSXBkNWMyLVJuRkZGeDd6d0JSRThKREQtbXNucTB1d0E3Z0FOYUlTQjZ1QUd1N2trWjI4aEVIRW96bGI4OXRPQkJVMWVYV0lvdUduLV9WTGpKQjJJVTJWR2ptYVFDRXVhZVR6M0UwRXhnUkRjcUZVaGlFMmtIWVplaGxzZEpwMTE2cTI2OTluTVg1VTJzTXMydFd2UFh0ZVVzNlF1cGV4ZGZGU1R4NzVQN2dLcEJQbHVoYy1tZngtd1ZJZmd6X05zcVJXS1hWVU52U204WHZ4ZXNzaV9B?oc=5",
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN19BRE45QkRVQVlYSjlpSGJIR2d5djI1S1Bpa2hxSEYzcDkwQjNYZlhRQXFlU2RDS2ZCMENkUEltTW16d0gyQnMtM2lIOXBDcDZmcHlxV3Zfengxc29zbnFOT3R2Nkh2enA2bm5oR2EtcFNObzdyOS1Od3ZlTzNnQWkwc1VqeXg2RnBqUjdUWTd4ZS1RUk4wUDN1RFNUeEVRamVURmV5Z0JHc1k1aF9PMXFrbFRUY2VPMkpPbFVnR2gxZVJ3dFRtS3ByTGl4S1V6QlNuUUpIb3pLOWRm0gHcAUFVX3lxTE03X0FETjlCRFVBWVhKOWlIYkhHZ3l2MjVLUGlraHFIRjNwOTBCM1hmWFFBcWVTZENLZkIwQ2RQSW1NbXp3SDJCcy0zaUg5cENwNmZweXFXdl96eDFzb3NucU5PdHY2SHZ6cDZubmhHYS1wU05vN3I5LU53dmVPM2dBaTBzVWp5eDZGcGpSN1RZN3hlLVFSTjBQM3VEU1R4RVFqZVRGZXlnQkdzWTVoX08xcWtsVFRjZU8ySk9sVWdHaDFlUnd0VG1LcHJMaXhLVXpCU25RSkhveks5ZGY?oc=5"
+      ]
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "score": 21.24,
+      "kinds": [
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
-        "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vQWUwZTd2Y2s2VnB0QXRLZHRwdlpuSnozQ0QtQWpITnlEMVc5MDh5bkRnd1UxSk96Y2U4MnY4VWhjVkJtay13b19OWWx3bkl1OHRkbkduTWotOWhzMzZaTTdWZFRLVzQ?oc=5",
+        "https://openai.com/index/vulnerability-response-with-ai"
       ]
     },
     {
       "title": "Dependabot alerts now pause on inactive repositories",
-      "score": 22.55,
+      "score": 19.6,
       "kinds": [
         "backlog",
         "official"
@@ -116,51 +109,53 @@
       ]
     },
     {
-      "title": "French startup Alatyr targets first data centre in space by 2030",
-      "score": 20.88,
+      "title": "OpenAI gives ChatGPT dots their own email with Dotmail",
+      "score": 19.74,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVNkLWNXVEJnWE85eF9mb2w5MjlKaUFmR2ZZVG0wMlhkRW1fZmlReFBQWWhSbC1zdjdLTDlUQU10eTBKTmRkdkt5am1mVUtsaVA5Zjg2XzhYY2oxRnFOb0pZUV9fQ1B2dGEtTTVkTDZGTHFoMDA4R3UtYUJzT2VSeVo2a3BjTkVPVFNHMnlIeUdVMzk2VU5HQ0Jma2p2cXBISkNtRjJIMUdZbzNqUmRz?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2JpVTdvNWpLNmlTZENnOGpVc2FJQ2VUVEcxanVOSUx5NjRjZDBUZ0F1eVJoMWU2Yk9rXzMxR054Q3VDanQ2WU1QbFBUUm1lR3MtTmFuQy1iVXBwSlN4cHBjQ21CWjJVcGNsTkQxSlNMWUFKVDBiMkNfYWRzelFoZXNFR0QzZk44c1c3WVhSY2p1YXRCUElXTF95LUVyYVp1MmtkTVhEZFN6bjlsYTIwNUVWWXF3VGUxcm5rck1JYUJDdw?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2JpVTdvNWpLNmlTZENnOGpVc2FJQ2VUVEcxanVOSUx5NjRjZDBUZ0F1eVJoMWU2Yk9rXzMxR054Q3VDanQ2WU1QbFBUUm1lR3MtTmFuQy1iVXBwSlN4cHBjQ21CWjJVcGNsTkQxSlNMWUFKVDBiMkNfYWRzelFoZXNFR0QzZk44c1c3WVhSY2p1YXRCUElXTF95LUVyYVp1MmtkTVhEZFN6bjlsYTIwNUVWWXF3VGUxcm5rck1JYUJDdw?oc=5"
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXZTY0pqOVQtLXF3T0oxSEoxRXhXTWRYQVNqZEM2eTJhODN4bThmdDVOZ1RqdGlYdWpKT3lsMDFZV0hsNDlvWGZiOVY3aUdlZjVtdy1DTi1uNXlicmliVEJQbTRTaFB4UXlOekF5TTVkanlZeUlOd1dBVUZnZmZaRFJuQ3plT2NxMzkwYTZ4VQ?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSmtRcjJYOU5NbXFRN1hSek9ITkYxd0FtSVRHX1MzS2ZaMVJIcUhJa2VKWUdqeWo5MHNIeGFDUGR4OGJ5MEt5Vm03UVR2VlR5NFNUeFhMaHdsWndWbjZPWTVYcjV6azhLTGpfV3FSczFwNi1ZVzlra3NudkVmNzVhRkJwdTJHUVViM1U1VmE5VnhrYmFHRmJLbV9RN3diU1A4QXJMUlhud0FrLWxNZ1pKNS0xbkJUVy1XdngtMdIBvAFBVV95cUxNSmtRcjJYOU5NbXFRN1hSek9ITkYxd0FtSVRHX1MzS2ZaMVJIcUhJa2VKWUdqeWo5MHNIeGFDUGR4OGJ5MEt5Vm03UVR2VlR5NFNUeFhMaHdsWndWbjZPWTVYcjV6azhLTGpfV3FSczFwNi1ZVzlra3NudkVmNzVhRkJwdTJHUVViM1U1VmE5VnhrYmFHRmJLbV9RN3diU1A4QXJMUlhud0FrLWxNZ1pKNS0xbkJUVy1XdngtMQ?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE15bWpDNE9tVHFMYzJXRUk0cjdOZUdRYUZpWXktQks4ZV9oOE5YZTg5RVhMaTdvaC1URzFkX1lJQ1ZTdjBGUjU5S3o4TGNndjcwTDVFdVowNFBRR2FwcTc0d1VQVjFCejF4UFlycXhIc0NGMTliVWo0?oc=5"
       ]
     },
     {
-      "title": "ISRO’s RISAT-1 Satellite Linked to Surgical Strikes and Balakot Planning Re-enters Earth’s Atmosphere After 14 Years",
-      "score": 20.75,
+      "title": "GTA 6 comes to Samsung smart TVs through Xbox Cloud Gaming: How to play",
+      "score": 21.68,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUWpaR3A2dUhBb05BNm5mN0VGX3NOSG45ODJtUldidHBIT1RCVlFrYTN5clJjeHJMbUV4YmxTdXVuZG5lWU9zbnRtdjVrdlRVVWJXajdNVUs4MHBTSDVhMXc5YlRsRks2bUxhbzVGMzNMWVQ2T0pTSEhHbC1XQTZsd0RZTlpUR2lNa1hmX1hMaDdHU00zNlJxRnZ4OFMzeEpkT3BIYU5aU1Z1dGx2eERNYjFRdmNzS0xHQV9BMExKcGpKMHhlT0x1YW5tQWZXRV8yaFhZVGZzdFdPaXpFX0pxNVJJeWtlYlE?oc=5",
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVN0Mk9Wc0hiYV85TTBBSmstX0F2dzVsczd1UUZFYzdoSXl1TjVnOEpmeS1sSDE3YmlETUhvWjdveWxpQjFRTGh3b0MtZ3pHaHZsT2MzamFsNGh0dml2Qk0zZW1OcmJBRHVtTEpjeDBiU0hJdzRxdGtvSDY2ai1Hcmw2NUZ0akJNMUg4dy1tRTJYZHRfNEJNYmtqSVdsZTIzUHJFNWtXUkRhM2lSWXRWN1VZMnplNWVyVXRDUldZU3dYOTVHaERLMk10bUQzZmlmZ04tazIzNnY?oc=5",
-        "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSldBb3o4a0JKMVlXQUp4SG1FamtnUXBscVdNc0lrcG5HNXZEOFBLbW1JM1JFVmRla0pMSzk3OWdzUkRpVlVjNUIxSHRTZFRtVVMtbVBYclpQQlJOWk1hTUZZTnBEMFBQNFFJaWFROVRFMmtqY2hIeEg4Ujh4ZHlNZWw0bDV0dlFFRnlhSldEYS0ydG50SjMzMFZhbkQ0RWZKRkVSR3pZYXJVLVpKSE5VdDZLMWc1d3NCN1BkRUYwUW9DbW10QzQ5TERPazBrTGFLZTR2TmN4RVV6ZmJDZERNbEw5SmJEbEg0akZlM2FtSVJoSWxwcFE1ZjIwa0FKZ0t4cEJhX3ZtR29ZZ9IBjwJBVV95cUxOdUZUY2t2MWZ4VVY0VE91ZXhmTExLQjlnbTAzWmxaVmdkZWg1Z0hzeEJFbFJZWEp2dkJuMGdzVVk0WThkaVQ1X2dRcnd3cC1Yc1I3SHRPUjVWSHhlMGE0aXRkWk5scUNfbTVOYlROdlJwWTlvWlNxU053U2M2TFl2VkpyV3hEMFdLY0FHVDVaUVRjRTNSNFFPS1NHSkludndkZWRqVmQ5Ql9Lb1VuT2s1YmlCVHcwelFzVkpwS3hqdWRIWkRkYmZZLXBLZDJ5QUZZSDZJcHlTS0J1LXlHRlFCNDFtem9ZZnJmREV0NDd4RWlaTVZUanJhTDljekNjRndDazI3Rk5ZdERRaW9HR2JR?oc=5"
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZk9SVmdLS2w2N0YtY3JXQVhzSXR4bDI3MDRRQTc2YkQzTjRPMnVDcWxGXzA2NHYtX2RYZ2E5TDlZUGs4a2tQN3JDdDlaM0QxMnVKX0lHQWNoZDRiNHM1dmpZUmk4cHVXTzBDUmhTTGhwLU00Nnc4WGJoSWFTSHJ5RmRpUC1wOThXdU5ieE4xWUx0U1VRVlY0OXMyajI3Ulc5bThlaW5RaFozTnVGZXE3LUhkLXFNZ1JGYjJKbkhITUZpazV0RlHSAcsBQVVfeXFMTjhCOHVEaWo0X1IxLTRLSDgzUGxmQUxTTXlzVWZNWjZIZjhGSDRaTFBGNkl0ZW9aM09BYXk2bURSczMxa3BDb3dhX0xkc044SW9BRmxPMXI0UkxlS284bjgxZXBFazlNNGU3dXBrVXNlUDEwRTg4Nkl0ZlhHRW1zcXlmeHBvNXRDREtvelB5V0VuMEdYQnYxXy00Q0hjU2VPUTRHTkVKd2NfYi12bjNETU1FVjE4N3ZNMFNGcmxvOVh1UXVvVHVjcG9pX0E?oc=5",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzBoSFNPbFNzdUQ3cW1NTDV0blZjWnNraUJnNHZzdnZWeEZEOE5vOENwR0Vta1l5MGZzU3V5aDdWRzBKLXhqTmdfV2lyZktQUzA4QnNrYm14ZVQzbFdpaWF4MkpRVDY4NUpJUDBSeEtRc0d2b3VkLVRPaG52TGlva3FPU3lRcUhfdG5FTnM1T1BMSmc?oc=5",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzBoSFNPbFNzdUQ3cW1NTDV0blZjWnNraUJnNHZzdnZWeEZEOE5vOENwR0Vta1l5MGZzU3V5aDdWRzBKLXhqTmdfV2lyZktQUzA4QnNrYm14ZVQzbFdpaWF4MkpRVDY4NUpJUDBSeEtRc0d2b3VkLVRPaG52TGlva3FPU3lRcUhfdG5FTnM1T1BMSmc?oc=5"
       ]
     },
     {
-      "title": "Dependabot self-hosted runners will require Docker 23+",
-      "score": 20.65,
+      "title": "Air India takes delivery of first A350-1000, becomes first Indian carrier to induct aircraft",
+      "score": 19.63,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNzBxTFN0d2FtQWRSOFlsbVMzU04zb0ozdW93S1cwd1JIc2J5SUNQU1JMZmI5b0FrS0o0cGRaa1RSVkt3YzQzVVlKcjlBNkg4akFETWRkYzB3Z3NpZTVZODE1cklRV19QTTVzY2pMQmVHelJuaGFPSnBVMEJWVC1RdlJidTRoZXpaN3RmX0c4SS0wRVZ0MHJVbE50aTl0cldqS0FwM01yUmd5U2ZpZnhwVmwxLThGSnpITG1rZlcxR0JMMFVCUVR1UVVQR0tydHF2YS1xaWpjQnfSAeYBQVVfeXFMTkJ0Ukc0VzJpWFItSFpIaUFoajdvS1kxY0ZWSVBUdFlYT1NOX1Q5aFVIQWRHSWZYdmotREVrTmp0aEhUb0FKdjRvSGtISm5DVTNpUmFtX1lkdW9lZ1hCVDVyX2gzQ1lpYjk0aDBiZkJPNDFPdWtnaUIwdXNxamZ2NmJIZF85aWZzWnE5T3BPNXphM3cxdHJCdks2OE9ReXB6b21zRXVPbHQ2VElsUkFPdGV4YzlQR2Z1dDl0M0lYMFZVUmZyZjJKaUVnQ3NLU1NHM0ZUdkxzT09CLUVWVnB1OURoZTBiN1E?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeml6WnM3RzJ1emVXU3N4Y200VUl4Sm9zcWRWa2l4bHZtOXZKZjZ6LUQ2cUl0emd6d19pMzJ5ZjVHVzVuYVM0SlhwREYwVTFJUTd1cEE2RmVqbHZLQnh5eFFvNG9iWTFzay1xSjE3R2l5VEV2T3VrN29YOUUxU2hWRE1NMlNfY0dRWnA5UmtXaXJVYXR3SXJOZzU5S2YtaGIyaW1hUURKU3luMXlQ0gGzAUFVX3lxTE41RXpFUDl1VHZrVjRmSC1KcUZLYUNPZmp3RTgtVjlXMHA1Vy0wdDdFN3J0NDhwM0JWZC1ERi1aSzh4SnhZT0hscXoyb2xEdmtqZFAzRzdaZ3d1RWVnMVVGLU8zSFVIT094dUp2QnpGV2VTSlBlLVBDSVpKam1hX01QTlVhRjdyeElkZGRDTmpUcFBKbXNvWm1xeFB2a3BYLVB2YzRiczBVbzBqSWZSLTFZUWVV?oc=5"
       ]
     },
     {
-      "title": "Manage custom pattern dry runs via REST API",
-      "score": 20.55,
+      "title": "Euromoney, the London-based financial publication, has named Groww as India's Best Personal Investment Platform at its Awards for Excellence 2026. The recognition, which was announced in Bengaluru, comes as Groww continues to dominate India's stock",
+      "score": 19.64,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/"
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6M1BsYjkza0VwdzF1N1JMVzkwM1dpckZfQ3lodXdwM0VHNmZ2RGczVklFcFZaa240SWtfb1VaQ1JQYm9WbFhzWWdyQlF4MGpFWWc?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1RmV0tOQWlteWw3YmhiUHRCTHRUVGpxeHRCVTE1cE8zQlRHUWxKalRhVzdNMGxkV0pIdTVjNTgwUjhiNkd3YmJfR181S01Kc2V2OEFaRTBkWU5pNkRuZk93alE5YVRHbzhkVXhVZHVVS1lhZ3FKdV9PZTJfY2w4eGtsc1lDR1J0QXV2Rk4zRDRBWGVGTFdsSDRsSmxiUjE4Zzd3ZmtPeHZIRHdXSEEzaXFDVG1RTlg0RkdnVEQxZ9IBvwFBVV95cUxPT1RmV0tOQWlteWw3YmhiUHRCTHRUVGpxeHRCVTE1cE8zQlRHUWxKalRhVzdNMGxkV0pIdTVjNTgwUjhiNkd3YmJfR181S01Kc2V2OEFaRTBkWU5pNkRuZk93alE5YVRHbzhkVXhVZHVVS1lhZ3FKdV9PZTJfY2w4eGtsc1lDR1J0QXV2Rk4zRDRBWGVGTFdsSDRsSmxiUjE4Zzd3ZmtPeHZIRHdXSEEzaXFDVG1RTlg0RkdnVEQxZw?oc=5"
       ]
     }
   ]
