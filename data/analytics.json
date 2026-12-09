@@ -7756,6 +7756,10 @@
       {
         "date": "2026-12-08",
         "views": 20
+      },
+      {
+        "date": "2026-12-09",
+        "views": 20
       }
     ],
     "info": {
@@ -7793,13 +7797,17 @@
         "engagement_rate": null
       }
     },
-    "fetched": "2026-12-08T05:26:49.043687+00:00"
+    "fetched": "2026-12-09T02:08:27.984619+00:00"
   },
   "2026-12-07-evening-1701": {
     "history": [
       {
         "date": "2026-12-08",
         "views": 7
+      },
+      {
+        "date": "2026-12-09",
+        "views": 6
       }
     ],
     "info": {
@@ -7819,7 +7827,7 @@
     },
     "platforms": {
       "youtube": {
-        "views": 7,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "engagement_rate": 0.0
@@ -7837,6 +7845,42 @@
         "engagement_rate": null
       }
     },
-    "fetched": "2026-12-08T05:26:49.043687+00:00"
+    "fetched": "2026-12-09T02:08:27.984619+00:00"
+  },
+  "2026-12-08-morning-0611": {
+    "history": [
+      {
+        "date": "2026-12-09",
+        "views": 50
+      }
+    ],
+    "info": {
+      "title": "Kaggle AI Evaluation Intensive Announced by Google #Shorts",
+      "topic": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "category": "Build With AI",
+      "hook": "Stop testing your AI agents with vibe checks.",
+      "seconds": 49.9,
+      "primary_keyword": "kaggle ai evaluation intensive",
+      "qa_passed": true
+    },
+    "links": {
+      "youtube": "https://youtube.com/shorts/fYvmzExGiKw",
+      "facebook": "https://www.facebook.com/reel/4575927775886570"
+    },
+    "platforms": {
+      "youtube": {
+        "views": 50,
+        "likes": 0,
+        "comments": 0,
+        "engagement_rate": 0.0
+      },
+      "facebook": {
+        "likes": 0,
+        "comments": 0,
+        "note": "insights unavailable: (#100) The value must be a valid insights metric",
+        "engagement_rate": null
+      }
+    },
+    "fetched": "2026-12-09T02:08:27.984619+00:00"
   }
 }
