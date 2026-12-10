@@ -1,62 +1,82 @@
 {
-  "job_id": "2026-12-10-morning-0710",
-  "chosen": "Try your Google AI Ultra plan in eligible coding agents",
-  "reason": "Developers and tech enthusiasts can now directly connect their Google AI Ultra plan with popular coding agents, unlocking powerful model access inside their daily development workflows.",
+  "job_id": "2026-12-10-morning-0901",
+  "chosen": "fiendpelicanmarch/OllamaDesktop: Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+  "reason": "It gives viewers an easy, portable Windows interface to run and manage powerful open-source AI models locally on their PC for free.",
   "candidates": [
     {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "score": 37.11,
-      "kinds": [
-        "community",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTYyNWlPQVR6ZTV6TmJVb3JnclJqb3dpR2c5ZjdTSm9fck1iNExYd01GT0YtVGNoWjhIMkxyaWw3RVpuWG5QVzhWX0hIN2NJTGVhc2J4VC1nMjdseUd3bkt4SlRGQklsOXlnVWFjVnZTRGZrTmxlaTFBVDF3R2FaUXprMFJKc0g1WUxBUldENU1BcG9uUVVaNFdiZGo4UFpWYWtqZ1BCZDE?oc=5",
-        "https://news.google.com/rss/articles/CBMickFVX3lxTFBiX0VVMklxTzZKUWpuWEZFTzNjNUswcDFiWlgtRERFNXlRTGlnTWtOYU1iMmxUTHdma3dhQlJIME9QR0o0LTVVc0tPb1pMX2RaX0RIQl9UY1NUNTRMN1VuRkRpejBxOTdsdXpQRkhQcFNmUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFhUNV9BbWFZc1VpMTBVTEllUUJTbDFUM01BVnAxdWVrNDlZQVFvcDBXckFmUnZSbE9JUXFSQ3d3bTdjUUNTeVU5b2xFemJHV2doVUhkT25CRzVYX1FGaGFjMHlpZ2pPQTB1b0ZCUFhXejZBeEtBQWxOemZQZ3hFalJOOUN3LW9pTDctZg?oc=5"
-      ]
-    },
-    {
       "title": "fiendpelicanmarch/OllamaDesktop: Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
-      "score": 21.33,
+      "score": 22.86,
       "kinds": [
+        "backlog",
         "github"
       ],
       "primary": true,
       "links": [
+        "https://github.com/fiendpelicanmarch/OllamaDesktop",
         "https://github.com/fiendpelicanmarch/OllamaDesktop"
       ]
     },
     {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "score": 22.72,
+      "score": 24.25,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BVVN5MFNJMHVscndtV1JyYXVXZDZvdHZGczFoRmNMSGV3UzhwbEk2Z2hCeUlPOTZGMFZiV3FxOWlsMGZqMzlGaU1HTmVTcnI0SlVSbVltWU1UUG0zVlZkYUNMUzZpWGRtNG1OMnRQTQ?oc=5",
-        "https://openai.com/index/mazda-openai-automotive-design-astra"
+        "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BVVN5MFNJMHVscndtV1JyYXVXZDZvdHZGczFoRmNMSGV3UzhwbEk2Z2hCeUlPOTZGMFZiV3FxOWlsMGZqMzlGaU1HTmVTcnI0SlVSbVltWU1UUG0zVlZkYUNMUzZpWGRtNG1OMnRQTQ?oc=5"
       ]
     },
     {
-      "title": "JPMorgan creates AI lab to develop foundation models for financial markets",
-      "score": 19.58,
+      "title": "How much water and electricity does AI use?",
+      "score": 33.96,
+      "kinds": [
+        "backlog",
+        "community",
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ29seDMzM01ydlVUZXBDa21jc2Y3em00TGx6c21iUTJnVW9hYjZERGJUWkdhRnRGdG94OFVTUGFpR3hFMzdkOXduNVNLUjlJajUzYWFmSk8wNjhiM2pPRkZiVndGTTBCSTF1am5qRXJLNElzZ1VJTjlDZjNPQVQwOUVWQkR3b0dGSkZReXhDQ3ZTMmdJSmpTMU9McEV3RVpN?oc=5",
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+      ]
+    },
+    {
+      "title": "Generative AI Decodes Structural Fingerprints in Quantum Materials",
+      "score": 19.79,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbU5nNjNrWTVlNHBzZHVCYXpZX0h4WHNId3NCNzRZXzJUOTVTS3AxU0dFaGktWXB5MC1NTU1ucWJ1MUFQTkZXN2JMaGhQY0RZZ0VmM3hoZWkxbnFYNDBaSG5OX3VIWm9xX3ZoQ19nV19EaktOSEo1V2pTRDlad1UyRkdBOG55Ujd1aUwxc1JIOWlSaVlGN0VMN3BCN3kzZVVVdmZ5YWl1WHJwbGxKSEpwa29jYmJPNE84?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSUxtTjhKYmJvSzdPRmVDYzNnRlFuNWVaZ0YwanM2SEpoNjB0WUhxY19JbFMxOUpwODlhaW1UbWJLVFpOSnlvZjMzbEl6RHlQZktPYkVZbkxLbmcya3Y5aFItaFJuYjJ3OTZjNEI3bnlsM0lhRTlvSnQxS2RPbEE4LVF6X1hSNk5IME9tTk54bDB5TUJIcGxxSURjeXhqWDQ3Um5ybFNn0gGmAUFVX3lxTE9JTG1OOEpiYm9LN09GZUNjM2dGUW41ZVpnRjBqczZISmg2MHRZSHFjX0lsUzE5SnA4OWFpbVRtYktUWk5KeW9mMzNsSXpEeVBmS09iRVluTEtuZzJrdjloUi1oUm5iMnc5NmM0QjdueWwzSWFFOW9KdDFLZE9sQTgtUXpfWFI2TkgwT21OTnhsMHlNQkhwbHFJRGN5eGpYNDdSbnJsU2c?oc=5"
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTBFZWpleng0V0x4U3pIcWZmVWlkX1YzRUhMbldjQzBWUlZBalk3R1pwRkRjdnppdlRKbEJqVjZieUg0RnNIaHdFZEp1UDRvemdqWm0tR0RtYW9Fcm1BU01SWVNRZzhDMlZQeWE0T29LUUt3d3ktWlNsN3NxX3FIUTg4c2J4RkZtXzRBdER6MGhUMS1EdGlaa2hlQWZnbHFNZEdGUms5OA?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTBFZWpleng0V0x4U3pIcWZmVWlkX1YzRUhMbldjQzBWUlZBalk3R1pwRkRjdnppdlRKbEJqVjZieUg0RnNIaHdFZEp1UDRvemdqWm0tR0RtYW9Fcm1BU01SWVNRZzhDMlZQeWE0T29LUUt3d3ktWlNsN3NxX3FIUTg4c2J4RkZtXzRBdER6MGhUMS1EdGlaa2hlQWZnbHFNZEdGUms5OA?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTBFZWpleng0V0x4U3pIcWZmVWlkX1YzRUhMbldjQzBWUlZBalk3R1pwRkRjdnppdlRKbEJqVjZieUg0RnNIaHdFZEp1UDRvemdqWm0tR0RtYW9Fcm1BU01SWVNRZzhDMlZQeWE0T29LUUt3d3ktWlNsN3NxX3FIUTg4c2J4RkZtXzRBdER6MGhUMS1EdGlaa2hlQWZnbHFNZEdGUms5OA?oc=5"
+      ]
+    },
+    {
+      "title": "LAVA Bold N4 Pro and LAVA Bold N4 5G launched in India starting at ₹10,499 with upto 7000mAh battery",
+      "score": 27.08,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE9GY3hWOXdPaThJdXhNcS1kX3o4Mlhya3JRVDVjV2V1eXFjQzVOcFpDTTYwb0I2R3Q5QzBBbjl5VFdlU2hoektGQzAwRjBDeDJvdzgtREV1MjVQQ3dkMjNYSlpSZ182TERvLTZVSkF3U2U3dw?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXJPMU1KMmxFTHhNMG8tS1pxWEYtcEJ1YzRZZnNOMlZDZjZUMVJEOTVUTE5SUjQ1SWNRM3RvY1p3ZmtTdW5yWDJzR25rOXNja0p4ZU53UzZZbnowRV9SVkp2MklxWlYzQ0JUOFZoUHV0bnAwVjJydUg4Vnhoc01EbWJmbEtRSFVyRnRqYS16YTBfVF9LZlJCNTdKejFwdTRGVUgxSGRoUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmRDc3AxWjUtcG1tQy1QdjVFSUxFMDF0QnZwYncxaDVUYUYzdVpQbjJKOHQwcjctMVlIR2pWc2ZLeWpQbHdGM0pCakU5MXNWcXdEQ3pfRTFab2psLWRwVDJfMHNtT0FIc3VOQTNLYXZiOTdpNlJTS3NPN3RqeENTbG0tZDJmX3FYNnRDYzQyU2xJWTYyNUFNTDcybzdVaTZkYldkS1pwX1Q4aGRqY0VEUEJ3bU85Znl3bWc1RGYydkM?oc=5"
       ]
     },
     {
       "title": "Motorola Signature 27 launched in India with 200MP camera, 7,000mAh battery: Price, features and more",
-      "score": 34.14,
+      "score": 37.94,
       "kinds": [
         "backlog",
         "news"
@@ -65,53 +85,50 @@
       "links": [
         "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOalFiNDlMU29SSVZkT2g4N1NLNDFxX3NPSWZSZkMzb0xwb1J2SVZoQzIyTE9GU0tqZ3NuTjFzZHdJZUJKRXdsSDl3ekxQYUd2eUdISlViZFE5M2cwd1Z0NlFTMDNYVTlzQnNRUGo0M2xHZ211TzJwZTBQZ2xYNEhPVW42WGdmMUpQY1BBbEYtUmpjd0xzUUppUF9Sbk4ydjAyVElweGhhMTlwRWN1UFpNd1o3eHAxUFNadUZOSlZxR3E4aFdza1k5Z1k2TDF4ZXZkVHJ6YmljbnpiSFgzdnR5QTVfSmF1ZlgydGpKU3JSdXVPZ9IB9wFBVV95cUxQSlFld1ktUHZsa1hqY2J3elZtWnc3aFZJZDR1UUZvVXBVSkYtb2lJb19pNnlta1dWamNCNVA2cjVtU2ZHOTl2OFhCS2YzQVBiaVVIZG1OM25xSjhxYTQ3bzBZOUJjYjl1VUU3dzY0dWtYb0hjZWRuV0V2dVp1TXBTLW5XUXZrcjZYVVRCOS11Z3p2OUhSZDhlN3QybDZDYnhiSU1KNjR5dzRiUG13SE44UGFEVV9hOHZnWmFKT3BfbW83akVZXzZqcVZkNE15OGRnX0IxcGhGb0pVTGY1MVA5czBGMGpwdkdCRHNvMTZUX005dURGODVN?oc=5",
         "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnbTNnWW94QXpsb3kteHY4TExkLVc0RGpFOGpXRy13WUstZm5QWVo3NXdCeU9xZmlYWXhVSFdwd1BkQkJJWjN1cHpKRDlLM295WjhkTzJpTWtVRGlUY1VXY29ZV3dSMW1CbXfSAW9BVV95cUxPcUVvcW5lZmFaajFhOVR5aEZqV1hfY1BpazhMZmFPS0t5STFTVjRtZDNJWTFwVzd1NFJPN2xUVFZ1X0VQalg3VDhpam1COTRrSlJwVElQZ3BEY0JlamN6b2RRS1BzVkdKT1RzZTBKWmM?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQW5UQ1BONjVEREFyUmxabHZYNlgzaFNyRXVqc3pDWHQ5ZloyU2hXMk9hZWpETDZyTzF2eDNEZzhYR2o5VjhxNE9MdlZqRDRIZFdBbmItVkpuemdiaHFvUFdzVFp6Y0M0Ti0xaXFjNHYycGk1OVhWeW5hU01kX2Focw?oc=5"
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IQWVjN2ZoNzJPc2NvY0V4NkFxNE9Jc1QtWW84b0NNaWYwck5sTDRxQ1dhUnRkVzJvZXQ1ZFRDakxJN1UwNjFLQ01tUTVDTE9vY3NGNU9rWGxsNTlhbVpaVGZoVktsb3N0?oc=5"
       ]
     },
     {
-      "title": "How much water and electricity does AI use?",
-      "score": 28.93,
+      "title": "motorola signature 27 launched in India at ₹1,34,999 with Snapdragon 8 Elite Extreme Gen 6, quad-camera system, and 50W wireless charging",
+      "score": 22.09,
       "kinds": [
-        "community",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
-        "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-        "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
-      ]
-    },
-    {
-      "title": "LAVA Bold N4 Pro and LAVA Bold N4 5G launched in India starting at ₹10,499 with upto 7000mAh battery",
-      "score": 25.55,
-      "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE9GY3hWOXdPaThJdXhNcS1kX3o4Mlhya3JRVDVjV2V1eXFjQzVOcFpDTTYwb0I2R3Q5QzBBbjl5VFdlU2hoektGQzAwRjBDeDJvdzgtREV1MjVQQ3dkMjNYSlpSZ182TERvLTZVSkF3U2U3dw?oc=5",
-        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUTB2TEkyMmliNjlRWHR2UTllekhZUnlXWlpmeWFpZVk2aGhyMDd1b0Y0Zm90NTItaTI5R3RWdlo1OTRXcXFKS3hHQ2wzX3VDdVRXR19zX3RHSTVuNzJZNWZPVHFMSk1Gd2lacmRFOUpyc09WUHBGUUtXc3BaMVNZNjkzbFZlZkVoejFNcldqWUozQWJIMmpLN0dzQ2VJajRXX3pRaS1uWmpWc1gwOC1NcGRpV0dIXzJIb2p3Zm9lS2pCVGJBZUF6SS1iTXBMT01MRlBpOUkxbkhnaTQ2UEdyVy1ZWEFFQdIB6wFBVV95cUxONFUxekdMcXU1Q25YRGVVanFQaDVGa2txRUVZU0luTldmOFU4NTl4LUtFSlBtSERYWXdjRW5rbWdBOThIMVVUaFlWZWxDMm9sTkZRN1ZTbGw2b2JQM25DeDRkN0RrU1NoT05VMkRJUV9IUG5DSm9QZmVtQk9xcVVBNjlReVBIdnRKd0VqQmw4bFFNVDJBSHdJQUhYd1BJd2ZzV3doZXFHNmJvUUZwa1JOZk02LXVaZkJRenpIcXJNUnpTZjBzcjlRLTB1dERfd3BEZ3JQQ2dEWW1ZNHR2UUdCUHMzSjI5czhNRUcw?oc=5",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXJPMU1KMmxFTHhNMG8tS1pxWEYtcEJ1YzRZZnNOMlZDZjZUMVJEOTVUTE5SUjQ1SWNRM3RvY1p3ZmtTdW5yWDJzR25rOXNja0p4ZU53UzZZbnowRV9SVkp2MklxWlYzQ0JUOFZoUHV0bnAwVjJydUg4Vnhoc01EbWJmbEtRSFVyRnRqYS16YTBfVF9LZlJCNTdKejFwdTRGVUgxSGRoUQ?oc=5"
-      ]
-    },
-    {
-      "title": "Motorola Signature 27 Launched as India’s First Smartphone With Snapdragon 8 Elite Extreme Gen 6 SoC: P...",
-      "score": 28.4,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51cGViME01azVEYTh5T0NYNjdNYjFfRDdFSHBlSGplWU5GX0VSc2JiZ0JDN3YwQ2g0MXA5TDFpdWFlY1ZCLWRNbGYyUnplZkItLU9fWGZFRUVqZk1QN20xV3VSbw?oc=5",
         "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVM5SEhBX2VDcjFsSl8xaWhyX2I1Z1hBTTY1U1AwN20xa3B3TlR3U1A1MzE5ZHJoZUktenUwTzRKa0dGM1BsbUt0Wk1Hek5QWXd1Z3lvSkdTbjJ0SlR4WHY5QXNGWG9NNzVhRmNjd19kamd1M1F2ZmtYS0lGUUozOThSY0h6RGU5XzhCTUtfSFMtSGFOT2hkOTV6SHF4TllwVHQxalhTWjU4ZUxpekpRUnFCTExfRjdNZHMxc2I1enNrTk5U0gHKAUFVX3lxTFAtc1kyUXd4VUQwVW92Q28zN1N5THBIV3ZpM3Vwb1lPLXF0blROUURRcVpkWkZPaGs3N190NkJRNkpLbUtzc2dRLXpBaVRvaTN5ZVZaZW15Y0VKemU2Vkl1eEdUY1NZZDhzTVNPNk11cnh6OWN6ZTh4UHFxMm5ndXFGU2VWcWJjUnp1U0s1TTNaNC1IaTltTUVFTnUwdjlQN1VHT3VuMzA5Uy1NS2tzSzRSMmhtdkRWazB2ck9aREJoYXdNQWpLd3VzNFE?oc=5",
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVJmUUo5c2pMNGdCS2xSbS1OQ25fY1dYWjlKZ3ZsLWJJeDVlcDhzVEhTak5PMmlMZDEtWWRJX2dsanhCUU9Pdms2YjBoeEx2STRsWmhRRXFac1gzRW5vb01WV04tekpQX0E5TEE3QldxS1dvWlAtUkhQWTJnZUh4azM4cG43R1hNOFdYeDJ3ZFBVZkRKamUxZlVZaUZTVzh4YVBUNUlHbTd3SVpDZWl6ZWxWSzRIQnJqZ2FDX0d3SEpRQ3FlRG5QX0QxeWs2SzdzWHc?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTVsVExvOUd3ZzlMSS1nS1p0bTJZbkxJUkxKRUtoQ2RvSEtxOVBpTEsxNURoWEpfYUZMWFVvVzhrTGp4aUZIdV9nY3pfTFVxUXQ4SU9xLXljRl9oc09oVGZ2SkxweWlyT0duT3lucTMxVTlUam13ZVY4cS14QlcwcFg2TXpwcllKSWZCbElGRWRzSkZpQVk4LWJPaXB2TGU2OGxmZdIBqgFBVV95cUxONmpYTGJNN0lOOHJoNXR6dUx0b2E3VHljQWI2a3RLektGRHB2bzA4ZEVDMXRRa2dlR2IwRHBuR0RpakZnWWxuUzBzT2xPTzJWTVc0cmJibm5LQXQ4ZEExbUlfbnZtaU1TaFdhN09VanhRQWV2WlNMR2lvaG1QN1VMQWtidENuZXFSOUhLQlltQTBxdFFoa21wSmFRQkxRNnMtOWZmMS05ZlIwUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVJmUUo5c2pMNGdCS2xSbS1OQ25fY1dYWjlKZ3ZsLWJJeDVlcDhzVEhTak5PMmlMZDEtWWRJX2dsanhCUU9Pdms2YjBoeEx2STRsWmhRRXFac1gzRW5vb01WV04tekpQX0E5TEE3QldxS1dvWlAtUkhQWTJnZUh4azM4cG43R1hNOFdYeDJ3ZFBVZkRKamUxZlVZaUZTVzh4YVBUNUlHbTd3SVpDZWl6ZWxWSzRIQnJqZ2FDX0d3SEpRQ3FlRG5QX0QxeWs2SzdzWHc?oc=5"
+      ]
+    },
+    {
+      "title": "India: Bessemer leads $45m funding in fintech startup Oolka",
+      "score": 19.87,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lT3ZBaEdWQXNVWW1CXzdIcUVfcHhuNmh2RWVZQWFCSy14NGNWMFRMU3BlZUpfQ1VTWUk0bXFRNFRiOW40TERUMkFQMTZvSFZTM2dmN3pra1Z4Y0g5RHRXZVRWSFZjcnFFb1A0S2JkcW5Ga1JyZk8w?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV2E2d1dvX3VscjdrcU9CLVVNRkpacWhfNDBrLWJLX0o0N0dhRWx2eVZobm9uZmJMcFZldTlGQXZhWjB0bktJUGlucnJhelhtYkJLaEZqVF80LUh0SFNueFRqWm41UG5KWWF4NFhBM3dfVzRUMmhVMklseWRrSk9aRnRNOE1tbmRoYUNJQmlGd0lCZTE3R2x5bUp3RkV2LW0wMEdZUUFoOEtuclB2UENIMFloMGZlMXlSbTAzdDF6cXFwMnFjWUtsR0dFMV9LdmNWYUHSAdcBQVVfeXFMTnoxWXN0a2s0cnYydXFRcm1MWnNjZmVNQXQwOElnR2h4Y1ZsRlVyeTZQNUpMTF9TWGkzYURiQVlQeE9kX3dkMXRQSXFjRXBza1gzRjJFV3lCM1pCc3NQeHZXRGZpNWhtZEV5TThVS3BrZ2RvYzlQV0hnRVB0ak5fazN4LVNxZkhHTGdnN2R3ODlQMTdhYm4xbUJvQk5UTk5HYkZQbGhWcjJjNlNjYVRoUjRBbFNSbjJ5U05iWjlKU0hVNThDYjZWa1VCcmI2T01EVFZHX3p5SXc?oc=5"
+      ]
+    },
+    {
+      "title": "ISRO gets Karnataka HC approval for expansion in Devanahalli",
+      "score": 19.62,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFY2aTRRR042WVQtY0g0akt5OWxkLUdoMmJlSkMwN2p6MXRELUFCT1ozd20zRjB4YnlobWxkZzBhdkZtVURSTGMtUGVrZmlSeFlKUVQtMjJCTDhrZHRYdHJ0U3dfN0oyc3dXTWVPalpBYlNUeDN0NXZtSlpDdEtoR0o1LVNtZ3JrUlFEWDdIQTdYaTdodDBWZlF1bGNTZnRPdzE0R3ZZVDdWUzVuV3UxX1dfekQwOUNycFJndVJTZ9IBzAFBVV95cUxNZm1sVkNlVU9TRDBsd1Aza183WmF6ektIZEQteGU2U2hCbzVJYzNSTmU0NVA4eE1PVTF6UlUxTC1yLU91c3hTbl9xcS1FR1hLTHFIclM5d3M3WnRsemVzUXpFOHZsMHlmemFNWnM1ZjZ0bzM5WFhFaDhySGZ4eXV3ckUxTm4yQUhXdXViT0FBUFNKeXhQbmhtR1Z2ZGRMZFhaTFZVQmRJeFJEd0ttNHlEbE43NDZLOUthR3QzdGJjaVg5T1llSUZQRFBpZDQ?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGNvU2w4aGVIaG1jV01ZV3VmNGtDS2pDdDRHUGhUSHd5MzhnanBTQ2c5UEo3SjlnVS11NEJVTjl4dmhTWThrY1VQM0VRNEQ4WDRXNXZNTE5kZDhROEtKS2p3cDRRLTFWYVZCSlZfN1FfVGFXU1VaZ2Z4R2RsOTI3VFZ6blFmUQ?oc=5"
       ]
     },
     {
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "score": 23.59,
+      "score": 23.13,
       "kinds": [
         "news",
         "official"
@@ -123,42 +140,29 @@
       ]
     },
     {
-      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
-      "score": 20.33,
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "score": 19.67,
       "kinds": [
         "community",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
-        "https://www.sec.gov/edgar/browse/?CIK=1045810"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjJtN2dQalFYYkNNaEdwdURvcWxkcmVyaXM3eWZtTDNMalBrVk5ldXpaWG1pZTdKa3F2cl9wQVRqTjFjYTM2c3oweW9fcDBfZU52YkxYUWYzU1N6bEJWVm9kUnI1eWZPVlNZZDZIdlRyT1VUeVZvaWVhUWNzYlJEdnFncV9RQkhHaWVlODlLclJoUVNTcmxGMFh2OGZwZWRiTVJmX2xEX2pYRUttNnc?oc=5",
+        "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
       ]
     },
     {
-      "title": "Riders Republic Officially Launches On Switch 2, Season 21 Adds Offline Mode, Holiday Rewards on All Platforms",
-      "score": 19.64,
+      "title": "Nvidia CEO Jensen Huang's salary slashed to $1 as scandal, probes and lawsuits rock AI giant",
+      "score": 19.96,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON01KWlJ5a3NWbzhXX1ZKTEttNUJIUHllVEJxNUJBQXpxSE1ZT2ZkUTA4eUVpUmQ3aUt0ZDczUktScjZ5Sm9hMkxmLXkxVDM3TG1xM3BtYXZQMTNBTmpDQndCSVkxeWJkZ0Nqc004SHFITE5kdS1BRGRDc3J5ME9XZldWM0VHanU5dUtmbnFndFRnODU3NHdEYkFlWXFhc1pCcW5TbWdzLThGODZjUUpxLU1LZmhaNjdnTEZOa0JjTHFmN1duVnBIZjRqbVh3aWNQZklfM01LWm5iRF9zRlBWYtIB7AFBVV95cUxPbDhQVjlMdWdFbXdLVW4xcEVHYW5CME00MEpYT0RaVVZMVFdDdm5lNkVodHNfbkViRHhMOVZIeFFkSGx0WlRQRXNHRFQ5VnhxSFpZR0xIQlNNWmJ4bUhfZmVoZWR4UGtYUTV6UFVBSmlIdGNHczEwM3czVWZRTWhhQTZ4Ukl4dVc1UmJZX1FPQmhFYTUyRmQ1MEJMZml3cFlJaUVSclN5eU5RMU5GM29KcURvOTNQTjNKWVN4R3RLN0Y5M21xTmtrWThPZGtETV83LXotYXhqSG16OHBlQXd2YXZMdzRPWEVaNUZHdQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS216MU1DOUVkT1JSZENXR2tIazVUbU5sMDU0Ti1HOEdaTjZ6MDFfNWh0SlgwbDRUaktPeks1NXE5QzZfZGlwcmNaOWI0Ml9yanNFZHJ6VGVMNDFEUUdiZ2xZTmpOVTFkdXRRTHBDU2dXZ1VvMGw3cW80c2FqaXlVaFhVR091NkRuZTZ1WG9uWllNd0FManVvaGJ6ZW5YNENObEJ6dnBYWnRmLThNRDRXa25JNUIteTJENnc0T3liX3BSUmJuU2JUWkxudjBZczMwMzRNZnlBWUFDcjZ0?oc=5",
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS216MU1DOUVkT1JSZENXR2tIazVUbU5sMDU0Ti1HOEdaTjZ6MDFfNWh0SlgwbDRUaktPeks1NXE5QzZfZGlwcmNaOWI0Ml9yanNFZHJ6VGVMNDFEUUdiZ2xZTmpOVTFkdXRRTHBDU2dXZ1VvMGw3cW80c2FqaXlVaFhVR091NkRuZTZ1WG9uWllNd0FManVvaGJ6ZW5YNENObEJ6dnBYWnRmLThNRDRXa25JNUIteTJENnc0T3liX3BSUmJuU2JUWkxudjBZczMwMzRNZnlBWUFDcjZ0?oc=5"
-      ]
-    },
-    {
-      "title": "Karnataka High Court Restores Land Acquisition For ISRO’s Devanahalli Expansion",
-      "score": 19.66,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGNvU2w4aGVIaG1jV01ZV3VmNGtDS2pDdDRHUGhUSHd5MzhnanBTQ2c5UEo3SjlnVS11NEJVTjl4dmhTWThrY1VQM0VRNEQ4WDRXNXZNTE5kZDhROEtKS2p3cDRRLTFWYVZCSlZfN1FfVGFXU1VaZ2Z4R2RsOTI3VFZ6blFmUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOUXZqZGVWUlk2MWtRQ2pUTmp4WTh1dWc1ZWJseS1UODdINWtRWVlTRXVGbXEwZDJCSkdqLVBvWUZpTWk0eE5VeXpYN1RISV9pcXJNOGNqeF9OdC1MdUlDeDN4czN4eVRBUGdNVTFDR1ViZVpNUEtMOUJNU1pfQWVFelZ0TWhOVjR2ZWxLcVRLN2pkTXNLa3hZVlZFQ0NOcmpETVotZkh2cDNabkM1TDRmeEdVb3JqRmxlQWJlcDdtV2h5Q0dIVUxqRWhnQ2M5S05VZ2I3bFlsTkFNaWUwTVdVUWNQUGpwNjNIMVhCM3ZkQURBcXRZRUFiS1ZSOC1OWmRhNkNnbkUtZ2tEdjgtYTlSN3BYSUFfQUxEMU1WdkFtS2lBenNlUTJaeWsyclIwN3FmYy0tNTlWRy1WTXfSAcICQVVfeXFMTVdQWS0wS3hhbUVNWXVpMEpiSWxjUE5VV01xeUtSRkIxcDd2OWJIR0RnVUt0UW9BQm12dnB5R0JmSWJKS2FjVHRHRHZ2RUVTVDlwei15V1lnamJPcWFUZC1pVlA0a2tkckFKYjdLaWxfazBnSnU0MWFPZDFROHZscmhuTHRuWldNY0ozdjhqXzdrSC1CTmFoWmJIVzIwUGZSWXFnalltaE9kaTE4S2dsLWM0eHJ0Y29aclc4QTl3R0d6eF9zYXh3WDM0Qkt6V0F3NFNxa3ptTTliLWVIUEVkaWZlX1Q1WUtsWjVEcDB5ZVBMeWhTNTZaWFJMUmRzQzRTQXc3T0VUakx3a05NdVgwNEVURXRpSUlyUVpqRWhQZzRJQXJBdmZiVWR4YzhVX1VGVlp3RGFseGlaV05IeWVRTzQzQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmU2g3cHJxSnpkWHEwWGVXdGZ3bEpJRnUwUk1aV1Bqb2xIMmJXZDlkcHNOYVlyeE1pTkpWR3hWeS0yOHFnbVhRRUpmR01TaUdyZG4wUHlUVkhBUkxVcE5QclJ5aWpqVDNfV2JmZ21vUWVxa3lfeHlYQUdB?oc=5"
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQWJLaEVnYUJEN3V3SXFqWDRuQmluN05Ga2ttaEIxWkFBUGRfNXVVQWt0aFNtR1FqRC04TEVyeGRPcG1BTzcwa1dna1FEbXFCT3hDZ19ycHpWUVFWc2ZVWC1DOGE5S25pdVgwZlMwWTZlRUhLT25Ca2NtOURxMHE2TkliYjVxWUNxZXJydVVodjdMSjQ0WTZTSUV1UHlkblZvckFvRzQ2a3hKN2J0bmJWdElVd3NIUDd5SXQ0RXNvcmduOEhMRzJoU29NWEpQSGNGakpxRzlBSzgxMHYtX0xYNmJpeEJFOXJsM2EycHNEVTV0UdIB9wFBVV95cUxQX2ZOVmJPbWJBRW1QeWFkQ0ZGdEhzRS1za0hGdXowLXpaZnF3Tnd0WGF1Y3R3X3Nzc3FhYkFHSWJJUm96YzJyN2d3b0l3QzJTVWVWdWd5WmRKQTZvN1pJRG5uQWJhR28yTG1ySTlHY0JmLTFqYTIwRDZNYkRLTk1MRXJiby16MWkwOWo5QVRHRHBuZ1VlUUJGeE02OFE0M1NtSU04NXl4YjNZT2xzYzJPZ3JyZ1dfeDYxR2NjNWV6WG00MHRTdXBFZ2N3LXFJMXRjM1FWYzBldmhWVF9ualNLNFU5b2M2RDF1NldqMndvZWdPcHNBdDlB?oc=5",
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQWJLaEVnYUJEN3V3SXFqWDRuQmluN05Ga2ttaEIxWkFBUGRfNXVVQWt0aFNtR1FqRC04TEVyeGRPcG1BTzcwa1dna1FEbXFCT3hDZ19ycHpWUVFWc2ZVWC1DOGE5S25pdVgwZlMwWTZlRUhLT25Ca2NtOURxMHE2TkliYjVxWUNxZXJydVVodjdMSjQ0WTZTSUV1UHlkblZvckFvRzQ2a3hKN2J0bmJWdElVd3NIUDd5SXQ0RXNvcmduOEhMRzJoU29NWEpQSGNGakpxRzlBSzgxMHYtX0xYNmJpeEJFOXJsM2EycHNEVTV0UdIB9wFBVV95cUxQX2ZOVmJPbWJBRW1QeWFkQ0ZGdEhzRS1za0hGdXowLXpaZnF3Tnd0WGF1Y3R3X3Nzc3FhYkFHSWJJUm96YzJyN2d3b0l3QzJTVWVWdWd5WmRKQTZvN1pJRG5uQWJhR28yTG1ySTlHY0JmLTFqYTIwRDZNYkRLTk1MRXJiby16MWkwOWo5QVRHRHBuZ1VlUUJGeE02OFE0M1NtSU04NXl4YjNZT2xzYzJPZ3JyZ1dfeDYxR2NjNWV6WG00MHRTdXBFZ2N3LXFJMXRjM1FWYzBldmhWVF9ualNLNFU5b2M2RDF1NldqMndvZWdPcHNBdDlB?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYnFyelQtVVFpMk5NaVZJWXBqc0lDWFBJYm9mZ1pEeFN0a1RkeTc0N1NjWko5OFVCT3FDOHVVeVdRLUVTdDhSTjlBOEg1czROR2huRF9iZkJDOTQ0elhoY3FMZkhZU2NhM3Z4U0M3cC11b0Y1Z1hXWWhjWGhUTV96QmlmSDhtUQ?oc=5"
       ]
     }
   ]

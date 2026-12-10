@@ -563,5 +563,10 @@
     "title": "Try your Google AI Ultra plan in eligible coding agents",
     "category": "New AI Features",
     "date": "2026-12-10"
+  },
+  {
+    "title": "fiendpelicanmarch/OllamaDesktop: Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+    "category": "AI Tools You Should Know",
+    "date": "2026-12-10"
   }
 ]
