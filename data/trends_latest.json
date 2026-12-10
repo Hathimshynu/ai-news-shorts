@@ -1,22 +1,26 @@
 {
-  "job_id": "2026-12-10-evening-1702",
-  "chosen": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-  "reason": "This practical official update allows users to directly analyze and work with Microsoft Office documents inside GitHub Copilot, massively boosting daily productivity.",
+  "job_id": "2026-12-10-evening-1801",
+  "chosen": "How much water and electricity does AI use?",
+  "reason": "This story breaks down the massive environmental impact of AI models and data centers with official data, giving viewers a compelling topic to watch, discuss, and share.",
   "candidates": [
     {
-      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-      "score": 19.83,
+      "title": "How much water and electricity does AI use?",
+      "score": 30.62,
       "kinds": [
+        "backlog",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVFMdnNfQzEyY0lTd254YTVHb3FXazRCOXR1eU03S0p2QVRNM3RYMVdfTXJsd1lLRk5fZ3JpUGdub2xrcnkwN3NGM2dvSEdGb0NQcU5oUmltb1BlYUx0UkdOVkp1aEFHVHdac0k0R2lZcHJkS1YtYncwMmo4dEdZcFZlbFdPUzZqcHRlX3UyV1NXREc0MGU5cHJkZWc?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeVJOWm1adDVYMzZFaFpVaDNlbFFNQlNuMUhyTWxoWm1zS2wwQm5POGZ0RVJzVy1iMnQtOXdPTlllWmpmRTlKU05TOGNYS1JMbFFQQ2RPU3dMVVJsa1I0VWc5N0JhUHJuUmtneFlOUTN1YmV3VG8tMnFLRGZwbGIzb1cyWTdPSi1NR2U5c2tZVkUzUk0tZUhXNWJvc1JlQ1oya0N0X1JDMmd4VkZMVERTYmcwZTV3VjVJTFBYdTU1Z9IBvwFBVV95cUxQeVJOWm1adDVYMzZFaFpVaDNlbFFNQlNuMUhyTWxoWm1zS2wwQm5POGZ0RVJzVy1iMnQtOXdPTlllWmpmRTlKU05TOGNYS1JMbFFQQ2RPU3dMVVJsa1I0VWc5N0JhUHJuUmtneFlOUTN1YmV3VG8tMnFLRGZwbGIzb1cyWTdPSi1NR2U5c2tZVkUzUk0tZUhXNWJvc1JlQ1oya0N0X1JDMmd4VkZMVERTYmcwZTV3VjVJTFBYdTU1Zw?oc=5"
       ]
     },
     {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "score": 22.25,
+      "score": 22.0,
       "kinds": [
         "backlog",
         "news",
@@ -30,74 +34,89 @@
       ]
     },
     {
-      "title": "How much water and electricity does AI use?",
-      "score": 27.59,
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "score": 22.88,
       "kinds": [
         "backlog",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVFMdnNfQzEyY0lTd254YTVHb3FXazRCOXR1eU03S0p2QVRNM3RYMVdfTXJsd1lLRk5fZ3JpUGdub2xrcnkwN3NGM2dvSEdGb0NQcU5oUmltb1BlYUx0UkdOVkp1aEFHVHdac0k0R2lZcHJkS1YtYncwMmo4dEdZcFZlbFdPUzZqcHRlX3UyV1NXREc0MGU5cHJkZWc?oc=5",
-        "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-      ]
-    },
-    {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "score": 20.44,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://huggingface.co/blog/qvac/transcribepsy2"
-      ]
-    },
-    {
-      "title": "Post-quantum SSH on the Hub",
-      "score": 26.38,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZ0RURjJhU05qRklDY19BWFJ0YWdWU2lyNTY2bHFCTDBhamwzQU1kcjFVaVg2elFGWWhxZ0E2WDlhd3JNZW1LY3VuLW5yTENTT0ZJZnFnU04weG0tYWR4RDhIWTduSFEzOXV4UDlZYXNiZG1qeC0xTHJWZnc1MjRFTWpmUl9FaGFfOWI2RDg2MGJ6dS1FU05fTGg2eTM5ejIwODhoQVNQSGhwa0Y0VjNVekxDZlhHRVhhN2toSGd1RDF5cmN4SEE2dERxeVFRNzMwV3hsTDNkLVdtandabkI5WGxlcXF1Vk5WTl9PUzhhRThHWnFOcDY3anFMdkE0c0U4anBPeGhiX24wTGdwX3B3QTZoV0Y3Y2NuV0hzOXZyblAwVU9WOXp3UzlkUXllNXVJZjN30gG4AkFVX3lxTFBkdG4zd2szUXo5Z3d5MjFsc1E4NVVXajZhRjF4NS1rSnQ1N2lEeHRlenNxc0hVWFRPTV8yNkJrcEc1TGx4ZzFSc0lNTmh5X1Zlb3U4WDF3dUQ0MzgyQ1FwR0s4NmhLdXNvaXppdXVQODZ5Zm1oZG0xdWVCQlJqSEtBNng0dWoyb01PWGNsUzlsVDRSZDA2cmFYUnNRWHpOTFlnbG1rdWJXQkl0dmN5Rl9JM0R0S091UXZ5UC05RVR0bDFleFBzb2ZMdVZqUkZlR0xzSGV3TVB5cnZJaktzS2pSV0ZuaExCdE1jNGxrRVNkY21aeUFnUmRySE5yOFAycDR2TU1qVnc4bzl6WUdVdzNlNnlkdTk0ZGhqREViaXNYUUN3ZnV3SUQwSnRIdjZ4ZE9QTHFQdkZWbw?oc=5",
-        "https://huggingface.co/blog/ssh-post-quantum"
-      ]
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "score": 21.13,
-      "kinds": [
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lU1pxWHRaUmJRRXFqOHVpa0V2X1piOW1WaWJGakNvRlctN2JIdE5zeTA1ZVVpc2VZR1ptTFZOS1NsbmhYRUtvSVBqNXdxN1JveFB3elpsV0hLSEFYNG9rTnlXWUNzZ1VYNW93?oc=5",
-        "https://openai.com/index/violence-interventions-in-chatgpt"
+        "https://openai.com/index/violence-interventions-in-chatgpt",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lU1pxWHRaUmJRRXFqOHVpa0V2X1piOW1WaWJGakNvRlctN2JIdE5zeTA1ZVVpc2VZR1ptTFZOS1NsbmhYRUtvSVBqNXdxN1JveFB3elpsV0hLSEFYNG9rTnlXWUNzZ1VYNW93?oc=5"
       ]
     },
     {
-      "title": "India: Bessemer leads $45m funding in fintech startup Oolka",
-      "score": 19.87,
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "score": 22.19,
       "kinds": [
         "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://huggingface.co/blog/qvac/transcribepsy2",
+        "https://huggingface.co/blog/qvac/transcribepsy2"
+      ]
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "score": 28.13,
+      "kinds": [
+        "backlog",
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZ0RURjJhU05qRklDY19BWFJ0YWdWU2lyNTY2bHFCTDBhamwzQU1kcjFVaVg2elFGWWhxZ0E2WDlhd3JNZW1LY3VuLW5yTENTT0ZJZnFnU04weG0tYWR4RDhIWTduSFEzOXV4UDlZYXNiZG1qeC0xTHJWZnc1MjRFTWpmUl9FaGFfOWI2RDg2MGJ6dS1FU05fTGg2eTM5ejIwODhoQVNQSGhwa0Y0VjNVekxDZlhHRVhhN2toSGd1RDF5cmN4SEE2dERxeVFRNzMwV3hsTDNkLVdtandabkI5WGxlcXF1Vk5WTl9PUzhhRThHWnFOcDY3anFMdkE0c0U4anBPeGhiX24wTGdwX3B3QTZoV0Y3Y2NuV0hzOXZyblAwVU9WOXp3UzlkUXllNXVJZjN30gG4AkFVX3lxTFBkdG4zd2szUXo5Z3d5MjFsc1E4NVVXajZhRjF4NS1rSnQ1N2lEeHRlenNxc0hVWFRPTV8yNkJrcEc1TGx4ZzFSc0lNTmh5X1Zlb3U4WDF3dUQ0MzgyQ1FwR0s4NmhLdXNvaXppdXVQODZ5Zm1oZG0xdWVCQlJqSEtBNng0dWoyb01PWGNsUzlsVDRSZDA2cmFYUnNRWHpOTFlnbG1rdWJXQkl0dmN5Rl9JM0R0S091UXZ5UC05RVR0bDFleFBzb2ZMdVZqUkZlR0xzSGV3TVB5cnZJaktzS2pSV0ZuaExCdE1jNGxrRVNkY21aeUFnUmRySE5yOFAycDR2TU1qVnc4bzl6WUdVdzNlNnlkdTk0ZGhqREViaXNYUUN3ZnV3SUQwSnRIdjZ4ZE9QTHFQdkZWbw?oc=5",
+        "https://huggingface.co/blog/ssh-post-quantum",
+        "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZ0RURjJhU05qRklDY19BWFJ0YWdWU2lyNTY2bHFCTDBhamwzQU1kcjFVaVg2elFGWWhxZ0E2WDlhd3JNZW1LY3VuLW5yTENTT0ZJZnFnU04weG0tYWR4RDhIWTduSFEzOXV4UDlZYXNiZG1qeC0xTHJWZnc1MjRFTWpmUl9FaGFfOWI2RDg2MGJ6dS1FU05fTGg2eTM5ejIwODhoQVNQSGhwa0Y0VjNVekxDZlhHRVhhN2toSGd1RDF5cmN4SEE2dERxeVFRNzMwV3hsTDNkLVdtandabkI5WGxlcXF1Vk5WTl9PUzhhRThHWnFOcDY3anFMdkE0c0U4anBPeGhiX24wTGdwX3B3QTZoV0Y3Y2NuV0hzOXZyblAwVU9WOXp3UzlkUXllNXVJZjN30gG4AkFVX3lxTFBkdG4zd2szUXo5Z3d5MjFsc1E4NVVXajZhRjF4NS1rSnQ1N2lEeHRlenNxc0hVWFRPTV8yNkJrcEc1TGx4ZzFSc0lNTmh5X1Zlb3U4WDF3dUQ0MzgyQ1FwR0s4NmhLdXNvaXppdXVQODZ5Zm1oZG0xdWVCQlJqSEtBNng0dWoyb01PWGNsUzlsVDRSZDA2cmFYUnNRWHpOTFlnbG1rdWJXQkl0dmN5Rl9JM0R0S091UXZ5UC05RVR0bDFleFBzb2ZMdVZqUkZlR0xzSGV3TVB5cnZJaktzS2pSV0ZuaExCdE1jNGxrRVNkY21aeUFnUmRySE5yOFAycDR2TU1qVnc4bzl6WUdVdzNlNnlkdTk0ZGhqREViaXNYUUN3ZnV3SUQwSnRIdjZ4ZE9QTHFQdkZWbw?oc=5"
+      ]
+    },
+    {
+      "title": "Ampcus Cyber to Host National Dialogue on AI Governance, Cybersecurity, and Digital Trust at GRC India AI Conclave 2026",
+      "score": 23.23,
+      "kinds": [
+        "launch",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lT3ZBaEdWQXNVWW1CXzdIcUVfcHhuNmh2RWVZQWFCSy14NGNWMFRMU3BlZUpfQ1VTWUk0bXFRNFRiOW40TERUMkFQMTZvSFZTM2dmN3pra1Z4Y0g5RHRXZVRWSFZjcnFFb1A0S2JkcW5Ga1JyZk8w?oc=5",
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV2E2d1dvX3VscjdrcU9CLVVNRkpacWhfNDBrLWJLX0o0N0dhRWx2eVZobm9uZmJMcFZldTlGQXZhWjB0bktJUGlucnJhelhtYkJLaEZqVF80LUh0SFNueFRqWm41UG5KWWF4NFhBM3dfVzRUMmhVMklseWRrSk9aRnRNOE1tbmRoYUNJQmlGd0lCZTE3R2x5bUp3RkV2LW0wMEdZUUFoOEtuclB2UENIMFloMGZlMXlSbTAzdDF6cXFwMnFjWUtsR0dFMV9LdmNWYUHSAdcBQVVfeXFMTnoxWXN0a2s0cnYydXFRcm1MWnNjZmVNQXQwOElnR2h4Y1ZsRlVyeTZQNUpMTF9TWGkzYURiQVlQeE9kX3dkMXRQSXFjRXBza1gzRjJFV3lCM1pCc3NQeHZXRGZpNWhtZEV5TThVS3BrZ2RvYzlQV0hnRVB0ak5fazN4LVNxZkhHTGdnN2R3ODlQMTdhYm4xbUJvQk5UTk5HYkZQbGhWcjJjNlNjYVRoUjRBbFNSbjJ5U05iWjlKU0hVNThDYjZWa1VCcmI2T01EVFZHX3p5SXc?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lT3ZBaEdWQXNVWW1CXzdIcUVfcHhuNmh2RWVZQWFCSy14NGNWMFRMU3BlZUpfQ1VTWUk0bXFRNFRiOW40TERUMkFQMTZvSFZTM2dmN3pra1Z4Y0g5RHRXZVRWSFZjcnFFb1A0S2JkcW5Ga1JyZk8w?oc=5"
+        "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVHBFcnNZT2hpRTNVS2FwQnhXLXVkVDc2YmZ2ekx5SmFORlVFVHBMcUE5ZVNNMjkyd2ZzTGlVT0ZXREl2QnoteUNWT215Y24wajRtN0xoZ2ltM3EyUlpXR0YyT3VrX2poQ2h4MHpPUVRaS0loMnU4ZkFwSWZWMnhKMzhHX3Q0RFFoSzJtemV2Y29PQmJnNFNpMTNrUWQ5b2JJQW1NSTZHTmhLR1FDUDg5SDRqeDY4YWpTVTN2TGcwWU9fUTd6MlZKZC1YeU1sRFNUOGI3cHlXUjI2YUc3OVhhb0F0ZlhiMS1XLWFFSVJjc1BkQ1JwVHlmWU5zcDI1WDcwN2pOaS1B0gGGAkFVX3lxTFBUcEVyc1lPaGlFM1VLYXBCeFctdWRUNzZiZnZ6THlKYU5GVUVUcExxQTllU00yOTJ3ZnNMaVVPRldESXZCei15Q1ZPbXljbjBqNG03TGhnaW0zcTJSWldHRjJPdWtfamhDaHgwek9RVFpLSWgydThmQXBJZlYyeEozOEdfdDREUWhLMm16ZXZjb09CYmc0U2kxM2tRZDlvYklBbU1JNkdOaEtHUUNQODlINGp4NjhhalNVM3ZMZzBZT19RN3oyVkpkLVh5TWxEU1Q4YjdweVdSMjZhRzc5WGFvQXRmWGIxLVctYUVJUmNzUGRDUnBUeWZZTnNwMjVYNzA3ak5pLUE?oc=5",
+        "https://www.producthunt.com/products/arena-5"
+      ]
+    },
+    {
+      "title": "India Cybersecurity Services Projected to Hit $26.65B in FY2027 After 24.8% FY18–FY25 CAGR",
+      "score": 19.74,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkRWYVlTYm9scGpEYUVYZ19URllwdG1naGZjVzNWUk8tTlRMUXVZV3pwSzFFZWlUM1ZXUVVrTm9rbkRpcndNenJ6Q2NXd3NXUXBVZ0ZvODNHZGlRVUZDdHBrRzBiN0ZyeDNwb2VmdXlBV3NHNGdaWVpkek5HdnZ6aWMtZmI5bVMxajlRVnRtQlFjZDFIRGdZLXlhRnVKN1QxMEJfNWNvdklRQ3VlcVBLeFJfWGE1UjJCMHlSMGZRbDJ6Zw?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4Wlp4cW9yblVGLXprSnQyRHBPd3F2NXM3bHlyZmQ4WUFHcGdxWGZIM2h6UllRd3BlYXMtaWVuSW80Q0d2aUNYT0lVN3RadlgxRUw3aDVabUZ1ZnVXSE5BTHAyYVN5U3JlNkJEYWc2MXVuVWdL?oc=5"
+      ]
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+      "score": 23.9,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkthZURpWnoxdzgtX0YyLWwtS29nQlFHYzlZdDczajloQk5ac3Awa1JJck9ZUURqb1YwUG9lMUZzbHJUUGFPeHVSSDJ0TWNYRXNPRno3aEZiRWJ2QU9ZZl9qNFVIaEJ4LXB6M2pCNWZjNmJJekY2ZjZlUVNsR3lGU3lDRGJhSXJXS0xrTE12aDRwbmc4SDhYcW1hdGpla3PSAaQBQVVfeXFMTnNxdGg4T1BkSW81N3BneFlEY19yemVTNjN4ZXRJajlEaFNLbEk5eTNETjZzbzJPaHV1SDRtek1lNk94eWJDRHFtSWJVRTlKRHFMVGVDaDZvMHF2UHNpcHRwMzMyN3plN3AzaUF5d2d2bDV0M2RycU5zTkdwV2k4NWJhQXpHUlRhOXpINWE3cmoxcHUxc0hUTkxQdkNWQkQ3Mk9oaFc?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1STk5LV0V0RW4tZ0FDRDZ2dDRkRjVfbV9hbGpfNGF4RzdwZzRxZEFWeEo5aC1wVFpPbUlMSzh3S1o1VTlFY0tLZ3dHN0VIdzdTdXkyQVk3S0I5TjdLZ1U2SFN3Vjh1bHF0MUJpeGxDZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPN1djbjlJR0JFYmpaS2NJMF9kR3FPaDB3S0g3SXk4WEdxZk4wMm91OGkwU25VSnJfMnl1NVQxWXpMZGdXZ20tQ0E3emZxRlVKd0FCX2tncl9TUlpqWDJYTG9tcnItU2VHamRWZFlRamh6Q0JhSDRCY1Nkc1RUOXdYbFRRNWhvRFBJUEN1X2dRemtieVhsemlkZ0tEZTBPRWlmWGtiVXNfWXFhWGtaZnRWUlp6MVRDbjdTUHVWRVpHbjNYbWFmVENJZjh1OEIyOFhXekliNm1Ub3JXZkdiZlJSMS1pTHRvLXdNaEpkVGM5RQ?oc=5"
       ]
     },
     {
       "title": "Motorola Signature 27 launches in India at ₹1,34,999 with a 200MP zoom camera",
-      "score": 29.29,
+      "score": 25.04,
       "kinds": [
         "backlog",
         "news"
@@ -110,48 +129,34 @@
       ]
     },
     {
-      "title": "Motorola Signature 27 Launched in India: Price, Specs",
-      "score": 21.94,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcjBtRVh5a3Z6UGloZnU0alVDeGI3ZTdRdmU0bE9qcWxDemVKY1FscFZYbnFqZFhkTWYtSVg5MkdsY3F6MnFTRTRwTEo4aVgtS21zZ3hoSUlYS0Vlb0taRDF2bjFYLVlZT2lRRHQ0bDA1X0gzQXV6TjIyd1JiNTZCZWVhb1dNODVTb0UzQS1lZVRVcnJtUXlZaHVoXzMyNk9zTmFoSVE1TTNGczJ0Q0VkUUN1Q3Z4emFRQVhtaw?oc=5",
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVJmUUo5c2pMNGdCS2xSbS1OQ25fY1dYWjlKZ3ZsLWJJeDVlcDhzVEhTak5PMmlMZDEtWWRJX2dsanhCUU9Pdms2YjBoeEx2STRsWmhRRXFac1gzRW5vb01WV04tekpQX0E5TEE3QldxS1dvWlAtUkhQWTJnZUh4azM4cG43R1hNOFdYeDJ3ZFBVZkRKamUxZlVZaUZTVzh4YVBUNUlHbTd3SVpDZWl6ZWxWSzRIQnJqZ2FDX0d3SEpRQ3FlRG5QX0QxeWs2SzdzWHc?oc=5",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zQ1p1bWY2cVRIYUduTVJRRE9QYWFvZTY3TXFZZWRQYk1heVBrRy1BNmRyelZzOGQ4NWNEdHNwcTg4ZnZSaW9CYnVld0NhdXc1eXk2bF8tRFluLVdvS29Qc2pzb256S2F2SXlGOEhGaw?oc=5"
-      ]
-    },
-    {
       "title": "Lava Bold N4 Pro & Bold N4 5G Launched in India: Price",
-      "score": 26.75,
+      "score": 23.67,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXJPMU1KMmxFTHhNMG8tS1pxWEYtcEJ1YzRZZnNOMlZDZjZUMVJEOTVUTE5SUjQ1SWNRM3RvY1p3ZmtTdW5yWDJzR25rOXNja0p4ZU53UzZZbnowRV9SVkp2MklxWlYzQ0JUOFZoUHV0bnAwVjJydUg4Vnhoc01EbWJmbEtRSFVyRnRqYS16YTBfVF9LZlJCNTdKejFwdTRGVUgxSGRoUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQTFfblQ2REU4aHpxcHVfREVqdE03eDJkVS0zeml4c014ekttanhVZjhHOEJ6c2JpblphSzQ5am1aNWtPSGlvNDBZaVFRZE95eTlKSzB3SHZJV2hrWG5WaXRMaVZUWjJZRS04OU5MZjNJS3dXRmF0UnZqc3ZhSUxHSW9NU3I2dHRWa3BUNlVFU1dvVFZ3Y0tQV1JVeXRnajdobW9sbUVZbFdNY3ltbkwxeDNpVTREUWNWSGN1UHA5aGhaVW0yVm91SkdXalBxQXF1VG13T0dDNWZHMVV5b0NrRHNQd2hjbzNLejZDMWJ2MElpRTI1UzZ3SjN5ZkdrUWhlNnAw?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZHhjMG1SOVE2R1VERE82MlBHUmd3bU9oallQUDAxVlJoUDlFbVpaYnpjZjMxRzlMb0lKSW1jMkdBUEpxbWdYQXdiYVN2QnU5WFR4emlWNTNjZkhTcWhGVzdCOVVvNDM3M3Z6bk4yTFJrNDN0TDg0aFNoanhZTDJlcXl3eTRCRlNpenFHejhLaWhKdWRidG5zdElsYWNOVmRUbmdOTWxpT2V3cFJqeTZuSFF6SlVaQdIBuwFBVV95cUxQeDBJeVpaVjUzWWJNU0pNM0QwQ3V3eVZJSXFGRkFld3k3bjhIUEhER25xdXNSSWJ1amlOWUZobDgxaXVqc0FIUlBsTl8ya1dmUVJ3VHpOZ05NQ3lRcTVSeFc0MmJ6SG1pMU1qOUYtTWhxVHloeVh6cms1RmRjTXVUMTRsZUU5TGV0YWZCOWR0YTB5S0VCR1NFTnVhS1BEcE0tQ1dkcmMtRFJObHRpUnRSeFd2V3FOUkV0bjhz?oc=5"
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPclg4ZXctNHppQ1NrUjlteEJtQkpVYktMdjhNWnAtZ3lWNlk2SEVPSWVMRldSVGx5UHQzYmhmdUhobS0wbkcxejlkOHZxMkJTU3gtclo2REo5YVlIVnB5M3JDVHBPYU1laXRsbUxOU0FGYUNnQUs4dEljZDU4bFJtUjZ1NmpNTlZBTnRTalFZbkt1SXM3MC1aQkZIaG5UQ1I3YzBuaVNGYjVBQnVLT05ZRGZDZUVDbE85RzdrWEY5WDRjQWUwU04yNnlBR1c2LUN2d3luQ0tpX1V2YmM0VUlKV9IB5gFBVV95cUxPTEFiUEdOSGdHQ2pPZlhlbDlHSk9qQVpqeHQ2S1ZVTkE1MjYyTEVnUnVTRG43R3NBaEZPZGh5SW0zSzFzNGNEbFNPTWR3X2p0LS1RRkZxN3JISFQyWGJaVklxVFpSSllKVXBYdHV4WUtVaFI3UjhtQ18tUTRCRWRmVzBUcW1LdHhpdjJIVHVCQVdfQTF4YmloZEVzLWpWRUdGek42WG0wcXY1VEFNejF2X083b2FDeDU3aUJBQnBiZjhSRHFlTWctd3ZQT3pxWTNkV2k5S1I4TldUWUZ6Sl9MYVdCckd2dw?oc=5",
+        "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQTFfblQ2REU4aHpxcHVfREVqdE03eDJkVS0zeml4c014ekttanhVZjhHOEJ6c2JpblphSzQ5am1aNWtPSGlvNDBZaVFRZE95eTlKSzB3SHZJV2hrWG5WaXRMaVZUWjJZRS04OU5MZjNJS3dXRmF0UnZqc3ZhSUxHSW9NU3I2dHRWa3BUNlVFU1dvVFZ3Y0tQV1JVeXRnajdobW9sbUVZbFdNY3ltbkwxeDNpVTREUWNWSGN1UHA5aGhaVW0yVm91SkdXalBxQXF1VG13T0dDNWZHMVV5b0NrRHNQd2hjbzNLejZDMWJ2MElpRTI1UzZ3SjN5ZkdrUWhlNnAw?oc=5"
       ]
     },
     {
       "title": "Xiaomi 18 Pro confirmed to launch in India on January 7, 2027",
-      "score": 21.66,
+      "score": 23.42,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMib0FVX3lxTE52cVd1RTJ2ZkthaXBUNjI2SG5vZnpsUjZGMC1OUTJ0UjRmcmkySU9GbER5UE5peEV4N1VORDhVM3ZCWW9MMVY1WlNRb0lKMk9HM281WTVWWmdTMlR6S2VQa1lwMklrY3dXTWNfM2pKZ9IBdEFVX3lxTFAxeDdqZ2tMYUZrLUNsTUt1YjlvTzR4WXEwSXRmLUc2V0ljRTR3Mnp6dkxGQ2o4dWQ2NWJReDZucnRIX3NaZFNKeWRhdkg1c2szdjFSQ3RkeFpYb0dHeTFiMjduR3VReDVKVWYtZldQTUZSRENy?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1RacUVlSHZrSmhUVlQ1VU52Z0tndEFDX0FWMzNqT0FjV1dxdGJla0N5LUpNTHdJSUR1VHd3em01b0t1NURqSjlzLU05ZnNFMlQtNThQWWp1LWVoRmhFTndzdkMxc1VHSUo0U1lhY0VsYWM3aHdSN3BTODl3WTNCOVotX0xidG55cjZ3TS1YY2M3X21PVHIzdmVURHhEUGp5TklMdXlsT28?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNYUZPZHBQRktmd041enBKSzRSYUpMcWs2QWZxRDdhUkdoUEhDc3VqTl81M2drNnV0aEV1MHZPWmVJcFpkWkZRSkppNjBMMVZLQ3c5ZUIzSUhZYUU3TXA4ZHVwWDJ6TG5PLVUzWjVNbmQ1NXVNRVg0ZU1VdlB1VkxfbW01Qm5kVkRPSWlmLWs0cUxzeTF6dlYybWJXZlI0LXZMTkFEZkJuZTVCNlY1S3dzTHVjS29sdjhEWjBnbGtkUjFER2pHTWhxSldScml5YzVIQmJXamtydl9tZVUxb1Iwak0wU0Y4aWdOT2x1YUQ4U0RRR0xRQ2FEclI3TEd5NERKbGs0MnVwYkxoUnlrcVJOXzY3WFBqTk4yLXF0eXI4dmd5MUc4ZHd6Rg?oc=5"
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6ckF2YVhxRnRFNVNKcjQwV1FOSV9jdm1BSWhIbDQzVmVZaTJGQmx0V0t1Rzc3ekF3T3NMNnEwTm5wNENkb2xmM2VMcHFmWmZieFZSY3VvOWZlYmczNC0xME5rSGdORHpveDFKcUNNOFFUNnlBM2Ytb3h1NWxSWUXSAYQBQVVfeXFMT2RDZDBfazlEcGM5NnBfOUtkcVZUOHhCdmtJR2tWaWN5TGlBMEowSFZmTkxXaXVCeWF0N0dCNGY2NVdhZWJtaFVnM0Q0RmZuQ3AwQ1R3Q0ZkdlB2d080LVEtTmUyRTRpZHR6R0E1alg0anNOUXNxUm5qUlVRY0pKT3hkRDZH?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1RacUVlSHZrSmhUVlQ1VU52Z0tndEFDX0FWMzNqT0FjV1dxdGJla0N5LUpNTHdJSUR1VHd3em01b0t1NURqSjlzLU05ZnNFMlQtNThQWWp1LWVoRmhFTndzdkMxc1VHSUo0U1lhY0VsYWM3aHdSN3BTODl3WTNCOVotX0xidG55cjZ3TS1YY2M3X21PVHIzdmVURHhEUGp5TklMdXlsT28?oc=5"
       ]
     },
     {
       "title": "ISRO’s progress a matter of national pride: Karnataka High Court upholds land acquisition for Devanahalli campus",
-      "score": 23.62,
+      "score": 23.37,
       "kinds": [
         "news"
       ],
