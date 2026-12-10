@@ -1,165 +1,164 @@
 {
-  "job_id": "2026-12-09-evening-1802",
-  "chosen": "OpenAI gives ChatGPT dots their own email with Dotmail",
-  "reason": "OpenAI giving ChatGPT agents their own email capabilities through Dotmail unlocks powerful new automation possibilities for everyday workflows.",
+  "job_id": "2026-12-10-morning-0710",
+  "chosen": "Try your Google AI Ultra plan in eligible coding agents",
+  "reason": "Developers and tech enthusiasts can now directly connect their Google AI Ultra plan with popular coding agents, unlocking powerful model access inside their daily development workflows.",
   "candidates": [
     {
-      "title": "OpenAI gives ChatGPT dots their own email with Dotmail",
-      "score": 19.49,
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "score": 37.11,
       "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXZTY0pqOVQtLXF3T0oxSEoxRXhXTWRYQVNqZEM2eTJhODN4bThmdDVOZ1RqdGlYdWpKT3lsMDFZV0hsNDlvWGZiOVY3aUdlZjVtdy1DTi1uNXlicmliVEJQbTRTaFB4UXlOekF5TTVkanlZeUlOd1dBVUZnZmZaRFJuQ3plT2NxMzkwYTZ4VQ?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSmtRcjJYOU5NbXFRN1hSek9ITkYxd0FtSVRHX1MzS2ZaMVJIcUhJa2VKWUdqeWo5MHNIeGFDUGR4OGJ5MEt5Vm03UVR2VlR5NFNUeFhMaHdsWndWbjZPWTVYcjV6azhLTGpfV3FSczFwNi1ZVzlra3NudkVmNzVhRkJwdTJHUVViM1U1VmE5VnhrYmFHRmJLbV9RN3diU1A4QXJMUlhud0FrLWxNZ1pKNS0xbkJUVy1XdngtMdIBvAFBVV95cUxNSmtRcjJYOU5NbXFRN1hSek9ITkYxd0FtSVRHX1MzS2ZaMVJIcUhJa2VKWUdqeWo5MHNIeGFDUGR4OGJ5MEt5Vm03UVR2VlR5NFNUeFhMaHdsWndWbjZPWTVYcjV6azhLTGpfV3FSczFwNi1ZVzlra3NudkVmNzVhRkJwdTJHUVViM1U1VmE5VnhrYmFHRmJLbV9RN3diU1A4QXJMUlhud0FrLWxNZ1pKNS0xbkJUVy1XdngtMQ?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE15bWpDNE9tVHFMYzJXRUk0cjdOZUdRYUZpWXktQks4ZV9oOE5YZTg5RVhMaTdvaC1URzFkX1lJQ1ZTdjBGUjU5S3o4TGNndjcwTDVFdVowNFBRR2FwcTc0d1VQVjFCejF4UFlycXhIc0NGMTliVWo0?oc=5"
-      ]
-    },
-    {
-      "title": "RBI Proposes SETU Framework to Prepare Financial Sector for Quantum Era",
-      "score": 21.63,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjVGWXR1LUNWb3BnWmE2TVRISlVnbVZONG4zZEs0Mk1SZnZndVdfaFoxRmZJdkVpQVdCNVRCMmRWUTBjbE9QZ1lneDl5YkNocUU0azJJb1JGbEl4c19ERmxvZmZfUVNpLXJWYnRKVlp0Q3B1XzJWYlMxYUh5dkxzNkFucDJMbFhHd0ZTcmtpT2NqREN3SmpnQXNPVG1uWjVyWWVsWklFOWIwNzZRX2c?oc=5",
-        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkNTbjlIU3RwQ2VEaU1UTGJBcUpqRDJnRm9RZTBDRzVaQzd0OUlfNDUyLVNCaUlXT0ZMclNFSW1IelBxRFBsNEZXYVBVQTBEVm52NzhpQWZjekJMVlhhYS1qRGVuMlB5dXQzcXY1QkROeWZ2SnVkdTdGdUs4dGV0YlA3WTM0RmdWekk1VWRlYTRoNjIxbldNMXFQTTJ5WFpFU0lwMUdXS3hwdkFEbzZNMWNnY0ZDT1drV1hZdDhVRVNGbTIzdVdPOG1ueXBEZlhha0QxTVdEamhOUTZBQzBiVFl5ekltcUNCaHItTk9R0gHuAUFVX3lxTE9WQ1NuOUhTdHBDZURpTVRMYkFxSmpEMmdGb1FlMENHNVpDN3Q5SV80NTItU0JpSVdPRkxyU0VJbUh6UHFEUGw0RldhUFVBMERWbnY3OGlBZmN6QkxWWGFhLWpEZW4yUHl1dDNxdjVCRE55ZnZKdWR1N0Z1Szh0ZXRiUDdZMzRGZ1Z6STVVZGVhNGg2MjFuV00xcVBNMnlYWkVTSXAxR1dLeHB2QURvNk0xY2djRkNPV2tXWFl0OFVFU0ZtMjN1V084bW55cERmWGFrRDFNV0RqaE5RNkFDMGJUWXl6SW1xQ0Joci1OT1E?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjVGWXR1LUNWb3BnWmE2TVRISlVnbVZONG4zZEs0Mk1SZnZndVdfaFoxRmZJdkVpQVdCNVRCMmRWUTBjbE9QZ1lneDl5YkNocUU0azJJb1JGbEl4c19ERmxvZmZfUVNpLXJWYnRKVlp0Q3B1XzJWYlMxYUh5dkxzNkFucDJMbFhHd0ZTcmtpT2NqREN3SmpnQXNPVG1uWjVyWWVsWklFOWIwNzZRX2c?oc=5"
-      ]
-    },
-    {
-      "title": "EY launches Techathon 7.0, challenging students to build voice-first AI solutions for India",
-      "score": 19.8,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOV9WT2VETUNlNXRFcWRGeVBDYnVvUjl2QUxRUjZfTVhwc3RrbXlVVXFjdk1iWHV5VWtQRmsyVzVfSW5TWlR4cllkUDQxX1FaRWlWN0tTSGlhTzU1QUp1b2gxRWlORndJazlaWUxXOVlKRlkxWHhWUTRZWmNsWG9WQmlLYk1GRXFOZFE5c1dIdER1S2xBVG0zTER4VWhrNFZWSTREbFBFNUFETTF3VWZrZnZwQW5rOVhaUXgwemk0THBuXzQtaWd6V3NR?oc=5",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQU9tVU9HWGtCZzJHd2JXVF8tdU5NUEhlanUzMjZLSERYaEVaTXdwakpGVHMyNkFfZUstY0dPdnE1T3V4WUdqRE9IUmNIVkowbzlzby1pMk5tdnhfbUxUSXdaTkFWanlxT1dqT0V5ME9BYVoxWWNRS3BlSzlZcjhaVElwbzZ6VVNQUTVrZzJmcFlxcHZBMWZSZm85MUpRT2k0?oc=5"
-      ]
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "score": 21.11,
-      "kinds": [
-        "backlog",
+        "community",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySmZROU51czE2VnEtQWp4R0lZNE56bFpvQ01jY0lxellsdURGQUNVY2xVWXBPWXoxN195QlZyTjBxdHlzZ3UwQ2JTTVVSdlF0eFZZSmdTNmFreGh5VHdJZTE0Q09kQV9IMHc?oc=5",
-        "https://openai.com/index/millennium-expands-openai-access",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySmZROU51czE2VnEtQWp4R0lZNE56bFpvQ01jY0lxellsdURGQUNVY2xVWXBPWXoxN195QlZyTjBxdHlzZ3UwQ2JTTVVSdlF0eFZZSmdTNmFreGh5VHdJZTE0Q09kQV9IMHc?oc=5"
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTYyNWlPQVR6ZTV6TmJVb3JnclJqb3dpR2c5ZjdTSm9fck1iNExYd01GT0YtVGNoWjhIMkxyaWw3RVpuWG5QVzhWX0hIN2NJTGVhc2J4VC1nMjdseUd3bkt4SlRGQklsOXlnVWFjVnZTRGZrTmxlaTFBVDF3R2FaUXprMFJKc0g1WUxBUldENU1BcG9uUVVaNFdiZGo4UFpWYWtqZ1BCZDE?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTFBiX0VVMklxTzZKUWpuWEZFTzNjNUswcDFiWlgtRERFNXlRTGlnTWtOYU1iMmxUTHdma3dhQlJIME9QR0o0LTVVc0tPb1pMX2RaX0RIQl9UY1NUNTRMN1VuRkRpejBxOTdsdXpQRkhQcFNmUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFhUNV9BbWFZc1VpMTBVTEllUUJTbDFUM01BVnAxdWVrNDlZQVFvcDBXckFmUnZSbE9JUXFSQ3d3bTdjUUNTeVU5b2xFemJHV2doVUhkT25CRzVYX1FGaGFjMHlpZ2pPQTB1b0ZCUFhXejZBeEtBQWxOemZQZ3hFalJOOUN3LW9pTDctZg?oc=5"
       ]
     },
     {
-      "title": "Shravin Bharti Mittal's Unbound closes $200 mn Fund III to invest in AI, fintech firms in India, US",
-      "score": 21.6,
+      "title": "fiendpelicanmarch/OllamaDesktop: Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+      "score": 21.33,
       "kinds": [
-        "backlog",
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaU5VcS0xTmFVS2JBZk1razJ1X3AtenhCNW5jcnlSU3p0Y00yYVFEY2xLOFN5Z01scFNaZkRIWXp2djRWNkdKcjFMamx2NnVOTnh6Yzc1anNQVDFxOHdRZkowaG1sNXlpY1JQNWlXNGh0N29sT2N1YjZibHZQWVJ5UFc1NURnRl8yS2JPUW5zYjFtTjlobTJfTGk2Z3RMbzZRUE1SQ0N1cGVLMll3enRmUWV6dUNBTUxZYkRwcEcwb2diY3puc0dXR3Rta2F6QlNhdmJKdy13OHhmS1psN1B3Uk5UdjdsM1dMWTVjVXZZWkx4UdIB9wFBVV95cUxNTnd6eWlwclBMMmxfaGhsUE9iUEt2Sm9qR3VfSXBkNWMyLVJuRkZGeDd6d0JSRThKREQtbXNucTB1d0E3Z0FOYUlTQjZ1QUd1N2trWjI4aEVIRW96bGI4OXRPQkJVMWVYV0lvdUduLV9WTGpKQjJJVTJWR2ptYVFDRXVhZVR6M0UwRXhnUkRjcUZVaGlFMmtIWVplaGxzZEpwMTE2cTI2OTluTVg1VTJzTXMydFd2UFh0ZVVzNlF1cGV4ZGZGU1R4NzVQN2dLcEJQbHVoYy1tZngtd1ZJZmd6X05zcVJXS1hWVU52U204WHZ4ZXNzaV9B?oc=5",
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN19BRE45QkRVQVlYSjlpSGJIR2d5djI1S1Bpa2hxSEYzcDkwQjNYZlhRQXFlU2RDS2ZCMENkUEltTW16d0gyQnMtM2lIOXBDcDZmcHlxV3Zfengxc29zbnFOT3R2Nkh2enA2bm5oR2EtcFNObzdyOS1Od3ZlTzNnQWkwc1VqeXg2RnBqUjdUWTd4ZS1RUk4wUDN1RFNUeEVRamVURmV5Z0JHc1k1aF9PMXFrbFRUY2VPMkpPbFVnR2gxZVJ3dFRtS3ByTGl4S1V6QlNuUUpIb3pLOWRm0gHcAUFVX3lxTE03X0FETjlCRFVBWVhKOWlIYkhHZ3l2MjVLUGlraHFIRjNwOTBCM1hmWFFBcWVTZENLZkIwQ2RQSW1NbXp3SDJCcy0zaUg5cENwNmZweXFXdl96eDFzb3NucU5PdHY2SHZ6cDZubmhHYS1wU05vN3I5LU53dmVPM2dBaTBzVWp5eDZGcGpSN1RZN3hlLVFSTjBQM3VEU1R4RVFqZVRGZXlnQkdzWTVoX08xcWtsVFRjZU8ySk9sVWdHaDFlUnd0VG1LcHJMaXhLVXpCU25RSkhveks5ZGY?oc=5",
-        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaU5VcS0xTmFVS2JBZk1razJ1X3AtenhCNW5jcnlSU3p0Y00yYVFEY2xLOFN5Z01scFNaZkRIWXp2djRWNkdKcjFMamx2NnVOTnh6Yzc1anNQVDFxOHdRZkowaG1sNXlpY1JQNWlXNGh0N29sT2N1YjZibHZQWVJ5UFc1NURnRl8yS2JPUW5zYjFtTjlobTJfTGk2Z3RMbzZRUE1SQ0N1cGVLMll3enRmUWV6dUNBTUxZYkRwcEcwb2diY3puc0dXR3Rta2F6QlNhdmJKdy13OHhmS1psN1B3Uk5UdjdsM1dMWTVjVXZZWkx4UdIB9wFBVV95cUxNTnd6eWlwclBMMmxfaGhsUE9iUEt2Sm9qR3VfSXBkNWMyLVJuRkZGeDd6d0JSRThKREQtbXNucTB1d0E3Z0FOYUlTQjZ1QUd1N2trWjI4aEVIRW96bGI4OXRPQkJVMWVYV0lvdUduLV9WTGpKQjJJVTJWR2ptYVFDRXVhZVR6M0UwRXhnUkRjcUZVaGlFMmtIWVplaGxzZEpwMTE2cTI2OTluTVg1VTJzTXMydFd2UFh0ZVVzNlF1cGV4ZGZGU1R4NzVQN2dLcEJQbHVoYy1tZngtd1ZJZmd6X05zcVJXS1hWVU52U204WHZ4ZXNzaV9B?oc=5"
+        "https://github.com/fiendpelicanmarch/OllamaDesktop"
       ]
     },
     {
-      "title": "'Indian Navy focusing on rapid adoption of AI, emerging technologies': Navy Chief",
-      "score": 19.46,
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "score": 22.72,
       "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkdHVE04VFM4WmZUQllXdWdPQ1Z3RHUzZDVOaFFlZzd4YnJ5bUFzNGd0dFRSeVVhYTk1NTNUM2pJS3R6Q3owbTRCRjQ2T1c0aExFS1k2T2NFTVZub21QdnVVRU8wWFhHVUgweTYya0FyNTNSTzFFcV9WS1JlSC1CYXFFQWI3VUtpVVhBLWpscU5TdmlMdy1feGNTbng1MVBtbl9yRXJ0WXBteUF5Y09ibHlzUXkxQWFZc2VaQUpVTHJxN0UyMF9N0gHUAUFVX3lxTE94RVFrWFRYbS1tM3FRWVo5YlM4VWxMcHM3b0dsLUNLS2lSa2FqQ2UwSXBHajY4cVIzSDJiQ3JLSVhLcTVYVWVIbVFreGtzMlJpTlZwb2VPZzNRbWdjY0hYSFcxZzZLbWN2QjJfRXU5a1RXLTVmVk45Y1ZNQm13TFFjLVBjWWhjY0hzZG9rZ19rbU1lT002R3ZKd210ZEVWaFdFYVpPZFZkYjNOU2F1SzYyalQ3N0x2RmNZallXMlk3cjB0MzFKWGlnb1hTMHpKZFNmbE56?oc=5",
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkdHVE04VFM4WmZUQllXdWdPQ1Z3RHUzZDVOaFFlZzd4YnJ5bUFzNGd0dFRSeVVhYTk1NTNUM2pJS3R6Q3owbTRCRjQ2T1c0aExFS1k2T2NFTVZub21QdnVVRU8wWFhHVUgweTYya0FyNTNSTzFFcV9WS1JlSC1CYXFFQWI3VUtpVVhBLWpscU5TdmlMdy1feGNTbng1MVBtbl9yRXJ0WXBteUF5Y09ibHlzUXkxQWFZc2VaQUpVTHJxN0UyMF9N0gHUAUFVX3lxTE94RVFrWFRYbS1tM3FRWVo5YlM4VWxMcHM3b0dsLUNLS2lSa2FqQ2UwSXBHajY4cVIzSDJiQ3JLSVhLcTVYVWVIbVFreGtzMlJpTlZwb2VPZzNRbWdjY0hYSFcxZzZLbWN2QjJfRXU5a1RXLTVmVk45Y1ZNQm13TFFjLVBjWWhjY0hzZG9rZ19rbU1lT002R3ZKd210ZEVWaFdFYVpPZFZkYjNOU2F1SzYyalQ3N0x2RmNZallXMlk3cjB0MzFKWGlnb1hTMHpKZFNmbE56?oc=5"
-      ]
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "score": 20.99,
-      "kinds": [
-        "backlog",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://openai.com/index/vulnerability-response-with-ai",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vQWUwZTd2Y2s2VnB0QXRLZHRwdlpuSnozQ0QtQWpITnlEMVc5MDh5bkRnd1UxSk96Y2U4MnY4VWhjVkJtay13b19OWWx3bkl1OHRkbkduTWotOWhzMzZaTTdWZFRLVzQ?oc=5"
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BVVN5MFNJMHVscndtV1JyYXVXZDZvdHZGczFoRmNMSGV3UzhwbEk2Z2hCeUlPOTZGMFZiV3FxOWlsMGZqMzlGaU1HTmVTcnI0SlVSbVltWU1UUG0zVlZkYUNMUzZpWGRtNG1OMnRQTQ?oc=5",
+        "https://openai.com/index/mazda-openai-automotive-design-astra"
       ]
     },
     {
-      "title": "Motorola Signature 27 launched in India - GSMArena.com news",
-      "score": 29.83,
+      "title": "JPMorgan creates AI lab to develop foundation models for financial markets",
+      "score": 19.58,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTFg3ZENWWi1Nak9aVnJXRGNXR0JOZU1Ha1B1aXFTOUd1WENrVy1uWXY2dFFVYzZRTkw4UEtEc1VoSzJGWTFkSGJCMVRGSFItVDgyVFNGc1VqZHRWY3pxbGZId2ltdkxzVTdjejJsYXRzemZJR2RHRUdKcTRCalA0Ny1aSUxKSmtydUxJ0gGHAUFVX3lxTE1GX2FBNndnekZnS0s3MUljdi1PSjZRYkJzVGk3RzlNZ2Y1blpUNk1BZlJLWEpBbnhzc19XdnlXSGYyVmVJZjFSMjk1cVd2S25GNE9sU2k3dUwta0RDSDh3WVZZS2p1Wk9IeGN1Z0toWjVVTk5iYnN6cmNja2FOeTVLbURrMWk4MA?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbU5nNjNrWTVlNHBzZHVCYXpZX0h4WHNId3NCNzRZXzJUOTVTS3AxU0dFaGktWXB5MC1NTU1ucWJ1MUFQTkZXN2JMaGhQY0RZZ0VmM3hoZWkxbnFYNDBaSG5OX3VIWm9xX3ZoQ19nV19EaktOSEo1V2pTRDlad1UyRkdBOG55Ujd1aUwxc1JIOWlSaVlGN0VMN3BCN3kzZVVVdmZ5YWl1WHJwbGxKSEpwa29jYmJPNE84?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSUxtTjhKYmJvSzdPRmVDYzNnRlFuNWVaZ0YwanM2SEpoNjB0WUhxY19JbFMxOUpwODlhaW1UbWJLVFpOSnlvZjMzbEl6RHlQZktPYkVZbkxLbmcya3Y5aFItaFJuYjJ3OTZjNEI3bnlsM0lhRTlvSnQxS2RPbEE4LVF6X1hSNk5IME9tTk54bDB5TUJIcGxxSURjeXhqWDQ3Um5ybFNn0gGmAUFVX3lxTE9JTG1OOEpiYm9LN09GZUNjM2dGUW41ZVpnRjBqczZISmg2MHRZSHFjX0lsUzE5SnA4OWFpbVRtYktUWk5KeW9mMzNsSXpEeVBmS09iRVluTEtuZzJrdjloUi1oUm5iMnc5NmM0QjdueWwzSWFFOW9KdDFLZE9sQTgtUXpfWFI2TkgwT21OTnhsMHlNQkhwbHFJRGN5eGpYNDdSbnJsU2c?oc=5"
+      ]
+    },
+    {
+      "title": "Motorola Signature 27 launched in India with 200MP camera, 7,000mAh battery: Price, features and more",
+      "score": 34.14,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
         "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOalFiNDlMU29SSVZkT2g4N1NLNDFxX3NPSWZSZkMzb0xwb1J2SVZoQzIyTE9GU0tqZ3NuTjFzZHdJZUJKRXdsSDl3ekxQYUd2eUdISlViZFE5M2cwd1Z0NlFTMDNYVTlzQnNRUGo0M2xHZ211TzJwZTBQZ2xYNEhPVW42WGdmMUpQY1BBbEYtUmpjd0xzUUppUF9Sbk4ydjAyVElweGhhMTlwRWN1UFpNd1o3eHAxUFNadUZOSlZxR3E4aFdza1k5Z1k2TDF4ZXZkVHJ6YmljbnpiSFgzdnR5QTVfSmF1ZlgydGpKU3JSdXVPZ9IB9wFBVV95cUxQSlFld1ktUHZsa1hqY2J3elZtWnc3aFZJZDR1UUZvVXBVSkYtb2lJb19pNnlta1dWamNCNVA2cjVtU2ZHOTl2OFhCS2YzQVBiaVVIZG1OM25xSjhxYTQ3bzBZOUJjYjl1VUU3dzY0dWtYb0hjZWRuV0V2dVp1TXBTLW5XUXZrcjZYVVRCOS11Z3p2OUhSZDhlN3QybDZDYnhiSU1KNjR5dzRiUG13SE44UGFEVV9hOHZnWmFKT3BfbW83akVZXzZqcVZkNE15OGRnX0IxcGhGb0pVTGY1MVA5czBGMGpwdkdCRHNvMTZUX005dURGODVN?oc=5",
-        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51cGViME01azVEYTh5T0NYNjdNYjFfRDdFSHBlSGplWU5GX0VSc2JiZ0JDN3YwQ2g0MXA5TDFpdWFlY1ZCLWRNbGYyUnplZkItLU9fWGZFRUVqZk1QN20xV3VSbw?oc=5"
-      ]
-    },
-    {
-      "title": "Motorola Signature 27 Launched in India: Price, 200MP Camera and 7000mAh Battery",
-      "score": 25.4,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
         "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnbTNnWW94QXpsb3kteHY4TExkLVc0RGpFOGpXRy13WUstZm5QWVo3NXdCeU9xZmlYWXhVSFdwd1BkQkJJWjN1cHpKRDlLM295WjhkTzJpTWtVRGlUY1VXY29ZV3dSMW1CbXfSAW9BVV95cUxPcUVvcW5lZmFaajFhOVR5aEZqV1hfY1BpazhMZmFPS0t5STFTVjRtZDNJWTFwVzd1NFJPN2xUVFZ1X0VQalg3VDhpam1COTRrSlJwVElQZ3BEY0JlamN6b2RRS1BzVkdKT1RzZTBKWmM?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IQWVjN2ZoNzJPc2NvY0V4NkFxNE9Jc1QtWW84b0NNaWYwck5sTDRxQ1dhUnRkVzJvZXQ1ZFRDakxJN1UwNjFLQ01tUTVDTE9vY3NGNU9rWGxsNTlhbVpaVGZoVktsb3N0?oc=5",
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdHhCN3JKZE1EOVMwaWI1VFU0V2diVEdWcm5neDh6LUo0WThRSk1JZW5KRnlLbTV2MTZobzk2QzFyRmJtampXSFdmbElDeWtnVXFZSEZnNXE0Yms3YXNwOXFGeFZhc2c4S3JEa084MXVLS2JjWWl1ZXRUYktFNGwxZVduZWNkSTJMZ0VLQ1l2TGFvN1ktZThXY2g5Wm1UMGZPcm5ycWhVVXBDQWljUzYyWnVmUFFMQm9VcEtsYjZn?oc=5"
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQW5UQ1BONjVEREFyUmxabHZYNlgzaFNyRXVqc3pDWHQ5ZloyU2hXMk9hZWpETDZyTzF2eDNEZzhYR2o5VjhxNE9MdlZqRDRIZFdBbmItVkpuemdiaHFvUFdzVFp6Y0M0Ti0xaXFjNHYycGk1OVhWeW5hU01kX2Focw?oc=5"
       ]
     },
     {
-      "title": "iQOO 16s launches in Malaysia with a 7,650mAh battery, India launch set for January 7",
-      "score": 21.15,
+      "title": "How much water and electricity does AI use?",
+      "score": 28.93,
       "kinds": [
-        "news"
+        "community",
+        "news",
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QbjRPU210YkU5VzFsZVRyaDFrYjZJdmh4Y3JFeTlzT2t0UUIxclVPYWpNMXE2dWl4bjRGVjRQVWIxbnNOa0YtWnVob3M0Q0N1eHdOWFRpdnVuRkhuN3lHY0tWeV8wNW95MURGemhWdUNuckNtVUt2dTRWQjhrYjg?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWFB0RTl4SDNEdEwyNnhqVXYyZUlObVJSYjVWZkZfY2wtZ0FlRFE3X3FHQVp0UlRIcDZPa2Z2eXBVclhrczdQS3h0QmdWa3RZOFdWeDFEclQ2NmE1WUJad0M3WHg3b3NZNTNRWkotNWVjTURLUHh1UDJSMFlWSXdtSW5rVmttV3NXY0ZjUG8yMzJNRjBLVUdBVTQ0cUo?oc=5",
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVNqd19wc3VSMC1yT3puQVl3WDltVDEySnByNzhYWWcxRTM3QmFMQU5XdTdUYU92M2RRZWFzVnVIOG9mRlYzUmdXb2Iya2JsRTR2eHRpMksxcVU0cWx6ZlJTVzdfQUM0T01wQkZOWWFWbFZYZHVULWlxaUFfWTc3SjZ3?oc=5"
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
       ]
     },
     {
       "title": "LAVA Bold N4 Pro and LAVA Bold N4 5G launched in India starting at ₹10,499 with upto 7000mAh battery",
-      "score": 21.58,
+      "score": 25.55,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMickFVX3lxTE9GY3hWOXdPaThJdXhNcS1kX3o4Mlhya3JRVDVjV2V1eXFjQzVOcFpDTTYwb0I2R3Q5QzBBbjl5VFdlU2hoektGQzAwRjBDeDJvdzgtREV1MjVQQ3dkMjNYSlpSZ182TERvLTZVSkF3U2U3dw?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmRDc3AxWjUtcG1tQy1QdjVFSUxFMDF0QnZwYncxaDVUYUYzdVpQbjJKOHQwcjctMVlIR2pWc2ZLeWpQbHdGM0pCakU5MXNWcXdEQ3pfRTFab2psLWRwVDJfMHNtT0FIc3VOQTNLYXZiOTdpNlJTS3NPN3RqeENTbG0tZDJmX3FYNnRDYzQyU2xJWTYyNUFNTDcybzdVaTZkYldkS1pwX1Q4aGRqY0VEUEJ3bU85Znl3bWc1RGYydkM?oc=5",
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQendPTHRJdjVrWGxDaU5WcVZ4SmdJZWRDRDRudEt4TkNUeFctTjdwaXBZSFlJeWZPd3RVOFk5RTlGUnFHY1VKRWt6NC1wajVhQndRLWxpd2tTV0k0QTJXY3RldDdpdExudUYtazZJaW5oUjZRdHpmNEpEZy1sU3pfaXROcmJtdXhJRWE0?oc=5"
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUTB2TEkyMmliNjlRWHR2UTllekhZUnlXWlpmeWFpZVk2aGhyMDd1b0Y0Zm90NTItaTI5R3RWdlo1OTRXcXFKS3hHQ2wzX3VDdVRXR19zX3RHSTVuNzJZNWZPVHFMSk1Gd2lacmRFOUpyc09WUHBGUUtXc3BaMVNZNjkzbFZlZkVoejFNcldqWUozQWJIMmpLN0dzQ2VJajRXX3pRaS1uWmpWc1gwOC1NcGRpV0dIXzJIb2p3Zm9lS2pCVGJBZUF6SS1iTXBMT01MRlBpOUkxbkhnaTQ2UEdyVy1ZWEFFQdIB6wFBVV95cUxONFUxekdMcXU1Q25YRGVVanFQaDVGa2txRUVZU0luTldmOFU4NTl4LUtFSlBtSERYWXdjRW5rbWdBOThIMVVUaFlWZWxDMm9sTkZRN1ZTbGw2b2JQM25DeDRkN0RrU1NoT05VMkRJUV9IUG5DSm9QZmVtQk9xcVVBNjlReVBIdnRKd0VqQmw4bFFNVDJBSHdJQUhYd1BJd2ZzV3doZXFHNmJvUUZwa1JOZk02LXVaZkJRenpIcXJNUnpTZjBzcjlRLTB1dERfd3BEZ3JQQ2dEWW1ZNHR2UUdCUHMzSjI5czhNRUcw?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXJPMU1KMmxFTHhNMG8tS1pxWEYtcEJ1YzRZZnNOMlZDZjZUMVJEOTVUTE5SUjQ1SWNRM3RvY1p3ZmtTdW5yWDJzR25rOXNja0p4ZU53UzZZbnowRV9SVkp2MklxWlYzQ0JUOFZoUHV0bnAwVjJydUg4Vnhoc01EbWJmbEtRSFVyRnRqYS16YTBfVF9LZlJCNTdKejFwdTRGVUgxSGRoUQ?oc=5"
       ]
     },
     {
-      "title": "Wordle today: The answer and hints for December 9, 2026",
-      "score": 19.86,
+      "title": "Motorola Signature 27 Launched as India’s First Smartphone With Snapdragon 8 Elite Extreme Gen 6 SoC: P...",
+      "score": 28.4,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWmRaY0dkZUpubGY1TG1yYy0xMUVvR2NkS3o4YmNoS3pIVVhHcnd4NXF3NktFSU0xd2pMak9aRV9OaWNKR09vUk9DUjRNSG5jaHhuYVM2SWhIc3luZ2FvWGNINnpsTVJhRkVnQ2VpSUhraTMtelVpVG9n?oc=5",
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWmRaY0dkZUpubGY1TG1yYy0xMUVvR2NkS3o4YmNoS3pIVVhHcnd4NXF3NktFSU0xd2pMak9aRV9OaWNKR09vUk9DUjRNSG5jaHhuYVM2SWhIc3luZ2FvWGNINnpsTVJhRkVnQ2VpSUhraTMtelVpVG9n?oc=5",
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNVGUtZzZyUVdHRDVKUjZNc1NDQjlnNXhoOWZaM05YUGc5LTQ3MTRNaHZVaDRiWUx1djQ3ZDRxQjFaTF9SQ1VkM1pqVDlSZzA4dmJyRnVZYzlMdGlmY0RmZW9PT1FpbEdXTG1TQXU0Z2pEdFNaOVYtWA?oc=5"
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVM5SEhBX2VDcjFsSl8xaWhyX2I1Z1hBTTY1U1AwN20xa3B3TlR3U1A1MzE5ZHJoZUktenUwTzRKa0dGM1BsbUt0Wk1Hek5QWXd1Z3lvSkdTbjJ0SlR4WHY5QXNGWG9NNzVhRmNjd19kamd1M1F2ZmtYS0lGUUozOThSY0h6RGU5XzhCTUtfSFMtSGFOT2hkOTV6SHF4TllwVHQxalhTWjU4ZUxpekpRUnFCTExfRjdNZHMxc2I1enNrTk5U0gHKAUFVX3lxTFAtc1kyUXd4VUQwVW92Q28zN1N5THBIV3ZpM3Vwb1lPLXF0blROUURRcVpkWkZPaGs3N190NkJRNkpLbUtzc2dRLXpBaVRvaTN5ZVZaZW15Y0VKemU2Vkl1eEdUY1NZZDhzTVNPNk11cnh6OWN6ZTh4UHFxMm5ndXFGU2VWcWJjUnp1U0s1TTNaNC1IaTltTUVFTnUwdjlQN1VHT3VuMzA5Uy1NS2tzSzRSMmhtdkRWazB2ck9aREJoYXdNQWpLd3VzNFE?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVJmUUo5c2pMNGdCS2xSbS1OQ25fY1dYWjlKZ3ZsLWJJeDVlcDhzVEhTak5PMmlMZDEtWWRJX2dsanhCUU9Pdms2YjBoeEx2STRsWmhRRXFac1gzRW5vb01WV04tekpQX0E5TEE3QldxS1dvWlAtUkhQWTJnZUh4azM4cG43R1hNOFdYeDJ3ZFBVZkRKamUxZlVZaUZTVzh4YVBUNUlHbTd3SVpDZWl6ZWxWSzRIQnJqZ2FDX0d3SEpRQ3FlRG5QX0QxeWs2SzdzWHc?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTVsVExvOUd3ZzlMSS1nS1p0bTJZbkxJUkxKRUtoQ2RvSEtxOVBpTEsxNURoWEpfYUZMWFVvVzhrTGp4aUZIdV9nY3pfTFVxUXQ4SU9xLXljRl9oc09oVGZ2SkxweWlyT0duT3lucTMxVTlUam13ZVY4cS14QlcwcFg2TXpwcllKSWZCbElGRWRzSkZpQVk4LWJPaXB2TGU2OGxmZdIBqgFBVV95cUxONmpYTGJNN0lOOHJoNXR6dUx0b2E3VHljQWI2a3RLektGRHB2bzA4ZEVDMXRRa2dlR2IwRHBuR0RpakZnWWxuUzBzT2xPTzJWTVc0cmJibm5LQXQ4ZEExbUlfbnZtaU1TaFdhN09VanhRQWV2WlNMR2lvaG1QN1VMQWtidENuZXFSOUhLQlltQTBxdFFoa21wSmFRQkxRNnMtOWZmMS05ZlIwUQ?oc=5"
+      ]
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "score": 23.59,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lU1pxWHRaUmJRRXFqOHVpa0V2X1piOW1WaWJGakNvRlctN2JIdE5zeTA1ZVVpc2VZR1ptTFZOS1NsbmhYRUtvSVBqNXdxN1JveFB3elpsV0hLSEFYNG9rTnlXWUNzZ1VYNW93?oc=5",
+        "https://openai.com/index/violence-interventions-in-chatgpt"
+      ]
+    },
+    {
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
+      "score": 20.33,
+      "kinds": [
+        "community",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
+        "https://www.sec.gov/edgar/browse/?CIK=1045810"
+      ]
+    },
+    {
+      "title": "Riders Republic Officially Launches On Switch 2, Season 21 Adds Offline Mode, Holiday Rewards on All Platforms",
+      "score": 19.64,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON01KWlJ5a3NWbzhXX1ZKTEttNUJIUHllVEJxNUJBQXpxSE1ZT2ZkUTA4eUVpUmQ3aUt0ZDczUktScjZ5Sm9hMkxmLXkxVDM3TG1xM3BtYXZQMTNBTmpDQndCSVkxeWJkZ0Nqc004SHFITE5kdS1BRGRDc3J5ME9XZldWM0VHanU5dUtmbnFndFRnODU3NHdEYkFlWXFhc1pCcW5TbWdzLThGODZjUUpxLU1LZmhaNjdnTEZOa0JjTHFmN1duVnBIZjRqbVh3aWNQZklfM01LWm5iRF9zRlBWYtIB7AFBVV95cUxPbDhQVjlMdWdFbXdLVW4xcEVHYW5CME00MEpYT0RaVVZMVFdDdm5lNkVodHNfbkViRHhMOVZIeFFkSGx0WlRQRXNHRFQ5VnhxSFpZR0xIQlNNWmJ4bUhfZmVoZWR4UGtYUTV6UFVBSmlIdGNHczEwM3czVWZRTWhhQTZ4Ukl4dVc1UmJZX1FPQmhFYTUyRmQ1MEJMZml3cFlJaUVSclN5eU5RMU5GM29KcURvOTNQTjNKWVN4R3RLN0Y5M21xTmtrWThPZGtETV83LXotYXhqSG16OHBlQXd2YXZMdzRPWEVaNUZHdQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS216MU1DOUVkT1JSZENXR2tIazVUbU5sMDU0Ti1HOEdaTjZ6MDFfNWh0SlgwbDRUaktPeks1NXE5QzZfZGlwcmNaOWI0Ml9yanNFZHJ6VGVMNDFEUUdiZ2xZTmpOVTFkdXRRTHBDU2dXZ1VvMGw3cW80c2FqaXlVaFhVR091NkRuZTZ1WG9uWllNd0FManVvaGJ6ZW5YNENObEJ6dnBYWnRmLThNRDRXa25JNUIteTJENnc0T3liX3BSUmJuU2JUWkxudjBZczMwMzRNZnlBWUFDcjZ0?oc=5",
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS216MU1DOUVkT1JSZENXR2tIazVUbU5sMDU0Ti1HOEdaTjZ6MDFfNWh0SlgwbDRUaktPeks1NXE5QzZfZGlwcmNaOWI0Ml9yanNFZHJ6VGVMNDFEUUdiZ2xZTmpOVTFkdXRRTHBDU2dXZ1VvMGw3cW80c2FqaXlVaFhVR091NkRuZTZ1WG9uWllNd0FManVvaGJ6ZW5YNENObEJ6dnBYWnRmLThNRDRXa25JNUIteTJENnc0T3liX3BSUmJuU2JUWkxudjBZczMwMzRNZnlBWUFDcjZ0?oc=5"
+      ]
+    },
+    {
+      "title": "Karnataka High Court Restores Land Acquisition For ISRO’s Devanahalli Expansion",
+      "score": 19.66,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGNvU2w4aGVIaG1jV01ZV3VmNGtDS2pDdDRHUGhUSHd5MzhnanBTQ2c5UEo3SjlnVS11NEJVTjl4dmhTWThrY1VQM0VRNEQ4WDRXNXZNTE5kZDhROEtKS2p3cDRRLTFWYVZCSlZfN1FfVGFXU1VaZ2Z4R2RsOTI3VFZ6blFmUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOUXZqZGVWUlk2MWtRQ2pUTmp4WTh1dWc1ZWJseS1UODdINWtRWVlTRXVGbXEwZDJCSkdqLVBvWUZpTWk0eE5VeXpYN1RISV9pcXJNOGNqeF9OdC1MdUlDeDN4czN4eVRBUGdNVTFDR1ViZVpNUEtMOUJNU1pfQWVFelZ0TWhOVjR2ZWxLcVRLN2pkTXNLa3hZVlZFQ0NOcmpETVotZkh2cDNabkM1TDRmeEdVb3JqRmxlQWJlcDdtV2h5Q0dIVUxqRWhnQ2M5S05VZ2I3bFlsTkFNaWUwTVdVUWNQUGpwNjNIMVhCM3ZkQURBcXRZRUFiS1ZSOC1OWmRhNkNnbkUtZ2tEdjgtYTlSN3BYSUFfQUxEMU1WdkFtS2lBenNlUTJaeWsyclIwN3FmYy0tNTlWRy1WTXfSAcICQVVfeXFMTVdQWS0wS3hhbUVNWXVpMEpiSWxjUE5VV01xeUtSRkIxcDd2OWJIR0RnVUt0UW9BQm12dnB5R0JmSWJKS2FjVHRHRHZ2RUVTVDlwei15V1lnamJPcWFUZC1pVlA0a2tkckFKYjdLaWxfazBnSnU0MWFPZDFROHZscmhuTHRuWldNY0ozdjhqXzdrSC1CTmFoWmJIVzIwUGZSWXFnalltaE9kaTE4S2dsLWM0eHJ0Y29aclc4QTl3R0d6eF9zYXh3WDM0Qkt6V0F3NFNxa3ptTTliLWVIUEVkaWZlX1Q1WUtsWjVEcDB5ZVBMeWhTNTZaWFJMUmRzQzRTQXc3T0VUakx3a05NdVgwNEVURXRpSUlyUVpqRWhQZzRJQXJBdmZiVWR4YzhVX1VGVlp3RGFseGlaV05IeWVRTzQzQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmU2g3cHJxSnpkWHEwWGVXdGZ3bEpJRnUwUk1aV1Bqb2xIMmJXZDlkcHNOYVlyeE1pTkpWR3hWeS0yOHFnbVhRRUpmR01TaUdyZG4wUHlUVkhBUkxVcE5QclJ5aWpqVDNfV2JmZ21vUWVxa3lfeHlYQUdB?oc=5"
       ]
     }
   ]

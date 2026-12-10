@@ -1,25 +1,5 @@
 [
   {
-    "title": "NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production",
-    "category": "Build With AI",
-    "date": "2026-11-09"
-  },
-  {
-    "title": "Preorders for smart glasses built by Samsung, Google to begin on Thursday",
-    "category": "Trending Technology",
-    "date": "2026-11-09"
-  },
-  {
-    "title": "ChatGPT Enterprise now available in AWS Marketplace",
-    "category": "Breaking AI News",
-    "date": "2026-11-09"
-  },
-  {
-    "title": "Introducing Claude Fable 5.2 on AWS",
-    "category": "New AI Models",
-    "date": "2026-11-09"
-  },
-  {
     "title": "Anthropic launches Fable 5.2 and Mythos 5.2 with faster AI capabilities",
     "category": "New AI Models",
     "date": "2026-11-10"
@@ -578,5 +558,10 @@
     "title": "OpenAI gives ChatGPT dots their own email with Dotmail",
     "category": "New AI Features",
     "date": "2026-12-09"
+  },
+  {
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "category": "New AI Features",
+    "date": "2026-12-10"
   }
 ]
