@@ -1,14 +1,36 @@
 [
   {
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQ2FCMF8zNndIRlhGWkszbDJ5bFY2Zm9fUTExRWhnSzNTYjRKSjI0VlVDcXh4LXRycnEyclE0cUQ4WlJlRkNwcUllYWF5c2p0TDBFUTJTZ2I?oc=5",
-    "source": "Allen Institute for Artificial Intelligence",
+    "title": "RBI Unveils New Ethical Framework for AI Adoption in India's Financial Sector",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOam1WSlRySVNvX205bjhMREp3aHhreVRfLW5wNUJyeGw1T3A1MlBBSVRCNzM0cGdfbUUyUXhYTnNGb3AzaUxvNjA1d3VEV3VCYXNsU1ZXVGN4a2s2cUN4bUVBZXFRa3F1UmZXRW9QM0lFcnVHMDkySkF3LTJCdWFTM3gxcGpoZFk0cE9jNG8wcjlPWmNEaHBRMg?oc=5",
+    "source": "FF News",
     "kind": "news",
-    "summary": " Training the next Olmo with Google Cloud TPUs &nbsp;&nbsp; Allen Institute for Artificial Intelligence ",
+    "summary": " RBI Unveils New Ethical Framework for AI Adoption in India's Financial Sector &nbsp;&nbsp; FF News ",
     "country": "IN",
-    "published": "2026-12-10T15:07:22+00:00",
+    "published": "2026-12-11T05:50:24+00:00",
     "engagement": 0,
-    "saved": "2026-12-11T11:33:57.841979+00:00"
+    "saved": "2026-12-11T12:35:30.393140+00:00"
+  },
+  {
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "source": "Hugging Face",
+    "kind": "official",
+    "summary": "",
+    "country": "GLOBAL",
+    "published": "2026-12-10T15:05:52+00:00",
+    "engagement": 0,
+    "saved": "2026-12-11T12:35:30.393140+00:00"
+  },
+  {
+    "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
+    "link": "https://github.com/HKUDS/Game-Anything",
+    "source": "GitHub",
+    "kind": "github",
+    "summary": "Game-Anything: Play Games. Learn Anything",
+    "country": "GLOBAL",
+    "published": "2026-12-06T05:12:35+00:00",
+    "engagement": 6075,
+    "saved": "2026-12-11T12:35:30.393140+00:00"
   },
   {
     "title": "Reconstructing molecular structures with AI",
@@ -19,61 +41,39 @@
     "country": "IN",
     "published": "2026-12-10T20:31:06+00:00",
     "engagement": 0,
-    "saved": "2026-12-11T11:33:57.841979+00:00"
+    "saved": "2026-12-11T12:35:30.393140+00:00"
   },
   {
-    "title": "Xiaomi 18 Pro India launch set for 7th January 2027",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPZmY5QkJxZFVzLWFLbVBaaURxUjN2bExRUGlFUTVzWVJwa0UwaDFkMGFKRlN3dHR1QVpuc1cxU0JKUExvSVBFUVl6NEZuRGtuUExNcWNVenRBOGkyNmJzcWZ1R0YtWUFaVlppLS0tMDZGS2lQcmc?oc=5",
-    "source": "MobiGyaan",
+    "title": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzl2ZU5BYU1Kb201NFBDY2dNOGoyZ3BVNVhqWE84T2tkMzFwQ0w1Y0hEWnppQ1pudVJMVnBESGtpR1ZfZk8yQ3o3Q0dpWW50MmhMWlVwbmMzYnhIbWhJX0gtX1U2czlEUTJfMTJ2SHFQNkRNWC1HekFSdGxBTEQ0NzBteWVDWjc2Q3hlcGwxUnNYVXhmZENnU0hwRmJrMjNqZjln0gGoAUFVX3lxTE13dEZ0Um9ZeU1oamt0c1pZVVdKUFd2R1U1emJUT3l6cVo4UF9JVHRWT1pwbjh5dXlNZ2JNSC1pc184eEx5SHNJejJJU0N1YUlyNHB2TVNZbkFnWXNxT0VKLXUyNEZWb0RCUVBSVlF5VEg0c0JFclhmelRNZVNZRktxWHJxaUxNaWlYcFI0Z0dWQVp4Y1lrOTZGTklHc0FwSkYtUWNYdTkyVg?oc=5",
+    "source": "Firstpost",
     "kind": "news",
-    "summary": " Xiaomi 18 Pro India launch set for 7th January 2027 &nbsp;&nbsp; MobiGyaan ",
+    "summary": " AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report &nbsp;&nbsp; Firstpost ",
     "country": "IN",
-    "published": "2026-12-11T07:50:31+00:00",
+    "published": "2026-12-11T08:49:58+00:00",
     "engagement": 0,
-    "saved": "2026-12-11T11:33:57.841979+00:00"
-  },
-  {
-    "title": "OpenAI sets up first mainland China subsidiary",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
-    "source": "Reuters",
-    "kind": "news",
-    "summary": " OpenAI sets up first mainland China subsidiary &nbsp;&nbsp; Reuters ",
-    "country": "IN",
-    "published": "2026-12-11T09:27:03+00:00",
-    "engagement": 0,
-    "saved": "2026-12-11T11:33:57.841979+00:00"
+    "saved": "2026-12-11T12:35:30.393140+00:00"
   },
   {
     "title": "OpenAI appoints Uber's Georgie Jeffreys as chief marketing officer",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2NBQjZmSWNacDFIUjZwNUxRcUNiWExjM0kyRjNubk5uVmktQjN5d0t2Tzl1emxTa2NBTHkwZXlWSWlOUVVNQmhaQnFFR0kwc244QW1GN0Zady01T21Cc3JBRl91WEIyV1ZTc1pXeXdMeF95WWZGMkpWT0UxY3N4dWx3WEpzVnV3OGVxRDBSbVpEaTdTV2dmT0YtNmdfMVVWajc1SFRVVVJkNUVROTFkaEN4Nk91cU9WcWMxdjJvWVlPOVJqMG05bk1QTV9pT1ZiZUtNRl9icU1XczV6Q0FaZtIB5gFBVV95cUxPZndnSzg3THZIa21RMWYwZWRNZmF6ZXFZQk0ybzBCTEpPMEg1UmRGQVBVWDBDNGR5bkxvMTRxVDJHSFFTczV4NzdsMUx1aU14d3pZT2VSc2V5N0djdkhnaVFXTUJ3UVZqUURTRmVKcVFuUmdERWZoR2pFcGJ4LUJtMDlkcHI5ei1WX3NyZDNydGtWZVNyMjk0VU1idWlkT3FtQVFyNk9kaUhhdVFDZzBxZE1TQXNmMVk1aEItUnNjLXRvaGdkOVFzald0MVBJaVRJcnI0SWJKQXhOYVc4Q3NmbjJ3c05rQQ?oc=5",
-    "source": "ET BrandEquity",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlNQeDZZdGxFVG5uMjRQSHJMRDZjMFBmQWYzOVJXZHJtMnZiQzhJb3JnWXN5cHdoQTFCd2xwRG9ZOTV6QzBQYU9GTVZKTkd1blY1YWI4TXlWaTFDY2Fza3g1cTVYMmphMVFkWktPNVpRZHhsbks3TWNlT0gzamJEbkhmVVhCSTEyUzlvc2NIc3JJbGZVRlkzc0taUTZVN0V4MW1fM3dVSEVRMW1wTjNGZThn?oc=5",
+    "source": "afaqs!",
     "kind": "news",
-    "summary": " OpenAI appoints Uber's Georgie Jeffreys as chief marketing officer &nbsp;&nbsp; ET BrandEquity ",
+    "summary": " OpenAI appoints Uber's Georgie Jeffreys as chief marketing officer &nbsp;&nbsp; afaqs! ",
     "country": "IN",
-    "published": "2026-12-11T08:45:28+00:00",
+    "published": "2026-12-11T06:27:17+00:00",
     "engagement": 0,
-    "saved": "2026-12-11T11:33:57.841979+00:00"
+    "saved": "2026-12-11T12:35:30.393140+00:00"
   },
   {
-    "title": "Vivo V80 FE Amazon India Microsite Goes Live with 50MP ZEISS Cameras and 7,000mAh Battery Confirmed",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPenQ2SlhXSzByLTlJaUh3ckNTUzAwcUthT01XUF9VaThrc215Q0Rld3BqYm1ybkM2cXpxRC1RZUpnVV8xdjJnR2ctTDlpa2pyeFRibW96Wkw5Zm5hVGFoaXV3YmRodkhfaU1HNUQ4S1BTSUJSZ2ZQOUwyOVFuSHF6SjZsbGFrb2ZrN2hjUWxRMGZldE53X29JSHFhVUpfLVdGZkFZU0k3WXhPYWYteW9tUGNZWXdyM08wNXY4SktGN1pyejNHM3lHNC1rZXhGQm45aWJLVUpsekFNODd0eERPcGcwcm02dHFRQlE4REJPbFJGNzc1Q01iTw?oc=5",
-    "source": "The Tech Outlook",
+    "title": "India ranked 18th worldwide in AI-in-medicine patenting: new EPO report",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaEZ6bFhmRE1kZjV3dlA2SXpqNEVrUXNPdDAtY3BXYml3eU9lWnozN1BFLTZwb3EtX3pIeThlVGljZk5yNk5QTTZxTkg1aklQZHNIa3BWWko1MmtHZWN2YWg1SjhXQS1QcGNZNUZORU1ZTjRFRnpFMWhxUXdueEk0N3FUMUZyTndJT29mWC15a3hlYzh2U0hzdTN4Sk1uamxhUDB6NmFJUVBVUlo3bE1KQ2lMcVJQYjA?oc=5",
+    "source": "Express Healthcare",
     "kind": "news",
-    "summary": " Vivo V80 FE Amazon India Microsite Goes Live with 50MP ZEISS Cameras and 7,000mAh Battery Confirmed &nbsp;&nbsp; The Tech Outlook ",
+    "summary": " India ranked 18th worldwide in AI-in-medicine patenting: new EPO report &nbsp;&nbsp; Express Healthcare ",
     "country": "IN",
-    "published": "2026-12-11T08:41:19+00:00",
+    "published": "2026-12-11T08:30:40+00:00",
     "engagement": 0,
-    "saved": "2026-12-11T11:33:57.841979+00:00"
-  },
-  {
-    "title": "Vivo V80 FE India Launch Confirmed: Check Expected Price, Features, Camera and Specifications",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUktQmoyN1hiRUpkUXJlMnJUVElZTENyYy03RTdvajlzNEMzNDlpMDdjSTctaWtUVmQ0UkFRaFpnQU4xQkNiUVZEeEdFemMtNFVHNHRyQmJDd1BJWFNYbXE2cUU2VV9odC1XWk9sbVo1WmtCV01pRklCZ1BTd09YcE9fNnkyR3I5c1p1bnctejQzdHd4SFdid2dNNW0tWE9USHJxMkFYQnQxNk0wWFhlaWtkSlRIR0NCZ3c?oc=5",
-    "source": "Sakshi Post",
-    "kind": "news",
-    "summary": " Vivo V80 FE India Launch Confirmed: Check Expected Price, Features, Camera and Specifications &nbsp;&nbsp; Sakshi Post ",
-    "country": "IN",
-    "published": "2026-12-11T05:01:41+00:00",
-    "engagement": 0,
-    "saved": "2026-12-11T11:33:57.841979+00:00"
+    "saved": "2026-12-11T12:35:30.393140+00:00"
   }
 ]

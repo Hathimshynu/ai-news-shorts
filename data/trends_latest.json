@@ -1,39 +1,63 @@
 {
-  "job_id": "2026-12-11-evening-1701",
-  "chosen": "Accurate, robust transcription for real-world audio",
-  "reason": "Accurate, noise-resilient audio transcription directly impacts creators, developers, and professionals looking for practical AI tools to transcribe real-world meetings and recordings.",
+  "job_id": "2026-12-11-evening-1801",
+  "chosen": "OpenAI sets up first mainland China subsidiary",
+  "reason": "OpenAI establishing an entity in mainland China is a major strategic development in Asia that tech enthusiasts will actively discuss and debate.",
   "candidates": [
     {
-      "title": "Accurate, robust transcription for real-world audio",
-      "score": 22.42,
+      "title": "OpenAI sets up first mainland China subsidiary",
+      "score": 27.74,
       "kinds": [
         "backlog",
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSi1XdERaeC15cDhCMFVJUUtnYkQyR044SVhHMUNlb05wQlJVUC1USkczLUljVmhkZGZzMTdiLWR3eHFfQ2FkcmhieWc5cUcweHBtVTNYOHRoTE40TFM5Sk1kSWpPbW9wcnJzdkpHSHlJWTk1c1d2X0NNTGVNaE92akJkSmo1NURsYUltNUkyNFRCSUE3VVJN?oc=5"
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0Z5alkybmFMSmdSZlJHeTdIaHBiUlR4Q0NXakJXeW1lNnFfWG9uTFc2ckZJNExETmxNRnJmUkhZMTk1ekZfclFwRTlPVWgteVBpSnFoVnlTWWlmbXZDQm9Ybm5iMFp4bGdCSWFVa1BMZXBRY1Fkeko2ZkpJVVhHc2dWSlpzNHFORGhCdXRxbVFSV2F1VzNEVjltWW1FaHRLdzVmcTBkQ1VBRzFLSDVQS0ltVdIBugFBVV95cUxQLXRjd1k2XzRJWVJTZE1JT05hRi1qU0VIUF95Y1NqU0tCTTlCYUhHZ3ZzUVJTMHl0ZjIwM0RSU3FaWFhrX2F1QnhtZVhNV3NJemEyTGVncUNZc011SDdGWkYzT0VzSFFlaVNicExyRXpxbTZiTG9zMzNBQ09yQzdqazlMMEotOEFCWks4ZGcwMkZOVjRISFhpUVphV1B5M1V4a2JlaXdrZzExNzNKOE9wSUZZVUtPcVRiTkE?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSVhxRWJ4b0pTWFdjRzNWeVo1alpGQmFiNHA0dGdIME1jMmNFakZuRkxSY1VaX0JKUUxnVHExUlBra3BYeEY3cWlSaVJtX2lyRGNVZGRyeVNmeTQ5em9tY1JKT2YyeGNRamhyendYckk1UU53QUdrQ2tGdlZqYXpwMVRrWXY1X2d0MXJoLWFqR0k3SGthQlJua3BrRVdNUnViaGpPUjk4Ty1Td21jMDVYQXFoTnkwUnZGSUgyQmF6ZWFCdFkxZG91VmROcmpSTENFbndTbzFGaw?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQSERXeUZCZ3VqUlU4TzlFTnR1MFI0UURQajRnV0ZXU0lodVZHWjhIODNLY0VzVmhqenl4SUpMZ3dFV3JCR1JvcG5SNHI3am8xZGhkbFBBdkxlNTBkeTBQSFZhbER1Wk5rWjFnQmVPaTRuNl9PQW9ubXVtaDZoU2FxNHluc2R1Y29fM2VVdldHWnpKUjdibEV5UDJLZWZTUQ?oc=5"
+      ]
+    },
+    {
+      "title": "RBI Unveils New Ethical Framework for AI Adoption in India's Financial Sector",
+      "score": 18.33,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOam1WSlRySVNvX205bjhMREp3aHhreVRfLW5wNUJyeGw1T3A1MlBBSVRCNzM0cGdfbUUyUXhYTnNGb3AzaUxvNjA1d3VEV3VCYXNsU1ZXVGN4a2s2cUN4bUVBZXFRa3F1UmZXRW9QM0lFcnVHMDkySkF3LTJCdWFTM3gxcGpoZFk0cE9jNG8wcjlPWmNEaHBRMg?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQVRiZDFpRmtTYzFOT1doNTl0YUVtTUFQUVF3Y29WbEdSMHc5d0NtT1pwYW9qb05iUWxGMUNCVFBYTTEtb1B6MUtaazkxRFV3SDFVSWNGaEh3TzBhbk9oRGMxbjZ3c1E2OGNraWtFMDRGQm5VeFNCdTNpWWZVVHdETExIb2ZkQnRrWVRRajdIRGlOdDZ0eDRIWnJSMUxfaW8wSWlob0tIeFdJQnJKNEpjOGlrQkNDWEJtNFpUR3I4bFN0VXRhRlpQazNMWU4zTGxQNTQ4dDdNemJuVkQxbVM0dNIB5gFBVV95cUxPVEFvNld2b3Y3bEw5aGZXUVc0amtkMzhNS25VaDl5aFk2N2E3dDloZlV3aFpib203OGc0ZFRhYVJCYVcybG1oVGNRTEdWNWdPYXl6bWxwZmszaEgyT3F2Q1NpVGxkd0VZcEdQOExVOE1RMVNFdExOVHJwR25WbGJhTnI5ajFCcE9kdElVbVNkY2IzMUEtZTBtd1BKY25VME9wQUdpTjlwM0NkMHZYNGJTUTdhSS1TVGtZcmhZZmdRRmxuUS02YXYtQm16aWdscmtOREpXMDFkOU1oQUJUVnlJX2U0RldCdw?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOam1WSlRySVNvX205bjhMREp3aHhreVRfLW5wNUJyeGw1T3A1MlBBSVRCNzM0cGdfbUUyUXhYTnNGb3AzaUxvNjA1d3VEV3VCYXNsU1ZXVGN4a2s2cUN4bUVBZXFRa3F1UmZXRW9QM0lFcnVHMDkySkF3LTJCdWFTM3gxcGpoZFk0cE9jNG8wcjlPWmNEaHBRMg?oc=5"
       ]
     },
     {
       "title": "Training the next Olmo with Google Cloud TPUs",
-      "score": 23.9,
+      "score": 21.65,
       "kinds": [
         "backlog",
-        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQ2FCMF8zNndIRlhGWkszbDJ5bFY2Zm9fUTExRWhnSzNTYjRKSjI0VlVDcXh4LXRycnEyclE0cUQ4WlJlRkNwcUllYWF5c2p0TDBFUTJTZ2I?oc=5",
         "https://huggingface.co/blog/allenai/google-cloud-neurips",
         "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQ2FCMF8zNndIRlhGWkszbDJ5bFY2Zm9fUTExRWhnSzNTYjRKSjI0VlVDcXh4LXRycnEyclE0cUQ4WlJlRkNwcUllYWF5c2p0TDBFUTJTZ2I?oc=5"
       ]
     },
     {
+      "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
+      "score": 18.0,
+      "kinds": [
+        "github"
+      ],
+      "primary": true,
+      "links": [
+        "https://github.com/HKUDS/Game-Anything",
+        "https://github.com/HKUDS/Game-Anything"
+      ]
+    },
+    {
       "title": "Reconstructing molecular structures with AI",
-      "score": 23.25,
+      "score": 23.0,
       "kinds": [
         "backlog",
         "news",
@@ -47,100 +71,84 @@
       ]
     },
     {
-      "title": "Xiaomi 18 Pro India launch set for 7th January 2027",
-      "score": 29.08,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPZmY5QkJxZFVzLWFLbVBaaURxUjN2bExRUGlFUTVzWVJwa0UwaDFkMGFKRlN3dHR1QVpuc1cxU0JKUExvSVBFUVl6NEZuRGtuUExNcWNVenRBOGkyNmJzcWZ1R0YtWUFaVlppLS0tMDZGS2lQcmc?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0FwdmtGVUtSTjVSTmFoYnFJRHY4R2wwd1dvdUJNV25ORmdVcmt4ejNqRkZReE03SUpSbkZ4SWNuVGlIQ0JuTW5uMWREZUg3a2h4NTg0RGNDVHRwWDBJb19WWXZmS1BmWG9wdWMwN1lnX1JobTVvNUkySlM5Z29CTmJzYTFaZ2daTldrdUE4QmVTbURrVFppaFRoSTJvSG5yMERvTHF1Vl8tbm5YdFpFVWQ1V05Vd3Q4RHpqZkxVZTZkR0dUWC05btIBzgFBVV95cUxQQ2VDVzd1ci1ta2pfMmxvLVFfbGR1SkRLQlA0ZVY4bzNublZmTExnS2g4aVBlWmNkOGlRekFtMkhzT3dyV3hyc2tNdXM5OVIwQUlyaTRzSXVvTFZXSXJ4WFNKaFptYlNTMjdzbF9oVHRKTGYteUQyOG5OcFh4cC0yZGtoZGhSelJvUzVWcUtSOUhhLW9TNFJnTDA2X0xZc2pTdVB3MlktU1FLNTkxVmtIck1BbVFjX0U0MWFEVFJSNmYzbU54RGh2TUZRY1pvdw?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT1RacUVlSHZrSmhUVlQ1VU52Z0tndEFDX0FWMzNqT0FjV1dxdGJla0N5LUpNTHdJSUR1VHd3em01b0t1NURqSjlzLU05ZnNFMlQtNThQWWp1LWVoRmhFTndzdkMxc1VHSUo0U1lhY0VsYWM3aHdSN3BTODl3WTNCOVotX0xidG55cjZ3TS1YY2M3X21PVHIzdmVURHhEUGp5TklMdXlsT28?oc=5"
-      ]
-    },
-    {
-      "title": "OpenAI sets up first mainland China subsidiary",
-      "score": 19.89,
+      "title": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report",
+      "score": 19.07,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSVhxRWJ4b0pTWFdjRzNWeVo1alpGQmFiNHA0dGdIME1jMmNFakZuRkxSY1VaX0JKUUxnVHExUlBra3BYeEY3cWlSaVJtX2lyRGNVZGRyeVNmeTQ5em9tY1JKT2YyeGNRamhyendYckk1UU53QUdrQ2tGdlZqYXpwMVRrWXY1X2d0MXJoLWFqR0k3SGthQlJua3BrRVdNUnViaGpPUjk4Ty1Td21jMDVYQXFoTnkwUnZGSUgyQmF6ZWFCdFkxZG91VmROcmpSTENFbndTbzFGaw?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxQSERXeUZCZ3VqUlU4TzlFTnR1MFI0UURQajRnV0ZXU0lodVZHWjhIODNLY0VzVmhqenl4SUpMZ3dFV3JCR1JvcG5SNHI3am8xZGhkbFBBdkxlNTBkeTBQSFZhbER1Wk5rWjFnQmVPaTRuNl9PQW9ubXVtaDZoU2FxNHluc2R1Y29fM2VVdldHWnpKUjdibEV5UDJLZWZTUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzl2ZU5BYU1Kb201NFBDY2dNOGoyZ3BVNVhqWE84T2tkMzFwQ0w1Y0hEWnppQ1pudVJMVnBESGtpR1ZfZk8yQ3o3Q0dpWW50MmhMWlVwbmMzYnhIbWhJX0gtX1U2czlEUTJfMTJ2SHFQNkRNWC1HekFSdGxBTEQ0NzBteWVDWjc2Q3hlcGwxUnNYVXhmZENnU0hwRmJrMjNqZjln0gGoAUFVX3lxTE13dEZ0Um9ZeU1oamt0c1pZVVdKUFd2R1U1emJUT3l6cVo4UF9JVHRWT1pwbjh5dXlNZ2JNSC1pc184eEx5SHNJejJJU0N1YUlyNHB2TVNZbkFnWXNxT0VKLXUyNEZWb0RCUVBSVlF5VEg0c0JFclhmelRNZVNZRktxWHJxaUxNaWlYcFI0Z0dWQVp4Y1lrOTZGTklHc0FwSkYtUWNYdTkyVg?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTVxdXB4TEVuVHJYVFhrR0RYTWVrWHExQ1h6aXFRNlAzaUpOdXJjc2phaTJHMUxPMFNBeEZpLVdNbGE0eHA1djhLYWFZNFFZTUVHYkE5MmNUcXpRbmtCcXRpZTFqNnpmZ2FNdy1VbXBfUFA3a3hHd01qcjliZVVQUjhYTjhIQ1YyUUw5QnpsQQ?oc=5"
       ]
     },
     {
       "title": "OpenAI appoints Uber's Georgie Jeffreys as chief marketing officer",
-      "score": 36.0,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2NBQjZmSWNacDFIUjZwNUxRcUNiWExjM0kyRjNubk5uVmktQjN5d0t2Tzl1emxTa2NBTHkwZXlWSWlOUVVNQmhaQnFFR0kwc244QW1GN0Zady01T21Cc3JBRl91WEIyV1ZTc1pXeXdMeF95WWZGMkpWT0UxY3N4dWx3WEpzVnV3OGVxRDBSbVpEaTdTV2dmT0YtNmdfMVVWajc1SFRVVVJkNUVROTFkaEN4Nk91cU9WcWMxdjJvWVlPOVJqMG05bk1QTV9pT1ZiZUtNRl9icU1XczV6Q0FaZtIB5gFBVV95cUxPZndnSzg3THZIa21RMWYwZWRNZmF6ZXFZQk0ybzBCTEpPMEg1UmRGQVBVWDBDNGR5bkxvMTRxVDJHSFFTczV4NzdsMUx1aU14d3pZT2VSc2V5N0djdkhnaVFXTUJ3UVZqUURTRmVKcVFuUmdERWZoR2pFcGJ4LUJtMDlkcHI5ei1WX3NyZDNydGtWZVNyMjk0VU1idWlkT3FtQVFyNk9kaUhhdVFDZzBxZE1TQXNmMVk1aEItUnNjLXRvaGdkOVFzald0MVBJaVRJcnI0SWJKQXhOYVc4Q3NmbjJ3c05rQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdl91RlA2ZXQzQlAzX09WZ1Z3QUJ2dkxXZ2FOa2tNVHZfOVhaLTF3UFZ5djIxc2FKdnRQYm54TTJlQ254MkZVTHYyTzdzWFNDU2U3dXJYejlYeFhLdGFQTjJ3aDRZR3lYdlNPMW12eVd5ZXM5akNBRTVPOWNKZlhzNGxOems3ZjB6dFZkSXZHcFFqd2hQREg5bWpmZ25lT3JDNkEzTjB2blR1dDNLQk9sc1R0dDg5SUFpeUtVN2QyRmNkZnlLVVE?oc=5",
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlNQeDZZdGxFVG5uMjRQSHJMRDZjMFBmQWYzOVJXZHJtMnZiQzhJb3JnWXN5cHdoQTFCd2xwRG9ZOTV6QzBQYU9GTVZKTkd1blY1YWI4TXlWaTFDY2Fza3g1cTVYMmphMVFkWktPNVpRZHhsbks3TWNlT0gzamJEbkhmVVhCSTEyUzlvc2NIc3JJbGZVRlkzc0taUTZVN0V4MW1fM3dVSEVRMW1wTjNGZThn?oc=5"
-      ]
-    },
-    {
-      "title": "Vivo V80 FE Amazon India Microsite Goes Live with 50MP ZEISS Cameras and 7,000mAh Battery Confirmed",
-      "score": 19.29,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPenQ2SlhXSzByLTlJaUh3ckNTUzAwcUthT01XUF9VaThrc215Q0Rld3BqYm1ybkM2cXpxRC1RZUpnVV8xdjJnR2ctTDlpa2pyeFRibW96Wkw5Zm5hVGFoaXV3YmRodkhfaU1HNUQ4S1BTSUJSZ2ZQOUwyOVFuSHF6SjZsbGFrb2ZrN2hjUWxRMGZldE53X29JSHFhVUpfLVdGZkFZU0k3WXhPYWYteW9tUGNZWXdyM08wNXY4SktGN1pyejNHM3lHNC1rZXhGQm45aWJLVUpsekFNODd0eERPcGcwcm02dHFRQlE4REJPbFJGNzc1Q01iTw?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlpIZEd6WXF6QVdWOU8weTVlcXNpVzFkdG1tN2RFZ1JGU2pnTk5OdVNwdWVlUWZsRHd1bWZvNUFTREFUU1lUWklpRlp6eEZ2UFhZUlhkODNULWNTTmxYTUo5NVYzTTNMT2RBRkJUYm5nSDBGZTZLam54TFkwMXJYakZsSDZ6Z0dQYUUycVpna1ZmbkdrQ0hJZzNR?oc=5"
-      ]
-    },
-    {
-      "title": "Vivo V80 FE India Launch Confirmed: Check Expected Price, Features, Camera and Specifications",
-      "score": 20.37,
+      "score": 35.74,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUktQmoyN1hiRUpkUXJlMnJUVElZTENyYy03RTdvajlzNEMzNDlpMDdjSTctaWtUVmQ0UkFRaFpnQU4xQkNiUVZEeEdFemMtNFVHNHRyQmJDd1BJWFNYbXE2cUU2VV9odC1XWk9sbVo1WmtCV01pRklCZ1BTd09YcE9fNnkyR3I5c1p1bnctejQzdHd4SFdid2dNNW0tWE9USHJxMkFYQnQxNk0wWFhlaWtkSlRIR0NCZ3c?oc=5",
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLXdfQjFNUl9pa1dJUmNSMjNxcWpQajF4NXNLMkxEZy1UTXI3Z2JaZGc4dnZLZGJzVFRpUWFRNzZTWmNQQmlHVnhWQmdmcUN2ZHdhUldaRy1DajNXYmdKWkQ1dldNMUxtUEoyYUU0WU94TkZwNl9YUjdZTEpURmc4UEV3T0J4VkVhWlF6YXhRSzRJTmZibzF1a212T1R6d3JPWkxBNVl2dE1nSks3d0tvZ09mZjZaTWZKVThqMV9PSS1CYTRrQV94LVVYY2Z1OTE1eUIwQ2tadDRNNURObHh3QdIB5gFBVV95cUxQWmstSXRLVkpPdUI1bFhtdWMzZHFzclVoYUdaWDI2a0VkcE9YcWlZWHFzOFo3U1ZwcXROT09Ld0F6VjdVSnk3Yl9UVFBJeDBwY3Q4Y0NLd2F1a0JoMGhzNEZMQmhiOVNXeU9EZmNPdFhuUVVNNXY4Qk9MdWtSQVNudWV4SGE3bTBrUXpVbXlvX2VZMXlfbHFmOFgxSUxuX1J1Z3VKTmNfWFVmUzhMU3dPR3lNb045SDNhZnRMR1p6bzBndXVjYUdZTDdnd0xrZmdIaVp4TmEtTjdsRVNHalozMEJ4MEFSZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUktQmoyN1hiRUpkUXJlMnJUVElZTENyYy03RTdvajlzNEMzNDlpMDdjSTctaWtUVmQ0UkFRaFpnQU4xQkNiUVZEeEdFemMtNFVHNHRyQmJDd1BJWFNYbXE2cUU2VV9odC1XWk9sbVo1WmtCV01pRklCZ1BTd09YcE9fNnkyR3I5c1p1bnctejQzdHd4SFdid2dNNW0tWE9USHJxMkFYQnQxNk0wWFhlaWtkSlRIR0NCZ3c?oc=5"
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlNQeDZZdGxFVG5uMjRQSHJMRDZjMFBmQWYzOVJXZHJtMnZiQzhJb3JnWXN5cHdoQTFCd2xwRG9ZOTV6QzBQYU9GTVZKTkd1blY1YWI4TXlWaTFDY2Fza3g1cTVYMmphMVFkWktPNVpRZHhsbks3TWNlT0gzamJEbkhmVVhCSTEyUzlvc2NIc3JJbGZVRlkzc0taUTZVN0V4MW1fM3dVSEVRMW1wTjNGZThn?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdl91RlA2ZXQzQlAzX09WZ1Z3QUJ2dkxXZ2FOa2tNVHZfOVhaLTF3UFZ5djIxc2FKdnRQYm54TTJlQ254MkZVTHYyTzdzWFNDU2U3dXJYejlYeFhLdGFQTjJ3aDRZR3lYdlNPMW12eVd5ZXM5akNBRTVPOWNKZlhzNGxOems3ZjB6dFZkSXZHcFFqd2hQREg5bWpmZ25lT3JDNkEzTjB2blR1dDNLQk9sc1R0dDg5SUFpeUtVN2QyRmNkZnlLVVE?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2NBQjZmSWNacDFIUjZwNUxRcUNiWExjM0kyRjNubk5uVmktQjN5d0t2Tzl1emxTa2NBTHkwZXlWSWlOUVVNQmhaQnFFR0kwc244QW1GN0Zady01T21Cc3JBRl91WEIyV1ZTc1pXeXdMeF95WWZGMkpWT0UxY3N4dWx3WEpzVnV3OGVxRDBSbVpEaTdTV2dmT0YtNmdfMVVWajc1SFRVVVJkNUVROTFkaEN4Nk91cU9WcWMxdjJvWVlPOVJqMG05bk1QTV9pT1ZiZUtNRl9icU1XczV6Q0FaZtIB5gFBVV95cUxPZndnSzg3THZIa21RMWYwZWRNZmF6ZXFZQk0ybzBCTEpPMEg1UmRGQVBVWDBDNGR5bkxvMTRxVDJHSFFTczV4NzdsMUx1aU14d3pZT2VSc2V5N0djdkhnaVFXTUJ3UVZqUURTRmVKcVFuUmdERWZoR2pFcGJ4LUJtMDlkcHI5ei1WX3NyZDNydGtWZVNyMjk0VU1idWlkT3FtQVFyNk9kaUhhdVFDZzBxZE1TQXNmMVk1aEItUnNjLXRvaGdkOVFzald0MVBJaVRJcnI0SWJKQXhOYVc4Q3NmbjJ3c05rQQ?oc=5"
       ]
     },
     {
-      "title": "Microsoft issues emergency fix for critical flaw under active attack",
-      "score": 19.47,
+      "title": "India ranked 18th worldwide in AI-in-medicine patenting: new EPO report",
+      "score": 19.5,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ZwSExfRzNNdk4tclNTSklEUDN5dXJZeUVwcUpIbkVOVnBoc3F0dElDNFFEWFlGN2lTeDBkMTBDUkpVd1ZvM2xNLXBwVHpHTGNGOTlvVkxoSjVQQVBGamFoYUZvSHZ2TW5FajlGU296OUI1S3RCZHNoX1FfX01tTXQ0SjdSdFNDYktxdW5UUzdPaG5udFc4UmF6OHJEdF9CbHoxSEE0QzlrM0dRSTY2dnBaTEFNSHhRR1hpdDZCZ0ZQakViRDB3S2tZTXBoZ9IB1AFBVV95cUxNVUJiNWFRaHhVa3V0alpZZ1dqVFpldW12bUNCWWp4dDREWVU1UGFQZUFWalFZcXZPTWlQa19XbVhZem9VM3pVTUVWRWF1cEZHOHZLazh5OXZnWEVtUnVyMXlmZFhsN2x3a25JbUV6UnEwUzdMMmVDTmFYU1lVMDdwSVhWOXlxbE51RF9KcUdsUkwxXzIyTzJubFdzMGpVdV9WekpTMksxTW5kTFM2TFBYbDBBc1FKQ1lqZUxralZxOC1ERzVaTWFaVEdIZDFkcXV0eHNyQg?oc=5",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wdjJIWk1Lalg3WjZsSDVpaEZvMXFUQmREbXlXUkRhT2U3VFdKTlF6MVdiYkZaZjdXVktGSW5DTnRLdDU5eklMT2FqZklueGNsZFU4YkpwQUk?oc=5",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wdjJIWk1Lalg3WjZsSDVpaEZvMXFUQmREbXlXUkRhT2U3VFdKTlF6MVdiYkZaZjdXVktGSW5DTnRLdDU5eklMT2FqZklueGNsZFU4YkpwQUk?oc=5"
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaEZ6bFhmRE1kZjV3dlA2SXpqNEVrUXNPdDAtY3BXYml3eU9lWnozN1BFLTZwb3EtX3pIeThlVGljZk5yNk5QTTZxTkg1aklQZHNIa3BWWko1MmtHZWN2YWg1SjhXQS1QcGNZNUZORU1ZTjRFRnpFMWhxUXdueEk0N3FUMUZyTndJT29mWC15a3hlYzh2U0hzdTN4Sk1uamxhUDB6NmFJUVBVUlo3bE1KQ2lMcVJQYjA?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1lWVWFpOEF2LThvdnFTUnJ1eEkyRmRLUUJRVlZ1SE1JODV3eE1BM1QwWnFNZW9Nem9LVXhPZjJvVmx1X3BnTHlFR1M0aUttVlZmdHdhWWFMZEhiQkpubzJaWUlQYlNMZ29LTFdGNWlfVFRXWlJKbTYzcm94RTBFSVpLV2JKRlpsZ0dWV3RYaTJVMDF1cm1LbVpwdS1HRFJ4M1VvNldZcUl5bWZIVWlFN19ZRQ?oc=5"
       ]
     },
     {
-      "title": "Game Awards 2026: GTA 6 wins big and Lady Gaga's Witcher 4 role revealed",
-      "score": 19.52,
+      "title": "India’s cybersecurity services market to reach $21.29B in FY26",
+      "score": 19.35,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MTF8xWUFYWURhcng0MDhWeFVnbnhxUzVuVFlOelN2RmM4X2JQREJZNWdoRnNiMElwc2dMU254bEtpM2JRb25TRW5uajZUWXNDcHFNUGZxRzdoUTg?oc=5",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MTF8xWUFYWURhcng0MDhWeFVnbnhxUzVuVFlOelN2RmM4X2JQREJZNWdoRnNiMElwc2dMU254bEtpM2JRb25TRW5uajZUWXNDcHFNUGZxRzdoUTg?oc=5",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MTF8xWUFYWURhcng0MDhWeFVnbnhxUzVuVFlOelN2RmM4X2JQREJZNWdoRnNiMElwc2dMU254bEtpM2JRb25TRW5uajZUWXNDcHFNUGZxRzdoUTg?oc=5"
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZXhJT2VhNFpEQ05Ma0ZSY0J0c2x2OVN1ZVBZcE1QQlFkcUh5VS16M0RUZmt3a1RRV1VMckR6UXZnQWFHOFlYemFNUFJrNzl0T2wybVFLYWZIRmRpVzVaUFNBUzNaTkt1eS1LQnp1NnYzdm1kNEdGQXdOeldOS3lQNnhKc3BRMlNXNmczYWQ0TmdnSlQ1WVgxUTlhLXV2WEY2?oc=5",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMGI3aXBobF9YeUxFbWc2amFGYUNZMGxHbXZNYlo1aGlRRkt5NFNRZ2xrdEpQQVNVN05pYjJZSVRlR0lyV3BTbll1eTUzY193ZDNLcGxMeXJqYUpoRlNNbXh6aVpWV1NIaWVrUmpiRVpDaVFTM2N4cEdoaWNmWHF2UV9ESE9lS2hfQ1E0dEtia1p3QThGaXlOaWc1WlFEUWtwMnRRcUVhdkVLdV92Q0NJbElCcFdxUm8walZJb1FxS1RyQlZ5MV9tVmhFSjVEZ3V60gHWAUFVX3lxTE1lRFAtbzI2Y1lPR1J6SEI5WU93Vm1VcjI5UlVZRzdtOVFkRDVsQ1dyZEh6SnpDMlJvVmZrMHhzejhYeWJtcWlpbWhTVUxtNTVzY2hYMjJXVmN6bUlOSGZ6dUhQN0VUVUlwdmU2Nm1SVFQyekJqOWkxSU9VWkVsak9iSUNSMG9aTVl2di1GMlc0eUgtVGd1YV96SVRtdmF6Q3k0NUZCOXRpeVd2Z2xMTU8wUy1pM3pMVURkUG44YmNaNGxnc0xPLXJyVEU2WTYwV1hWYkVrSXc?oc=5"
+      ]
+    },
+    {
+      "title": "Huawei FreeBuds 7 go global alongside new colors for FreeClip 2 and FreeClip 2S - GSMArena.com news",
+      "score": 19.53,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEwzSi1VWUE5X2RSeW9RYl9mTXNPN3J5ZmJEdm10NGJFRFhtckFCR1VqOHBIWTJpaHVmZXZ5am8yYWNOTDdmbmZQWFNKXzdzQ0JJSlByMkpISlZXQmdqbVhVOVZVNHByU2pqcFgwY1dUUGNCdHg3amo5V3VtMk9FMlNwbXREMHBEOU5kb21DT1dSQXV1dUdPUUtaS2ZxeWRXcl80QVNwbnR2M1JzbGxraExGYWk0NVVELWpN0gG3AUFVX3lxTE5YUWxWTkhrSHhJT0JHRHdjd2xxaGROaGk0UmRJREV4N2lFTzlPczVMVXFNTC12dlZsd2VKTEs3dmxDd0ZKV1NHNVNwV0loWnpFN3NTTkwzSUNNMGFrS2pIaU1qV01maHFKYzl1TFNZUmpvaTJIM3l1RkJ2S3ZnVGkzcHJzRzAwMjhORmk0SVhTYUlDalNXYXZQUkNYYnZGSjNWU05naEVJcnh4aHZyX3l4QVVMZXVlWQ?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4VFJVRFk1SWZGWlVweThKZ0ZNSFpmWW93NF9MUDFPRTcyV0FCRElYeTl5TThBcGlteFpWNGowNkduMlJVWFEydTNvSTMwb2ZRdkdLS2xReV9rVV9abXlXUmlneXc1NzBrMW9RbV9XcFhNTXc0cER3TDBSNG7SAXhBVV95cUxOYmQ2MGtTdG1CWG9NNEJ1ZVdXZllkX0FtdWYtVjh5YzR6aGxocS00cXBDWjR5eWxDaDdRZnlDS3kzcGxQamRmNnlYTTFZeVA5ZlQzMVRjRU1Sc28zdG90dUx5cmZwYlZNdFFDVFNJUmVnM2gxbjFqRHk?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEwzSi1VWUE5X2RSeW9RYl9mTXNPN3J5ZmJEdm10NGJFRFhtckFCR1VqOHBIWTJpaHVmZXZ5am8yYWNOTDdmbmZQWFNKXzdzQ0JJSlByMkpISlZXQmdqbVhVOVZVNHByU2pqcFgwY1dUUGNCdHg3amo5V3VtMk9FMlNwbXREMHBEOU5kb21DT1dSQXV1dUdPUUtaS2ZxeWRXcl80QVNwbnR2M1JzbGxraExGYWk0NVVELWpN0gG3AUFVX3lxTE5YUWxWTkhrSHhJT0JHRHdjd2xxaGROaGk0UmRJREV4N2lFTzlPczVMVXFNTC12dlZsd2VKTEs3dmxDd0ZKV1NHNVNwV0loWnpFN3NTTkwzSUNNMGFrS2pIaU1qV01maHFKYzl1TFNZUmpvaTJIM3l1RkJ2S3ZnVGkzcHJzRzAwMjhORmk0SVhTYUlDalNXYXZQUkNYYnZGSjNWU05naEVJcnh4aHZyX3l4QVVMZXVlWQ?oc=5"
+      ]
+    },
+    {
+      "title": "Introducing the Formex Essence 41 and Essence Leggera 41 Space Rock",
+      "score": 19.91,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZSzEyZndJbkpVaXZuOUt6ZGpiVkxLUnFFUmhVazMtQlBfTmlKeWQtR1hlOHRwcUlqQ1VZR1NNemNUMUIyNnc4X1h4TXJGQVlQcEUtQ1YxX1dVdTJxaG00YjBfeFRLOGJuR21CeVkyc2lnVUVKYkE?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZSzEyZndJbkpVaXZuOUt6ZGpiVkxLUnFFUmhVazMtQlBfTmlKeWQtR1hlOHRwcUlqQ1VZR1NNemNUMUIyNnc4X1h4TXJGQVlQcEUtQ1YxX1dVdTJxaG00YjBfeFRLOGJuR21CeVkyc2lnVUVKYkE?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZSzEyZndJbkpVaXZuOUt6ZGpiVkxLUnFFUmhVazMtQlBfTmlKeWQtR1hlOHRwcUlqQ1VZR1NNemNUMUIyNnc4X1h4TXJGQVlQcEUtQ1YxX1dVdTJxaG00YjBfeFRLOGJuR21CeVkyc2lnVUVKYkE?oc=5"
       ]
     },
     {
       "title": "Honoring human rights defenders",
-      "score": 19.67,
+      "score": 19.42,
       "kinds": [
         "news",
         "official"
@@ -149,19 +157,6 @@
       "links": [
         "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZWjNyTXlmbEhteXoza3FUa0J3b0xWR2toQnlOZGtIcm9xZTFyb1Zld05BVzFLVTBFQ1RxMEdkUDFiZzk0V1pxVndzSElIUDZMZGhlbWFrcTdLYnVuXzlZQWdMV0Nod1k4?oc=5",
         "https://openai.com/index/honoring-human-rights-defenders"
-      ]
-    },
-    {
-      "title": "Wordle today: The answer and hints for December 11, 2026",
-      "score": 19.72,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQNVRxWmJnQWhaaGFEd2xpOHJLdklCeGlGaERNN2RfM3pEWmdCYUNNNDhYVW9QeUNYTUh5REhCMnNNWnpvdTg3cXo0TjVuaVBiS0lncmZxaEM2X1I4RnRwQUZYdTdSOURKR0ZXeU84QkNmSmtDZW4xU3I1TQ?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQNVRxWmJnQWhaaGFEd2xpOHJLdklCeGlGaERNN2RfM3pEWmdCYUNNNDhYVW9QeUNYTUh5REhCMnNNWnpvdTg3cXo0TjVuaVBiS0lncmZxaEM2X1I4RnRwQUZYdTdSOURKR0ZXeU84QkNmSmtDZW4xU3I1TQ?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQNVRxWmJnQWhaaGFEd2xpOHJLdklCeGlGaERNN2RfM3pEWmdCYUNNNDhYVW9QeUNYTUh5REhCMnNNWnpvdTg3cXo0TjVuaVBiS0lncmZxaEM2X1I4RnRwQUZYdTdSOURKR0ZXeU84QkNmSmtDZW4xU3I1TQ?oc=5"
       ]
     }
   ]
