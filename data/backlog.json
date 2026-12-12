@@ -1,79 +1,79 @@
 [
   {
-    "title": "RBI Unveils New Ethical Framework for AI Adoption in India's Financial Sector",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOam1WSlRySVNvX205bjhMREp3aHhreVRfLW5wNUJyeGw1T3A1MlBBSVRCNzM0cGdfbUUyUXhYTnNGb3AzaUxvNjA1d3VEV3VCYXNsU1ZXVGN4a2s2cUN4bUVBZXFRa3F1UmZXRW9QM0lFcnVHMDkySkF3LTJCdWFTM3gxcGpoZFk0cE9jNG8wcjlPWmNEaHBRMg?oc=5",
-    "source": "FF News",
+    "title": "Kohler opens first AI lab in India at MIT-WPU Pune",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1JoVFVhdTlLVWM4Q20zSWJhNC1TQ2tHZlJJVVYwXzhnTDNJdWVhb0lOdkhUOVlRYXFaWFBZVGkwRkZTa3BSMDhuNVZKb1NyZTBzQXJpanlyVXhZbzdoSTY1YW9NdC0ydjF0Y21DZUlUWHp5Ymg0QmpGWE1ad210SC1Wd2d3VExKZHBBbzNvLXJFalRaZkpJdkZWLWdJVFJjZVBEVUVONmdHaHllcWRNZENMZ0xuVHQ5c2ZLOEtR?oc=5",
+    "source": "Construction World",
     "kind": "news",
-    "summary": " RBI Unveils New Ethical Framework for AI Adoption in India's Financial Sector &nbsp;&nbsp; FF News ",
+    "summary": " Kohler opens first AI lab in India at MIT-WPU Pune &nbsp;&nbsp; Construction World ",
     "country": "IN",
-    "published": "2026-12-11T05:50:24+00:00",
+    "published": "2026-12-12T03:19:06+00:00",
     "engagement": 0,
-    "saved": "2026-12-11T12:35:30.393140+00:00"
+    "saved": "2026-12-12T04:27:46.154003+00:00"
   },
   {
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "source": "Hugging Face",
+    "title": "Improvements to GitHub Copilot usage reporting",
+    "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+    "source": "GitHub Changelog",
     "kind": "official",
-    "summary": "",
+    "summary": " We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… \n The post  Improvements to GitHub Copilot usage reporting  appeared first on  The GitHub Blog . ",
     "country": "GLOBAL",
-    "published": "2026-12-10T15:05:52+00:00",
+    "published": "2026-12-12T00:11:13+00:00",
     "engagement": 0,
-    "saved": "2026-12-11T12:35:30.393140+00:00"
+    "saved": "2026-12-12T04:27:46.154003+00:00"
   },
   {
-    "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
-    "link": "https://github.com/HKUDS/Game-Anything",
-    "source": "GitHub",
-    "kind": "github",
-    "summary": "Game-Anything: Play Games. Learn Anything",
-    "country": "GLOBAL",
-    "published": "2026-12-06T05:12:35+00:00",
-    "engagement": 6075,
-    "saved": "2026-12-11T12:35:30.393140+00:00"
+    "title": "Australian researchers create font to frustrate AI bots",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEdfZzNNQnM5eC1CLWJRdkFPT1ZVdmw5UjZHTWwzd3VCTnphdUpFYXNZZm5Xd1NGWE1iNEpiYW1odjNCUWJ2TEpXTy1aUWdfYmNmS3Q3Z0FBdEZpR1NhRTVCTE9QZm5lTVZoNkw5aEtndHY3WF9NalplMjcwZ1c5VTBiUFVqd0ctSVhjUVQ1TUVpY3ZKWTkxY2lwQ3dwc2I1dXNV?oc=5",
+    "source": "The Straits Times",
+    "kind": "news",
+    "summary": "   Australian researchers create font to frustrate AI bots &nbsp;&nbsp; The Straits Times    Sans AI font turns scraped web text into gibberish for AI bots &nbsp;&nbsp; The Decoder    Sans AI font designed to read as \"complete nonsense\" for machine learning &nbsp;&nbsp; Dezeen    TBWA Teams Up With University and Writers Guild to Create AI-Resistant Font — LBB &nbsp;&nbsp; LBB - Little Black Book    Font of knowledge: The free tech trying to beat AI at its own game &nbsp;&nbsp; SMH.com.au   ",
+    "country": "SG",
+    "published": "2026-12-11T07:33:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-12T04:27:46.154003+00:00"
+  },
+  {
+    "title": "Soft robotic skin with a graphene-based temperature layer senses shape and heat at once",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHUyNWk2Zk5TM0luM1FmbVU3cldYeC1oT1pXQ0xHWHZSTXhUSUlDal9sOHExVGhaZTFNN3JKekVaZUg5aGVnc3JvaGo2WjdIQ1FNWXEyRnR5TzRSWmw2MUlNUkdTWGp2UElSUHpNVmVDRVlkNmhoTVotbDFlYkRSSVUtbUdmcmMxbjBwSjIxNVF4UENQdFNJODEzZlNtZUtxVUthYVZuS0lSems?oc=5",
+    "source": "Graphene-Info",
+    "kind": "news",
+    "summary": "   Soft robotic skin with a graphene-based temperature layer senses shape and heat at once &nbsp;&nbsp; Graphene-Info    Artificial skin can sense movement and temperature &nbsp;&nbsp; Futurity    Robots Need Touch: New Insights On Physical AI &nbsp;&nbsp; Forbes    Korean Researchers Develop Printed Tactile Sensor That Reads Shape and Temperature at Once &nbsp;&nbsp; Wisevoter    Kirisense Develops Predictive Tactile Intelligence For Robots &nbsp;&nbsp; MENAFN.com   ",
+    "country": "SG",
+    "published": "2026-12-12T03:00:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-12T04:27:46.154003+00:00"
   },
   {
     "title": "Reconstructing molecular structures with AI",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5YmVKS01iUlNfRFU4OFAzM1U2aVB1OVJTNTJuejZvdnR6ak1Hdm5pbjBvb2Fja29mbnN0eUlPbmJOOWs5ejBiWGx3QWJpbm9FUzFtQW9CV0x2V2ZTZjl5MTV1UTNoZ1lkYmJtMm9Mc1c2aUtHTjBRRg?oc=5",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "source": "OpenAI",
-    "kind": "news",
-    "summary": " Reconstructing molecular structures with AI &nbsp;&nbsp; OpenAI ",
-    "country": "IN",
-    "published": "2026-12-10T20:31:06+00:00",
+    "kind": "official",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "country": "GLOBAL",
+    "published": "2026-12-10T08:00:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-11T12:35:30.393140+00:00"
+    "saved": "2026-12-12T04:27:46.154003+00:00"
   },
   {
-    "title": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzl2ZU5BYU1Kb201NFBDY2dNOGoyZ3BVNVhqWE84T2tkMzFwQ0w1Y0hEWnppQ1pudVJMVnBESGtpR1ZfZk8yQ3o3Q0dpWW50MmhMWlVwbmMzYnhIbWhJX0gtX1U2czlEUTJfMTJ2SHFQNkRNWC1HekFSdGxBTEQ0NzBteWVDWjc2Q3hlcGwxUnNYVXhmZENnU0hwRmJrMjNqZjln0gGoAUFVX3lxTE13dEZ0Um9ZeU1oamt0c1pZVVdKUFd2R1U1emJUT3l6cVo4UF9JVHRWT1pwbjh5dXlNZ2JNSC1pc184eEx5SHNJejJJU0N1YUlyNHB2TVNZbkFnWXNxT0VKLXUyNEZWb0RCUVBSVlF5VEg0c0JFclhmelRNZVNZRktxWHJxaUxNaWlYcFI0Z0dWQVp4Y1lrOTZGTklHc0FwSkYtUWNYdTkyVg?oc=5",
-    "source": "Firstpost",
+    "title": "Canada-India bond \"goes far beyond govt\": FM Anita Anand hails ties at AI hackathon",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdTRDcHFWYms5UHJFeExFWmg3WGc3ZVhQZUNWMHc0ZWxOQTlXY0FLRVNwTVl4QVhOTXJvaTA5NktuZEhpcFY3RmkyMXV1bm45aFNWMmhtZy1FTUNQbDQ1a1NxV3A5aDg3bE1CRmZDSlRZTzdCU2t4d01jOGxoOUdYTVJxU0U4N1RDRWgwNGlaUjVKQmlvSGo4V3d3TkdBOVJtV3dfN2gwSXExaUdxWjNra2p2cEo4MGtCc3EtMnZMSzIwZHpLVld3RHIteXU?oc=5",
+    "source": "ANI News",
     "kind": "news",
-    "summary": " AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report &nbsp;&nbsp; Firstpost ",
+    "summary": " Canada-India bond \"goes far beyond govt\": FM Anita Anand hails ties at AI hackathon &nbsp;&nbsp; ANI News ",
     "country": "IN",
-    "published": "2026-12-11T08:49:58+00:00",
+    "published": "2026-12-12T01:02:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-11T12:35:30.393140+00:00"
+    "saved": "2026-12-12T04:27:46.154003+00:00"
   },
   {
-    "title": "OpenAI appoints Uber's Georgie Jeffreys as chief marketing officer",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlNQeDZZdGxFVG5uMjRQSHJMRDZjMFBmQWYzOVJXZHJtMnZiQzhJb3JnWXN5cHdoQTFCd2xwRG9ZOTV6QzBQYU9GTVZKTkd1blY1YWI4TXlWaTFDY2Fza3g1cTVYMmphMVFkWktPNVpRZHhsbks3TWNlT0gzamJEbkhmVVhCSTEyUzlvc2NIc3JJbGZVRlkzc0taUTZVN0V4MW1fM3dVSEVRMW1wTjNGZThn?oc=5",
-    "source": "afaqs!",
+    "title": "‘Grand Theft Auto VI’ Wins Top Prize at the Game Awards",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZWcxazUzcll6ZFUxRnd1QXh1MkI2d2UxZmVsejU1bGlHWkNUZllkSHB6dXpCaVJQdzFWY3UwU0F6aV94cW1pNjJ6UTRNVXZ0ZkVHNkoyV29YWFJFTFA0c2U3X3FoR0tIbm9KWVU1T3RRQWlwNzlvVVhYZ185U292R2tGbld5VDJFZzRUbVlOYl9fTW1fcXBSZXMtV3JKWkpxUmJVVURFTGEtY3V5?oc=5",
+    "source": "Bloomberg",
     "kind": "news",
-    "summary": " OpenAI appoints Uber's Georgie Jeffreys as chief marketing officer &nbsp;&nbsp; afaqs! ",
+    "summary": "   ‘Grand Theft Auto VI’ Wins Top Prize at the Game Awards &nbsp;&nbsp; Bloomberg    GTA VI sweeps the board at Game Awards 2026 with eight wins &nbsp;&nbsp; The Guardian    The Game Awards 2026: ‘GTA 6’ grabs top honour, dominates ceremony with 10 wins &nbsp;&nbsp; The Hindu    The Game Awards 2026: GTA 6 dominates, Lady Gaga joins The Witcher 4, more &nbsp;&nbsp; Business Standard    ‘GTA VI’ Heists Game Of Year At The 2026 Game Awards &nbsp;&nbsp; Deadline   ",
     "country": "IN",
-    "published": "2026-12-11T06:27:17+00:00",
+    "published": "2026-12-11T17:00:01+00:00",
     "engagement": 0,
-    "saved": "2026-12-11T12:35:30.393140+00:00"
-  },
-  {
-    "title": "India ranked 18th worldwide in AI-in-medicine patenting: new EPO report",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaEZ6bFhmRE1kZjV3dlA2SXpqNEVrUXNPdDAtY3BXYml3eU9lWnozN1BFLTZwb3EtX3pIeThlVGljZk5yNk5QTTZxTkg1aklQZHNIa3BWWko1MmtHZWN2YWg1SjhXQS1QcGNZNUZORU1ZTjRFRnpFMWhxUXdueEk0N3FUMUZyTndJT29mWC15a3hlYzh2U0hzdTN4Sk1uamxhUDB6NmFJUVBVUlo3bE1KQ2lMcVJQYjA?oc=5",
-    "source": "Express Healthcare",
-    "kind": "news",
-    "summary": " India ranked 18th worldwide in AI-in-medicine patenting: new EPO report &nbsp;&nbsp; Express Healthcare ",
-    "country": "IN",
-    "published": "2026-12-11T08:30:40+00:00",
-    "engagement": 0,
-    "saved": "2026-12-11T12:35:30.393140+00:00"
+    "saved": "2026-12-12T04:27:46.154003+00:00"
   }
 ]
