@@ -1,23 +1,11 @@
 {
-  "job_id": "2026-12-12-evening-1701",
-  "chosen": "erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-  "reason": "It highlights an ingenious open-source tool that automatically puts your unused AI subscription tokens to work overnight, turning raw note ideas into functional projects.",
+  "job_id": "2026-12-12-evening-1801",
+  "chosen": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+  "reason": "India mints its first defence tech unicorn as drone maker Raphe mPhibr hits a $2.25 billion valuation, highlighting a massive breakthrough for domestic deep-tech hardware.",
   "candidates": [
     {
-      "title": "erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "score": 18.0,
-      "kinds": [
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/erkamyaman/sleepytoken",
-        "https://github.com/erkamyaman/sleepytoken"
-      ]
-    },
-    {
       "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
-      "score": 18.25,
+      "score": 20.54,
       "kinds": [
         "backlog",
         "news"
@@ -25,12 +13,13 @@
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeDlvM0dteFI5TGlZTWRqUVp3QTU0TmhEbG56SF9WWmY1Qm96UFktdHliZ1FyOTF1QnAwUjJ3ZDN6UXgySF9MX3NOSmM5VEpjeTFTcWFRRmhDTHNXTVBSaUJrakFCdjAxRTIzUG5fRHFVNGl2aEdVaVNpYm5wbkVPWlpHd2txSE14YjQtZFNaQXdaYWF1NmhwWHVHVU5kM3F1a2FUaVZIbzhqcmVOTThqNWJoS1FvS0FWQzR5VTc1cE1KWk4tQ1JkS3JQWkdCRlU?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWXc2VXJGNDlZd2lGV3BQUDZwVFFEckd0eFh2UlAzWW14dHkweWNsdEMtVFhWWkdYb2FjQklWRkdCTEhUZUdCYjBQWXpCZ0JIb1JpTWVqWEhQM0RyOHhBX0w0RTNSbzlGZU9vb01qZHNPQ0tmVlRyZE4wMWMyMVl5cHlBYlhmc2hWa0syb2o1V3ZxaWIwZUhBVQ?oc=5",
         "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeDlvM0dteFI5TGlZTWRqUVp3QTU0TmhEbG56SF9WWmY1Qm96UFktdHliZ1FyOTF1QnAwUjJ3ZDN6UXgySF9MX3NOSmM5VEpjeTFTcWFRRmhDTHNXTVBSaUJrakFCdjAxRTIzUG5fRHFVNGl2aEdVaVNpYm5wbkVPWlpHd2txSE14YjQtZFNaQXdaYWF1NmhwWHVHVU5kM3F1a2FUaVZIbzhqcmVOTThqNWJoS1FvS0FWQzR5VTc1cE1KWk4tQ1JkS3JQWkdCRlU?oc=5"
       ]
     },
     {
       "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
-      "score": 19.6,
+      "score": 19.35,
       "kinds": [
         "backlog",
         "news"
@@ -56,7 +45,7 @@
     },
     {
       "title": "Improvements to GitHub Copilot usage reporting",
-      "score": 20.16,
+      "score": 19.91,
       "kinds": [
         "backlog",
         "official"
@@ -68,74 +57,33 @@
       ]
     },
     {
-      "title": "Kohler opens first AI lab in India at MIT-WPU Pune",
-      "score": 19.27,
+      "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
+      "score": 17.97,
       "kinds": [
-        "backlog",
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1JoVFVhdTlLVWM4Q20zSWJhNC1TQ2tHZlJJVVYwXzhnTDNJdWVhb0lOdkhUOVlRYXFaWFBZVGkwRkZTa3BSMDhuNVZKb1NyZTBzQXJpanlyVXhZbzdoSTY1YW9NdC0ydjF0Y21DZUlUWHp5Ymg0QmpGWE1ad210SC1Wd2d3VExKZHBBbzNvLXJFalRaZkpJdkZWLWdJVFJjZVBEVUVONmdHaHllcWRNZENMZ0xuVHQ5c2ZLOEtR?oc=5",
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1JoVFVhdTlLVWM4Q20zSWJhNC1TQ2tHZlJJVVYwXzhnTDNJdWVhb0lOdkhUOVlRYXFaWFBZVGkwRkZTa3BSMDhuNVZKb1NyZTBzQXJpanlyVXhZbzdoSTY1YW9NdC0ydjF0Y21DZUlUWHp5Ymg0QmpGWE1ad210SC1Wd2d3VExKZHBBbzNvLXJFalRaZkpJdkZWLWdJVFJjZVBEVUVONmdHaHllcWRNZENMZ0xuVHQ5c2ZLOEtR?oc=5"
-      ]
-    },
-    {
-      "title": "India's 450 space startups present significant opportunities for industry, MSMEs: Astronaut Shubhanshu Shukl..",
-      "score": 19.37,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVVBieHZIaFhtODE2a0V0OVNxdUFsZFZvQU9HYmpMV3VTRkg4eHdvRmpSWmNzeldDdGZzSUtnQVdVODlOMDRvTUdVbmZPVVNzemE4OTQ5eWZDWVhIeTB3bmxjcjBXQ04tQ2RLbFNIc1pKTk5nb3hvTXFjS2oyLW5UWWt3Zjl4OVB2aElyYlZVVmdLcjZEd01laVlodWlvQVVrT2VHLW9OV0Y3ZU9IRl9IRF9vbzZtV1g3UFFxenlHeU9DYkNMZkpwcEdobGRiT0M5RC0tYmxQQndDckJqeXY3X3oyRmh4cWphak9FdE1TQm5CNkxtaVFmWEhJb21DR0d5WUNuTHFn0gGGAkFVX3lxTE9VUGJ4dkhoWG04MTZrRXQ5U3F1QWxkVm9BT0diakxXdVNGSDh4d29GalJaY3N6V0N0ZnNJS2dBV1U4OU4wNG9NR1VuZk9VU3N6YTg5NDl5ZkNZWEh5MHdubGNyMFdDTi1DZEtsU0hzWkpOTmdveG9NcWNLajItblRZa3dmOXg5UHZoSXJiVlVWZ0tyNkR3TWVpWWh1aW9BVWtPZUctb05XRjdlT0hGX0hEX29vNm1XWDdQUXF6eUd5T0NiQ0xmSnBwR2hsZGJPQzlELS1ibFBCd0NyQmp5djdfejJGaHhxamFqT0V0TVNCbkI2TG1pUWZYSElvbUNHR3lZQ25McWc?oc=5",
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLXlrcmlkOWdOcS1RUnc0al9DNGtYeUhEZ09CMTVDQTM1SURiWW1ZRkR0bWNLMF95WlNrTjlyR3BfaHJ5TkhUbUZIWDdqenJxSERNUWNPOFRqWW4wZHUxWVhzcy03SFNLbXZFTmNyNTBDUWlTODNzS05CT2hFTmtreXBGM25IbkRKZGxqb1RHWVZ4STlfVGRXNWpwNGVhMlUteVFUbXZxTkVUc0hpcWdadllzMEVFOTRldV9RSmNJZDBGcXIyaEhKM294Ul9NaWxFTGZXdzRjaDNoZjRoZGdtVNIB4AFBVV95cUxNLXlrcmlkOWdOcS1RUnc0al9DNGtYeUhEZ09CMTVDQTM1SURiWW1ZRkR0bWNLMF95WlNrTjlyR3BfaHJ5TkhUbUZIWDdqenJxSERNUWNPOFRqWW4wZHUxWVhzcy03SFNLbXZFTmNyNTBDUWlTODNzS05CT2hFTmtreXBGM25IbkRKZGxqb1RHWVZ4STlfVGRXNWpwNGVhMlUteVFUbXZxTkVUc0hpcWdadllzMEVFOTRldV9RSmNJZDBGcXIyaEhKM294Ul9NaWxFTGZXdzRjaDNoZjRoZGdtVA?oc=5",
-        "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcl9WRXJJbVlUdjlrY2FFckZaa3FCS3prTFIxZ0pyV0RQb0ZsdEdYM1N6akxPd2xMQU5iV2ZpN3VzM3BkRWxLWEpYXzkzbzZaNjBQdGdIYjN2V1NlZHlkVFdnWjVJMUtha25DSWVqRDN6TzdwMGc5VzVZeEJTay1BUm1YTllJMnJkS1B0dUFMVUNBVFg3Q0VrY1NEeDJWMkp0Rk5ZSUYwMkFQS0pMakc1YnNocW15aVBoTjNPVy04M29RQXBMMHVoQVlVbkxuMzh3VmEyYmlEVWNYcWNmd1VFSHNFU0I3NnIza0hiZVZKQ3R6Q2ctMkZiOWx0eXhEcmhx0gGGAkFVX3lxTE9VUGJ4dkhoWG04MTZrRXQ5U3F1QWxkVm9BT0diakxXdVNGSDh4d29GalJaY3N6V0N0ZnNJS2dBV1U4OU4wNG9NR1VuZk9VU3N6YTg5NDl5ZkNZWEh5MHdubGNyMFdDTi1DZEtsU0hzWkpOTmdveG9NcWNLajItblRZa3dmOXg5UHZoSXJiVlVWZ0tyNkR3TWVpWWh1aW9BVWtPZUctb05XRjdlT0hGX0hEX29vNm1XWDdQUXF6eUd5T0NiQ0xmSnBwR2hsZGJPQzlELS1ibFBCd0NyQmp5djdfejJGaHhxamFqT0V0TVNCbkI2TG1pUWZYSElvbUNHR3lZQ25McWc?oc=5"
+        "https://github.com/warpdotdev/open-factory-spec"
       ]
     },
     {
       "title": "India Today Group integrates UPI into Google’s subscription platform",
-      "score": 19.9,
+      "score": 21.65,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMirAFBVV95cUxORERzWG5BMTUtb2pzWVFJUHY3UWU0WEoxeG4zcDBPazNfcFZrSjc5Z281MTlPcFd4dHdRSVFTQ2RMRzRKSFdMRGZYY3R4SVIyVUJlT2ZYRGtVMmQ4UzRsRGdyQzEzZm1QRUdYNTVER0FBencxbjg4RnJmQ2paWGN6Wng3RVpWU1I5eWRKeEluOWFpWHBBVEdlNXdOUjdMLXVzZHp4NGktdTh3NWs1?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGVTUGc4c19MSVl0WV9mUjJWbjV2TEFfQmdEc215OTBXWm5nQXBBOEhhUnRXNDB6NVZMWWNsNW5CSGVWc3RWUDgyUlNYUEJEUkczYUFqb0xlVUljOHRLY29xSEsxbDdHZ1haMEoyOVRhOWI0a0dnQ2RIVC1iTllNXzVPNERfXzJlUFJaeWxIOWRxamxIV2lKS29iYTdTLXFSYTF0d0pXTGlyNFpDZU5DZ0xERC1ybEZscTBRMkFfb1hGU0NWSk5tcNIByAFBVV95cUxOcGVTUGc4c19MSVl0WV9mUjJWbjV2TEFfQmdEc215OTBXWm5nQXBBOEhhUnRXNDB6NVZMWWNsNW5CSGVWc3RWUDgyUlNYUEJEUkczYUFqb0xlVUljOHRLY29xSEsxbDdHZ1haMEoyOVRhOWI0a0dnQ2RIVC1iTllNXzVPNERfXzJlUFJaeWxIOWRxamxIV2lKS29iYTdTLXFSYTF0d0pXTGlyNFpDZU5DZ0xERC1ybEZscTBRMkFfb1hGU0NWSk5tcA?oc=5"
-      ]
-    },
-    {
-      "title": "\"AI must reflect diversity of humanity\", says EAM Jaishankar at India-Canada Hackathon",
-      "score": 29.39,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbi1jSl9CMlh6UG1NbFlZdEdoaXpUSWNVdDNpLTZxNG5iWFBMZU1uakNXUlRUTmQ0ck94UDBRTnRYcWVhaHlkVjZ6dWtKMGsxdmEwblFBdndvVmpkeDZzWDdzWFdqaEtLcGNmaVV3WjMwTTlSUGprUzlyRUpBZHpKYk54UzQ4NndKNHI3a0JtNG4tTDhUOHJTVE5iYkh5UWktUGdFRDZRN3lfQzBUeVFVRkxIeE1rUFpGelMzOXd3Zm0yWTdKVUhrX0Z0ZWNsUTM5?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VQ0pNTXdiTFhkU19URVRzX3gzNVZlTFlWNzRDX3d5M2ZYSk1iOFJKLWV5VU1uOGVFNHkxZVQ2UGI4dkpIQ2ZLako3NkpqZzZaMTRmakRMSWhndXVMbmhBWHdVMzUtWU1ETHctZzRYWTNKcjRNcV95UTRwbGo?oc=5",
-        "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOT3YycjN0Q0R1SjI3TVdWam5xSGlvWDQ5MEpaRjhTRXR1TXJUWFd3VHlLU2J1RmpJM3FjNTJtZm5ZaUhrRzNZQW1NMkRIVVFoLWRkeEw0c1ZWQi1uLUtXSXVUNU5NTTViUXZ1T0w4MXc2QlE2Nm9kVGZXcmwxbVZqeUpnQVlTZmEyQlJ1WVhBVl9OZ2xhb3Y1cFFHYkF1M29ZUENCcDFZWmdTMVVNdHZTa2JxYzczTms1Sl90bG5EaTZMdmhfOWpEcGZfNHZjS1lNcjZNV0Y4NnQ4N0NiTmlJcEpoSmEyQTItb0lqNHQwSTV0cmfSAfgBQVVfeXFMTUlYa2xOWEE2dU9Gc3VlQm1YaWxUWUVEWlhZSlVYUXZFbzUzODhNNnFWNFI0X3VhU2N5bkthaGVud2JpSjVzbnBGVVFOUU02SFBZM3VwS1hNTU9QbXhreHo3dFVlTnAxaWlZRkVlS2JmdGIteGhnbkdoM2tqWkhEamV5cThaSkNiYnlMMHBlbWlTelk2Wnc4c2VfVk5NUWlQbUZBS0o4cjdDM2ZlSTN1ZlRuNmUxYlR2WUtsY1FDVktJTVFEdW8tbktlbmQ1NXVGSU9qb1B4djNOV05zSW0xNGw2cEp3WTV4Y2dKaWhSbkhDLTAyQ1QyREc?oc=5"
-      ]
-    },
-    {
-      "title": "EAM Jaishankar emphasizes potential of responsible AI at Canada–India hackathon",
-      "score": 18.87,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGpEUEhuV3lQYlFpT0VJV3FtTVJ2WWR3VW8tUVh3TlQzRlUyN21aUEoyS0lJaGNPOThYN01NMWpjMFV6MzRXVlRuaE00ZE1vQjRiLTdPWV94VzRWanM4MWFPVUI0TXJTRFNIODJJLWdNdmxnY0pKaWZNYXJwd0VEdFJCN3hUelVGV1IxWlExODRoMGZpTEMtcWozdVpYSWoweW16SnZDeUlMOUU3YWhGd2twektlbndfQTR1NmRBMHctOTRSeDRfdNIB1gFBVV95cUxOMzFheDZKem8zRXNpbXZuQnY5dnJHdmZCU3dNRG91ZHByRXV1dDc3UmtJU3RaZ3o5Q1RuWk10VzRuQWJLQURWeGNlT2k0bTkwZXNWWm9kSktubHM0SXZnYmxJaGZibm1yRUR1V0JOaU5JRWlfcDZtU0VjNWFaNEVzUVg5OUNGTGdPZ2JpUkRYMGQweTUzMl9Xd3JGNm1CenNGSFFtY2hpaUZodUxpeUE2dzR3dkNoMHVVRFhVRU5WUUVwTnFRSnNoM0puNFJ0Z3l0UHM5RjVR?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGpEUEhuV3lQYlFpT0VJV3FtTVJ2WWR3VW8tUVh3TlQzRlUyN21aUEoyS0lJaGNPOThYN01NMWpjMFV6MzRXVlRuaE00ZE1vQjRiLTdPWV94VzRWanM4MWFPVUI0TXJTRFNIODJJLWdNdmxnY0pKaWZNYXJwd0VEdFJCN3hUelVGV1IxWlExODRoMGZpTEMtcWozdVpYSWoweW16SnZDeUlMOUU3YWhGd2twektlbndfQTR1NmRBMHctOTRSeDRfdNIB1gFBVV95cUxOMzFheDZKem8zRXNpbXZuQnY5dnJHdmZCU3dNRG91ZHByRXV1dDc3UmtJU3RaZ3o5Q1RuWk10VzRuQWJLQURWeGNlT2k0bTkwZXNWWm9kSktubHM0SXZnYmxJaGZibm1yRUR1V0JOaU5JRWlfcDZtU0VjNWFaNEVzUVg5OUNGTGdPZ2JpUkRYMGQweTUzMl9Xd3JGNm1CenNGSFFtY2hpaUZodUxpeUE2dzR3dkNoMHVVRFhVRU5WUUVwTnFRSnNoM0puNFJ0Z3l0UHM5RjVR?oc=5",
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWkc4YUV0eWg4QnVZQk9yTkl0VUMxNFRUM2JSbkxBRllSQ3F0aHpzNldteHdKQnZEZFljdjFILVY3VHhUdkpHTTZVNEVaM2toLUFQeVpIVFNRc2xXaW0yeTFZbHRCYXU3WFEtb3BjY3lVSXUyeldJZmllRHQ0amw0RUlvX1c2YlNQcDRtNjFubFZLZTJmejk3YTJxTlAwc2tDQTdQRXUzMm9SR2tZVFNOLU9waTZzRmN4YjlsU1NZalpIdkNlbTZ2UVBvVTlfbk1NS0tkWWVUMGZLX0FueUdwZlVR0gHnAUFVX3lxTE1ZZGhIWE40eFYxLUZHOVpCa3pNZjlTdVFieWkydUluTEowa1kzOHBsWkZMbjByd1dFRW9LcWlJOTE0N0ZYOER0UUlIdlA4UWFMZ0kxUE1uM3RvSm9SdWZ5S3VVWWhWZ3FOaU9FQXJ1aGwtQ1duVUo3eEtfSXRqNkVTUWJLaGFTbU9zSjdwNldaM000NTJlV1ZIMUJpMkxvazB4X3RnaTAyS0tLblV1VEszYW0wRGNJTHlpLTgwdHdiVzJDMGp4RjNwRHNwSUREc2V6MGJwQUtUOC1SVXpNcUFOaDRTT1M1aw?oc=5"
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGVTUGc4c19MSVl0WV9mUjJWbjV2TEFfQmdEc215OTBXWm5nQXBBOEhhUnRXNDB6NVZMWWNsNW5CSGVWc3RWUDgyUlNYUEJEUkczYUFqb0xlVUljOHRLY29xSEsxbDdHZ1haMEoyOVRhOWI0a0dnQ2RIVC1iTllNXzVPNERfXzJlUFJaeWxIOWRxamxIV2lKS29iYTdTLXFSYTF0d0pXTGlyNFpDZU5DZ0xERC1ybEZscTBRMkFfb1hGU0NWSk5tcNIByAFBVV95cUxOcGVTUGc4c19MSVl0WV9mUjJWbjV2TEFfQmdEc215OTBXWm5nQXBBOEhhUnRXNDB6NVZMWWNsNW5CSGVWc3RWUDgyUlNYUEJEUkczYUFqb0xlVUljOHRLY29xSEsxbDdHZ1haMEoyOVRhOWI0a0dnQ2RIVC1iTllNXzVPNERfXzJlUFJaeWxIOWRxamxIV2lKS29iYTdTLXFSYTF0d0pXTGlyNFpDZU5DZ0xERC1ybEZscTBRMkFfb1hGU0NWSk5tcA?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxORERzWG5BMTUtb2pzWVFJUHY3UWU0WEoxeG4zcDBPazNfcFZrSjc5Z281MTlPcFd4dHdRSVFTQ2RMRzRKSFdMRGZYY3R4SVIyVUJlT2ZYRGtVMmQ4UzRsRGdyQzEzZm1QRUdYNTVER0FBencxbjg4RnJmQ2paWGN6Wng3RVpWU1I5eWRKeEluOWFpWHBBVEdlNXdOUjdMLXVzZHp4NGktdTh3NWs1?oc=5"
       ]
     },
     {
       "title": "Motorola Signature 27 vs Samsung Galaxy S26 Ultra vs Vivo X500 Pro: Price in India, Specifications and Fe...",
-      "score": 19.74,
+      "score": 19.49,
       "kinds": [
         "news"
       ],
@@ -146,15 +94,63 @@
       ]
     },
     {
-      "title": "iQOO 16 VS iQOO 16S: Which Phone is Better for India",
-      "score": 18.24,
+      "title": "Deloitte US Payroll Data Hit By Cybersecurity Incident",
+      "score": 23.39,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZZmtlUVFOeG05V2RMdzVIaGtjSmhYcFdxRTVCaWRPVVE5LW9pWTJOMUZpVXJKQ1JiZ2IzcHhCUHFpQm5uUHFZTjMzVFdHV0c2TElwSVBtMkYtSmtaV2dqTEIwU0s5bjhFRUJ6QzNDejdrNFRqSWdnQkVtNEtpdw?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQS1kX1Z2QmsxU29QYldkQmdBY1k4ZjltNmVwVVdDNlRGcXVPUjJsLW1ROHk0MUViNTNFVTJORlFjV0ttQW1IX2hGc0NHYkZYMkFsUDBJMXpZUks3cG9ndEloSzdGdGRLWnU0YXRMdEZnVXZyaFNydDdtd1V0MWNVamJaRW1VeHdXbnZDLUoyZUVnbUJaSmpJbWhQbjZaX24xYW80WC11bktGd2UzMWNz0gG8AUFVX3lxTE5MdTg1STBHRHU3dUhaV2hDRkhSZGljTUNlWlJjVHI2ZUQ4SFU4cjdncDBGRVYtNjdBdV9LNE93b19hUGxrMm9ZQUJTTGtFT2NSRWFNTmtwNDFoamlrbnJORjJkMkFXVVE1aDBhM0ZMZDlqMVgyU005c2ROdFNYSmsxbzJSd3pTZlF1X1JjdFc0WHU4dmNqY3laazRYb2k0bHo4ei05clBIQnYzeFRZU1pxdHgxMF9UUS0yZkRD?oc=5"
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG85Ty10SnpZNHM1OEhEc0tNZXQ1QXNrV292c0Q4bmtvOUVPVmVYcGFxZkZtd0VfQjBGUE5wdnVwa0tGcWU4dUlzTUkyc0c5V0lSaE1GNWo0eGRDdkNLMHgwTzJoNVRUQ3NlV3RsTG81MUUxZGxac2FaWVhSYUg5ZDlBeW9UMWtsaksxSmFYY3duOTRocXZmVw?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1pPMVBWWEdJTFN4NGZ4MktqaXluWmhNU0x6OF9aMTNMNV9hQVp5ZGNMYzFNOVhhX1REOEw4c2tDUjFsRklsZExsV0ZSQkVxbDAxWE4yNVhWUmNfLVVwbTZjdnhGNnNRYzFySS1zMXlDUzVKQldteHBFdnpXUklweTVrZU12ZnBOVHFRRktJTTFBaDZRZjJIUGZoNDRVX3lkYkVxbG16N3dJd9IBsgFBVV95cUxQUUhseWdvcEdfN1dzZXFQMHFqTzJxck5YUU01MFVmQ0tzSkJBLTlMSmtxbnFuZEpXUmVPbWZQX3N4M1k1Q01JbGpyU19KdVplS0VkMklQVkswREl6TDI3VjFWa1NRUk9EQk5QbXcySTc5OWZXOU13a1ktczNpTkJLSWdvZE1CY0hsRFpRbHNvUDlFMXhTOWV4QURLSVZzWXRCTDdjUXdUd280ZnRDbTdvT0JB?oc=5"
+      ]
+    },
+    {
+      "title": "Easing power grid congestion",
+      "score": 19.63,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjdCcktHNGhObmN1UDRaNk10UF9zOGZ3LVRUMzBWUUt3Mlltb2NfMk53N2F5dUNWYWFOMjFrTkllRnRMNG9ZZmVoc1lFWjhIQnJXenl0a1ZYY1JwdDdlelBRRkthYjE3eEVTTzlmYXFjR2RQRkluUFVkUVFmZzE2THlhT0ttOWlGMXdjZjln?oc=5",
+        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      ]
+    },
+    {
+      "title": "MANN GOVT GIVES ₹55 LAKH BOOST TO 11 STARTUPS AT INVESTOR CIRCLE 3.0, PUNJAB'S STARTUP COUNT JUMPS FROM 36 TO 436 IN 5 YEARS: AMAN ARORA",
+      "score": 17.75,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTXFtMHlZbkRBalJnT3VXSVBqUWtQRS1uU3k2bGFLaHh2RWtyclhBWFgwWHBVTmswdXVSS2RKd0ROY3BBU0pMT2hGTXM3aThjRnl6alNxNjRKcnB4QVVkSnRES1BYMU5UcXlsWmMwNnB6OWhjUVdoUENnQ19MdmhqcGVVQ1JUMElRUlhVdzB0ZUVXSDhXb0NRWWxuYUxuemQxMjJrWnpndWNQZnFEeEtMSnYtZk5MVTNlc3lTbUgtNUYxWWhYNnpMR1VtVzhnb3k2TWt3WlA2eFhHdWMzY2hrWlFmQnhEajdzWU00d1MwN0pVMkdBRFlxaDFNOHNSbWxwbXc?oc=5"
+      ]
+    },
+    {
+      "title": "Karnataka High Court Upholds 81-Acre Land Acquisition For ISRO After 15-Year Legal Battle",
+      "score": 19.58,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlVQeVZ2RlZTRTRRZ0hjdlRfNGZWdlcxa2R2cmRZWWtxODR4eTJpOUhzS1dCelN4U2tWdHM0U1hManJLajBTXzUyNE4yYVVCa25sRzB3TGpCZmFNQXJsTGt2c21IWkdTdUxyR2x0Qkh0OVRDYW1BX1h0TVc1YUtjWWF4eXZRT0hLZE9DQ0lucVY5eTQ5YTBnTjZ2Rmp2UnhiWFFWaG5VeloyR2ZJT3hFMkhGM29aOHlOZGFwbW43bGJFd9IB0gFBVV95cUxORzlLX096Y25la3pfYXdqRHdYTDdvQWZJLTZnVENaVUhuYTNvX3hjWWdiOTBBVkxUbU1TamU5eUU5STRsYmU2T1pCN0ZfbTJLdmEtamlPVWNOVzVFQS05Zm40d3JGY3Zab2JHWklVMUpIeWZ4NDlJd0c2SEU1SnN2aTRtektPREUxZDlUOE1YV1ZFdHkzWkJvMjViT2czeFFWVk9NM3BLNF9NeS1SYU9NbVFBcHlXNTUtNGtDM1FzWl96WEtsb3A4cFBQLWtfSnE0WFE?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzd1bEJtUnF1QlVxRE1mZFhIVGlUaHdfY1lkTlJ1TnFidUo5enF4aHBBQ0xXWWlRVHlYcWFHYzN5V2gxeHprc2ZZakxUTjhYaDBneFhRRzAxeHNDNWN3N21DUk45VlZVd3MzMDNJb0tNalppbVNQTzVrX1lPTTc5TzlsVDNnSm1NX0ZTczhPSFFCUzhUamxiMEd1ZG9SdzljMnlhemlsMnIxWVo2Smhz0gG2AUFVX3lxTFBEaXJiMmlHRTFtbXo2SGJvbTg2VXRPWDJvbDdfM2g5S25QT0NNNG10TjFtSmpZM0hVV2ZybWNVWXljWjZqdnhFbm16V0xwTWlvZy1UQ2xlaUxxd3pydXJ0UC1nV2hyazl1anBrSkZCNFZFTThzN0h5R2pNaEowbFdNVEJYb0ZCWUhIa1hBVi1iQlhoN0NUTlpKbUVfTEg2emYxM2t5VzUwZm8tRmxENEx1X0V1R2h3?oc=5"
+      ]
+    },
+    {
+      "title": "PM Modi highlights UPI, solar, smartphone rise at Toronto diaspora event",
+      "score": 17.74,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3lTTVhHWVVRU2NNeHNmbVl4V0VrSmtGeTdxSEJib0xTNm9kRE84MTc0dFo4MEktdEdLejNzeVM4Nmw2V0gtQWJwWkgyOGhmcXhNV2pFdFEtOTc1d1R0cEpWRHVwTHBwNU52c3VhY3l2U0dDQV9hUE9FMnVUYWFCbWJYdkh3MTRhckJjWG95RWI1YzVQM01nYk43bVRvWUVaRmpIOUdmRk9Ubk82ZEVqdkln?oc=5"
       ]
     }
   ]
