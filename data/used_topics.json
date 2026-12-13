@@ -1,25 +1,5 @@
 [
   {
-    "title": "OpenAI announces local AI processing in India with API inference residency",
-    "category": "Breaking AI News",
-    "date": "2026-11-12"
-  },
-  {
-    "title": "OpenAI and Anthropic Incidents Expose AI’s Next Challenge",
-    "category": "Trending Technology",
-    "date": "2026-11-12"
-  },
-  {
-    "title": "Introducing Gemini 4 Hydrogen",
-    "category": "New AI Models",
-    "date": "2026-11-12"
-  },
-  {
-    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "category": "New AI Models",
-    "date": "2026-11-12"
-  },
-  {
     "title": "DomoAI Launches InkoAI Agent – One Sentence to Ready-to-Post Video",
     "category": "AI Tools You Should Know",
     "date": "2026-11-13"
@@ -578,5 +558,10 @@
     "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
     "category": "Trending Technology",
     "date": "2026-12-12"
+  },
+  {
+    "title": "OpenAI to finalise AI and data centre roadmap in Telangana",
+    "category": "Breaking AI News",
+    "date": "2026-12-13"
   }
 ]

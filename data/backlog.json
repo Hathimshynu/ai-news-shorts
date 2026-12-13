@@ -1,38 +1,5 @@
 [
   {
-    "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5",
-    "source": "Bloomberg",
-    "kind": "news",
-    "summary": " OpenAI Misses Product Revenue Goal by 42%, Report Says &nbsp;&nbsp; Bloomberg ",
-    "country": "IN",
-    "published": "2026-12-11T23:53:57+00:00",
-    "engagement": 0,
-    "saved": "2026-12-12T12:36:49.460244+00:00"
-  },
-  {
-    "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
-    "link": "https://github.com/HKUDS/Game-Anything",
-    "source": "GitHub",
-    "kind": "github",
-    "summary": "Game-Anything: Play Games. Learn Anything",
-    "country": "GLOBAL",
-    "published": "2026-12-06T05:12:35+00:00",
-    "engagement": 6369,
-    "saved": "2026-12-12T12:36:49.460244+00:00"
-  },
-  {
-    "title": "Improvements to GitHub Copilot usage reporting",
-    "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
-    "source": "GitHub Changelog",
-    "kind": "official",
-    "summary": " We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… \n The post  Improvements to GitHub Copilot usage reporting  appeared first on  The GitHub Blog . ",
-    "country": "GLOBAL",
-    "published": "2026-12-12T00:11:13+00:00",
-    "engagement": 0,
-    "saved": "2026-12-12T12:36:49.460244+00:00"
-  },
-  {
     "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
     "link": "https://github.com/warpdotdev/open-factory-spec",
     "source": "GitHub",
@@ -40,40 +7,73 @@
     "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
     "country": "GLOBAL",
     "published": "2026-12-09T22:12:08+00:00",
-    "engagement": 895,
-    "saved": "2026-12-12T12:36:49.460244+00:00"
+    "engagement": 1083,
+    "saved": "2026-12-13T03:10:35.873347+00:00"
   },
   {
-    "title": "India Today Group integrates UPI into Google’s subscription platform",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORERzWG5BMTUtb2pzWVFJUHY3UWU0WEoxeG4zcDBPazNfcFZrSjc5Z281MTlPcFd4dHdRSVFTQ2RMRzRKSFdMRGZYY3R4SVIyVUJlT2ZYRGtVMmQ4UzRsRGdyQzEzZm1QRUdYNTVER0FBencxbjg4RnJmQ2paWGN6Wng3RVpWU1I5eWRKeEluOWFpWHBBVEdlNXdOUjdMLXVzZHp4NGktdTh3NWs1?oc=5",
-    "source": "Indian Television Dot Com",
+    "title": "#e4mExclusive: Kiran Mani exits OpenAI as Managing Director for Asia-Pacific and Japan",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdnNNTnI4YmQ2RExQS1BWenNZQmR1RW42b0dITDhndkR5V1htSV9ZRlpBcldKNHZNbkdaNFJPY0ZBTHRVa1ZXN3JmMEtMVTZXSVpCeC1aWWh3THc4N0RpdUlOMWx5Y25LWUpDTllraDVrcXFGQ1FvNktkbnRveF9iVUg1Um84Nnp2TGRjOC1xVGJYYWdVYk9jcWd2bEdqZE03cnp5S1pURTFTVEtaX1J3dm9HX09YU1liV2pCTUJEelp2MlAtUmZpRVZVSFdiRUFlZ0lDakRsUGlramFVell5TzNR?oc=5",
+    "source": "Exchange4Media",
     "kind": "news",
-    "summary": " India Today Group integrates UPI into Google’s subscription platform &nbsp;&nbsp; Indian Television Dot Com ",
+    "summary": " #e4mExclusive: Kiran Mani exits OpenAI as Managing Director for Asia-Pacific and Japan &nbsp;&nbsp; Exchange4Media ",
     "country": "IN",
-    "published": "2026-12-12T10:52:30+00:00",
+    "published": "2026-12-12T12:46:22+00:00",
     "engagement": 0,
-    "saved": "2026-12-12T12:36:49.460244+00:00"
+    "saved": "2026-12-13T03:10:35.873347+00:00"
   },
   {
-    "title": "Motorola Signature 27 vs Samsung Galaxy S26 Ultra vs Vivo X500 Pro: Price in India, Specifications and Fe...",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkxjaFpTZ2w4ZVJpTFh3ckotbTR5aWxtbXd5bzhNQXppU0VQYmZkdlFXTEdpdUgxWVdubklZTXdZM2RmMF9CQmpmRmV3bnc5YWNlOVVJeXBLZm9tZXV6dWJHX1p1Z1hBMHFpQWFJZXgyYVhkLW5rb0lfaEVWWnFRd0hUZmpkSkpZSzI2S19LbmFfUkdtdjI0NTJNUGwtc2plaHJyOC1ZNVptZkR6aUJMaHJGY3RTVktIREtJWUNQX0FjTXd5NnfSAcsBQVVfeXFMT1NIdjRKQmF4TTdGMEw2aTlDTExrb2FjVExScVlDQmFaSmpNM3BfZkpTbjFIRDFJNmFxR3hfUmJRUkJhWnRrSkRBdC1WWGtDSHYteW12T21VWUxqUWhzZVhKamZzcFNIeUFGLXNsX0dRU2hjSTFqVDQwZWkyTlp0M09GZHgyVDBDTGlsWnhTMGNubjJXc3hsR25uaVdGZi1oa0RkbXpsQlFfeDg2Y3dMNk9Vdm5EWkxVaGw4Z0hMc0NJWHNUSlRsMFYxcGs?oc=5",
-    "source": "Gadgets 360",
+    "title": "India Today Group integrates UPI into Google-powered subscriptions",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGVTUGc4c19MSVl0WV9mUjJWbjV2TEFfQmdEc215OTBXWm5nQXBBOEhhUnRXNDB6NVZMWWNsNW5CSGVWc3RWUDgyUlNYUEJEUkczYUFqb0xlVUljOHRLY29xSEsxbDdHZ1haMEoyOVRhOWI0a0dnQ2RIVC1iTllNXzVPNERfXzJlUFJaeWxIOWRxamxIV2lKS29iYTdTLXFSYTF0d0pXTGlyNFpDZU5DZ0xERC1ybEZscTBRMkFfb1hGU0NWSk5tcNIByAFBVV95cUxOcGVTUGc4c19MSVl0WV9mUjJWbjV2TEFfQmdEc215OTBXWm5nQXBBOEhhUnRXNDB6NVZMWWNsNW5CSGVWc3RWUDgyUlNYUEJEUkczYUFqb0xlVUljOHRLY29xSEsxbDdHZ1haMEoyOVRhOWI0a0dnQ2RIVC1iTllNXzVPNERfXzJlUFJaeWxIOWRxamxIV2lKS29iYTdTLXFSYTF0d0pXTGlyNFpDZU5DZ0xERC1ybEZscTBRMkFfb1hGU0NWSk5tcA?oc=5",
+    "source": "BMI",
     "kind": "news",
-    "summary": " Motorola Signature 27 vs Samsung Galaxy S26 Ultra vs Vivo X500 Pro: Price in India, Specifications and Fe... &nbsp;&nbsp; Gadgets 360 ",
+    "summary": " India Today Group integrates UPI into Google-powered subscriptions &nbsp;&nbsp; BMI ",
     "country": "IN",
-    "published": "2026-12-12T10:30:01+00:00",
+    "published": "2026-12-12T11:08:37+00:00",
     "engagement": 0,
-    "saved": "2026-12-12T12:36:49.460244+00:00"
+    "saved": "2026-12-13T03:10:35.873347+00:00"
   },
   {
-    "title": "Deloitte US Payroll Data Hit By Cybersecurity Incident",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG85Ty10SnpZNHM1OEhEc0tNZXQ1QXNrV292c0Q4bmtvOUVPVmVYcGFxZkZtd0VfQjBGUE5wdnVwa0tGcWU4dUlzTUkyc0c5V0lSaE1GNWo0eGRDdkNLMHgwTzJoNVRUQ3NlV3RsTG81MUUxZGxac2FaWVhSYUg5ZDlBeW9UMWtsaksxSmFYY3duOTRocXZmVw?oc=5",
-    "source": "BW People",
+    "title": "Jaishankar highlights potential of responsible AI at Canada–India hackathon",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0FHMlRVQ3dzWUhGRkJzd1FrNUM5RVhRaGhRUC1BbGZSX3dQZURaWE42NGhVQnpvZjVGOG53X21pUERaUkpqZm5OVUhaLU5KdmhRSmxia3ZqMnc4bUFpdndHZDMyOUJQSldFNE1VMWZhNkVzZUE4YXhseTFpbUkwV2s4MndWMHcxYUppZDB5VVl5LWQyUUFXRXpQdUdIQTVDbDJIbklfOTM4RW50SW9R0gGvAUFVX3lxTE5DQUcyVFVDd3NZSEZGQnN3UWs1QzlFWFFoaFFQLUFsZlJfd1BlRFpYTjY0aFVCem9mNUY4bndfbWlQRFpSSmpmbk5VSFotTkp2aFFKbGJrdmoydzhtQWl2d0dkMzI5QlBKV0U0TVUxZmE2RXNlQThheGx5MWltSTBXazgyd1YwdzFhSmlkMHlVWXktZDJRQVdFelB1R0hBNUNsMkhuSV85MzhFbnRJb1E?oc=5",
+    "source": "Daily Excelsior",
     "kind": "news",
-    "summary": " Deloitte US Payroll Data Hit By Cybersecurity Incident &nbsp;&nbsp; BW People ",
+    "summary": " Jaishankar highlights potential of responsible AI at Canada–India hackathon &nbsp;&nbsp; Daily Excelsior ",
     "country": "IN",
-    "published": "2026-12-12T09:32:45+00:00",
+    "published": "2026-12-12T22:34:10+00:00",
     "engagement": 0,
-    "saved": "2026-12-12T12:36:49.460244+00:00"
+    "saved": "2026-12-13T03:10:35.873347+00:00"
+  },
+  {
+    "title": "Trump signs memorandum to bolster cybersecurity with artificial intelligence",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5",
+    "source": "SC Media",
+    "kind": "news",
+    "summary": " Trump signs memorandum to bolster cybersecurity with artificial intelligence &nbsp;&nbsp; SC Media ",
+    "country": "IN",
+    "published": "2026-12-12T20:28:52+00:00",
+    "engagement": 0,
+    "saved": "2026-12-13T03:10:35.873347+00:00"
+  },
+  {
+    "title": "Trump orders federal cybersecurity review amid rise in AI-powered cyberattacks",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR213Tjh2Ql9UMVhibkRGaHN4c3ZodjktdXBFSTRsMGljVmFNekZUM2tYV2pvMzRaX2djWkVBaHN1emVMSlhSR0ZuZHZoTjNYOFVEbV8weHYyVWttaGxxaUNTNzdQT0c3ajY4M0dXV1FsclRsaDJaajMtVV9mTnVyODI0Z0lsSXM0MjhCTVdpTFlTNlYtMlE5ajZYb0FHcGRMRHFwdnY1VEQ4MldibVhLbWFHMHIyMFpqdXFmUkxXQ0xjNEVoNXR3cVBFX0hRLWFkZWxvcE5hZnZzdDZNeHfSAeMBQVVfeXFMTVhtMUU0Rnp1ZHA3TWtiNUJIQ3hYX25iZmlLQTZpUGp1ZjM3bkwtM1E4dS02VEcwRnVTRWFkUkNPYVR3RDRLWlJqUVp0ZEVqS0t1dS1KLXJLbURrRC16Y1ZRU0tBczhKeXBaYlpaYk9JZFRJUmZkVVZqN3QxODV5YmVWdTFib0JlVXUwWU5rbmNlNDU1RHo0aFdvUWhvZTEwSTh6YXFqV2c5RHMxdGgyRUp0UTk3WXdVUG1PQVhkZlpPU3Jzb25pel9sT1pLaUpmR1laWFJzWXlDSS1hUEk1UGdmdWc?oc=5",
+    "source": "India Today",
+    "kind": "news",
+    "summary": " Trump orders federal cybersecurity review amid rise in AI-powered cyberattacks &nbsp;&nbsp; India Today ",
+    "country": "IN",
+    "published": "2026-12-12T10:28:30+00:00",
+    "engagement": 0,
+    "saved": "2026-12-13T03:10:35.873347+00:00"
+  },
+  {
+    "title": "India, Canada to deepen human spaceflight ties",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlpOWTB4U0Fkd0JXNHpCVlhqNHNVYmdObFJPM3hqM29QUmt3dzZnR3pVYTNJYjBNZFFoUGlMVW0wTGc2YTlpRmZCR3k2WGhIY042emNmak9KbFloLUYwNlI2VUNXMDdINkE4d0hwWFdhSGM5XzZSemZjLWJJSHlPTmlDdDhzYjRna0dCSnhuYU1xcmxpWFNMcUhaNW5mUQ?oc=5",
+    "source": "ANI News",
+    "kind": "news",
+    "summary": " India, Canada to deepen human spaceflight ties &nbsp;&nbsp; ANI News ",
+    "country": "IN",
+    "published": "2026-12-13T02:34:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-13T03:10:35.873347+00:00"
   }
 ]
