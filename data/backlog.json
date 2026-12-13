@@ -1,5 +1,38 @@
 [
   {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "OpenAI",
+    "kind": "official",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "country": "GLOBAL",
+    "published": "2026-12-11T00:00:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-13T04:56:32.561407+00:00"
+  },
+  {
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "source": "Google AI",
+    "kind": "official",
+    "summary": " Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "country": "GLOBAL",
+    "published": "2026-12-10T17:00:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-13T04:56:32.561407+00:00"
+  },
+  {
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "source": "Google AI",
+    "kind": "official",
+    "summary": " Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "country": "GLOBAL",
+    "published": "2026-12-10T17:00:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-13T04:56:32.561407+00:00"
+  },
+  {
     "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
     "link": "https://github.com/warpdotdev/open-factory-spec",
     "source": "GitHub",
@@ -7,73 +40,40 @@
     "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
     "country": "GLOBAL",
     "published": "2026-12-09T22:12:08+00:00",
-    "engagement": 1083,
-    "saved": "2026-12-13T03:10:35.873347+00:00"
+    "engagement": 1096,
+    "saved": "2026-12-13T04:56:32.561407+00:00"
   },
   {
-    "title": "#e4mExclusive: Kiran Mani exits OpenAI as Managing Director for Asia-Pacific and Japan",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdnNNTnI4YmQ2RExQS1BWenNZQmR1RW42b0dITDhndkR5V1htSV9ZRlpBcldKNHZNbkdaNFJPY0ZBTHRVa1ZXN3JmMEtMVTZXSVpCeC1aWWh3THc4N0RpdUlOMWx5Y25LWUpDTllraDVrcXFGQ1FvNktkbnRveF9iVUg1Um84Nnp2TGRjOC1xVGJYYWdVYk9jcWd2bEdqZE03cnp5S1pURTFTVEtaX1J3dm9HX09YU1liV2pCTUJEelp2MlAtUmZpRVZVSFdiRUFlZ0lDakRsUGlramFVell5TzNR?oc=5",
-    "source": "Exchange4Media",
-    "kind": "news",
-    "summary": " #e4mExclusive: Kiran Mani exits OpenAI as Managing Director for Asia-Pacific and Japan &nbsp;&nbsp; Exchange4Media ",
-    "country": "IN",
-    "published": "2026-12-12T12:46:22+00:00",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "source": "Google DeepMind",
+    "kind": "official",
+    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "country": "GLOBAL",
+    "published": "2026-12-10T13:59:25+00:00",
     "engagement": 0,
-    "saved": "2026-12-13T03:10:35.873347+00:00"
-  },
-  {
-    "title": "India Today Group integrates UPI into Google-powered subscriptions",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGVTUGc4c19MSVl0WV9mUjJWbjV2TEFfQmdEc215OTBXWm5nQXBBOEhhUnRXNDB6NVZMWWNsNW5CSGVWc3RWUDgyUlNYUEJEUkczYUFqb0xlVUljOHRLY29xSEsxbDdHZ1haMEoyOVRhOWI0a0dnQ2RIVC1iTllNXzVPNERfXzJlUFJaeWxIOWRxamxIV2lKS29iYTdTLXFSYTF0d0pXTGlyNFpDZU5DZ0xERC1ybEZscTBRMkFfb1hGU0NWSk5tcNIByAFBVV95cUxOcGVTUGc4c19MSVl0WV9mUjJWbjV2TEFfQmdEc215OTBXWm5nQXBBOEhhUnRXNDB6NVZMWWNsNW5CSGVWc3RWUDgyUlNYUEJEUkczYUFqb0xlVUljOHRLY29xSEsxbDdHZ1haMEoyOVRhOWI0a0dnQ2RIVC1iTllNXzVPNERfXzJlUFJaeWxIOWRxamxIV2lKS29iYTdTLXFSYTF0d0pXTGlyNFpDZU5DZ0xERC1ybEZscTBRMkFfb1hGU0NWSk5tcA?oc=5",
-    "source": "BMI",
-    "kind": "news",
-    "summary": " India Today Group integrates UPI into Google-powered subscriptions &nbsp;&nbsp; BMI ",
-    "country": "IN",
-    "published": "2026-12-12T11:08:37+00:00",
-    "engagement": 0,
-    "saved": "2026-12-13T03:10:35.873347+00:00"
-  },
-  {
-    "title": "Jaishankar highlights potential of responsible AI at Canada–India hackathon",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0FHMlRVQ3dzWUhGRkJzd1FrNUM5RVhRaGhRUC1BbGZSX3dQZURaWE42NGhVQnpvZjVGOG53X21pUERaUkpqZm5OVUhaLU5KdmhRSmxia3ZqMnc4bUFpdndHZDMyOUJQSldFNE1VMWZhNkVzZUE4YXhseTFpbUkwV2s4MndWMHcxYUppZDB5VVl5LWQyUUFXRXpQdUdIQTVDbDJIbklfOTM4RW50SW9R0gGvAUFVX3lxTE5DQUcyVFVDd3NZSEZGQnN3UWs1QzlFWFFoaFFQLUFsZlJfd1BlRFpYTjY0aFVCem9mNUY4bndfbWlQRFpSSmpmbk5VSFotTkp2aFFKbGJrdmoydzhtQWl2d0dkMzI5QlBKV0U0TVUxZmE2RXNlQThheGx5MWltSTBXazgyd1YwdzFhSmlkMHlVWXktZDJRQVdFelB1R0hBNUNsMkhuSV85MzhFbnRJb1E?oc=5",
-    "source": "Daily Excelsior",
-    "kind": "news",
-    "summary": " Jaishankar highlights potential of responsible AI at Canada–India hackathon &nbsp;&nbsp; Daily Excelsior ",
-    "country": "IN",
-    "published": "2026-12-12T22:34:10+00:00",
-    "engagement": 0,
-    "saved": "2026-12-13T03:10:35.873347+00:00"
-  },
-  {
-    "title": "Trump signs memorandum to bolster cybersecurity with artificial intelligence",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5",
-    "source": "SC Media",
-    "kind": "news",
-    "summary": " Trump signs memorandum to bolster cybersecurity with artificial intelligence &nbsp;&nbsp; SC Media ",
-    "country": "IN",
-    "published": "2026-12-12T20:28:52+00:00",
-    "engagement": 0,
-    "saved": "2026-12-13T03:10:35.873347+00:00"
-  },
-  {
-    "title": "Trump orders federal cybersecurity review amid rise in AI-powered cyberattacks",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR213Tjh2Ql9UMVhibkRGaHN4c3ZodjktdXBFSTRsMGljVmFNekZUM2tYV2pvMzRaX2djWkVBaHN1emVMSlhSR0ZuZHZoTjNYOFVEbV8weHYyVWttaGxxaUNTNzdQT0c3ajY4M0dXV1FsclRsaDJaajMtVV9mTnVyODI0Z0lsSXM0MjhCTVdpTFlTNlYtMlE5ajZYb0FHcGRMRHFwdnY1VEQ4MldibVhLbWFHMHIyMFpqdXFmUkxXQ0xjNEVoNXR3cVBFX0hRLWFkZWxvcE5hZnZzdDZNeHfSAeMBQVVfeXFMTVhtMUU0Rnp1ZHA3TWtiNUJIQ3hYX25iZmlLQTZpUGp1ZjM3bkwtM1E4dS02VEcwRnVTRWFkUkNPYVR3RDRLWlJqUVp0ZEVqS0t1dS1KLXJLbURrRC16Y1ZRU0tBczhKeXBaYlpaYk9JZFRJUmZkVVZqN3QxODV5YmVWdTFib0JlVXUwWU5rbmNlNDU1RHo0aFdvUWhvZTEwSTh6YXFqV2c5RHMxdGgyRUp0UTk3WXdVUG1PQVhkZlpPU3Jzb25pel9sT1pLaUpmR1laWFJzWXlDSS1hUEk1UGdmdWc?oc=5",
-    "source": "India Today",
-    "kind": "news",
-    "summary": " Trump orders federal cybersecurity review amid rise in AI-powered cyberattacks &nbsp;&nbsp; India Today ",
-    "country": "IN",
-    "published": "2026-12-12T10:28:30+00:00",
-    "engagement": 0,
-    "saved": "2026-12-13T03:10:35.873347+00:00"
+    "saved": "2026-12-13T04:56:32.561407+00:00"
   },
   {
     "title": "India, Canada to deepen human spaceflight ties",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlpOWTB4U0Fkd0JXNHpCVlhqNHNVYmdObFJPM3hqM29QUmt3dzZnR3pVYTNJYjBNZFFoUGlMVW0wTGc2YTlpRmZCR3k2WGhIY042emNmak9KbFloLUYwNlI2VUNXMDdINkE4d0hwWFdhSGM5XzZSemZjLWJJSHlPTmlDdDhzYjRna0dCSnhuYU1xcmxpWFNMcUhaNW5mUQ?oc=5",
     "source": "ANI News",
-    "kind": "news",
+    "kind": "backlog",
     "summary": " India, Canada to deepen human spaceflight ties &nbsp;&nbsp; ANI News ",
     "country": "IN",
     "published": "2026-12-13T02:34:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-13T03:10:35.873347+00:00"
+    "saved": "2026-12-13T04:56:32.561407+00:00"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "source": "OpenAI",
+    "kind": "official",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "country": "GLOBAL",
+    "published": "2026-12-10T08:00:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-13T04:56:32.561407+00:00"
   }
 ]

@@ -1,19 +1,50 @@
 {
-  "job_id": "2026-12-13-morning-0837",
-  "chosen": "OpenAI to finalise AI and data centre roadmap in Telangana",
-  "reason": "OpenAI's planned data centre and AI infrastructure roadmap in Telangana represents a major milestone for India's domestic AI ecosystem and computing capacity.",
+  "job_id": "2026-12-13-morning-1020",
+  "chosen": "onuncapca1973/patchmind-free-api-for-blender: Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+  "reason": "A completely free AI plugin for Blender that lets creators retexture, sculpt, and restyle selected 3D regions without requiring an API key offers immediate, hands-on value.",
   "candidates": [
     {
-      "title": "OpenAI to finalise AI and data centre roadmap in Telangana",
-      "score": 17.74,
+      "title": "onuncapca1973/patchmind-free-api-for-blender: Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "score": 16.77,
       "kinds": [
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUTNJMDN1a2paSG9mdjdjM1J3MFF0dFdZdHVRLVhMSnFQUGY4U1M4ei1xV3ZMSXVxb0dVZTBYbUxsRE9HLWpITG1jeGEtdTVyVnM4SngzNmZEOC1LajZKSmYzblpyZ1JqREt6WldvM0xBRDJFMkFuY0JPT3JEcmNfU2Nsb2V2Uk53ZG8zTUZOX1VWeENXUGxqbkp0Wmo1eExYbFVKMWJMLUV6enQ1SE9NcmRtNmRmby1jWUJwS0RQSjFJaWw4UU5GdXhmaDhhTTh6X2FtNTZEd9IB3AFBVV95cUxNeXNTbTlmOHlYM3FnV2poc3c5NWJQUC14Vy1VVjM2TldNZDYzcVVBeTNuRzBrczVlczFtS0FTRW40eGhMTUlXZGVyZHlPQjhOOTV3YnVHNzhuSk5nZm9hSzRBYWVhRXdrM2ZLUnVLOEUwM3B0WHBHRGRzWHc2cHk4U3o5VkxWcnJ2R0JSOHc1U3RuNk9oZGF0cXY0UDhxLUtweDdIX2hGRHhuR1JsZFZjdVM3c1JhM19xNXRaYzdsbHVEYnlZNGxLbnJ0VEhRakwzVl9ZeW8xOHJNRnE2?oc=5",
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdFRhUzR4alRhYUhIdVhtdFVXREt4VVhyaVZ1TUNKSkRmQzF0RXNSOUw4SzdTMV91cmNrM3BzQjJNbkxqQ1FPaDZIN0Fxc1FrTU9oUnFfTGgwTVJwRS1MbDdHWkVyYlMwd3Rpam1KTC1YZGRsdkZJTHBnSW9NMWloZlN3aWVIVWZ1NjZ4UERNZmRKV3ozZFVwcTd2M2pFdlo5YU5ETk5HLVRrRlN3NElVS0JQSEpJbWMtUlFmSG1WWk1KTUNXampoemx4Q1JXNXBfQVBBeGtxOEVWNDRXRV9ya1BxaXlvM3lRZFI2VzhONHPSAfYBQVVfeXFMUDZUQTQ4UlVzZ3Y0aHA5X191OVFSNmM3UDlVbDV1azNsSnIwa25paEVzZk8tZGFwTzRJd0xFUG14LURRRGZUYkdqUzJzcGI0R1AxY1BHQjNmRnl0OVBjWmhjc29SODlhblo0bzhLdmdYSDRNd2tkb0ZlRkpQT0lrcnJNSUR3Qm93b0JycTFxcHFMSGppOU5Mb2F5WjBRRkI5ZjNhM3VyUnRPbjNibm9IMmd0WG1oYmlqVEhHWG1FeUdJZHJBSnZKNk85T0EyLU9tZVlNeVVwMVdQVi1sRm5ZeWVtM2dzdk9mSUFGV1ZBZGhtZVVaQmh3?oc=5",
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUTNJMDN1a2paSG9mdjdjM1J3MFF0dFdZdHVRLVhMSnFQUGY4U1M4ei1xV3ZMSXVxb0dVZTBYbUxsRE9HLWpITG1jeGEtdTVyVnM4SngzNmZEOC1LajZKSmYzblpyZ1JqREt6WldvM0xBRDJFMkFuY0JPT3JEcmNfU2Nsb2V2Uk53ZG8zTUZOX1VWeENXUGxqbkp0Wmo1eExYbFVKMWJMLUV6enQ1SE9NcmRtNmRmby1jWUJwS0RQSjFJaWw4UU5GdXhmaDhhTTh6X2FtNTZEd9IB3AFBVV95cUxNeXNTbTlmOHlYM3FnV2poc3c5NWJQUC14Vy1VVjM2TldNZDYzcVVBeTNuRzBrczVlczFtS0FTRW40eGhMTUlXZGVyZHlPQjhOOTV3YnVHNzhuSk5nZm9hSzRBYWVhRXdrM2ZLUnVLOEUwM3B0WHBHRGRzWHc2cHk4U3o5VkxWcnJ2R0JSOHc1U3RuNk9oZGF0cXY0UDhxLUtweDdIX2hGRHhuR1JsZFZjdVM3c1JhM19xNXRaYzdsbHVEYnlZNGxLbnJ0VEhRakwzVl9ZeW8xOHJNRnE2?oc=5"
+        "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
+      ]
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "score": 15.0,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      ]
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "score": 15.0,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+      ]
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "score": 15.0,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
       ]
     },
     {
@@ -28,128 +59,80 @@
       ]
     },
     {
-      "title": "#e4mExclusive: Kiran Mani exits OpenAI as Managing Director for Asia-Pacific and Japan",
-      "score": 17.35,
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "score": 15.0,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdnNNTnI4YmQ2RExQS1BWenNZQmR1RW42b0dITDhndkR5V1htSV9ZRlpBcldKNHZNbkdaNFJPY0ZBTHRVa1ZXN3JmMEtMVTZXSVpCeC1aWWh3THc4N0RpdUlOMWx5Y25LWUpDTllraDVrcXFGQ1FvNktkbnRveF9iVUg1Um84Nnp2TGRjOC1xVGJYYWdVYk9jcWd2bEdqZE03cnp5S1pURTFTVEtaX1J3dm9HX09YU1liV2pCTUJEelp2MlAtUmZpRVZVSFdiRUFlZ0lDakRsUGlramFVell5TzNR?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQl9Td0VCUEJ6WUg0dmo1VE52VHk1ZTlmdEtKM09vRHRaY09nWl96TGdhTno3ZklxcHlORE5iQ2piZV9ZSE5DQS1Ka3ROYmItVWdxQjJXRks1ZXBOYnlRR1hDTXY4XzluOUhjcC1VNTF4M1daR3ZIVEx4elBDZG80VTRWZzlDQW5YLXRUOGI4cVFldkhPc3dZTzc5MnJvUVpNdWI3dVB2QUFoZ2lwUTVTeEpMQWVBRERTc2R0RGpUVTFkWUlmVlE?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdlNxNUZ4X1lxVEVKZ3lEREFpQ1Z6WFRmRFQ4aFd3cG1aNUNtTUUzd0FHbWdSVXlzNDlQRmw3a0RDSnhOR2J3YWJoNUwwMk1lcEQ4NTlLQ2xRSWF0bzBQYnVWaW9rLXNtMkNWLXJKLURKQWJKV3NvYml3VGJTOU9nNmR3NmZsQWY4dml3ODNUdHp0TUgyRExVeTQtaw?oc=5"
-      ]
-    },
-    {
-      "title": "India Today Group integrates UPI into Google-powered subscriptions",
-      "score": 18.0,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGVTUGc4c19MSVl0WV9mUjJWbjV2TEFfQmdEc215OTBXWm5nQXBBOEhhUnRXNDB6NVZMWWNsNW5CSGVWc3RWUDgyUlNYUEJEUkczYUFqb0xlVUljOHRLY29xSEsxbDdHZ1haMEoyOVRhOWI0a0dnQ2RIVC1iTllNXzVPNERfXzJlUFJaeWxIOWRxamxIV2lKS29iYTdTLXFSYTF0d0pXTGlyNFpDZU5DZ0xERC1ybEZscTBRMkFfb1hGU0NWSk5tcNIByAFBVV95cUxOcGVTUGc4c19MSVl0WV9mUjJWbjV2TEFfQmdEc215OTBXWm5nQXBBOEhhUnRXNDB6NVZMWWNsNW5CSGVWc3RWUDgyUlNYUEJEUkczYUFqb0xlVUljOHRLY29xSEsxbDdHZ1haMEoyOVRhOWI0a0dnQ2RIVC1iTllNXzVPNERfXzJlUFJaeWxIOWRxamxIV2lKS29iYTdTLXFSYTF0d0pXTGlyNFpDZU5DZ0xERC1ybEZscTBRMkFfb1hGU0NWSk5tcA?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxORERzWG5BMTUtb2pzWVFJUHY3UWU0WEoxeG4zcDBPazNfcFZrSjc5Z281MTlPcFd4dHdRSVFTQ2RMRzRKSFdMRGZYY3R4SVIyVUJlT2ZYRGtVMmQ4UzRsRGdyQzEzZm1QRUdYNTVER0FBencxbjg4RnJmQ2paWGN6Wng3RVpWU1I5eWRKeEluOWFpWHBBVEdlNXdOUjdMLXVzZHp4NGktdTh3NWs1?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxORERzWG5BMTUtb2pzWVFJUHY3UWU0WEoxeG4zcDBPazNfcFZrSjc5Z281MTlPcFd4dHdRSVFTQ2RMRzRKSFdMRGZYY3R4SVIyVUJlT2ZYRGtVMmQ4UzRsRGdyQzEzZm1QRUdYNTVER0FBencxbjg4RnJmQ2paWGN6Wng3RVpWU1I5eWRKeEluOWFpWHBBVEdlNXdOUjdMLXVzZHp4NGktdTh3NWs1?oc=5"
-      ]
-    },
-    {
-      "title": "Jaishankar highlights potential of responsible AI at Canada–India hackathon",
-      "score": 20.86,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0FHMlRVQ3dzWUhGRkJzd1FrNUM5RVhRaGhRUC1BbGZSX3dQZURaWE42NGhVQnpvZjVGOG53X21pUERaUkpqZm5OVUhaLU5KdmhRSmxia3ZqMnc4bUFpdndHZDMyOUJQSldFNE1VMWZhNkVzZUE4YXhseTFpbUkwV2s4MndWMHcxYUppZDB5VVl5LWQyUUFXRXpQdUdIQTVDbDJIbklfOTM4RW50SW9R0gGvAUFVX3lxTE5DQUcyVFVDd3NZSEZGQnN3UWs1QzlFWFFoaFFQLUFsZlJfd1BlRFpYTjY0aFVCem9mNUY4bndfbWlQRFpSSmpmbk5VSFotTkp2aFFKbGJrdmoydzhtQWl2d0dkMzI5QlBKV0U0TVUxZmE2RXNlQThheGx5MWltSTBXazgyd1YwdzFhSmlkMHlVWXktZDJRQVdFelB1R0hBNUNsMkhuSV85MzhFbnRJb1E?oc=5",
-        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOFZnRkR3QVVRbFlhdS1rWGk3bHZjRUtpNkV0RERrdXNreGpacXo0ZXE2cTVzYnVqQXN2cXJsLXdiajl5andpeXppZkZ6YjYtVnVlN1Fqb1RGM1otVnVBVlVCUTI5ODVCRkRfa2tjajEzczdVaGcwSVd3LTFORDFEYXZCS040ajFsWlY2STlkYm9kd1NTdlBtMThSZXpWb0E2X0FRcVRDMThMSnhoWnA0MFk4eDJTX2x5WGdUQld1MnFUS21CZ3N5VUU5N0RkVFBPWlI4ajBOc3YtaExqeGRPSUxxeWczV1FvR2xwc1IzZHZtUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGpEUEhuV3lQYlFpT0VJV3FtTVJ2WWR3VW8tUVh3TlQzRlUyN21aUEoyS0lJaGNPOThYN01NMWpjMFV6MzRXVlRuaE00ZE1vQjRiLTdPWV94VzRWanM4MWFPVUI0TXJTRFNIODJJLWdNdmxnY0pKaWZNYXJwd0VEdFJCN3hUelVGV1IxWlExODRoMGZpTEMtcWozdVpYSWoweW16SnZDeUlMOUU3YWhGd2twektlbndfQTR1NmRBMHctOTRSeDRfdNIB1gFBVV95cUxOMzFheDZKem8zRXNpbXZuQnY5dnJHdmZCU3dNRG91ZHByRXV1dDc3UmtJU3RaZ3o5Q1RuWk10VzRuQWJLQURWeGNlT2k0bTkwZXNWWm9kSktubHM0SXZnYmxJaGZibm1yRUR1V0JOaU5JRWlfcDZtU0VjNWFaNEVzUVg5OUNGTGdPZ2JpUkRYMGQweTUzMl9Xd3JGNm1CenNGSFFtY2hpaUZodUxpeUE2dzR3dkNoMHVVRFhVRU5WUUVwTnFRSnNoM0puNFJ0Z3l0UHM5RjVR?oc=5"
-      ]
-    },
-    {
-      "title": "Trump signs memorandum to bolster cybersecurity with artificial intelligence",
-      "score": 21.58,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2V0aFBHS0xXOW80ZFFOTFFLMlJWQTF1REtqdE0xUjJDbEZPTmdIaHFYMHlZM3FrTGh4Z0ctY1FfOUs0cWtfNTFGdXF4YkxUV0ZRT0VsaUswZ1pjZmwwMjF2WnBXNnlZOVNFaUp4S3o4U2R1UWZOdDdKZ0pnR3VkTHQyU0tiUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ieUVLNGtxcUdxV0dycnEwUEt2TlBoRnlBRFBQVmNoY3Z6NVExajV2bmJqZW96UV8wMzRaZUxIRURxYlhnZl9KQmRkQTFVSmNQQ3drWEpscWJBX00?oc=5"
-      ]
-    },
-    {
-      "title": "Trump orders federal cybersecurity review amid rise in AI-powered cyberattacks",
-      "score": 19.69,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR213Tjh2Ql9UMVhibkRGaHN4c3ZodjktdXBFSTRsMGljVmFNekZUM2tYV2pvMzRaX2djWkVBaHN1emVMSlhSR0ZuZHZoTjNYOFVEbV8weHYyVWttaGxxaUNTNzdQT0c3ajY4M0dXV1FsclRsaDJaajMtVV9mTnVyODI0Z0lsSXM0MjhCTVdpTFlTNlYtMlE5ajZYb0FHcGRMRHFwdnY1VEQ4MldibVhLbWFHMHIyMFpqdXFmUkxXQ0xjNEVoNXR3cVBFX0hRLWFkZWxvcE5hZnZzdDZNeHfSAeMBQVVfeXFMTVhtMUU0Rnp1ZHA3TWtiNUJIQ3hYX25iZmlLQTZpUGp1ZjM3bkwtM1E4dS02VEcwRnVTRWFkUkNPYVR3RDRLWlJqUVp0ZEVqS0t1dS1KLXJLbURrRC16Y1ZRU0tBczhKeXBaYlpaYk9JZFRJUmZkVVZqN3QxODV5YmVWdTFib0JlVXUwWU5rbmNlNDU1RHo0aFdvUWhvZTEwSTh6YXFqV2c5RHMxdGgyRUp0UTk3WXdVUG1PQVhkZlpPU3Jzb25pel9sT1pLaUpmR1laWFJzWXlDSS1hUEk1UGdmdWc?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFg3SjRvV0ZhSGRZeXF2M3pBWEkzUk9HRzI5Z1NMTzBoSmdyenR1a282U2hGdXUwd2NiYjNIUlZxUGU4cDk5c3VYdGRCNkhFc0U5WkJRVmwtbXMxSVlvNUFKb2RvWkhPcGJOcUF0dEJKZUxHdEx6Qmd0cUliTl9IWUpPeDliRmg2SmZjVG5uX1o2cmxhWjdZUFlGRGFuVHJwN0J3dXM4dDFjVlBaTVQybw?oc=5",
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR213Tjh2Ql9UMVhibkRGaHN4c3ZodjktdXBFSTRsMGljVmFNekZUM2tYV2pvMzRaX2djWkVBaHN1emVMSlhSR0ZuZHZoTjNYOFVEbV8weHYyVWttaGxxaUNTNzdQT0c3ajY4M0dXV1FsclRsaDJaajMtVV9mTnVyODI0Z0lsSXM0MjhCTVdpTFlTNlYtMlE5ajZYb0FHcGRMRHFwdnY1VEQ4MldibVhLbWFHMHIyMFpqdXFmUkxXQ0xjNEVoNXR3cVBFX0hRLWFkZWxvcE5hZnZzdDZNeHfSAeMBQVVfeXFMTVhtMUU0Rnp1ZHA3TWtiNUJIQ3hYX25iZmlLQTZpUGp1ZjM3bkwtM1E4dS02VEcwRnVTRWFkUkNPYVR3RDRLWlJqUVp0ZEVqS0t1dS1KLXJLbURrRC16Y1ZRU0tBczhKeXBaYlpaYk9JZFRJUmZkVVZqN3QxODV5YmVWdTFib0JlVXUwWU5rbmNlNDU1RHo0aFdvUWhvZTEwSTh6YXFqV2c5RHMxdGgyRUp0UTk3WXdVUG1PQVhkZlpPU3Jzb25pel9sT1pLaUpmR1laWFJzWXlDSS1hUEk1UGdmdWc?oc=5"
+        "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
       ]
     },
     {
       "title": "India, Canada to deepen human spaceflight ties",
-      "score": 19.86,
+      "score": 15.42,
       "kinds": [
-        "news"
+        "backlog"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlpOWTB4U0Fkd0JXNHpCVlhqNHNVYmdObFJPM3hqM29QUmt3dzZnR3pVYTNJYjBNZFFoUGlMVW0wTGc2YTlpRmZCR3k2WGhIY042emNmak9KbFloLUYwNlI2VUNXMDdINkE4d0hwWFdhSGM5XzZSemZjLWJJSHlPTmlDdDhzYjRna0dCSnhuYU1xcmxpWFNMcUhaNW5mUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX1REUlBQQ2Ftbm85UFpTdkRSSWQ1dTBsMlEzZ3dDMWMtZW1jcHBFZTBHejFyU2toWUJadEJ1VXdMMEl2SUktTUJ6MTFQNjdCT0VSWEhnckFQQlJNVGR0X09KYVpXYjVQYlRSdFRuSkVqZXN1UDdpTGVYTzc4TjJncHNjMGg3WVNvT1d0TdIBjAFBVV95cUxQX1REUlBQQ2Ftbm85UFpTdkRSSWQ1dTBsMlEzZ3dDMWMtZW1jcHBFZTBHejFyU2toWUJadEJ1VXdMMEl2SUktTUJ6MTFQNjdCT0VSWEhnckFQQlJNVGR0X09KYVpXYjVQYlRSdFRuSkVqZXN1UDdpTGVYTzc4TjJncHNjMGg3WVNvT1d0TQ?oc=5"
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlpOWTB4U0Fkd0JXNHpCVlhqNHNVYmdObFJPM3hqM29QUmt3dzZnR3pVYTNJYjBNZFFoUGlMVW0wTGc2YTlpRmZCR3k2WGhIY042emNmak9KbFloLUYwNlI2VUNXMDdINkE4d0hwWFdhSGM5XzZSemZjLWJJSHlPTmlDdDhzYjRna0dCSnhuYU1xcmxpWFNMcUhaNW5mUQ?oc=5"
       ]
     },
     {
-      "title": "The Samsung Galaxy S26 is down to $705 - GSMArena.com news",
-      "score": 18.1,
+      "title": "Reconstructing molecular structures with AI",
+      "score": 15.0,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0xNYnVUSUdkakFhNzJnVU16ZXlyb2FRcENsa25ZVGdLNE9GeExqZ0ktS19yUXAyMFlnR2E1dGpSMXlxYVcyRHhzUTBvRDYtWG95eUlXaXY3VWNySnZLVmtObnFBS2xQWXdqcjNEeWpoTGJ1Z1JQcGhsR0UwZHFyaUJPb9IBf0FVX3lxTE52NjRybi1yWkR5QzJnT2ZYQ1FVMXhrdFNUNmQ1dnoxakN3TXhpUndOTkRTYmx0dXc1dXVIY0VfWEM0aFBKYUdGNGE5VWZGcW93ZVlfdkxFcGVuZTFNTHF6bXlSUE5hVnlnaWc4bEg1VDJ6VUdUM2FWX2c0VEw2UG8?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0xNYnVUSUdkakFhNzJnVU16ZXlyb2FRcENsa25ZVGdLNE9GeExqZ0ktS19yUXAyMFlnR2E1dGpSMXlxYVcyRHhzUTBvRDYtWG95eUlXaXY3VWNySnZLVmtObnFBS2xQWXdqcjNEeWpoTGJ1Z1JQcGhsR0UwZHFyaUJPb9IBf0FVX3lxTE52NjRybi1yWkR5QzJnT2ZYQ1FVMXhrdFNUNmQ1dnoxakN3TXhpUndOTkRTYmx0dXc1dXVIY0VfWEM0aFBKYUdGNGE5VWZGcW93ZVlfdkxFcGVuZTFNTHF6bXlSUE5hVnlnaWc4bEg1VDJ6VUdUM2FWX2c0VEw2UG8?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0xNYnVUSUdkakFhNzJnVU16ZXlyb2FRcENsa25ZVGdLNE9GeExqZ0ktS19yUXAyMFlnR2E1dGpSMXlxYVcyRHhzUTBvRDYtWG95eUlXaXY3VWNySnZLVmtObnFBS2xQWXdqcjNEeWpoTGJ1Z1JQcGhsR0UwZHFyaUJPb9IBf0FVX3lxTE52NjRybi1yWkR5QzJnT2ZYQ1FVMXhrdFNUNmQ1dnoxakN3TXhpUndOTkRTYmx0dXc1dXVIY0VfWEM0aFBKYUdGNGE5VWZGcW93ZVlfdkxFcGVuZTFNTHF6bXlSUE5hVnlnaWc4bEg1VDJ6VUdUM2FWX2c0VEw2UG8?oc=5"
+        "https://openai.com/index/reconstructing-molecular-structures-with-ai"
       ]
     },
     {
-      "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
-      "score": 17.48,
+      "title": "Easing power grid congestion",
+      "score": 15.0,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGlucWtaMDZGQkxrME5jMVZuY0E2UDYtc2F5Y3pYc2RKcjVXdm4zSVYwN1VaRFhGS2dVUjJiakNscEtOOGZqTmJEbWlRM3dTTnhYM09HY2Jub2pRZnA0OHgwNmw0MFlJQnphSEJLNTZHV05vMkVJbFMzWTJkSFlvR1dJM2xLT0lIc3JFQm9n?oc=5"
+        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
       ]
     },
     {
-      "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
-      "score": 17.72,
+      "title": "Investing in San Francisco",
+      "score": 15.0,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUIzcUZxWXNvOFN0YWJlamljUjhOTXQ3SlV5SUZXZUp0WWFMVllLQmFOaXZaRWRsTDA3MVQxZ0E2dmJEeWlVaFZIRzd5VTNXa3VsYlZUTDdTbXpkOVl5SlY5U2FiX3dJMWQwWEhXNVR6d3ZCcm5EcTNwSWJoSzc5RF83VkF0MkI2TDdGbUhRWmRqNTQ1TXhra2dUbEFQT2pKRmRJT3NZNGkzQ3V2ZHJJ?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUIzcUZxWXNvOFN0YWJlamljUjhOTXQ3SlV5SUZXZUp0WWFMVllLQmFOaXZaRWRsTDA3MVQxZ0E2dmJEeWlVaFZIRzd5VTNXa3VsYlZUTDdTbXpkOVl5SlY5U2FiX3dJMWQwWEhXNVR6d3ZCcm5EcTNwSWJoSzc5RF83VkF0MkI2TDdGbUhRWmRqNTQ1TXhra2dUbEFQT2pKRmRJT3NZNGkzQ3V2ZHJJ?oc=5"
+        "https://openai.com/index/investing-in-san-francisco-housing"
       ]
     },
     {
-      "title": "India-Canada trade deal: 70 billion Canadian dollars only our first benchmark, says Piyush Goyal",
-      "score": 17.58,
+      "title": "Additional privacy information for Australian users",
+      "score": 15.0,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcERuckN5VS1TQ3dxNmR1bkR6Z01LUmJnVjNUMlN5NW45YVpXNGRQODVkSTRVV0lEZmhZMkdlTl90S3FjWEFWQkdsZC1RYVVGY093d0IydjRtZlJLSUh0ZU0xQWdhZjQtYS1OMWFETW5Ba19VblcwQ3RBVm93c2tOeW9xdExOazVnSnpFTDdKcXM5UjBRaXVIcmoxX1VOenRnVnZYYW8yeHBOOW54NURnTnQtb2twR2s3LUtpY1l0RkZfejk0d21DX3BWZ0lNbWdtazhQOHpkMnZUYlF2UkdDYWR1U09EVWdqczdtcXJsTkU4dndRZVJBX2MtS3ctdl93T0hFeU5R0gGLAkFVX3lxTE11a1VZMXRjcjdKN0VwTUJPbE9GZFdQYTRJdWNIYnZVaFkyeTZIdmMwZU83TzZmR2s3cUJKTUM3X18wVVJlQ2JfOXdLbUpHQUZwLUFlNWxDUlNHUTQ2Zm5XeDFvOUNMYTJscERuTFBrcTF0UkRQRDdPQ0pNR2tndXhaX1FFdlpkSTREZW1kb2RnOXk2MmlIX21aY1I1YS1LVXBfQTRMWXN2dUZQWXI4c3FfYXhJS3NsVU1WZUtBUmZibTlheFMyQUtIOGpueTBEUWZIMVRidGdXQ285dGN2Uy1BMEZ6ZGoyOXZRZmZxbms0OFZ4MVVnVkZUOFpPSi1yQ0tLbURQMHhCeTEtSQ?oc=5"
+        "https://openai.com/policies/au-privacy-information"
+      ]
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "score": 15.0,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://openai.com/index/honoring-human-rights-defenders"
       ]
     }
   ]
