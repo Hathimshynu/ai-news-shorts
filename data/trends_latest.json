@@ -1,106 +1,150 @@
 {
-  "job_id": "2026-12-14-morning-0927",
-  "chosen": "Kiran Mani exits OpenAI less than six months after joining as APAC head",
-  "reason": "The sudden exit of OpenAI's APAC head raises big questions about the AI giant's expansion, enterprise partnerships, and roadmap across India and Asia.",
+  "job_id": "2026-12-14-evening-1701",
+  "chosen": "AI engineers in India earn 2x more than software engineers: Deel Report",
+  "reason": "It highlights compelling career data showing Indian AI engineers outearning traditional software developers by 2x, driving high engagement and discussion among tech professionals.",
   "candidates": [
     {
-      "title": "Kiran Mani exits OpenAI less than six months after joining as APAC head",
-      "score": 21.78,
+      "title": "AI engineers in India earn 2x more than software engineers: Deel Report",
+      "score": 19.68,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZHp4anlncEZXcnltamhiNGk0MWdUeVFCUmdSb0lnOXNFRHZTeW1LV3hrRkVldk5zVzQwWXdQRFJINFZoYmZ4OU95NjlMVjkwWTJFb1JsYi01X0pBYVdwT1dSYzFoZ0hleHFCWElnTFh4ajlnNkN6dEJ0akY1YXVTd1BkTlNER0VGQWxFRXlPTy1pLTJqTUdTSV9tZG93TmlSVWU2WjBXaDhvdlpyRkZoVGxUbjBWbDNDTVBza0FJNzE4amh1ckI0NzZiZUVPd0EyQmpz0gHaAUFVX3lxTFBnaXlJVFRGOUpqcEZHbnhISkgwd3NWMzZkWTlhbzc5aW5CdUhLYlpRVkJJNnpWTWhRUUJoMkFNeDJJWTFydHh5MExTc3ZXOW94Z1pfbnZjRzZUNThXZEZRWTBJZDFRTkpwcU8zbDQwWW5SZk5remZxQjdaZmdmOE1oRjItMG5lNWxyZmpZdEFsOWp2YnM4c0IxOEwzUjlxdG8xQ0VrT3VLLUxwck9hTW95R2hJVm9uUU5LV0ZpXzVhQ3NBdFRDbFBXajdFMDFzaGRta2FoSzBHTUh3?oc=5",
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcFZYY2tJRmFhNThBYzRRMkh4elFjbUpHUXhKS0ZrNG5aZTdFTW9aWDFYNXNfZ0tzdnh6My1vZjFKXzk5cDRxeVlEa05mWnFzMkstUW9Ic2g5RnduYkgxQTR3RnMyWVphZWtMN0I2Skc0d25tZUZIaG9yNVdqeWZIUklqUERUT2hxUnRmUnRqbTFBb3dzc3ZCWmFUVXFZdUw4bmRyc0JULWcxUG5QbVFjUUJmOUY1em0yWHlPNVpQNFh1ajNsTTlmWHFNdnV6eHRINUZ6UUFvT0RMTFllckdORW5CNGYwZDhCb2dNdlF1SGZQRDhHWlktYzlQckstcGdH0gGGAkFVX3lxTE1mMHpZNGtkTXhKU2w0NHVlNld0RVlsOVRCUnBwVmxWMVBmOGNKZjB0VlBNSngyMEk1UmdyR3l1QWpkT0tVUHZ3emJCNEkzUkEyT29ubTBya2dfcnVJaFhLRTEtRzJvZ2szSFhHdzBRUXVkSzJNcnlqUlFxSUdNN1ZRRllWWHdZQU45VlFaczJ6cTdXdkNpMUh1MHJXNlNBWm5jWjdMVWRjbmZ3RVdBc2NBRmtoSmlCNWlJaU1EaGNVcUhhQkVTSTlrT0FxTHdMckhJSlNLWTdHdEhodlYxUUZLSEo1MVgxb2syTmtmbm5CTUJOeUdYVVRqZWNlaEI4R1BoU2VPVWc?oc=5"
+      ]
+    },
+    {
+      "title": "ElevenLabs opens first India office in Bengaluru to deepen AI presence",
+      "score": 19.69,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeGtTOFFKTFJBNVgtNWZPeWdnMjNOWHhXUVI1NkdueU5iV0FNc2RRSmZrY2lsRXRRcWtUYTZHZTVxU0NHa1NuNVN0RXpBUl8yY295TnlueHZ4T05TTS0wWW9Vb1lWQUs5aUs1NzFqZThXcXBkNzF1d1JRcmI2NVhhQVJHSHBjNktKbC1zNnRUTkQ2SHV0bGJkUjMxNk9saDA1UXlaUHBYMEEwRk1Kc0NCV0ZGSTFLS1N1VzNFaWsyVC1lRGpKM3poSW01Q3M1anRHZVc1VjJn0gHbAUFVX3lxTE5uTEtneDdoaHJCNm5OaEE0aHd0WVltYnJObzQ5S3hhSVpoVFhwMGZXcGlLd094cmx6bnpUcDEwMG1GNFpVZUxxTFBhb1hnNkQ5bHU2UHVxN1F4bkJYa3hTOHlDcFZVckd5dEtoNHVWZEg0STJtOXVDVkNZak1ILVdwY0FSbWYyUDhqNmNRcU9GU2FSNFFIR2J3dWRQdVdWM3FVMFloTmVycEZzSElaeHNkY2NoaDV6eUdqTWlIQldEaWpfSl9TSHNDWnI4QmoyaTlKUFJmR0ZUWWVEUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbExPeEpBdTdEOFhOODhQdlhlV1ZTYnBzZnA2bWJJd25vem5ZLTdENWNkQm01cm50Rm9IajgtSVFweHMwSUo3SjZMQktuSGxmeTZwZmdVUVoyQVVITE9ETUxZd0FVaUYxMzRBZ044YjhCS0gwV0RycWlKaGN6QkxENllEMzFJSlU0UVROcXpibWdqb040dGsxeFd6WmFuWHItQmF5bUtxdTFNYy01NEJNdkhpWmZJZzk0SnJXRlhuZF81V0tYQ2E0SngxN0FfRnZXR00yVFNhV043S2FBa3JYdnE1Tk9hOGlpX0V3eUE3ZzfSAfYBQVVfeXFMTm40aG1FdFFKV05XLW5iQld5cVB4em1CQzByUEx6ZGx1NzJTZmZuNXpiQ3V3WEZEamJiN0MtZEdVNERXT3RfT1ZaODJ5WFNaMXNqeUR1QlJabWVuQUxlSnotcjI5WW5telJaaERYbmIyMEtsWE9IX0doNG9IYUg3amNuYk9JM2o0OS1BQUtaTFNmTzd4Y2VJb203Y0dSYUNOd3dVZFJiU3REckdjV3E5c3A4MWk2NjRWRXdzWS1WQVBnUzBIcEpsTmstOXFKWlZuUGpuS0dsNXlYTnhRTXA1d2hJVlZkSnpiVkxoWmRhWkJuSHlYdEt3?oc=5",
+        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObjRobUV0UUpXTlctbmJCV3lxUHh6bUJDMHJQTHpkbHU3MlNmZm41emJDdXdYRkRqYmI3Qy1kR1U0RFdPdF9PVlo4MnlYU1oxc2p5RHVCUlptZW5BTGVKei1yMjlZbm16UlpoRFhuYjIwS2xYT0hfR2g0b0hhSDdqY25iT0kzajQ5LUFBS1pMU2ZPN3hjZUlvbTdjR1JhQ053d1VkUmJTdERyR2NXcTlzcDgxaTY2NFZFd3NZLVZBUGdTMEhwSmxOay05cUpaVm5Qam5LR2w1eVhOeFFNcDV3aElWVmRKemJWTGhaZGFaQm5IeVh0S3fSAfYBQVVfeXFMTm40aG1FdFFKV05XLW5iQld5cVB4em1CQzByUEx6ZGx1NzJTZmZuNXpiQ3V3WEZEamJiN0MtZEdVNERXT3RfT1ZaODJ5WFNaMXNqeUR1QlJabWVuQUxlSnotcjI5WW5telJaaERYbmIyMEtsWE9IX0doNG9IYUg3amNuYk9JM2o0OS1BQUtaTFNmTzd4Y2VJb203Y0dSYUNOd3dVZFJiU3REckdjV3E5c3A4MWk2NjRWRXdzWS1WQVBnUzBIcEpsTmstOXFKWlZuUGpuS0dsNXlYTnhRTXA1d2hJVlZkSnpiVkxoWmRhWkJuSHlYdEt3?oc=5"
+      ]
+    },
+    {
+      "title": "PM Modi, Google CEO Pichai Discuss AI Investments In India",
+      "score": 27.4,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVlpMGxqRmNwaU5uTmt5U0RvVEVTWWJpYjNIOTZGVGlrWlBNd3pocl9jU1RaMmZlcExLb0xzTWw5NVR5UTBmVk4xb3ZuSnc1emVpdFYzekN3dkVIUE1nUDRzRUJfQU9zekQwYlNOdGNVSmJ5RTV1Q2cwZ1JEdVRLaC1oYw?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZV93NlRGVWRLZEt0dkxkN045M1BXLTAyZlNZLW5maHVzN0Jhc2lrTjRQdWNrREVJOWhVVHIySlNJRGdOSGx2NU1rMGxoSHBsUHR6Zk5tUjhzQndDY0U5YTRRSS1lZ3ZYSXdoX3NiSlQ3R0RSbDBoNXpBTmt4TVRSWWhjWkV2S005VV9HOEVlN1pxRGFPV0VkWjB1WQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaNUhRZU1yRlotZ0ZhOXpXbnJhZnZJMGdmNng3c2VpVC0xOXd3VndXVUNZeU9qQk5KU3VnR0otaDV5OVUtWHJzaWZFbkdqNkZFUmt1TXpn?oc=5"
+      ]
+    },
+    {
+      "title": "Samsung, Intel partner to bring AI learning courses to Galaxy Book users in India",
+      "score": 19.38,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSXJOc0l3Rzl1TGtqaUVNc3E1eUVLb0N6eGpBRGJVUFRTQzdCOFNPS2U1N0p0V195dThlOXNZWVlTV2RTMGtVZGMzVzJKZ2hQa2cyWGhoVEJSV0ZkUzZ3anl6ZEhPVV9SeGgycFhSQ1IyUXdCTFduSGJMSm5sUFJvTGNmTm5uR1JzRlhFTVd2RVI1TlhhaWlVYzlfeUJpMlpZQWZuVkdHby02c1hjMEpRWlJhVjlIOGpTN3AwcTJDcFJwZ0Nfdzc0YU9Vd2l1UjhLdWIybHEySk5FaDg5YUo4OUUyN0g0b0tlTmk1MEtMQVdmalExb3NR0gH8AUFVX3lxTE9neXh1cTh0TmY4UnlmU1RmTTVDcEhSUFI4WDFDV05WbjVqV3FXeFhXUTgyeHdud2s0ZV8tcy15aTIzV2JUbWJNbmZGcS13MThZalNHOExtcXZ2Z1ZFUDFOdXJXWnRXZkZXYmxyMnVOTW5DOGFQdXVSWEcyNXMwcld0cHQtMkF1ZkY1OTF2YjJiOU5jbTBhaFB5eFNPSmNJLUJPdVRTZ25WeXV4Y0J3aGZBa0dydDNqZndYOTdWZ0ZHZWdIUkRWQzAzb2x3SFMxS2VlWEk0ODBURVgwQmpkSlE3WGFOUWNDUE12WUxrVlpWSEFEQ0R1bkxwVjFQUA?oc=5",
+        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSXJOc0l3Rzl1TGtqaUVNc3E1eUVLb0N6eGpBRGJVUFRTQzdCOFNPS2U1N0p0V195dThlOXNZWVlTV2RTMGtVZGMzVzJKZ2hQa2cyWGhoVEJSV0ZkUzZ3anl6ZEhPVV9SeGgycFhSQ1IyUXdCTFduSGJMSm5sUFJvTGNmTm5uR1JzRlhFTVd2RVI1TlhhaWlVYzlfeUJpMlpZQWZuVkdHby02c1hjMEpRWlJhVjlIOGpTN3AwcTJDcFJwZ0Nfdzc0YU9Vd2l1UjhLdWIybHEySk5FaDg5YUo4OUUyN0g0b0tlTmk1MEtMQVdmalExb3NR0gH8AUFVX3lxTE9neXh1cTh0TmY4UnlmU1RmTTVDcEhSUFI4WDFDV05WbjVqV3FXeFhXUTgyeHdud2s0ZV8tcy15aTIzV2JUbWJNbmZGcS13MThZalNHOExtcXZ2Z1ZFUDFOdXJXWnRXZkZXYmxyMnVOTW5DOGFQdXVSWEcyNXMwcld0cHQtMkF1ZkY1OTF2YjJiOU5jbTBhaFB5eFNPSmNJLUJPdVRTZ25WeXV4Y0J3aGZBa0dydDNqZndYOTdWZ0ZHZWdIUkRWQzAzb2x3SFMxS2VlWEk0ODBURVgwQmpkSlE3WGFOUWNDUE12WUxrVlpWSEFEQ0R1bkxwVjFQUA?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0xRTjEtU1U3UkNWeFRLSEpSbkVvVVREMXFURVRjMzI2N0RuS0VlRk5sbDB1bjZMTHoxczk1OFl6MkljSk5wdnQ3UmpEV3loSGh2LWR1VzhrYXhUU3JRMTViSDU2Uy1zdDFueWQ2Z3JrejN4dU1kcGN4VTNHUGhaNW1kU1QwZ0JoektQWGN4MEc2aFdKWnl3WXpxY3h2RjdEV0HSAacBQVVfeXFMUEhuOXNCYl9sLUdCbHpyeGJRQ1RKeDN6anVDRF9qRTRXT2N3UjdsNEtTYW01U2Rlam1QYlR3RmMxc0lHQzh5Zy1tWFU0aXZNUWVaanAydEs0MHduQlBfNWR0T2haLXRfcnJSRW1ia3pXc2NNOWJFOTgtUXBTRVFlYVl1ZmMteXcwbHdRSEpwY1B4WXg1eURTTzNJMlpjQ3drRmJLNDBwS1E?oc=5"
+      ]
+    },
+    {
+      "title": "'We spoke about Vizag…': Google CEO discusses AI, data centres and India's growth with PM Modi",
+      "score": 19.86,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNDNlUmlWUFhyMm52Nm9hMktNZDFHQnVsMW5OVkxnQWVDdjRyNDF1MTR4YWlMQ3RPcUUxZElWN3JUZmpGRklUa2pHVnV0R1dWOEpHYk1DT2MyVmd6a3I4R0JqbmU5QnFEdlJsUnA3UDFhQ2ktYW51UGQ1cy1qS09fMXJxOTV6Y051dzd2RnZIV1pLWW5kSTVtVGFEYXp1ekVaWXVfRm1EaHl0UGIyRmdKWGV5TkNUa3RSYkRXcEoxX0s1MjFQb3pkZ3B2eVN5REFJd1YybFl4RkhuYTdkRkJlaWRzUWpaTWtYQVJ1eEZ3?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHI3ZHVaamttWTg2NW9DR2FWbVRkOVlXYTdWaG9pU3NRNWpCdFh2eC15dmlFWERmQkJtUTBpLUtwdWRlSU51azF0TG9LZEtFU2Y1aG9HNmhFQlYyTXotQ1JxVGtVWS10cmw2NnlDOG84RVpsRXItTVY4d3JNWTJHZ09TQTZ1UXZ5MXhVMTlDM3I1dGR0bW43b2ZTTnFhX3ptXzMzUWRDY2ZnbnhlZzVZ0gG8AUFVX3lxTE56ZUZpS2l2bDJzN0NnSDB1Q0JmazAwb1hNN3dxcHJBSDlpdWxNZGplbVVIRFhFNHViLThGMXVPZGNvZ0RGZzhsSjByamtnXzRhZEduZDZRSnhUUnduVF9ndG4yLW9UdERMMzg5Qy1NRUFKRnhUZ3BWaGlxUFdEbWZNN0xCdXAzOE42WVRJY29tZG9jUGQyZU8tLTBFa0VsTnlKN3Q3MDNnWERUX0VIaUI5M05IQkZZS1VORVRw?oc=5"
+      ]
+    },
+    {
+      "title": "Constl Raises $60 Million Led by 360 ONE Asset to Expand India’s AI-Ready Network Infrastructure",
+      "score": 21.4,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM09KdUlxcnJVdFhZZnJTWmNGaHBMOThwSVNXYTBVUENuWFRWb0daMlBNSjhFYURoU19Db29pU05lYmxJcG1wS21kS3RWOEthZnlNTDgtMG9pSWpzUmx6TTdtZGV2OW9ISzUyYi1qSHhvNXhEVDRFLVQ5ZW0tbFBWTnZJRjhMMFY4cnoyUXlFYlhTdGM3ZW1LSXpkeXNEUjhEMUYyaDdsN093TE4welBGUzZNTFhmSVc0Z2lWek1hLUdJZw?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWGV5Zl9XLTZRTi15VmhyOEExNzd2c2xCa0tWa0RDVzFhdmFDN0tWT1JfcXMwTGNkdXgzaTNGbXlaSXJGQXRqbHpqWnVMeFRfN3JXWmcwSl8wVFhQNXNJVUdnTkQ1WmtYSXZZeHRha1dlZ2RKb0ZlUDJlck8wTldwWlJIM3NjWHg2TllnZ0NheGhsZk5aTzB2TUln?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR1BEWWRNdkp4V3FNVHhRbFM5ZVpqdHh4YXNaREFHbjM4Nzg3LXJCWG9BWVlZY1pySWVITThFRGMxbmJZWDlmNW50N051SnhzYWE2a1BjRFhlZUVJTm95TlVfMWFrOEZJcnBKdkZOUXlvMWtmb3FZMDdyRWh5M3JmQm5neW8xang0TC1FXy1HM2hQUlFNb2hRQw?oc=5"
+      ]
+    },
+    {
+      "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
+      "score": 18.0,
+      "kinds": [
+        "github"
+      ],
+      "primary": true,
+      "links": [
+        "https://github.com/warpdotdev/open-factory-spec"
+      ]
+    },
+    {
+      "title": "Modi presses Google and Apple on AI and manufacturing at G20",
+      "score": 18.22,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeHhRWXhlanF0TTVXWXhuYW5LZ1ItRl92dm9UazVTVFNvRy1xMlBOblVWU0tJUUxwbUFqUHp3R2FPUGE3RlBXUkVLblhvWjdNaWI4WHRqSTFhTTlGQ1lLTzJFUjFlTVIxSUFJNm1lZkJqTnF3cWNZVmZBazhma1VidXJYd2hxSlNseXlYYmVHRkhhRld6V29LVURhb0x5U2JN?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE95LVk2R29xc2ZuS24yT2xiYV9mNy0yUDY2U2ZGUk9ybkJCaWdFcnowckEyYm9CNUhtV0NWaVpBNHNMMGlDTElreUlYN2hEaFF2bWxXanYwbGc0MnJuMVhKY3lfRFhZdElCV29iNXEtdEtVNTB1Wnc?oc=5"
+      ]
+    },
+    {
+      "title": "Vivo V80 FE India Launch Tipped for December 17: 7,000mAh Battery, ZEISS Cameras and 90W Charging",
+      "score": 20.91,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSUtvdjBkb3hQbnhXMGV2NG1GUmUwWHp5dGhaYkQyT2pEUUEwZGM3U21BTmg3b3pHaUJwVFh6U2N6ejdHZ2pIejc4SmJaWWZ4UjJkSk9RQ25NM09YWHg0RE03UWswWTZqczdNMU9DNXduSHhILUNzb1BEYWs5VExjdHVWQkptZExsdndKbGdja1dlV0RJcWcyZjNxWmtkaGtVVWxkQm41UHczdmxTTHBGT21wNllFTVZkNnc?oc=5",
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObDVaNXRCRmY2eFoxSkhPV0MyU0VXWURnRTctRWxHX3NlYWNnelgyQ2Zyem9BOXNzZERXQnlxNG1VUUtNVjBTbzZWLXFMZlk0R3FhcnVaak00eE1oVUhLOEhoclBMcnlRbUFqbjZDQ2hXekVtampVNElWb0NXX3JZWERycm9lS0Rqb3hSUzE3NVgzOFJKcTdSUGlJS0o4TDc5SThVWm9ISTV6WjMxdWc0OXZtTERodHczOGNDOXRCVmFyRmNVZWR2bmhLWGpmaXB2azFOQ1MycFdnV1hMT041X1YxZHFkUUM1cG16WTZBdnNraTJFUGfSAfsBQVVfeXFMUHRDbTBDLUl4bHNWdEJMdXJBMHNvdU1jaVA1bUVxTnJ0Y2dXdTl1aWhlMjRSRUtDeFphaFlUY1ZqOEVqNVU2UU14TW9mbkYwaTlqOXF1OEszLS16M0c3c1d4bmdpRVo3T21mczBCOG1hUWVMYXVFM2lYV2NQUWliQ21NWG9MRXk3ZlVialpOYTVMdzlQQWI4TGtpU1NUbXhRWV9fVzNFTVp4S3VkOW9UOHhUYS1tNzZuclRRN3V4YmtqN3FnVTdUY2JjOWFHRzFNc0M0a3pFT0ljWHI3d19JUU92aU9rWGl4aFNvRDRPNzQ5UVlJdnlIcTlIMms?oc=5",
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObDVaNXRCRmY2eFoxSkhPV0MyU0VXWURnRTctRWxHX3NlYWNnelgyQ2Zyem9BOXNzZERXQnlxNG1VUUtNVjBTbzZWLXFMZlk0R3FhcnVaak00eE1oVUhLOEhoclBMcnlRbUFqbjZDQ2hXekVtampVNElWb0NXX3JZWERycm9lS0Rqb3hSUzE3NVgzOFJKcTdSUGlJS0o4TDc5SThVWm9ISTV6WjMxdWc0OXZtTERodHczOGNDOXRCVmFyRmNVZWR2bmhLWGpmaXB2azFOQ1MycFdnV1hMT041X1YxZHFkUUM1cG16WTZBdnNraTJFUGfSAfsBQVVfeXFMUHRDbTBDLUl4bHNWdEJMdXJBMHNvdU1jaVA1bUVxTnJ0Y2dXdTl1aWhlMjRSRUtDeFphaFlUY1ZqOEVqNVU2UU14TW9mbkYwaTlqOXF1OEszLS16M0c3c1d4bmdpRVo3T21mczBCOG1hUWVMYXVFM2lYV2NQUWliQ21NWG9MRXk3ZlVialpOYTVMdzlQQWI4TGtpU1NUbXhRWV9fVzNFTVp4S3VkOW9UOHhUYS1tNzZuclRRN3V4YmtqN3FnVTdUY2JjOWFHRzFNc0M0a3pFT0ljWHI3d19JUU92aU9rWGl4aFNvRDRPNzQ5UVlJdnlIcTlIMms?oc=5"
-      ]
-    },
-    {
-      "title": "Is Physical AI The Shortcut India Needs In 2027?",
-      "score": 19.64,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMHczT1hoOWswZkdMRi1fX3VBNGZBUktKX191UWtxT25YZThIejBTMmd0ZXZZQUh5b1JTem9acDRZT3l2OUd6YTVTWVNkMklycGZNT3BENUdzM0h2dFdiem82a3p2Vkh4QUNFcDJocUpzODRGbHRTdHY5UDQxRVgxTUFxRkZmQjEyRU5ja2cxWUNxakRNa1E?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMHczT1hoOWswZkdMRi1fX3VBNGZBUktKX191UWtxT25YZThIejBTMmd0ZXZZQUh5b1JTem9acDRZT3l2OUd6YTVTWVNkMklycGZNT3BENUdzM0h2dFdiem82a3p2Vkh4QUNFcDJocUpzODRGbHRTdHY5UDQxRVgxTUFxRkZmQjEyRU5ja2cxWUNxakRNa1E?oc=5"
-      ]
-    },
-    {
-      "title": "India-Canada CEPA to open big opportunities in AI, quantum, cyber: Nasscom",
-      "score": 22.64,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUldaLVg4R3pPUnV3V19CTU9XUWlRZGYyX0ZLV0JZTU5NTVl2NDJlNU9Bc1BlOWNwcDcwTG52cVdPSXVNOFFWNldMN0xhbXc4enBPeHgwTkFzUE1faFdmd0tpeGtmcnVhSjJGXzNIRjJlQVhaWF91TjEwYXk3X0xldFVJUTg3Y3JfUVJmcWxRMWpIYVNkdy1abGJQVEpzd01yazVvSVJ2Skozd9IBqgFBVV95cUxQUldaLVg4R3pPUnV3V19CTU9XUWlRZGYyX0ZLV0JZTU5NTVl2NDJlNU9Bc1BlOWNwcDcwTG52cVdPSXVNOFFWNldMN0xhbXc4enBPeHgwTkFzUE1faFdmd0tpeGtmcnVhSjJGXzNIRjJlQVhaWF91TjEwYXk3X0xldFVJUTg3Y3JfUVJmcWxRMWpIYVNkdy1abGJQVEpzd01yazVvSVJ2Skozdw?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPODhrZjNPcXVCdnp3VVUwRGwzS1did3pSZnVvR0NEUFc4VVFJSE1Hd0tzV1dWcDRuQ2JseGlZT0VGN0U5TTk5SER4WVUzQ3l1eEhxenI2bEJsOTNhdnhwMGluSWY4U0h4NnlOVWc5VFFGLVZZRDZRYzN2Z051R3VyQ1lpc2k1cC15cUdKTUwtU0lzNmQ2UU9hU2R3MVlTNTVvMDhRUHFhZk93Y1dYMVdrS0ZkcmVHQdIBvgFBVV95cUxOb2htSWpiMGVUSFNaZUFXTzc0RU1sbFFMOWoxNDhvV1VQSXNMcEFtN3ZBQV9ULXplVVZobno5WUJ2QUJuRTlZNDdVTXE0QlpsWWMwdUstYTlRc3NNZVEzN2ZxWE1lZVk5R1lLN1ZYM3NCbWdaS2stc2s1X2ZraW12bndSaW9tT1VLV1FIUVpGOXdENnJ5THN0OFZpdTVXS2dlUGI4WENsVktLS01wLTZfN2xWRFd4eXgxNUxrVS1n?oc=5",
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQU11X3ZnOW9LMjNOdE41QnVIVGhDMlJvUVlIeHJwemJMdU13NWpqaHViSDBKVXViQ0doZUVBdm1RdlE4V2FteTdQVEVtUXZaT1hES1ZnTWpsTk5lWk5xdTVmcDhuSXJGdVlnTkUtdVRUbnpyTzhleC1YeDNyaWQ2ZFQyc0NFY0RuWl9ySUx3dmpBRU1vcWluRllETk1UOVFSRTQ2ZHIzT0tvQdIBrwFBVV95cUxQUFRWaWtnNGg5ZDRoc0ZULUpLejFWZWkxY2dCT3N3MXVHZnB4QXpEMWIyRG9XTjQ4NGozakFfNk9oWnBmWVdDbWJMdDJiM2ltMXVpWFJFaDh2djk3WTlYdDd5UWRRaVdrb01vUEFhdGx5X2Mta04yS3NSaEZyNHR1WDRIZk1pRWNfZjBWTmxub2pRVHdKd09ER0NNa3Y3RUE3MC0zQmUwVk5pNVFJQ0s4?oc=5"
-      ]
-    },
-    {
-      "title": "Fake GTA VI downloads on GitHub spread three malware strains",
-      "score": 19.87,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTU9zYjVhUWp5U2RodjQzM0tHc213a09ROThuOVNUSXFOS0p1UHU3WUZGWGF3T1MyMGdaMUFibmY1elNyeGRIX2Jzbm1MY1oxeHhYeThMNWdRamE3VktrS0VVWl9KeFN4RFRta0FESUFwNTdHSUFYd0dpRGt6VEFRSDYyOGx0N3cyb1dpY2tnTGVudEdUN1dHS2ZQRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTU9zYjVhUWp5U2RodjQzM0tHc213a09ROThuOVNUSXFOS0p1UHU3WUZGWGF3T1MyMGdaMUFibmY1elNyeGRIX2Jzbm1MY1oxeHhYeThMNWdRamE3VktrS0VVWl9KeFN4RFRta0FESUFwNTdHSUFYd0dpRGt6VEFRSDYyOGx0N3cyb1dpY2tnTGVudEdUN1dHS2ZQRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTU9zYjVhUWp5U2RodjQzM0tHc213a09ROThuOVNUSXFOS0p1UHU3WUZGWGF3T1MyMGdaMUFibmY1elNyeGRIX2Jzbm1MY1oxeHhYeThMNWdRamE3VktrS0VVWl9KeFN4RFRta0FESUFwNTdHSUFYd0dpRGt6VEFRSDYyOGx0N3cyb1dpY2tnTGVudEdUN1dHS2ZQRQ?oc=5"
-      ]
-    },
-    {
-      "title": "vivo V80 FE India Launch: Dec 17, Specs & ZEISS Cameras",
-      "score": 21.93,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNalBQOGh3M3d5SDhTMVFaUW5oSS1MS1B1WVpTbjVuTy1rdzUySVNoWXRSWnNRWEp2NS1YdVhjTGFCcHZsMkZheHV1Q3E3R0N4MllYb19WZEk1bWVsRVNaU1c0Q2tlRFRoWlViZWxuUlBsc2UyNmt6SlBMWmlVM25ETWozLXNlM0dfY1NjNVlSdGlCTEtucHktTV9KNzVSNkpGLTlvM0RPZDVzenl6MVJ6NF9GMUhBemtmZGFmMXNobml0ZTFNeDBaZkZsQ2w1UdIB0wFBVV95cUxNV2t0U3h2eXk2aTBLTklkX2tBQWhaRFl5YlNIMkFKdzZPY2tNNGZWQUlKenU3OTlhMWVEcTRpY0UybU54UG5STExQV2xnX0tEcERjd3F0S1JiRU1hdFZKTEF2S0llTkRiWFpkMVZ0NlliaUtvdUlad1NuS2VrbGZQQXF1ampwWUFkeGthaXJ5S3daZ0JpckFORzloVllnSDh3ZkNqY2lTZnl0VUVVZUlINzR2bUphaGZyVnU3ZUNwc2FaWlM5LUU5YW81ejNrYUl1YzBJ?oc=5",
         "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2ZmcThjMU1rYnBmZ1BYeXBFby1nSjVSQWVqaGFJRHNXSTN6VEpGY290eE5TRUxOY0RISDFhYnJTX3dLSGlmUW1rbjBYbmRDQVUwRXhja3JYbFh1cl9TczJTSnJ1LUc5SERpOWRIOWpMSkRjNktfWjZlcGJGZnJlc1VvSWVFZzNuUnUwTEFKNHdUZkhsSXhjV0UyeklhXzllRWtqQVZwMnNIT3pl?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3k0RTdFTDVBc24xeGdNZnp0UlUzUTg1THJPSnpMTE9aT0d1Ymc3NHNtaTRKRmxoRjhNNGhsS0FjMVZCU3RhOE95TU04M0o3SHZibmM0dVNCNm1MUDlXTzJMUEM1UjB0ak52ZEVvd1ZEVkhsbUJ6T0RzeWx4RXZvaDFFa1NrZER6UjNQMGlQWjN3cWsy?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPby1aYV9jUHJCNF9sbmRpOEVpanRoaTN4c2JQcUV5RUxZajFsc0Q0ZDlOLTU0Zy0yaU1IUWNPS3dEOGdJWEJXT1lwQ3ZkTDhsUl90c1EzTmt4SkRRUXZfeDVUWmxIYUg2R0pBZkFaWTVOcE9fOVNxbHdSWDNyNlRpZFJ6aDkzdzRfY3M4Y3FiYkhWSlRKZzJfRlJlcU5KcVE?oc=5"
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2ZmcThjMU1rYnBmZ1BYeXBFby1nSjVSQWVqaGFJRHNXSTN6VEpGY290eE5TRUxOY0RISDFhYnJTX3dLSGlmUW1rbjBYbmRDQVUwRXhja3JYbFh1cl9TczJTSnJ1LUc5SERpOWRIOWpMSkRjNktfWjZlcGJGZnJlc1VvSWVFZzNuUnUwTEFKNHdUZkhsSXhjV0UyeklhXzllRWtqQVZwMnNIT3pl?oc=5"
       ]
     },
     {
-      "title": "Kotak Mahindra Bank Services Hit By Outage; UPI, Net Banking And Apps Affected",
-      "score": 23.78,
+      "title": "UAE Cyber Security Council Partners with QuantumGate and CPX on PQC Migration",
+      "score": 17.95,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMjdNM2JfSFJMSU4ycVR5ckVfNTBOdjQ5Vjhma1BGSDEySm1BRnNDNkNneHRFMzdQeEhDdTJTTkpjbWg0U3drTXRhWmxlRzNRT2RJalgzN2hic194Z2JxaHMzZFJJbHl4WE82VWxEejdTT05qeXVReHVMNUVabEZNN0IzamhBY3RQSFBMalF3LTdPNzBLbS1PYnd1Wm5PUWhMRzNlelJnWFRMRENfUV9HaTVhQ1VETDBZQUs2T1pn0gHGAUFVX3lxTE0tMTJPZnN3Qi02TTNPY210d2NsamVQRnVWeE00LVJKSTAxYmtQd0tvWmNXSmRqN2RPWHFjYllTdi1jay10UE1Ra3hSR1YwTnlQa3NfamlkUVczellzbU5QOWExVG9ZdXNqMTJUeGpZQkxPSTVGclk2QkpTUnVTdzVGa2NaU1N0RjVRNkpzajk5QVYxOXBid3VSS20xYVhNcnBTLTZyazdDcE9BUk81ckR1LVYwSFZrbmQyeWhkbUMtZ1ZTdS1Mdw?oc=5",
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZUNpNVpGMWFNZEhqczhzRXViN2MxM24xeVNGekpHenNveFZXVkVRekp3bnkzSUs4NE5DRFo4TXhtcDRiM0ZyX1ZEaXVaTmhNWXUtZ3FOTml6cmhSOEdROXRjSmtvODFCWlVlNkplRWN1bVZjTnF4eXhaYXZsMFNFa1RtMDF6OW9qRERCVkkxQUkzdzc1QXZDSXRmM0xtc0hVTGtnX3hLUnUzb21IRkZtcXphYkYzQTBjMHNCUDBtSnBFMGlxVW51ZGtQNzd2aFROOVF1cFZQQ2FoU2NBMjVZMG1BX3hHcFJrRXdNc9IB8gFBVV95cUxNZ0xaY2thRnU1eG4wUXY3YzdZM082c1UwYXJZaXA3cWd0bU54UVc4SFdWRUI3NVhKUWxtU3hWcF9sMWFkcmY4VzVnQ2djZGJxY0pVUmtPMURmcWZTUEdLRkJNOXcwcWYxUGtvaUFYV0w5cUJyYW10SHpYQl9CUjFJSDVoSEdYSDVJcktKeV9tMFRkRHpoYXRoOFNwd1E2ME1HS3lLeVFCSkVyWHRWWWxjOS1CN3VERVRnWDY2cFlFUDlEMUp2MmRhS19nREFlREdmUzlMaTM4MzBPYVZ2N19VN00tN2Zud2dxWjZrN0dUSnktUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaXA0SjlkeC1IUlJRbmQ1a29OSTl4M0x2MDE2TmVjRDlOVzJsMUd0TDJUYllmVkt5Wkt4dDZNemNZblBfdEk5YkZGM2tyTV9nYm9FNTIwZTI3eThSUmt0eWIwakdZNXRjRm4wclpvVWVfYTdtekRITk5iOWtQbWVyNUlXaWM2X0labDF3T1JJNUZ5Rmd5SFV1cWNxOV9sWUd6dkRFUmoyVnVWVVFOVXFXel91VG9BZ1I5RXQ4VDFQMzNVYjJyV3I1X0k4a043WVnSAdQBQVVfeXFMTWdqZFQyVjJyNnRoSTdZVTFhc0VGN1FQck5XVkdKTzNNektTaEI5dkM3QjhYMGxUZkhiMFJidE5EVjBULWdhaWdKUDF0dWtrMFZjNXpGVXhZWUVCX01PNzk0aG1ORlJtZUc4VHl5OWRrdS1EOTBPTFV4VXN6QXV3T2ZnRjg3cllZMjFiZ21qYkhEUWQ1bXIzdWlkOEdCUjFlWUtUZFdMR2lwUlp3d1AxUF8zalBPSi0wWWg2U2NwbnJCUXJhbnJyLU1hdWRlSWdySy1wV18?oc=5"
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcm8xek1zZHYtcHdmUWdDTl9aVllidnU1a0Q2aXlDbDA1dUhWc3JfaUc5T0RkcjA3NjRwa2xWSjhWeVVJUU5SaEN3SGhDYTdNMkJDbDhYLWg0WFg1M3cwcFBhYVdiVDRPdld4OW9jR1VJa0J6SjVpWTc4QXVLTG5KZlUwVjhGR0ZUTVdxbG1MeWRfS3lWOERpejRkdXBKSjg?oc=5",
+        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSUJJT0U4RExSN2NvcmRqVVcwOXUwYmlMNE11UnpkenNCTzdVOXJ2RWRYSmlwX2JvaTNfcTFtbWtYVll0U3VxdXd5bUdQWGEwWTVyZk95SUJxSVpONnhSakk4dXdYb1liNGVNNUVUY2I1WEh3SUJNZzZ2TWRiYTNLM3IzSWViSmhtOFBwUktEVlp2LVUyRDBodW9kcWx1MVk2TnJ0SDY2MnB3U2pReS1xVTJySGljbXZldWxuTzlGVFJWM2otOFRKWUR3NkFpdng3ZjkwbHZtM0tXSnY5U1J2anhDWV9MMG1hZ3B2aXNDVF9tSmk2ZHBMNlVB?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CTnFzUEFXR2NYWmNkN0o5RWhZVXlMLUJkZTlIS2dIYWMzZ2ZMaThTS0JfSTEyNkJyUjZMYmNKc2dGQTVIN0RaY2E5RHFoUHJ4ZkdGekZTdERBQ2J5ZzEtLUFrVVZrNUk1RXdwRU1hMXAxZjM2VlM2VDlPUVZlRXM?oc=5"
       ]
     },
     {
-      "title": "\"PM Modi very focused on India's development\": Google CEO Sundar Pichai after meeting PM on G20 sidelines",
-      "score": 21.27,
+      "title": "SBI Pension Funds looks to AIFs to tap India's emerging businesses",
+      "score": 17.93,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT281SVZJRFZwVGU5QTJ0OERzNjMzbmlnbFl0b0RWODlLcUtwN2VnU1JVenJQNXR1ZVFiSkh1d3V4V0I5SkdKQjBkUkU1NVlzYW12blJGSXp1dGt3LV9jWlhiNDU2M1RVT3EwMmw2R0lpV2NFWG9vQXBfc1NxNjM2R0hsbmFhTFlPUVBfNGpHa1JSTXZDZ1JIRExJUEF3YlByN3JKMHZnV0pac25GOHNqZjVmbjd4dzJpM1pBSEZUVzhyZ3g5Szc5ZV9ORnFxOUxFMm54YXE1TU5BSmNWREpUbjhOc3lZS0Yx?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ21hOXN4ZVh4Z2tUZnVTUjhzYURQNmpWMEw4ZngzVnYweGR6WWJIWWVjY3JKUHdJZDdSN0NFenlEZ0JiUHRjWmVPYmwxQkdOTXcyNl9oVms4ZnBmWkhFb1l5Yk9ZOFJBVUkwM3FsNmhrM2EyZWxSWkpicDZXbS1sNVp6ZUNGN0E0SHkyOEdDMW9xaHZPaXNnVGhEOHpES19teUhmZG9NOUNJZ3ZQOHc?oc=5"
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS3NNVFFLbnZXeGxTangtU3R3Y2x0bThhZEZjRGtoWHRmd083ZnlqUUhtLV9aWWYxVjVYVnM4NGMtR1REcWpGdXJMM3VTQWo2eVNXdWVhNmRLTWJIOTYwQ0JPWGg4a29od2xYTDFmVGtRZDFBcWVfZURuRUFhMnJ3Wk52eVo2RWpzNVAwRlJoMkplbFNqUS1yalFDc2tDSjlwTnpQUGt2QnhMRllDSWE2UkkyYWNKWFNmQTYzN21DOTdhTDlNLWxtU0hCN21xcG1BM3J4aVRQTFXSAd4BQVVfeXFMTzBQOTM1ajR4NWNtWmhxRENWWlR0QTQ4alNzSC1qUlRBT191SzJaRG02X196NnBVZlM4Q3pNZzRKczlEeXc5ZVZSNWpDMGV5dmREZnJpbV80cmhseHBVaVI1RGw4NmR3c1dENWdmT1BZNEE3WXh3dzFkUGhiU0U0Q3M2SnlseE5sYjY2TFhScEVKTjdpVVd4QnoxeDhJYkN2aHJiUEpBeXZCUFNNWk52REgyY1ZZTDdRUHdyWHcxTFNRWXZsazdDYjdMaGJFTVFvNy1zUHJkYTByem9FbGJ3?oc=5"
       ]
     },
     {
       "title": "Tata Steel’s Young Astronomer Talent Search Completes 20 Years",
-      "score": 19.75,
+      "score": 19.86,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -108,59 +152,6 @@
         "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUtSSjlWU05hNk51NXVzSzYtcVkxclRTYS00R3ZSMVhFTWItZnZkVUdDYndVMHBJVERfeDZ5UDNaZFA5Nnp6NlVjLXpHMHNwT05sanVCcVRfN01rY2RSUGtfYkdaeUpJdHlWeXJXdU83aVBybGV3NENzaXBEV01lOWxjMGFZbW5jMlVyOTZOR3JnNEVocUg3UFBZRVVrWkZhSFlwZDgybTRrTlBaUktpTm9n0gGyAUFVX3lxTE9lS1JKOVZTTmE2TnU1dXNLNi1xWTFyVFNhLTRHdlIxWEVNYi1mdmRVR0Nid1UwcElURF94NnlQM1pkUDk2eno2VWMtekcwc3BPTmxqdUJxVF83TWtjZFJQa19iR1p5Skl0eVZ5cld1TzdpUHJsZXc0Q3NpcERXTWU5bGMwYVltbmMyVXI5Nk5Hcmc0RWhxSDdQUFlFVWtaRmFIWXBkODJtNGtOUFpSS2lOb2c?oc=5",
         "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUU5ENGRzS3hJUlFIM0pWYWVzd19mRlY1MjNaVXhmR2NEbU85bVZxSi10bzFXSHo1QURfblN1TGNWd3dvaEVCQU5lb2VEdlVwZkYxOG45clpIMEtWM1oxUGxreUh3cnBkR0FWWTIwOW45US1FZnp3UVFsbkdYb1kyUnBmcDVpa3ZkUkQxS0dZUFhHMWJGWVpfWFRwb081SXNqeEJKWVNsVFV3TEU5Vm9qRDUwM240WnlXT3c?oc=5",
         "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWdaODQ2enVWZm9PU1h1T3QzU0kycXp2aW1xNGlVRHlicVBMaUVMeXBLblM4SVFOSWFyZTNoVjdqWndjRFlQOWFWaDk4SFR2d2FvdF9lcGJHTEVuN1d5Y0hUN3RLWm9UUjdJZ3NwNDQwbXNENldoM3NOY2hiN2JIaXFXdWdKZWhlZXpPejRhSV9OTHFheHMtMFJSUGhBN2lhUHV3elJNLU9JcFNMeHRjUW92ckRna3hxX2Z1T3VmMktKbk96TThRSTNvcU5xZw?oc=5"
-      ]
-    },
-    {
-      "title": "The Game Awards 2026 Full Winners List",
-      "score": 19.21,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TMUlCX1ppb0prclV6YWJ6amRqTEM2dUhHQmZCcGdDZXMtR2p4Uno3UXVURUxjZzJZaU1RVmhNcUtpSlEyMkR6NVktWXRmaURYTjZiVXhPNGhsdFIzc1E2NWI1S3c5MTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TMUlCX1ppb0prclV6YWJ6amRqTEM2dUhHQmZCcGdDZXMtR2p4Uno3UXVURUxjZzJZaU1RVmhNcUtpSlEyMkR6NVktWXRmaURYTjZiVXhPNGhsdFIzc1E2NWI1S3c5MTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TMUlCX1ppb0prclV6YWJ6amRqTEM2dUhHQmZCcGdDZXMtR2p4Uno3UXVURUxjZzJZaU1RVmhNcUtpSlEyMkR6NVktWXRmaURYTjZiVXhPNGhsdFIzc1E2NWI1S3c5MTQ?oc=5"
-      ]
-    },
-    {
-      "title": "“Yakuza & Like a Dragon” animate Fair Takes Over Global Stores: Exclusive Bromide Bonuses and More!",
-      "score": 19.01,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yUEhWZHFEaC1xZk94SXJUTm1WUXlfekZ1aWNIeWtwTzFtRF9GejR1YkhqNlhnb1IwTnBVVVpXcVRtVDFLRHBkZUgtVFFNRVctVVIxVlNFazEwZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yUEhWZHFEaC1xZk94SXJUTm1WUXlfekZ1aWNIeWtwTzFtRF9GejR1YkhqNlhnb1IwTnBVVVpXcVRtVDFLRHBkZUgtVFFNRVctVVIxVlNFazEwZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yUEhWZHFEaC1xZk94SXJUTm1WUXlfekZ1aWNIeWtwTzFtRF9GejR1YkhqNlhnb1IwTnBVVVpXcVRtVDFLRHBkZUgtVFFNRVctVVIxVlNFazEwZw?oc=5"
-      ]
-    },
-    {
-      "title": "World AIDS Day",
-      "score": 19.92,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q0RGRkdEWUFkd005N1dXVXprSXdVQ0ZFYXVFMFd1NmlEc1FJYnh2VWNuenFkamFqbE1BR084SHp0UExSRUhKYnl4Yw?oc=5",
-        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q0RGRkdEWUFkd005N1dXVXprSXdVQ0ZFYXVFMFd1NmlEc1FJYnh2VWNuenFkamFqbE1BR084SHp0UExSRUhKYnl4Yw?oc=5",
-        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q0RGRkdEWUFkd005N1dXVXprSXdVQ0ZFYXVFMFd1NmlEc1FJYnh2VWNuenFkamFqbE1BR084SHp0UExSRUhKYnl4Yw?oc=5"
-      ]
-    },
-    {
-      "title": "Dale Steyn on playing under Glenn Maxwell: 'I said to him, don't you ever talk to me like that again'",
-      "score": 19.57,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUkt2b1g2T2VuOTVCWkl0ZnNnZjNVYXpnemwyZGZucXNTODRsZF95dDFnc0NMLUh0VkxzZGVzZDdhZGFiUno0bDFGOEE4M1dSX0ZwVV8wckpSZ1hkWnAtRmxQeElvQTJWVVptQUt1ZnZ0Tmo4Z2dRNXBmQndYcU0yYkxTZkFXNjJ4U01qb2JhU09Ya0ltNUxza255djdRTlpMY3FpbUNHbmRLWnE3ZGwwT3ZWZXVYa0ZDYkZiVjhZUjB0amxUOWhsNU01NA?oc=5",
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUkt2b1g2T2VuOTVCWkl0ZnNnZjNVYXpnemwyZGZucXNTODRsZF95dDFnc0NMLUh0VkxzZGVzZDdhZGFiUno0bDFGOEE4M1dSX0ZwVV8wckpSZ1hkWnAtRmxQeElvQTJWVVptQUt1ZnZ0Tmo4Z2dRNXBmQndYcU0yYkxTZkFXNjJ4U01qb2JhU09Ya0ltNUxza255djdRTlpMY3FpbUNHbmRLWnE3ZGwwT3ZWZXVYa0ZDYkZiVjhZUjB0amxUOWhsNU01NA?oc=5",
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUkt2b1g2T2VuOTVCWkl0ZnNnZjNVYXpnemwyZGZucXNTODRsZF95dDFnc0NMLUh0VkxzZGVzZDdhZGFiUno0bDFGOEE4M1dSX0ZwVV8wckpSZ1hkWnAtRmxQeElvQTJWVVptQUt1ZnZ0Tmo4Z2dRNXBmQndYcU0yYkxTZkFXNjJ4U01qb2JhU09Ya0ltNUxza255djdRTlpMY3FpbUNHbmRLWnE3ZGwwT3ZWZXVYa0ZDYkZiVjhZUjB0amxUOWhsNU01NA?oc=5"
       ]
     }
   ]
