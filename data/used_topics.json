@@ -1,25 +1,5 @@
 [
   {
-    "title": "GitHub Enterprise Server support in the GitHub Copilot app",
-    "category": "New AI Features",
-    "date": "2026-11-14"
-  },
-  {
-    "title": "AI Autonomously Conducts Life Science Experiments; \"AutoDNA\" Raises Dual-Use Concerns, Sparks International Rule Debate",
-    "category": "Breaking AI News",
-    "date": "2026-11-14"
-  },
-  {
-    "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-    "category": "AI Tools You Should Know",
-    "date": "2026-11-14"
-  },
-  {
-    "title": "Apple Is Shutting Down Its 28-Year-Old Support Community on Nov. 20",
-    "category": "Trending Technology",
-    "date": "2026-11-14"
-  },
-  {
     "title": "Topkiflare74/ai--manus2.0: AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
     "category": "AI Tools You Should Know",
     "date": "2026-11-15"
@@ -578,5 +558,10 @@
     "title": "ElevenLabs opens first India office in Bengaluru to deepen AI presence",
     "category": "Breaking AI News",
     "date": "2026-12-14"
+  },
+  {
+    "title": "NVIDIA Invests ₹218.6 Crore in L&T Subsidiary to Build AI Infrastructure in India",
+    "category": "Breaking AI News",
+    "date": "2026-12-15"
   }
 ]
