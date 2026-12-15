@@ -1,38 +1,13 @@
 {
-  "job_id": "2026-12-15-evening-1421",
-  "chosen": "NVIDIA Invests ₹218.6 Crore in L&T Subsidiary to Build AI Infrastructure in India",
-  "reason": "NVIDIA's major investment in L&T to build domestic AI infrastructure is a huge milestone for India's tech ecosystem and AI capabilities.",
+  "job_id": "2026-12-15-evening-1548",
+  "chosen": "Meet Skydive",
+  "reason": "The official launch of Skydive introduces a compelling new tool that developers and tech enthusiasts can immediately explore for their modern workflows.",
   "candidates": [
     {
-      "title": "NVIDIA Invests ₹218.6 Crore in L&T Subsidiary to Build AI Infrastructure in India",
-      "score": 25.39,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXA1UlhjOU00bUtYaG1NdkEtSTBVOE13c3d1X0trNkhoeXRFV0E5N19iWmFXRXUyRkpoNThjd1pQOFNISHM0MWVUUC1IQW5LRXk5TnY5aW9lbWRCcjVPckNYZ3ZJczNWelo0TzJwSDc0bnhRbXZQV3hVbXRweGJtdGVWcVFUYmpzS2ZSeHVmREFGcUtBVTAzTHkxSC1hWnN2TkZEbl8zd0dQSmpSQnhmYzVtXzA5enc?oc=5",
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVktGZ3JFQ1VYaUd2RWhqQ2t6U2NTZzZGdlhta0VQbEd6aXdKY3JhQVNPdjdMMEFhWUtTOFlheW1jQ2FqWDNtMGlMeUoxcjZ4ckg0WHVQVkIzLVlhMGpjOThmWWVhT0l1T0tkcFFYR1ZNaElaaGl6TVVvaTFXb0ZsNmp3VjJrQm16U01hUDAtWVp2cjJsZGtfTzdmZzdyekNPTWZPWDVkTWYyZkE?oc=5",
-        "https://news.google.com/rss/articles/CBMiggJBVV95cUxOU0NXRldJZTN0WWk3QUZMdkRLSWtLUDV1QzY5Qjh2UVowdDFwSUhRNzNKd1Y0ejZqNWNIMzc3OXhkallBcG93RDRtYVNDVmFqbktPYUlyQV9TWlRsbXdReEZoSy1LUWRPeHpSMjhSQklFbjE1cDZ2dTl5alhMbHZYVk9IQ1QwVGZDN0RkTklRNnY1Ul93TS1oZ0twRXFCU3JXWGpobThEZjZLLVlDLTZ0QlRkVjBNYUQxXzhhNmRjNC1iQU4xd1JZYjNnQlNMbGdyM2R6M25MLUVERVZiOWdYT2thSW9GWThXOUMybVZBbXEwZGNSeWZFbDJ0TG9DekJfN0HSAYcCQVVfeXFMUGdmQkRFM3ZPa01rRUQ5SW5OMlpNR1d3aW53UXdJQUV6VnR2WjJqZUk0Z3F0N2xscndDZU5ETWJQM0RldDZOSE11bXQ4MzFyb2tYZ0dxSFpZUEo5RGdoYTY0Uml2a0pEc2xlcFU4dkdHTng3YkRxR09EV2tCU19EbzF0cXdJaUFDTjV0U1Yyc2xaWllRbTE3SWNZYzJRMWdZR1ZFcEtXQ0xncXlCSEpnWGJMVlRKd2psODNIcktvTXVDdHlkYmw5V1RwT1Zka1BFZW4xWU9GTjJfZ0ZPNVEwMkFmaXdVcjNXSHpKVGZIXzFwSTlMZzI2cVk1V2RyMmhLQWJOZHlKcU0?oc=5"
-      ]
-    },
-    {
-      "title": "NVIDIA Acquires 14.04% Stake in L&T’s AI Infrastructure Arm LTN Compute for ₹218.6 Crore.",
-      "score": 23.94,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRU1DWVVEVWZpTi04d0pWNVlQY08xTHRIRG5tbUp5aG5oa0N1aTc4cDdfNko0ZHJYb29FR3N5SDJnM25JOXk3YXJNRW44TENHdE5LbExxeFlNV3dLekFXMmlPRmhpYV9fLWRhcFlZVnpXbVNDeTM5T0FFdG1RbHV5b1p6LTIxT0tjSzhaQXVvc1pTNWc1NXJ3RjhfdC1DMm1IM21HMUR3SGc0cnV5NlY3LTFTVGphOHAtZkExM3o2bHpDVndK?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGJwS0RDSDVvUThQWTZKRkRGd3ZMR2lHbXlsM1A0TEUyQTdOVEFFa3E2aHlRTWxQWWNzSW9SMEoxcURhZWhNVFdlaXN2V1hRMUhiemh5Z3YtYUwtakp3cE9aR3lPcE9qSEg0OG9CN2NEaVBPN0g3SEhmMVBkaW1iRWNEb1oydm5XaW1IUE1nZUlXdS1nQjhXUUFIX3NBQzBJMTBadkplZ09RRTlvZTdCWDBYRk51Zw?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdUU0NjBqUjNhU21KVkhXcVFxb3dvZUNCcEt6cnhBZWpHcm1HbUR0cDNld0c3Vy1VZEswMGlTYXhLdVFNa0FfRVpPcXJZeHNlS2cwZ2oxTGtua3Y2X2ZBMnFOMVp1V2FLZDlqR01aSGRvV0JKQTd3ZjgzQjdsS3pJN2ZGZW11dGdvV3NEQTRlVGhGMVNuVHgzck1IbmxvT0hWTjBadnJXeTBrUGxVQnRlazJCR3lTUmpnZ3ZWRmxqWFltQzBy?oc=5"
-      ]
-    },
-    {
       "title": "Meet Skydive",
-      "score": 36.77,
+      "score": 36.41,
       "kinds": [
+        "backlog",
         "launch",
         "news",
         "official"
@@ -46,47 +21,51 @@
     },
     {
       "title": "How teams across MIXI build software with Codex",
-      "score": 22.64,
+      "score": 24.28,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40Qi1LbEYzc293QjVDWElKMndVLU5nTElXS3JzaEFBQ1dVam80dmVHYmlzby1KRXZnYlBNb0hJWFZBTW5Tcks0eElPLXJGTUJLSXVRUndzcnd6eFVPU1JVNW9COEhzcDA?oc=5",
-        "https://openai.com/business/customer-stories/mixi-codex"
+        "https://openai.com/business/customer-stories/mixi-codex",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40Qi1LbEYzc293QjVDWElKMndVLU5nTElXS3JzaEFBQ1dVam80dmVHYmlzby1KRXZnYlBNb0hJWFZBTW5Tcks0eElPLXJGTUJLSXVRUndzcnd6eFVPU1JVNW9COEhzcDA?oc=5"
       ]
     },
     {
-      "title": "Nvidia Halts China Shipments of AI Chips That Comply With US Export Rules: Report",
-      "score": 19.77,
+      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
+      "score": 25.94,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaG9hUGdfdU1XVTE4dlI0a1RXdG5OSmdnY3VVZEFwNkNvalAyUE5uVGN4YW5qdUVCbUZ5dmtXb0M0V3ZMSXl1UFRkWHN1LWlWejBjVE5QdWR3azFUeEFadjFXT21BbWxVdlBId281NmZNNHlpWk1pMm9zRU1zdXBBYi1KUm1POV9rUENWV3dPYTRJS09hUkNjLVc0WFA0cEJiLW5WT2hmZXB5M3VoUmdfQ3FkNnJBN0owN2d0NzJTYWlzTzlCRFlfZHZob2VzWjBDb2Zoa25CUEhsV2ps0gHiAUFVX3lxTE1CWVNLRVJSeWZKdGlsRFZ3OTZGOTlFLWVCM2Z0VGpvX3pkOHgxVW5GZGp0a0tlUGZVa3Vla3M3d1IxbWVlZHdpbU1MS0pfQ2UyQV9iMFI0LUs1VkhYLXBJTFgtNkU0UkZaSUF6UlA3Zjk2WUJob3JHX09sN2RMTWZxYXlMMTNxTHNEODBnM01zV05aVWtGUnc4SW9oT2VkRmR6N1JjUWc2dzBTeUxxUnZjUS13bjZTcExwNG5fSFpNenBjOGV3T2RjSnVVRnpKYndwckFFNmExa0dMV0E0LVdBeUE?oc=5",
-        "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaTlicjhITzU2SUhnX051TmZ1WlRqN290a29PbkdOTFE0aHlYZG1VZnNaMXlnbDlDcmh6T3ZBenpKUFpldFhUUWI4VUhzUFQ0cHdTUE9SSnN6bXM2WDVPR2xadks5aHVGTkJWZ3VPejctZDZnWllWdlhFWWVLTkpfMHpfa2Y0RU9zalJ5VS1aMl9NMmh1OEMtNDRXLWF0TnRFc1F3RFlHcU9Rcnlpbzg5UDVaMDZQYnhkRkZpQ211QjQ2WF9GQjBPQUJ6dkdjV3d2XzNqOFI5QjV0d1pPVk44cDlYcHR3NVNoY0dBaWs4VXhPZlZxN0ZpdmNEN3FJck9h0gGGAkFVX3lxTE5VaTVWcDhnUzhOOFdYQkNaVHBEQlZsNlVPNXluOUtsV1pvcDFOSy1RNnU5SjBleTF6OXh2dnp2S1ctZlZ1dnc3TXc3YjlLSERocGRkU19Cd2FyMzhkQy1Xa1UtTnFHclR6WnJDWXlzS2FtazlNUm5JbXd4Z19yQk1ZOC0xV2hvclhpc0RuMEM3UWZOeU1BMFd6eVdaNGVJZmVieHR6T2Vzd0wxUS1DbXBqb0dTaHJ3NTRRaEdVNnlMbW5PSDk0QXh3UjNaVUZOVkVqdU50SzhGSTc1REJWa2xKdGpQd255T2Y1Z1JMZ1F1WjkxSmswT0hkTU94Umh4aUx5WWFQcnc?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5"
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWFmMmVRSFFHQVhoWVdwenplb2xZZUN0ZHdOcXZXbkxEWEdValdnQzBIZW41M1IzcnlTejk4STRHQWFHX2daZ09rNGFnNmVTcnZXRE0xdVpxV014WnZCekg0S2s5dzVlS2F5NS1EdUVVNnAtVmNnakhZSjZaN1ZRUEFtemJIYS1ZLVlSdnVBMC00RmhYUWRtN1ZqNDBXX3ZnUVo2QVZfXzBoNTR3OEN3cG9UNA?oc=5",
+        "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYWR5M0Z3ckN3T2VUZ1hSU2NPbGxlMlRGSEdpRmZOYk5yZlZ3OEpGTVRZOFdJZWhtbVVENXRaZkZpeWlxa3NCcnp2eEhnbWJ3WXY5WDROUlFjMUhWTFVqUWpDQTc5bWNzd1BDYTBUMV9pRm1BQWh5Wnljenk3N3hwZnVtaUoxdVhYTXozdktTMnkzV21iMm9qR2k4SDhqdi1SUkJXM0NvQWwwX1Y2YmJmWVJqb25iWmRhMUFXTmg5eFFfLVV6dk5JVmJyQllnVkJ0VHR2UDVIWWJCMWhBY3NJamZZV0xDVjlNcmY3N2M4VlFLUlk?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUtLSU1Kc2piLW9Rd3hHTWNmMktjaENneU1fZWZxZUM1TkhUNi1pYjM1alpJbWpxbzZza1A0b0w1eWg3ZlBkWHF1bm5CRjRUWXVwYk56blVLcGdVaUhpWi1KTzFiVTkxRHZDQUxnbWZ4R0FGdDZCNDZ1ZkYwRlRGWlpGQ2h4STY1M1k5akh3QkpvUWVKU3JzdzM5cGNRcHlVRkd5ZWpxcENXNGJjR1BsX3Z1OXJIRzhRcXZYcXhnNzJMREtQYkRLQdIB0AFBVV95cUxQNG4zdmVhTXNfckRDYTRjMHBveWJJVk9INGN0MWtrY2w4NFJOS2pmVkVZb0N1eXdoVWl6bENQS3Z0M2ZlYnFnM3NDQ213T2dkVnh1elVHS2RYWUpUNmQwRTJBVi15aDd3d3NPNjUwRWJRMGszLXBrRjliRjR3RWNGWGdzTTJIeHRWNlpQanBNbDR6QW1OcmhuTGpGbldnWGJicjRUUmdEVGZ3UFBYWjI1Z1p6amVFd1pxUG9pSnZNa3BYU1JSQ3lkLUNVRDFNc0h2?oc=5"
       ]
     },
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "score": 21.78,
+      "title": "Nvidia halts China shipments of US permitted AI chips: Report",
+      "score": 23.79,
       "kinds": [
-        "news",
-        "official"
+        "backlog",
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83cWpIWml2bm8zU3BhVFJBU29BUHlldV9wZ1BWS3RjXzQ3NEhwQ2E1S0t2d3I0REdOellaeXZnQmZhNExHUVJXbWhJSGx5SnNJRm9PSU41bGFQckNLRlE?oc=5",
-        "https://openai.com/index/norad-tracks-santa-2026"
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdUREanVjbkdHZzQ4ai1nTmNiM0ctZ0tRN0xGU3JNTFlsR3ZpTlMydVNxMmZKcEgyZE9ZN19GWk5reWFsYldVdzkxcjVQWjNwd2RHRENYa0x3eEtVMTlxMmRaSDF2S2Y1QmVwNW5QWmw1WnZVMmF3VXpRQ0c1N0JaT1RuUG5mVXZTTDdtNWx5OEk3LXA1T3pCRE56WUxHUks4LXlLNUpiTEZZN0Vma29hVXpCYWFnQU9QYkZXWm51M2FzaHhEdElFbGcyN0ZLWHh4LTAtemt30gHbAUFVX3lxTFBmY1YwTmRGcE1XY1BldHA2MGJYMUJlSnhDc0QzOTdVMnlmSHpYOUJUOWVBM2V6N1FyWW5LMzl0R3UteXp5UlBTc292UnpWWk5KSFZVRUE2Y2o1XzE2dUt1T2E5TS1MQ3VqYjhRQ3o1cHlWSDFWT1d4UkRmU0V3c0xUUi13N3d6ZlFjVWFvQ3J4dDluLW95X1Z6QlRqLUQ3aXRMcnNtaS12NDRUdDdXbjZfNjVlSVdqUk5pcVpTcVRWU0lIMkMxVXVIM1Bka3lxZ0pYTF9kSThwVHZPZw?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaTlicjhITzU2SUhnX051TmZ1WlRqN290a29PbkdOTFE0aHlYZG1VZnNaMXlnbDlDcmh6T3ZBenpKUFpldFhUUWI4VUhzUFQ0cHdTUE9SSnN6bXM2WDVPR2xadks5aHVGTkJWZ3VPejctZDZnWllWdlhFWWVLTkpfMHpfa2Y0RU9zalJ5VS1aMl9NMmh1OEMtNDRXLWF0TnRFc1F3RFlHcU9Rcnlpbzg5UDVaMDZQYnhkRkZpQ211QjQ2WF9GQjBPQUJ6dkdjV3d2XzNqOFI5QjV0d1pPVk44cDlYcHR3NVNoY0dBaWs4VXhPZlZxN0ZpdmNEN3FJck9h0gGGAkFVX3lxTE5VaTVWcDhnUzhOOFdYQkNaVHBEQlZsNlVPNXluOUtsV1pvcDFOSy1RNnU5SjBleTF6OXh2dnp2S1ctZlZ1dnc3TXc3YjlLSERocGRkU19Cd2FyMzhkQy1Xa1UtTnFHclR6WnJDWXlzS2FtazlNUm5JbXd4Z19yQk1ZOC0xV2hvclhpc0RuMEM3UWZOeU1BMFd6eVdaNGVJZmVieHR6T2Vzd0wxUS1DbXBqb0dTaHJ3NTRRaEdVNnlMbW5PSDk0QXh3UjNaVUZOVkVqdU50SzhGSTc1REJWa2xKdGpQd255T2Y1Z1JMZ1F1WjkxSmswT0hkTU94Umh4aUx5WWFQcnc?oc=5"
       ]
     },
     {
       "title": "U.S. space, energy and patent agencies hit by new AI hacking wave, data shows",
-      "score": 21.45,
+      "score": 23.09,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -97,33 +76,76 @@
       ]
     },
     {
-      "title": "Realme 17 Ultra design and colour options officially revealed ahead of India launch",
-      "score": 20.71,
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "score": 23.42,
+      "kinds": [
+        "backlog",
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83cWpIWml2bm8zU3BhVFJBU29BUHlldV9wZ1BWS3RjXzQ3NEhwQ2E1S0t2d3I0REdOellaeXZnQmZhNExHUVJXbWhJSGx5SnNJRm9PSU41bGFQckNLRlE?oc=5",
+        "https://openai.com/index/norad-tracks-santa-2026",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83cWpIWml2bm8zU3BhVFJBU29BUHlldV9wZ1BWS3RjXzQ3NEhwQ2E1S0t2d3I0REdOellaeXZnQmZhNExHUVJXbWhJSGx5SnNJRm9PSU41bGFQckNLRlE?oc=5"
+      ]
+    },
+    {
+      "title": "Kotak Mahindra Bank restores digital banking and UPI services after cloud infrastructure issue",
+      "score": 20.26,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUN3RmdQVjZnZVhQdEZiNUlUWC1TNUwzWjBoSEc4c3k5OTB1eGZsOWo0anh5Z09HeTRQMTdVQ09MMEk3U1plLURxOHoyQUM0NlhRVE1wTG9CSUNDRER0eldEVGZLbTJDeFVTVlVGbktPMHdpZnViWlFfdHE1VUJja2duSdIBugFBVV95cUxNbWJWclBqdHdHeXZLZ2s4WFpRcTAtUzV2bDhhZVl0d1daSVRhSWxPZllnUGpfLU95TFYya2ExUDRlYkhlMmNoYjY1aTVrazdSQ1VtYTM1MTRaaDRfZjE2bWZIT2x5aFU5c3FaUDY0SWJYZXhPNkk3Yl9nTUp0TEszMGxsamNjWWZtenJMWTBwN0RaZV9vMGJyOGV1R3ZEZDZmNlk4eEVwWUNUbzdHbzUtNVBpdWlsS0paelE?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQkhhY3lVTEhQaXdfa2I2VWJRMEtpSmh5aGZRS2hjSzU4T212bDktY3l2LUxmckVEb29NbWRURlk0Qnl5V0NxdDQ5aU0tZEZUM05MRlBVaXowNlBDeUw4NTdnQnQ2RXpwbjNLNjMxa3hYNTNOY3d1VU1SYkhtODM3bzQ4b3ZsNW5xLUtndFZSdTNieHdMSVdyaTlfd0psc3VtcGFZSmw4RWJTb0M2SU9hODkxcTAzT3liOWNhbVRQZGV5Ui1J?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUl8zbDN6bi1rbjU0RVpqQnNWcWstdlRtZFZXZmhuV3lnakZ1ejRBYW1BeGh6T1VCazh2eVlVUERIbW1DR1liY2tFLW5QYmxucVMyR1NOdU1WTW5Ed2E2dTMxZ21DdVlkNVZWakxSTWIzNmxSZldBQ056RWFpMFdCbkd5cFMtUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMimgJBVV95cUxOY1pMbkxBZDBNUmVRUTBaNEh0RUpHb2tSLVdqQ3o1UFJ5N2N3WjdHdWdOemlTWFNTZmVaRkZfTGl5Q3FWV2Z2YXhYRklpam5ZbEJqNUVPSlRReGU3dGt0cUl3bFRNdjFZNXB5dEd2M0F5UUNvczVzRHdUSkJ5a09MZE5LMjNKWnBJYlJhbWU2d3VtdHJLN0xGMThIdzRfMW1JcnNIdk1nU0NKbndVZmxSRjBMN2JxY2JJZHVnTmFXbWRtdV83Ml9BVzFLWlFQc2hxdS0yRGNRM1ZPRU5vcWlZR0stb25NM2IxNVhpRE8tM2dLSXR4VFFsd1hFS1ExQllQWUQxQmlBZENYQ1BRaUZFcUdXaHdUUXFBTXfSAeoBQVVfeXFMT1V3dmRibm5SRnVkcmdkdjJhUUtMTldteVRHbUxiUUFmeko1VVowT3JtV2hnZUI4ZnZoc1pkWW5xTXFodmhPNVdpQWs4UU1mTEx2elJKdEhjVXlfaTRqdzhUSVFNWFM0cE1pRkg3c2V6aEFQUXR0NnBWR1M3eFJnWUZNV2djekJGUjA4elQ0aVVzeE9tSUtHYlgwVG9KSXd1eU94R3hRcGs4V1ZZOHdaRGxtb2N1eXh1VG1FZ3FSTTZ5d1R0TmNYUlpsbUFNSzg1Slh2X2RaWllBLUJlTk5wYWxnbHM1TjJpUDBn?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRElGTUdvdGxMTjVOOFBpRlZUaTZ3NUROM0xTWVhSWEVfT3VoRmY5NWd4Wk9JT0FwSFJfYlg3aEd2QWZ3OWhkNlBiYVFKOEJ1b0c4QTN0d214eE9DYjlmeTd4MTdGanMtaGIzc1ExVHA2Wk9hSUtNU3FPV19tUnlOdnhVMGg3MzVsNVNuMQ?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYUVYd2EzR3ZHRnpYRUFfYnpNeml5NGJ2NlN5dEdKSUM2SElvRFlKMEs1eWUzdk5LeU1zaU1sN1BaV2xLajljbHVOd2ZSR0w4N3lZQnNzb2Z1RC1Dd21Jd3lreXVlbWlublllR3NxZVdWNDJQSGNVOUxzLWVmamVhbjR1SFYwOENkbjNlcW5rSGI5TTc0SUtjOXVjb2dqZGF4MHVkcDhaU080U3pBME9GdFQ3MWlEQQ?oc=5"
+      ]
+    },
+    {
+      "title": "Realme 17 Ultra First Look Revealed: Check Design and Colour Options Before Launch",
+      "score": 23.91,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1I4WnpVOURIZlhQTUwwY2tiQkJjdWYxLWlUVUlvYURFbVRGSGhWQVlhbGFwbEZwbXVmRU9JdHVrRVpqM0VnV280RU9CVzBRSFh3MVRUYVgtNFJuY2JScW42OFRHQmthdXZnZUpTZldOcmRlTkpVOW1qeEY5bFRJNldrY2xoYVBFM3g0cVFKSWxoSVhnUFdLWVpfNXdrLThTWXFsZTUyTXB0VUpjVUdCXzlDd0VnLUcx?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUN3RmdQVjZnZVhQdEZiNUlUWC1TNUwzWjBoSEc4c3k5OTB1eGZsOWo0anh5Z09HeTRQMTdVQ09MMEk3U1plLURxOHoyQUM0NlhRVE1wTG9CSUNDRER0eldEVGZLbTJDeFVTVlVGbktPMHdpZnViWlFfdHE1VUJja2duSdIBiAFBVV95cUxORDdzVC1LXzE4ZzZuZlQ5NFMwaHAyQ0xoRWNTdGhwT3JldGlEX2d6N25kakQ3YUtVNGl2cnl3NGFmUHlqNERxckt2Q24xS1ZaTktQQzl3Nl9LVGg4ZFVoZzhiTUZuRjFYVnZfWVlnWFVMZHlRREFFbllFSWticlVxX3k5RC10clNJ?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxObXNBamF2bVVKd2N2c2ZTZnhYNDI5MUVZdFc2cThJZ3YtVERHajR4YjZFSGd6NU9OSUxrZWNFN2FzSDA2NnF2RUo0NzZSTGNwM252NlVUcHpuQ2RXbF94eUVFSkg3eDk1ekZnaDhRbEF0d3FnVWl4Vi15alpadVJuOHJPSElDTVFQWktBLW5wRHQ?oc=5"
+      ]
+    },
+    {
+      "title": "realme 17 Ultra: Active cooling fan, design revealed ahead of India launch",
+      "score": 19.7,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWFtaUE5ZWxsR1ZHeF9rV1BXX0M3NzVWbTlWbm14X1Rxd2dqbXNNejVqemlxYjhLVS0zWUsxRS1zZXZpWkZZRVJBbFhfOHFTRUYzSV9fUE9DRDBWbnNfaE5xRXIzRjJFcWc2ZXRMcmZGWlJ5bldPdXI2TnlTUGlwT1FsU3hRdVlWeHZmeWpVS3Y2OEZuaVpTczJ3ZjRxZ9IBowFBVV95cUxOWGtja25QWFlVQ3RYdGVWNDNfZUw0S19SODZEREFlQ2V2UV9SQ1lUT0pMLXJ1YjE4RUNNeWl3Z3ZWLTlrUGFheEJpZmhQeXJuLVVCZWhvcXRQdmV0WnhXaUk3TTk1Y0dEcFBwZ1VUNUVVUTlwWVdxS3ExWGNqOERxclRPck9NR3h6YS1qd1F3YS1zYXNzT09Rd09UM2NQSlVheHln?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb0lsLWF3aDhGQlJwYnE3QUJxQjItcm9hNlFoMDhTRm9saWtoVE5HdGxxbmZpUUFCaEpoODZfSnVkbmVPcXRQNVcxNTRZWVJnNXVRYWRfbXExajFFeVREZzFmVW9hY0hsTnc0X3duVGcyMnlMQVhseVJZbTRJbUxsX1VJYWVBdGEzUmwyTmg1dWswZkhUcVg3Sk5UaEJydE9NRHNv?oc=5"
       ]
     },
     {
       "title": "iQOO 15R Price Increased by up to Rs 10,000 in India",
-      "score": 19.88,
+      "score": 23.67,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QY2lSbGh4MTRod3ozSU1YMmtkNUtrWWRVV3FhMV9Eb2VaX2dPZEpJbUN0emx4MDFjOTNuMmFlcGlUTjltZ0FkTUVPeTB0N1FzR2xpX09kLWhyTDBUSkxBV1VJdVNtOWd5U1g5OGU2cElVeUhwOHVF?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlYjhBLXdUTkxPbWNFaWxtMFNkZndpN0ZNNl9FN3lnYko1V1hyajgwcVdjWFFMUEoxTFlzZVFEc0RvTl8zNWhVM052V3B1WFVXVE5hUjh5N0ZSRTlWWkgxWkwtcnpaNGFuc2M1TlVIWlFSc2PSAXhBVV95cUxOSlMtX1JFMXNCSWxCUkZKRWhvZTBRSC1JRVNxczRvd280dlpDcDA4a2ZXSksySzRWOVFNUC1JTGxkdy0ySU1ONWVOSzdUZ1p2LXUwS1BxeU5wTHpkb2JFRG9uSFk3M3hNUXhTMHg0WGE5UGp5ZVVVUUk?oc=5"
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlYjhBLXdUTkxPbWNFaWxtMFNkZndpN0ZNNl9FN3lnYko1V1hyajgwcVdjWFFMUEoxTFlzZVFEc0RvTl8zNWhVM052V3B1WFVXVE5hUjh5N0ZSRTlWWkgxWkwtcnpaNGFuc2M1TlVIWlFSc2PSAXhBVV95cUxOSlMtX1JFMXNCSWxCUkZKRWhvZTBRSC1JRVNxczRvd280dlpDcDA4a2ZXSksySzRWOVFNUC1JTGxkdy0ySU1ONWVOSzdUZ1p2LXUwS1BxeU5wTHpkb2JFRG9uSFk3M3hNUXhTMHg0WGE5UGp5ZVVVUUk?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOENDN0Z0NVViZzFEc01vRTF1N09laUswRHpzTUNtVWlxLWxxSjVMNTNicVdYRHBKeDBkQnZkU3IzRmFacUVUVHRIVUFlWkI2VUpuTklwT0VUMllYamdPaW1Oc3Z0enpsb2FSekxZM2F6RU5POElhRlNpLW5yQ2NpRDdDS0xncEo4RVlZVHlHR285Ulh0eklz0gGcAUFVX3lxTE1wYWdhM242dUF6cjBhZFd0ZGFYWkhIbC1iTUpjTHRVOExFd0xSZmJORzR3bFpkd3NWWjg0SGhPM3ZhMThwQ1dUM3gyN2hRaFBCNHgycV9zWlVOdk9GS3hIV0V4bm44RmJrTWh4d0VWYko3bWE3VTdYZkpsVzY4Rm5mSGx5VlpNM2lFY045LXZxRkY4SVduMEcwNWVmaA?oc=5"
       ]
     },
     {
       "title": "Is insurance the answer?",
-      "score": 22.17,
+      "score": 21.81,
       "kinds": [
         "news",
         "official"
@@ -135,29 +157,16 @@
       ]
     },
     {
-      "title": "Supreme Court asks Centre to submit Air India crash probe report under sealed cover",
-      "score": 23.81,
+      "title": "India’s Top Court Seeks Air India Crash Report in Sealed Cover",
+      "score": 21.54,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQX2tqX19DQk1oZUFldGlBaDlWb25lMGttaEVSSXBVRkdiRDNEN3o2YTR4WTZmVG5yb2pRRlJYUmxReFV6VE4yajNtcjRGd2RSdXBrRHJQdzNVRFVWRmFNNXhjN05pLUY4bXJ5N0F0RjBiX05vUjJqVVRKc0JsMGtDcTBNZGt0alJGY2FsNUxENHFjeEVjZ05ZMzJsVTBjQXprMDFTRXVyTlYwNGo4d1BrcG1RM2Y5elBSelVFSEtBR2ZWSzNxWjBKTzl0N0hMX2txOUZIQ3Vqdl95RC1aaDhISEF1eVpWVERNcUQ1OXNWNWJQV1czLXY1QdIB_gFBVV95cUxNbFdoeWJ0UzFTS2NncVh4OHBqR1RWdWVkcDdmbThHODJjU2tVUjRYY0ZUZjB5bVdvX28zZGwtRmtxWHpXQ0s1dERIRWhHVHk4MlkxaG8xSzlITjdhcVhoTHdtakxhRGYwUTQyZHlCY2R4X3ZaRGk1TVJEbzRidkN3TEViRkFkaUQ5dm9HMk9lZGU4eF9ROHpmWnZqQmU4dzJXbmh0aVpFYW10b3hVV1NmN1ltcHRNT0MwZllpaXZlM3pwS21OVWVsT2JCN2drUnZmbkFraHpVRUM1ZTM0VnBpY1EzaEt1bnNvbWV3RUJkZnhvNWN2NkNZdnY2UW55QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWRMaDlPenpIVzBLeDA2N21JNUJXQ09hRE9mSnNDaklFejB4RjBiUnpxZVNfMGduMlF3UlJYQXJvd1NUaUM2VjlfbmpUTE5WSVFUWk1BWXNzWWFVdUJPbllZX2YyaHNSVVE0eUZhN1l3WEE0dml4YlBSMFdqUGdvT2Z6ZGNFNnU3ZW91UThLaHh5czJZeWVDY2ZYWXB6eG5ybzF2aHNTWXk0cmJWc25uVzlmbw?oc=5",
         "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM3Qwakx0LWhPWUFUcUxiWmFwNmVpcXBVaENYWDRxMm5SVEVnLXpmMndFWDF4RnNoSk5kYXBIX0VWUU4zcFdOcDJJYktxbFV0UWFVMko1a0w5X2wzQnZ4RldtV0NxZDNXZk9VeVdpRTRfM2cxSVJWNWVva0oza19odVpzUmNKYzV0ajF2UXFhck40clBqbnl4TXRvRFg5T1hhczNVaU0wUzNZdHEwZm50OHpTQ2xsRjZWSXI1cUJjV1c0Rm1OV1A1U2FMS19jTTlEeWtRcWZzLVFvV0pudTBsallsU0_SAesBQVVfeXFMT2J6b0JnWW5VOGxzRERYREhlNUZtRXZBZHM5WTFadXU4TTJJTFBJckVIa0pmWTNDWWJmQnVJQ0E1X1ZEZURCbHhsVmlJd1FhWFFjNWVUU3JGQUlVVEpPdG5kaWx5OTNySkRRb25oUnhGdE9pb1doWHZndGpRUFZPRzFrOGJSU0JmNjNGYnc1NmpWd2gwSmFGSWlYbXVCd0lYRGt6eEJhR3hEQm0xMzBMdTVlaXR5WVRpZnZSRFlKQWpTNXNQV1FQSG9pN013SnhCY0s5SXBuak9JRjhWaURDUzFHQ3A4cVNRZkh2RQ?oc=5",
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM1oyNml4SFl0MUtmc2RkTU51ckRHV2dvQk9PMU5NMVpxNFZ2MDlHekU4d3o3c0VTbGVHcXIzb0NubGZZWm9EQjRhelZsRTBJTUVacHk1bVkxN09iRUVYUEIyNmlBQ2lIX1dSWlJFS0FoN1hKbi1TUzFqQ2oyOVUwSTN4c2RPOEt5WnNIcW4xUlY5YXV2V3FvbmlTckE2MWFxbFJPWmZWNFJLQTVIOXVvbnhBZUYzVk3SAcQBQVVfeXFMTUpDdVhDUFFUZi1qclpkdDVqc1lFai1pSHRTY1NfX1Q3cFk2RjZLNGpPMkNEMl9GNmQ5ZDN3LVBLX3o1RTh0RVhDVlpEZzlXRjRONXllNVZFekNmakF3bTQxTlFmZ1F4cTFJZWUzbFFjLW00UDZUbndkMW9ZemdUZl9wQ0pTbmlLS09RWm5mcXdSZ0NQY1VHVXVyR1VRXzJZdjMwa010UlpSVUJUeHMzOG1NMV80Q290N19yanliaHgyOEhFSA?oc=5"
-      ]
-    },
-    {
-      "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 15, #2005",
-      "score": 20.63,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDRIbVkxMG1NWFQ1LVdkNUNzWmpadkR6VmJoLUk1UGV3bWthRml0ZzVPMkxZTFlzc0tFc3hTbVBHbThSdkR4clBWQVZMQ2lpM0NRN01TbXNqUE1JamdZc01RNm1lS19nUlVSVUNndGlLSm55UlBSMHVBTnE2OVlzY0kxYjlFRzRUdEVpSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HbTJ0SVgyN05sZHJGb2oxRnQ4eDJxaV81TTZySTA0VlVYMWtUVEVKWlBQeG5WcHUxS2s1eDV3UDE1ZEVPTk9yenJzQk1xZ21qLUMteVhGcmVRWWxpaFVwYVVnWmdPVkJMdFZjU24yZUJ0VDhLOE40WmxERQ?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HbTJ0SVgyN05sZHJGb2oxRnQ4eDJxaV81TTZySTA0VlVYMWtUVEVKWlBQeG5WcHUxS2s1eDV3UDE1ZEVPTk9yenJzQk1xZ21qLUMteVhGcmVRWWxpaFVwYVVnWmdPVkJMdFZjU24yZUJ0VDhLOE40WmxERQ?oc=5"
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNmNxckIwMGNxeWo2bmVNWkJJTTIxZ3VZazhveVQ0Y0ZGVTJBOThGUUlYQy04RFVRUTJKZjRiOUdwQkR4T0MxbV9zNnRrblV4c01XU29iaU9oVWJYRTA1RXowa2g3cEE0Zlo1RFBFYXFsV2hVUFR2RGh0cFVINW5LV0ZJSmplRW44ZGxxQTBHbGxNZkFQMmI2TmRjMDF3elNsR2dDT1J5MUd3b0VIbF9DLTJ3YkZaOFBTVDhwZklBQ3Nsc0c4UXNaLVpSeGs0VFFS0gHWAUFVX3lxTE5RXzBnbmwwejh4MWdoZXgyc3Q5X0JReGM2a3EyVE9STUU1eFdHN1Nxd2s1czBSOU9YV3Vtd3dhV1ktUjFIVnJqdE0weWx0M19qQndyMnNFYlRVSEs5azU0cjFnQUFMOFVWUDdoSnpnb0VtQnVzVmpmMXQ1cFZ2YTVZdDQ5SXlRZ0RMMm9hMHVwQzBTSk51Y0ExLVk5alVORVk2QVk2ZW11T18wYmlNWHhlVXlucFpfcDkzNDlTdkJXQ0tvN2hvQXUyeUpldWhnVGRtQ0tiQkE?oc=5"
       ]
     }
   ]
