@@ -1,14 +1,4 @@
 {
-  "2026-11-22-morning-0112": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
-  "2026-11-23-evening-1702": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
   "2026-11-23-evening-1802": {
     "status": "expired",
     "platforms": {},
@@ -508,6 +498,16 @@
     "late_offer": true
   },
   "2026-12-15-evening-1802": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
+  },
+  "2026-12-16-evening-1801": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
+  },
+  "2026-12-16-morning-1039": {
     "status": "expired",
     "platforms": {},
     "late_offer": true
