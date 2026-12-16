@@ -1,25 +1,37 @@
 {
-  "job_id": "2026-12-17-morning-0154",
-  "chosen": "Meta Muse AI agent launches in India with shopping and task tools",
-  "reason": "The rollout of Meta's Muse AI agent in India offers practical shopping and task tools that viewers can immediately understand, use, and share.",
+  "job_id": "2026-12-17-morning-0251",
+  "chosen": "Weekly scheduled AI scans for repositories",
+  "reason": "GitHub's official update enables developers to automate weekly AI scans across repositories, offering a practical hands-free tool to keep codebases secure and optimized.",
   "candidates": [
     {
-      "title": "Meta Muse AI agent launches in India with shopping and task tools",
-      "score": 26.62,
+      "title": "Weekly scheduled AI scans for repositories",
+      "score": 20.62,
       "kinds": [
         "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnFUN1VSM2ZzS0xkMkZlekVLLTNIMnk1RWkyOHVyd3hLOE5CcGVsY0dLc3RVeF9TZ2JhZ2lpWGtTaHVtcW4xbFVhNlozc2dOeWlPUG1uZ0RQUzRLMnRZZnMxenluVmJSTkJncHNFM2xsdDkyelhOT1VVc3JzT2YxVw?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc21nQkM1dWs4YXlVUEVUemdSTzQyVlg0Y0FHclhnT3FxY2RsWG1vTzB4U0dmVGQ4LXlKUTJzb0ZrUXZySUFUUHU4b0JqTE54eTExU3ZqVHJ0Mm9jYkoxZTBCSEd4R25kSW1QUFB1YWo5QUxYb1FVaUlZeGtGUU84a2c0ajhrVkt2c09QLWRXamV6bEpSVE81bTZjMmtlaWZaN1BJaHBMdFnSAbYBQVVfeXFMT3pnc0s5bDlPdE02UzJ3cFlrTHE4UnpHX0p0eHFEc3JVWDdYRjBRMnlFT1pYbFlWWkFYYTdYbWpFckoxRlFDZVlrU09oY2M2eUlKcU5ISXNlOEJPVnpmYXc4LUYyQWU3YWt5b2c2SkdMcjUtbnhHRTh6NGU5WWZOM1hseW9JTEg1LTJabl9UNThJejl5U1BXSEJXTElqMk1CM2sxSmJaOTBnWjNhcHROZGFpSzA4c3c?oc=5",
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY1lPV0tqUmFFdlNPSTBCOUlIMzUtemNwdElTNjR1d19ycnpCUWs5VDdMT1d1THNqM21zbzlrLU1hcVpmQVNuYUppci1rd05BS19tQkMwTkxPck8tdnFEeW1SNklEeHFGT0FnLXNmeVlDYlJqdDRfXzZrX2gxaHIzUEEwUVhpczFKdGtnWnNJMktVbXhjXzZJeHlkT3RwM2xKZ0tKUTZiRndKa0wyUjNJZjlwRERyMzdLMlB3NUFIbFlCWXV5S3ZsQTJMZl9MckVfbHZDQll2MjBiVXhrZ1HSAeMBQVVfeXFMTlZOM01nb0NFdkRHNzNqRkttdG5GZWV5ZlZPTTMxUXZHcVlQSDZNQ2Mza0h5aVdGeE1WN2htQU8zY0R1VmNVUk4xcG5keldYd0ZQaUppN1lHd3FzdTBIYy13QUF4VVNOdkpPS2cwdTlkaUljSGpWNlRSTHgtcHVPNGJyQmJ3WHlyUHVCYTdyd2I0UE0yWDkwSFl3Ml9PVThobnd5NWROcERLMnlWbGlndm9FSnV4aC01N2RNSENhQlhfUXYzd29fdVdmQzAtcTN1VW5zcG1FMFg1MlBxOUJ0SjJJeUU?oc=5"
+        "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+        "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
+      ]
+    },
+    {
+      "title": "Assign code scanning alerts to agentic autofix via REST API",
+      "score": 22.59,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+        "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
       ]
     },
     {
       "title": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
-      "score": 21.34,
+      "score": 21.1,
       "kinds": [
         "backlog",
         "news"
@@ -33,8 +45,9 @@
     },
     {
       "title": "GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups",
-      "score": 20.64,
+      "score": 22.41,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -45,22 +58,23 @@
       ]
     },
     {
-      "title": "How scientists really use AI, according to new data",
-      "score": 21.0,
+      "title": "LG Bows 116-Inch Quad Color Micro RGB AI TV Ahead of CES",
+      "score": 19.92,
       "kinds": [
-        "backlog",
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVAxbW5PY29IajZMWWp5VS1GWG9qWmFmb2FfdFZqSzM4ekJuNGx0MG5URmxkNnVyQkNNaXpYZFFKYnFIbEFnaHZEMDJGYjc2YTcxWl85ZlRqdjBla3o5UE9CN0h3alM4enJISG9uLTF6dkZYdjBHMjhwdGRwbUEtQVF6UHJfUFZLMEZHa2NiSQ?oc=5"
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWc3bnBCdXRXSWg2U0pCSnJWZjh3Rk1tZTI2ZFRBc0l2N3FibzNNNGNta01tdXM2anJ2OHBqc1QtQUN3Q3FnN1UyQi05N2p3XzZnVWZXTVpHOUNHMThWQTVmMEZVcHJTTTAtWUJETGppbER5WXRrTHNzcldPWENpU0JZbmtJazBzLS10cWp1cHBsQjlXdklyMHln?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWc3bnBCdXRXSWg2U0pCSnJWZjh3Rk1tZTI2ZFRBc0l2N3FibzNNNGNta01tdXM2anJ2OHBqc1QtQUN3Q3FnN1UyQi05N2p3XzZnVWZXTVpHOUNHMThWQTVmMEZVcHJTTTAtWUJETGppbER5WXRrTHNzcldPWENpU0JZbmtJazBzLS10cWp1cHBsQjlXdklyMHln?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWc3bnBCdXRXSWg2U0pCSnJWZjh3Rk1tZTI2ZFRBc0l2N3FibzNNNGNta01tdXM2anJ2OHBqc1QtQUN3Q3FnN1UyQi05N2p3XzZnVWZXTVpHOUNHMThWQTVmMEZVcHJTTTAtWUJETGppbER5WXRrTHNzcldPWENpU0JZbmtJazBzLS10cWp1cHBsQjlXdklyMHln?oc=5"
       ]
     },
     {
       "title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
-      "score": 19.76,
+      "score": 21.53,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -71,46 +85,8 @@
       ]
     },
     {
-      "title": "Weekly scheduled AI scans for repositories",
-      "score": 20.86,
-      "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
-        "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
-      ]
-    },
-    {
-      "title": "Assign code scanning alerts to agentic autofix via REST API",
-      "score": 20.82,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
-      ]
-    },
-    {
-      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-      "score": 30.81,
-      "kinds": [
-        "community",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21HRFRaOUFoT1ZmWU42MGRWT25kQkc4LXlQWlRiNDJGbzRBX1pLZktBWC1iWlphOHJTdkV5Z1d5X3dEN0o2REt4SmZ2Y3BMSUFBU0pJXzdMMUxyY25MS3hNWmFfdGJVRTRMRjA2by1zVkFGTDFLd2NHWXJVc2RldkRfcnZmNV94UGNOb0hfc2xTaEdiRzMzME1tWlBiVlJkUjVXWVplcFVZZGpzTklpbk55cWlNWnd1YmpnNQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1NFbjJmdVFKQWRDc0FuWXZDN1BjVlNBYUJWQzFYdmpfeGswRVpPMU1XS1R2UTRkNlN2RExGdWQ0VktPYUZLN1JPMWxuMFp6RUhGblBMdGdCTWhlYmhIcjlXZWZ5bFd2WlljQzkwQnRfdkJnZ0RDcFVsSTBrLTFWMFJHXzhreFhld1VUQUtTSFhhWVhVTzVwdlZRQ2IyT2J6QWlGcjJ5a1ZRd0ZlX3M5ZzVEUmt4Zk9nSEJqZ0FBWE1VUGpOZE1JQml1eHNPcXc1aV93bzJQQ1hnUdIB3wFBVV95cUxOTTR1X3UyWDl3VUJocW5xTGFfbWlNbkZhY05WRmVOcHJyeDREVHRQT3VIUlBrWVdRczQzZTZsS2JlZzBwcnUtcEpBRm9jZlZPRGxBdlIwekV1WmQza2pvLUJ6M3VIME5VVDl1bGxyNk1md21rZzd0dTFDSmhKNmp6WGQ4VDhWdElWSmx5YkNQWE80OVpPOG9zQ002eTNsSVpOU3VDeUIzR2ZyRkZLY0EwZno4R3I4R1NjWFUwaFh1cThPNmFPb2xaNW80R2ctWUs3dXBZUUh0eDBWZjRXeUFz?oc=5"
-      ]
-    },
-    {
       "title": "How Deutsche Telekom turns conversation into connection",
-      "score": 22.32,
+      "score": 22.08,
       "kinds": [
         "news",
         "official"
@@ -122,19 +98,8 @@
       ]
     },
     {
-      "title": "New IP ranges for GitHub Enterprise Importer",
-      "score": 19.95,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/"
-      ]
-    },
-    {
       "title": "Chargze Raises Pre-Seed Funding Round to Accelerate EV Charging Expansion Across India",
-      "score": 20.23,
+      "score": 19.99,
       "kinds": [
         "news"
       ],
@@ -146,8 +111,34 @@
       ]
     },
     {
+      "title": "New IP ranges for GitHub Enterprise Importer",
+      "score": 19.71,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "score": 35.13,
+      "kinds": [
+        "backlog",
+        "community",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21HRFRaOUFoT1ZmWU42MGRWT25kQkc4LXlQWlRiNDJGbzRBX1pLZktBWC1iWlphOHJTdkV5Z1d5X3dEN0o2REt4SmZ2Y3BMSUFBU0pJXzdMMUxyY25MS3hNWmFfdGJVRTRMRjA2by1zVkFGTDFLd2NHWXJVc2RldkRfcnZmNV94UGNOb0hfc2xTaEdiRzMzME1tWlBiVlJkUjVXWVplcFVZZGpzTklpbk55cWlNWnd1YmpnNQ?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWowZDEyLXlpcDJHUXhLdmFNUTViVUlxdmlodlBoR21ETTNmc0k5ZmVlRVVNY2E4M2hqMVpEcFpLU3NHbzdhR0luRDQ5V2JjaFhELUFvT19YTDZGQmM1N1g3WU9NbFZZNTdfa0xIWnA0Nmd5amlzd0ltdW1BdTFHbVNrcFF3Uzg4VzBJUzkwVHNKV1FmM2lRNFB3?oc=5"
+      ]
+    },
+    {
       "title": "2 Indians Caught With $200 Million Worth Of Stolen Nvidia Chips In US",
-      "score": 23.71,
+      "score": 27.58,
       "kinds": [
         "news"
       ],
@@ -156,6 +147,19 @@
         "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUJOb2lsS1hfQzBMWnR3NTlrRFF4U25vTWlmSG53LXlQeWMtb0NmZnVFNjd5SURRNWdSY1ZIeVRNVEd6VEFjMDNMNDFkbE1wbXFoN2xIQmU5Zy00T2FFNWFPMFVKSmR3UGh4WXFzOTV5MmJPVmEwektJWHN6M0RpTXR1eXZjWTNDMmk3bUNWUDdfQzZBUmYtQ0VrN1RScFpIdC1MYdIBrAFBVV95cUxQYm9DUHk2VDRzVXhvbW5UanpsTjhFUDc0Q0ZBR0twV1ktRGxfVUY3VUEyX0VhTjdNN2JWbkUxdWkwV1hsVTR2TTUxUW95UzFjeFFpRllWWkVYZmV6aUJkOUEwSko2Qzk2Rklfdl82NlVlbzlleF9FaFpCNW9kb2oxbHJiRXZZUGlidFJOQlB2ekk2d1o2RUcyRVY5X1pKUUM4YXNUallGdUpRSTE5?oc=5",
         "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnU2STd0d1cwY0t6TGpEMGw0TXM4ZTNZbGhwdXdtSXRuZFNYbVR5aU92YjAzX1JpSE1FbkktNzNLTGotQkkwRUs5NVdQY2cwRlZQcnRNdVIxX211WWkxd0UxcFdLblNSUHNfRldhUkpyR0NsUmFjeVdGc0RVUHk3TVd5elF0S1FsWUh3SUhMQmVuNWdfVFJLN0I3V180RHZUUGkzVmdVUm9CRm4taFFkZG1qRUJrcE13Z1FmaUFrdF8yMUdneEs5SC1uQzZ3SVlmV1A2QjZMc1JVd9IB4AFBVV95cUxPN3NHYUlyOUZTZERzZk0zWGtDVE9ZVExJTG9uSzkzVWJWRnc2d1dEUHRFQURrLTYwb3ZiYUFGSHMzc1F1UlY3R2JpVzJGcXBxTjdGZmZJRW9vb1J3RDRrOEFXMUU4RlctNE5BVlhVRHlmd1M0Q2VYQVlSdnJrVWZCU3BjQl9icFFSOVlTUjFPLWRCOC1MQlZtNWdCYXEyV0w0YVY4SVFrdWZxdnJHZnMzSnNhT2htUEZ2QjlQOURPbEozT1RDUUowV2EzRkdkMV9kZU10VGdWQnh6bFYycjZUSg?oc=5",
         "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWTQzNmpMNDNmX0FsU3RVRjFDOUpNMTZMcFVqU1BkNmRGdDBtM19PdEVaSnhrQmlqeHoyQTVnRnltRWVrTmxPeXJNSjV6TTRXenlBb0Y4MVFrSnFESDdFNE5keTVyT2Jqa1RIcWc1S0FscU51Vy02cE9KZlNZU1pYanZNVFlJTnRnOVlQaHFoWXN2bmtCc1R5MS1oTmpadktFVTNxUXl5Sk80d3cyMmljeVgxN2NtckZGTTc2VnlfUjF0MzBsdVVWeUw2Q1BhTDE4WFNxakhod0hTMWl2akU3UzB3c3pKM3lXdG5aNFVxWW1xWGpwd24w?oc=5"
+      ]
+    },
+    {
+      "title": "Xiaomi 18T Gets BIS Certification, May Launch In India Soon: Report",
+      "score": 19.33,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlNEa2JacFBDQTd1WDB6ZmJpYUZOQ1hWS2h5alRfSE5WdGVaOVNfcHpJSi1laUxoakFkd0dDVUhQaE0xcUtDRDdNSUQySm92dlVzVzg3VENIY0kzWlpTYmE3eXh0OWR2Z1pUY3lxUi1ObExrS283cGtOOG9qRFNteEgwVEtoc2NZQksweWZuTEhzendObzlXeFFpS29zSUtWMkw0SnBFUlU4OWxoTzR4bU5R?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2xpTTNkRFlaYmNYLWpwU3JTOTUwYTc1WnE2VmpnYVZZQ2lqdXdzY29EWlBqbWRXOFVidDA3MXZqNFhwRVhwek41VHpNTldvNUJRUHpfSDhaeFdvcWp4dUdRbVRGYzlKM0NrUUdBWlpBSG94UlBqZlNRREliUXBQdDIzcWhNSk9xV3p3Mi1fNEVwQW9mQ1k4Zm1DNA?oc=5",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLW9BOGVzcUVubDB0aFVjWVZvRzZWRV93RTNJRmhrajR1UGlmMjdlTDdJV28wZ0Y5SU5kVHB4ajFkSWhlendzeFhJeWdQdnZyWnZaSjZZNzFUODNqS2tqeTM0eTEwNTZxRVZmN0M3T3lPYnZYa1U2a2lDVWg2TmZ4RjBQblVXeThnN0syUldEa1VScVk?oc=5"
       ]
     }
   ]

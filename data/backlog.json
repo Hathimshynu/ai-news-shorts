@@ -1,5 +1,16 @@
 [
   {
+    "title": "Assign code scanning alerts to agentic autofix via REST API",
+    "link": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+    "source": "GitHub Changelog",
+    "kind": "official",
+    "summary": " You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… \n The post  Assign code scanning alerts to agentic autofix via REST API  appeared first on  The GitHub Blog . ",
+    "country": "GLOBAL",
+    "published": "2026-12-16T19:42:21+00:00",
+    "engagement": 0,
+    "saved": "2026-12-16T21:28:46.048443+00:00"
+  },
+  {
     "title": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ?oc=5",
     "source": "Bloomberg.com",
@@ -8,7 +19,7 @@
     "country": "IN",
     "published": "2026-12-16T08:40:37+00:00",
     "engagement": 0,
-    "saved": "2026-12-16T20:31:50.470307+00:00"
+    "saved": "2026-12-16T21:28:46.048443+00:00"
   },
   {
     "title": "GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups",
@@ -19,61 +30,50 @@
     "country": "IN",
     "published": "2026-12-16T14:58:57+00:00",
     "engagement": 0,
-    "saved": "2026-12-16T20:31:50.470307+00:00"
+    "saved": "2026-12-16T21:28:46.048443+00:00"
   },
   {
-    "title": "How scientists really use AI, according to new data",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "source": "Google AI",
-    "kind": "official",
-    "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-    "country": "GLOBAL",
-    "published": "2026-12-15T15:00:00+00:00",
+    "title": "LG Bows 116-Inch Quad Color Micro RGB AI TV Ahead of CES",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWc3bnBCdXRXSWg2U0pCSnJWZjh3Rk1tZTI2ZFRBc0l2N3FibzNNNGNta01tdXM2anJ2OHBqc1QtQUN3Q3FnN1UyQi05N2p3XzZnVWZXTVpHOUNHMThWQTVmMEZVcHJTTTAtWUJETGppbER5WXRrTHNzcldPWENpU0JZbmtJazBzLS10cWp1cHBsQjlXdklyMHln?oc=5",
+    "source": "TVTechnology",
+    "kind": "news",
+    "summary": "   LG Bows 116-Inch Quad Color Micro RGB AI TV Ahead of CES &nbsp;&nbsp; TVTechnology    Sky blue is the future of LG’s RGB LED TVs &nbsp;&nbsp; The Verge    LG Debuts Its Next Micro RGB TV Tech Coming To CES 2027 &nbsp;&nbsp; Engadget    LG's New Micro 'RGBC' TVs Are Even More Colorful With Cyan &nbsp;&nbsp; Gizmodo    LG’s micro RGB televisions gain a new letter – could 2027 be the year of cyan? &nbsp;&nbsp; Stuff   ",
+    "country": "IN",
+    "published": "2026-12-16T21:02:22+00:00",
     "engagement": 0,
-    "saved": "2026-12-16T20:31:50.470307+00:00"
+    "saved": "2026-12-16T21:28:46.048443+00:00"
   },
   {
     "title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWJhS2ZFbjh4NHhDRHRDbWp2ME1jQ1Qtd3pkYUJWc1ZRaWJnd09JdTNVbmE0ZlZRT0dyaWhReUVtVUdNa2VMQ2lCY0FGcjhmUnRTRWZCeXdMdTZkeVR5VEh3bFR1UzlDZkhPeDFOV3pWdlJCQ3dtTU5xeGFZZlBxZ3J3Y05QZGJ3ZDlFMTB4NkY4NGgzaFlZT0MxbUdMemJLcTdoWFdmcGk?oc=5",
     "source": "GamesIndustry.biz",
     "kind": "news",
-    "summary": "   Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\" &nbsp;&nbsp; GamesIndustry.biz    Can AI build a game like GTA 6 in months? | Tap to know more | Inshorts &nbsp;&nbsp; Inshorts    Epic Games: AI and the development of GTA VI-scale games &nbsp;&nbsp; KarloBag.eu    Epic Exec Says No ‘GTA 6’ Features Are ‘Out Of Reach Of AI’ &nbsp;&nbsp; Forbes    Take-Two Stock (TTWO) Slips amid GTA VI AI Comments from Epic Games COO Daniel Vogel &nbsp;&nbsp; TipRanks   ",
-    "country": "IN",
+    "summary": "   Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\" &nbsp;&nbsp; GamesIndustry.biz    Epic Games CEO Thinks AI Could Build a GTA 6-Sized Game Within Months &nbsp;&nbsp; TechPowerUp    Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’ &nbsp;&nbsp; Kotaku    Take-Two Stock (TTWO) Slips amid GTA VI AI Comments from Epic Games COO Daniel Vogel &nbsp;&nbsp; TipRanks    Epic Exec Says No ‘GTA 6’ Features Are ‘Out Of Reach Of AI’ &nbsp;&nbsp; Forbes   ",
+    "country": "MY",
     "published": "2026-12-16T19:28:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-16T20:31:50.470307+00:00"
+    "saved": "2026-12-16T21:28:46.048443+00:00"
   },
   {
-    "title": "Weekly scheduled AI scans for repositories",
-    "link": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
-    "source": "GitHub Changelog",
-    "kind": "official",
-    "summary": " You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… \n The post  Weekly scheduled AI scans for repositories  appeared first on  The GitHub Blog . ",
-    "country": "GLOBAL",
-    "published": "2026-12-16T11:50:25+00:00",
-    "engagement": 0,
-    "saved": "2026-12-16T20:31:50.470307+00:00"
-  },
-  {
-    "title": "Assign code scanning alerts to agentic autofix via REST API",
-    "link": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-    "source": "GitHub Changelog",
-    "kind": "official",
-    "summary": " You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… \n The post  Assign code scanning alerts to agentic autofix via REST API  appeared first on  The GitHub Blog . ",
-    "country": "GLOBAL",
-    "published": "2026-12-16T19:42:21+00:00",
-    "engagement": 0,
-    "saved": "2026-12-16T20:31:50.470307+00:00"
-  },
-  {
-    "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-    "source": "Reuters",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvQzNNb2JWZk1JZ21JaDJPTlFyRW8tN29yZmpDcHpJdFlXSEhDTi1tcWRZd2YxWUg3dkR6STVyZjM3Si1vdVZnd21hREpLVDl5bHoxM19FRTlwa1NETHY2czhBbkk3S1NjWTdmbEYzVXlCaWp5?oc=5",
+    "source": "OpenAI",
     "kind": "news",
-    "summary": " EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement &nbsp;&nbsp; Reuters ",
+    "summary": " How Deutsche Telekom turns conversation into connection &nbsp;&nbsp; OpenAI ",
     "country": "IN",
-    "published": "2026-12-16T19:40:36+00:00",
+    "published": "2026-12-16T09:41:06+00:00",
     "engagement": 0,
-    "saved": "2026-12-16T20:31:50.470307+00:00"
+    "saved": "2026-12-16T21:28:46.048443+00:00"
+  },
+  {
+    "title": "Chargze Raises Pre-Seed Funding Round to Accelerate EV Charging Expansion Across India",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN3JVaE51TjhraXh0OVlycTN3QUpYSkw5OU93OGU4YzBkQkFsblNzanFZRmRUaUhQUGVMSFV0SmZrRmpGNDVWS0RheV9jUloyeUxYTFphejhDSWVhM2ZjN05SN2dpNGo0TWlkYWV4S0M0b1E3cFFyNGlyWkRBa29RQVVmQ2JlbTVmTmZrV0tPcUZ5YXdRNXlTeGdkcDlCZmQ5ajFQaHRkMGJPRmpycF9oSGs2NTRPVzZzTUhOR2EtSU9fdWhlOGNmWVlJUTdmdw?oc=5",
+    "source": "Indian Startup Times",
+    "kind": "news",
+    "summary": " Chargze Raises Pre-Seed Funding Round to Accelerate EV Charging Expansion Across India &nbsp;&nbsp; Indian Startup Times ",
+    "country": "IN",
+    "published": "2026-12-16T13:19:12+00:00",
+    "engagement": 0,
+    "saved": "2026-12-16T21:28:46.048443+00:00"
   }
 ]
