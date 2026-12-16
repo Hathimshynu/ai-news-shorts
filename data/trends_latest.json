@@ -1,163 +1,167 @@
 {
-  "job_id": "2026-12-16-morning-1039",
-  "chosen": "How Meesho lets AI clear low-risk pull requests",
-  "reason": "This real-world case study from Indian e-commerce giant Meesho demonstrates how tech teams can practically automate pull requests and code reviews using AI.",
+  "job_id": "2026-12-16-evening-1801",
+  "chosen": "Gemini Decision 2: A frontier decision model",
+  "reason": "It highlights Google's breakthrough frontier decision model, giving tech enthusiasts and developers early insights into advanced AI reasoning capabilities.",
   "candidates": [
     {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "score": 22.03,
+      "title": "Gemini Decision 2: A frontier decision model",
+      "score": 35.34,
       "kinds": [
+        "community",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ob2dzQkt5SUxET3RSTWpTQ3o3MXZaVVd0RFl0NEY5dzdLVVVjTzhBaUVEWTBobWJUNjhtRm5mUG1zMGttc0ZvMGhDODRYSF9fa2F0cHFSNTVWUkYyRGVJYUI4WWpQVGZCRVRoZklKbnFBWmZxdVFGVmN3?oc=5",
-        "https://openai.com/business/customer-stories/meesho-code-review-codex"
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOREFzb0VvZ013Xzl5Yy12MWFFbksyelVVSXBMazI5VDAwbTJ1WHJpZ0s0Vm9yRklwZ2EwU0Y5TGxwbG1UZUNnWGdtelFxZ2RtclA3YThZVElLT0x6YlRESlNkdE9qVmJrS3FKVUQ1S0NXbXlCNXRWa0FYVHhETWdYaFY3eDFaUi1BRkswcXM4WUxXT0hmLWN3RFJGMTd5Y0prQTRPR2l0RE9uNVNnTjZDbU50VVdvZXY5SlJ3cTJvX0VLci1iSUdSN3Y5cEJvTnFkWTRCVFJR0gHbAUFVX3lxTFBObks5OHNtZ3RfdjBObnQ5bUY2eUNndVhVbENpZVpyT2FyblRLVHltMVgwVHFQaGtnYXRZWjJGT3l1NThXSmN0cFc2U3ZHQ09SRHlzNEREOEFnc3U0dUxOdG9RZDE1ZzlCMnMwOTh0WFpqVFVMUWpVQTVkWXltOG15OGpTUl9ZcVAwbmhMUjVMMnlZT0RzVzQ2aVhURDB4SXROLXp1YlJUS0xPZnZDQmMtekxtUDg4VnNjODVMbkVwZ2ZEWTlQUjJabHo4UzFORC1kY3hxbXo2UHlrbw?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WTWlpWVd6M1F0YmkwVWp2aDhCV192Zi1KM3pKZFRRM1BjMXZCa3MzbnMyY0tpRktrTFlycHRTVE5xNHVSWVY0M0lUbnRZM3hUTGFYVGZybHRQUzFuVmtVZmk0M2NXc0R2UUJCUk1R?oc=5",
+        "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
       ]
     },
     {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "score": 24.23,
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "score": 24.34,
       "kinds": [
-        "news",
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd193Zm5ERmxUYTFibkVSamZUOGZMT2hpbXVFTEJFWWJ5Z1JiQmNlcGtiMGpfcTJxRGs1V0FkUXpZa1hPT3lFelZCVU9HdEppM0ZDTDJQbjZoXzFYLU04NkFLTW4yR0ZEdkVqZkxFTzlLMDB0Si0yRWdoUmw1NV9LRVJ4czZFNmkzVHc?oc=5",
-        "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHVHd0R4M1NjckVCc1VLWFFvUV92M3FwOUVnbEttYkdkV2E2Rm0xYVRDWEtIaVBvZE5yYy1OSl9aTXdLQWFnRzdlYnVfS2hWUC16MGVFN0RGU2w4ZUxIa184aUFFSElGUmxyeXFNTWxLZEwyamx6Sk44MURVeG5DZTd6WnY0dnlscm9CNC1qcU5ucFVTT21PTW00dG1GVlZqRE5KM095OA?oc=5"
       ]
     },
     {
       "title": "A more helpful creative agent in Google Flow",
-      "score": 24.3,
+      "score": 22.46,
       "kinds": [
-        "news",
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajNQMUV2VDlXNkxMMnhsMm5LQ3ZFSGxiRlNTeTlDQ2tpSE50Y1BoRGZDMzkzSUdzaG9XbHB1UWdXeURfeHVtMFhUMkF1bWZoTlhBZkk2VVpyalVMMVdYY2NGdGdaMGhoc3RUeE5BbkdtajRtNXVYNFZEZkpSMV9NOUVFV0RaYkd6aTZKaWMxTXkyYWhLUE43OUdDM2Q?oc=5",
-        "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajNQMUV2VDlXNkxMMnhsMm5LQ3ZFSGxiRlNTeTlDQ2tpSE50Y1BoRGZDMzkzSUdzaG9XbHB1UWdXeURfeHVtMFhUMkF1bWZoTlhBZkk2VVpyalVMMVdYY2NGdGdaMGhoc3RUeE5BbkdtajRtNXVYNFZEZkpSMV9NOUVFV0RaYkd6aTZKaWMxTXkyYWhLUE43OUdDM2Q?oc=5"
       ]
     },
     {
-      "title": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation",
-      "score": 27.84,
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "score": 22.39,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd193Zm5ERmxUYTFibkVSamZUOGZMT2hpbXVFTEJFWWJ5Z1JiQmNlcGtiMGpfcTJxRGs1V0FkUXpZa1hPT3lFelZCVU9HdEppM0ZDTDJQbjZoXzFYLU04NkFLTW4yR0ZEdkVqZkxFTzlLMDB0Si0yRWdoUmw1NV9LRVJ4czZFNmkzVHc?oc=5"
+      ]
+    },
+    {
+      "title": "Meta brings Muse AI agent to India with plans starting at ₹1,599",
+      "score": 20.77,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
-        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTEQxSUlIR0h4V1hZS3dqZnd6QjJCVVY4akpNSlFVSGdXRmYxSWl5TTlqcHFiMEl6WGxtSTBfN3ZtNVp2c2VpTGJqaE80VlFNMmM3TlFubDRURE50QzhkOEl4WHBPSWJwbzZHNGk5X29ZYXB2RV9nMllRMm1Nenc4UmhkcHBDZFVLRVFkMklZdEN1NExLVUFnbHRUQ1ZleVNMbkIxZkFlejdWSmwxUEVfaV9jMnJxQThlNGpVYWVDazR1R2lxMGhHYzRFSjA1T194N0hsdy14RW9kLV8yTWUxbV9xQU85YkVrZE1jZXl3SmpJZUdyUl9CTtIB_gFBVV95cUxQNENKZG5QYlU1RmZ2WFY0clFkNHMtdnhBWnQ1cGJOQmRabVF6NTdsOUxCUll5QjVfZTNmdFVRSlowbG1wMjN4YVYxSHBQSWZaZlk4aXE2SVJtZmRGQ3FwQzBnZ0pMdlozZlZMTGNIamJoVWNCc2JEWWN2aF94ZExvWnM2QjVSLWFNTWRUNjNuTnpBdmltbV8zS0lWc1YxeE01Z3NvX3NlR2JQQUswalBKNGVCVXB2cHJVWk96Zlp5WldkLWNNdlZ5ZWFoVmpRWC0yOWtZVTVOemU4RTdNMDZINGMzaXAxWV9IY0tENXRZM2pqazJRcjlhMU9nRjl5Zw?oc=5"
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSE1tRUxCbGRRNXVOMERzd1I0M3VybHJ1bDZKODhmM0Z4ZWV2QWhtNko2UmRSSzd6NU5ScktCMF94UFhUV05sMXVoOHFuVnctbnpEMXpBdjBUeHR6UlNpOFhBRlJQaFdIUjNTaF96V2VjLXJkYkYyUUxhTnZKUGZfVXhneFY3SEptWGpLMDl6YkZfb3lrMVM5YWpobnRhQ1dSWWdUdFkwallobERscnVoOWpfaC10amtrY2F4VlQ3TWRWV251N0Y5c095c280d1JBRVHSAdcBQVVfeXFMT19qekxLVlBBNGVHZnB5ODE0VW1tX2xObUMyMDBsUlhuRDdGcUtaZUl6RDJ4SndKQVdLQktNeldvNHg0dzJWN1lyX1FDTnAwNkJ4blhySmxEbUJERHZfdnd3OFh2TjJrbVZWaU1DR21OVVlDTGFWR19BVWFEV0ZVNU5zWDh1N0dRTnkteDdvR2hiVzhQRVprQU1sX3Bna1VRdHdHQkVDMkxqanpXSktWVTh2MDFzWTFxRTd1QnFBancxRHc5dHcwSTRBX1RFZmhNVzdRWEU2cmc?oc=5",
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcG9HU1Z0OWJsb2U3cjJBR0dzLXF4ZUZJLTNHTXo4Vldqa3JfbVhpX0lROXp3bU00cTJuM0hIRnBOM2FPakJKRUtqa3dHMHFKV2RVRXh5akQyVmljMW5tZnFvZlVDV1VyT1pXUzc1QW9CV0VBMGFiVkNLWHZOSXBRd2xVZ1FSU0RDZEZGQmZLZEcyd0djemZjVFQza1FHZDEwbmU1alhvM2d2LWF5NU5Oa2lKeGk1MlQ0YWk3Ny1HTy04bWxXXzRhMVl6STJVdmY4QU9vZHZBMFrSAd4BQVVfeXFMUGVsT1h5UnoxcjNCRWRzeU1vZmlUWGVyWjVYLWxjSDY0WEFmNktrcEV0dFpwUzBPeFRGck5OWlBCT3h6bGE1Y2o5WkpvQVl1ZmJ4UmczaGxodUFtdG1iUFpBWW9Rb0Z2RF9rQzFYei0wWmNtS3VPWlZjYkcwbnBWSHhGYnRadkc3MTZlSi12LXhCbUZRODB1WXdVRE91WHh4QXc4RzhEOUE2RHlWV1VHa3RzZFFGcFl0aVFSNl96WGpOZ0Itb0V4MUpkb21oeUpsa1NScHpZaExKdUlBeDRR?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcVpOMkw3WTE1RkdVc0MxSV8tbTJ2VUwwbHl0Z1V3QzdXREttNGdZdmw5ME9EQjgzXy1lNUxvNEU4Mlk5c0N0eXpIY25kb191T2NjVTdqUVY2TldLazEzWk5SWHo2d0JLZkFnVjVubXg5Y09BOHRsNFRpQmtPaTVaVnN3?oc=5"
       ]
     },
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "score": 26.18,
+      "title": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
+      "score": 21.31,
       "kinds": [
-        "news",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbkRYTl9GUDhGenBJZW9vTWlqUHdsSmJZQ0x4Y2M0N2RLS0VuYThuQW9RWDlRaFhrUF9ZeklnSmxjVXZwcW1Reml0TW45QTZSZk9GWXNEOGJUS2E2MHJPNWd3UkxHbHI3RjVmZnB2aG1zLTZUMUZlaDBVcFlvN05CRkRwcTJDSURfSjNoZ05WOGpLUkpISFdSdk9pRzRlNVBkNXFCc21XVERZdHg4a0NvXzJ5OXBoOEZkWWhTaHNLQk1xaC1oNGNZS3VGZVNTeEtIWkFBbnZoMC1ZT1dDSTFlSjVR0gHvAUFVX3lxTE9NdmlHTHZPVmtNRHotTWx3M243QjJfSzA2aWlCRFpKa25STUtSWm9UeE1CRGw1c3YyNXBId18xZVhkd0Q0Mk4yR1R1MjJtcnhrMm1Hekdfcjhab1FmWGp0VDRaYjltSFR6aWZYbWs2dWs5TzFqUWsySDZQV1NzR3VTVEFXN3NVby1uU0FzWDdIWkRqZU9Jd1VLTGY1LWZ1RDh2ZV93OTFSekdBYWZLWGpoalk1SnRrbjAzT19NWDFidU54NHRiNkQzY3gwNEppQ3I5a0lEUEVXSWVlWVF1QktrOFFhRzRXVlRncXdSMlBz?oc=5"
+      ]
+    },
+    {
+      "title": "Weekly scheduled AI scans for repositories",
+      "score": 20.83,
+      "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHVHd0R4M1NjckVCc1VLWFFvUV92M3FwOUVnbEttYkdkV2E2Rm0xYVRDWEtIaVBvZE5yYy1OSl9aTXdLQWFnRzdlYnVfS2hWUC16MGVFN0RGU2w4ZUxIa184aUFFSElGUmxyeXFNTWxLZEwyamx6Sk44MURVeG5DZTd6WnY0dnlscm9CNC1qcU5ucFVTT21PTW00dG1GVlZqRE5KM095OA?oc=5",
-        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+        "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
       ]
     },
     {
       "title": "How scientists really use AI, according to new data",
-      "score": 23.55,
+      "score": 23.71,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVAxbW5PY29IajZMWWp5VS1GWG9qWmFmb2FfdFZqSzM4ekJuNGx0MG5URmxkNnVyQkNNaXpYZFFKYnFIbEFnaHZEMDJGYjc2YTcxWl85ZlRqdjBla3o5UE9CN0h3alM4enJISG9uLTF6dkZYdjBHMjhwdGRwbUEtQVF6UHJfUFZLMEZHa2NiSQ?oc=5",
-        "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-      ]
-    },
-    {
-      "title": "Motorola Signature 27 review",
-      "score": 29.71,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QSURqVHk3LUNfUnBFRk05dnFRbkNXeUxqZjNQcVZKOV9lWkVvT2diUC1rbzlpU1kwQ01KcjBuczVWWDNpQ1NrQ1ktYUVaNzRwVXRyek00UGtzMG14Q3VFb29RZGV4RUgyLUY0Y3c4bw?oc=5",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QSURqVHk3LUNfUnBFRk05dnFRbkNXeUxqZjNQcVZKOV9lWkVvT2diUC1rbzlpU1kwQ01KcjBuczVWWDNpQ1NrQ1ktYUVaNzRwVXRyek00UGtzMG14Q3VFb29RZGV4RUgyLUY0Y3c4bw?oc=5",
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFFaWV6aFdkcnN6c291M2hFaTV3Y084SHVlM1NDUkhtYUZ5VXY5aUdtUWtSaDVYUmliMWxsUEpCa0JHY0VVZ2NxY1RHVnRQcy1tWnZjNExKLUd6bnpVNkhfcC03V3dOS0syeGRub2tyU05MRmJNMmNiX3F4aW1SOWtn?oc=5"
+        "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVAxbW5PY29IajZMWWp5VS1GWG9qWmFmb2FfdFZqSzM4ekJuNGx0MG5URmxkNnVyQkNNaXpYZFFKYnFIbEFnaHZEMDJGYjc2YTcxWl85ZlRqdjBla3o5UE9CN0h3alM4enJISG9uLTF6dkZYdjBHMjhwdGRwbUEtQVF6UHJfUFZLMEZHa2NiSQ?oc=5"
       ]
     },
     {
       "title": "AI use is accelerating. So is the gap between companies.",
-      "score": 21.22,
+      "score": 21.38,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5",
-        "https://openai.com/index/enterprise-ai-in-2027"
+        "https://openai.com/index/enterprise-ai-in-2027",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5"
       ]
     },
     {
-      "title": "New York Times expands AI content deal with Google amid copyright battles with AI firms",
-      "score": 21.52,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ3JsU3l4b3RHa21WLUV0RmhRRWtxYVROUjlRbVk2RDR6Q0FtbVFjaGIyeWJoMjJZRWViZWhmMHV2dzluLUh2Mnc5SGF3V015cnFBSVd1cGRxVXYyZ0pybS1mX1ozTzBMVXpLdGV1OHFydkdBb2twY0VwT3ItVTRTU0lDakM2YkRRR1l3NHlQaGNUeE1GVHdIMjM3MU1lWmN3cnh0NVloRFdoMnlpS1pMTTlXd09UQUVVQkgzdmdSUjhjUUpIb0lNbXN3Z3NFc1Ax0gHWAUFVX3lxTE5HTEd2Uks0M3Fva0d1TFNuOVF3ZTR2Q3hEYVZFSnRINGNpcjlSOFJodHd0RGhOdWw1OUs2N3I2S2c3eTdFMWxVY3lWV1BlTlVDZVJReC1Zc2JzV3AzZ0JqNnZlLWYtdEZIdHA4N1plT3o0RHNyamVsdjFlWE5MSG5FUHBmbmNWUTFZdlpzZGR6ajJ3WHVkMGktbW9LOEUwY1N4WlVVTWtQNXRxeDFHejc3Q1Y0OU83VlI5RmdkOXNFY25NNHdzcGVwVnVwWVRZUDlxT2IxLXc?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NWcGV4Sl8xLXhXb2Q1WVhHTU9HMHZLZ0FTWDRMWVpVcld6MEFSdjZ2dnZFbTdGdnZsWTJ0NlZxX3Z0amUxc25kLXU5XzBEMmdTcjNOZ1AxN21TMWdsNzBXWm5tNUxtMlZDVFlMVjJGZURPQUJCd3BpQXB0VjVtR2pmV2lVQ3EwMm5KbUNFSVB5RzlRbFphQ2daeUQwamRVY0kwRFVwVDFrVkxTaksw?oc=5",
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iYm53V0pmQ00wR1MxZS1HWUlpRTZ1cFhGMlhfMHVUYXdFMGN4dDBFOE5JWnFGdVhfMHhpejI4dm11STNCNVVXaEVISnUxNWlwMHRIaEdzNHpSejh0elZpYmZTOW9yQl9ZeWdLNHJOY1FQQURE?oc=5"
-      ]
-    },
-    {
-      "title": "The judgement bubble",
-      "score": 22.27,
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "score": 24.29,
       "kinds": [
         "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yb3drMjQxcmF1eTZBZG5pc04ySkNhWllJamtnZmJpaWlfcGp4TXNRcDFVNmk2cGY1N2ZUSjBQSmtGamdOWDRhLUxxdXc1OVZZOUVFbi0wa3FiUQ?oc=5",
-        "https://openai.com/index/the-judgement-bubble"
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvQzNNb2JWZk1JZ21JaDJPTlFyRW8tN29yZmpDcHpJdFlXSEhDTi1tcWRZd2YxWUg3dkR6STVyZjM3Si1vdVZnd21hREpLVDl5bHoxM19FRTlwa1NETHY2czhBbkk3S1NjWTdmbEYzVXlCaWp5?oc=5",
+        "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
       ]
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "score": 22.26,
+      "title": "Motorola launches Signature 27 in India with prices starting at Rs 1,24,999",
+      "score": 20.92,
       "kinds": [
-        "news",
-        "official"
+        "backlog",
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ?oc=5",
-        "https://openai.com/index/dynamic-weird-machine-programming"
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYkNFZ1kxcWpiUm9ZVFM2NlZWWFVxMlRWLWtSVHZ0VjFWZ2g3R21MeHNGVWM4c0JmUGtRN2NSRXR6X0tvRnhSR3VvSHdRVmU0UmpCejRnSjFHYlFVQ3lRQVlMaE9ta2EyaVNGU2QxeGQtb0dzT0R0ZE5LRlVYSFhzTmxyT3A2ek9oRGVDSmFDMVl4dFhLaTJkMEhxNTN4ckxzeFRJLVpZbm91b1k?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QSURqVHk3LUNfUnBFRk05dnFRbkNXeUxqZjNQcVZKOV9lWkVvT2diUC1rbzlpU1kwQ01KcjBuczVWWDNpQ1NrQ1ktYUVaNzRwVXRyek00UGtzMG14Q3VFb29RZGV4RUgyLUY0Y3c4bw?oc=5"
       ]
     },
     {
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "score": 21.76,
+      "title": "Xiaomi 18T Gets BIS Certification, May Launch In India Soon: Report",
+      "score": 21.54,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVlZa0tDZFBrOTJqX0FnaE42dTdPSGFCQWxuWnNvMjRPNm8xVXRvM3I0TlM3RTRYUVBVZXpFSGhzTS14ZUl2cy1QNzNDSk1EUXp2SUsxWUN0NjJDWmZiOVlMaUlVeWhyXzBXdXN5NnVtNlJ6Z3hJZU9BcVk4bW9CZ1A0NUk5TUxPQ1VYNFViNXFJdkFXSFHSAZsBQVVfeXFMTlFYU3BPbTFzNVE3aGZsLWlUY2Q3LUplMXpxMDE5SHd4aHM2MUktUzNHb3FNelZiRGE0WFhoTTRoMGRaRTN3SzMxcEhnTW9mZThielN6MGY4NGVsaHNKMmpGYlc0bXBnOE1uNkcwRXhrMG9qSTI4aHRab1NZWXBzUHdsMUJfaENLaC02NUM4Z2xGRTRtdG81Rmt6V1U?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNF9LUy0zNjlDNE9NaDM3SnBPRVBFZjk1cS0zcUZtT0Vsa3lRZHROZDhjaGhKUTd0eVowTEpoM1EwUTdKRUhvemE3TjlMNzQ1eVJyaFJQWlY3NTVBUENhcFVUc1NTRVB0RVNDd1lReGNFem8xMjQ4dlRBUklMUHdXNlVkRVl1Z2UtMWhEN3REaXRmVV8tS2F3QnJJYVBrR0ZxQWVpZ0wtNFppNXRNWE01cnlsTlg?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5"
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlNEa2JacFBDQTd1WDB6ZmJpYUZOQ1hWS2h5alRfSE5WdGVaOVNfcHpJSi1laUxoakFkd0dDVUhQaE0xcUtDRDdNSUQySm92dlVzVzg3VENIY0kzWlpTYmE3eXh0OWR2Z1pUY3lxUi1ObExrS283cGtOOG9qRFNteEgwVEtoc2NZQksweWZuTEhzendObzlXeFFpS29zSUtWMkw0SnBFUlU4OWxoTzR4bU5R?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2xpTTNkRFlaYmNYLWpwU3JTOTUwYTc1WnE2VmpnYVZZQ2lqdXdzY29EWlBqbWRXOFVidDA3MXZqNFhwRVhwek41VHpNTldvNUJRUHpfSDhaeFdvcWp4dUdRbVRGYzlKM0NrUUdBWlpBSG94UlBqZlNRREliUXBQdDIzcWhNSk9xV3p3Mi1fNEVwQW9mQ1k4Zm1DNA?oc=5",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLW9BOGVzcUVubDB0aFVjWVZvRzZWRV93RTNJRmhrajR1UGlmMjdlTDdJV28wZ0Y5SU5kVHB4ajFkSWhlendzeFhJeWdQdnZyWnZaSjZZNzFUODNqS2tqeTM0eTEwNTZxRVZmN0M3T3lPYnZYa1U2a2lDVWg2TmZ4RjBQblVXeThnN0syUldEa1VScVk?oc=5"
       ]
     }
   ]
