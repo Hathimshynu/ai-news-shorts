@@ -1,165 +1,163 @@
 {
-  "job_id": "2026-12-15-evening-1802",
-  "chosen": "Even AI agents get distracted by video games, study finds",
-  "reason": "This fascinating study on AI agent behavior provides a highly shareable and curious hook about how complex AI models get sidetracked by video games just like humans.",
+  "job_id": "2026-12-16-morning-1039",
+  "chosen": "How Meesho lets AI clear low-risk pull requests",
+  "reason": "This real-world case study from Indian e-commerce giant Meesho demonstrates how tech teams can practically automate pull requests and code reviews using AI.",
   "candidates": [
     {
-      "title": "Even AI agents get distracted by video games, study finds",
-      "score": 19.36,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5",
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5",
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5"
-      ]
-    },
-    {
-      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
-      "score": 25.46,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWFmMmVRSFFHQVhoWVdwenplb2xZZUN0ZHdOcXZXbkxEWEdValdnQzBIZW41M1IzcnlTejk4STRHQWFHX2daZ09rNGFnNmVTcnZXRE0xdVpxV014WnZCekg0S2s5dzVlS2F5NS1EdUVVNnAtVmNnakhZSjZaN1ZRUEFtemJIYS1ZLVlSdnVBMC00RmhYUWRtN1ZqNDBXX3ZnUVo2QVZfXzBoNTR3OEN3cG9UNA?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUtLSU1Kc2piLW9Rd3hHTWNmMktjaENneU1fZWZxZUM1TkhUNi1pYjM1alpJbWpxbzZza1A0b0w1eWg3ZlBkWHF1bm5CRjRUWXVwYk56blVLcGdVaUhpWi1KTzFiVTkxRHZDQUxnbWZ4R0FGdDZCNDZ1ZkYwRlRGWlpGQ2h4STY1M1k5akh3QkpvUWVKU3JzdzM5cGNRcHlVRkd5ZWpxcENXNGJjR1BsX3Z1OXJIRzhRcXZYcXhnNzJMREtQYkRLQdIB0AFBVV95cUxQNG4zdmVhTXNfckRDYTRjMHBveWJJVk9INGN0MWtrY2w4NFJOS2pmVkVZb0N1eXdoVWl6bENQS3Z0M2ZlYnFnM3NDQ213T2dkVnh1elVHS2RYWUpUNmQwRTJBVi15aDd3d3NPNjUwRWJRMGszLXBrRjliRjR3RWNGWGdzTTJIeHRWNlpQanBNbDR6QW1OcmhuTGpGbldnWGJicjRUUmdEVGZ3UFBYWjI1Z1p6amVFd1pxUG9pSnZNa3BYU1JSQ3lkLUNVRDFNc0h2?oc=5",
-        "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYWR5M0Z3ckN3T2VUZ1hSU2NPbGxlMlRGSEdpRmZOYk5yZlZ3OEpGTVRZOFdJZWhtbVVENXRaZkZpeWlxa3NCcnp2eEhnbWJ3WXY5WDROUlFjMUhWTFVqUWpDQTc5bWNzd1BDYTBUMV9pRm1BQWh5Wnljenk3N3hwZnVtaUoxdVhYTXozdktTMnkzV21iMm9qR2k4SDhqdi1SUkJXM0NvQWwwX1Y2YmJmWVJqb25iWmRhMUFXTmg5eFFfLVV6dk5JVmJyQllnVkJ0VHR2UDVIWWJCMWhBY3NJamZZV0xDVjlNcmY3N2M4VlFLUlk?oc=5"
-      ]
-    },
-    {
-      "title": "Ex-Tech Mahindra Leaders' humanizetech.ai Land ₹25 Cr in Funding Led By IAN Alpha Fund to Make Enterprise Software \"Plug-and-Play\"",
-      "score": 21.71,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNHdwRzI4WTZtellVeGY2UnZCdVhhd1I4U1dWdzJYT1dDUXBySk1KYnZNUTNaM0RUb2EtalRWZDJTSTJ4cGhiUmZIS01rNEoxV3c5eHFVV2FTOUd2MllPaFFXR1o5VGtxdXJCMFc1WVV5SGZtUEJHLUFyeC1WS29rZjlZSEJxdw?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjVPOUVGRVBNQV84WHJLTnhlNm95ZlZjYUNVMHIyOVNXeE9UYkdpQ2tGMlZPTlNFRW5yYmpUX05WcWk1c1BBZ0JnWEZIYmtnZlBMcUlGSi1qNVVJS3RiUlhWblB2aHBubVdJSmVxQ0RnNFhSdmRpLXkyUm5JS2ZkZndBM24yWkwzZFc1Uk8xT2FoTkZKd0luS0FUNG9VSkdqWXJUUWVn?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNHdwRzI4WTZtellVeGY2UnZCdVhhd1I4U1dWdzJYT1dDUXBySk1KYnZNUTNaM0RUb2EtalRWZDJTSTJ4cGhiUmZIS01rNEoxV3c5eHFVV2FTOUd2MllPaFFXR1o5VGtxdXJCMFc1WVV5SGZtUEJHLUFyeC1WS29rZjlZSEJxdw?oc=5"
-      ]
-    },
-    {
-      "title": "BEST launches UPI-based bus ticket payments across nine Mumbai depots",
-      "score": 19.25,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMHo2ZWRSOXhhOEZtb0Excjg3akd3MDVFU3NnaGdzb1JkRWQyVUluTF9kMnROQmpXbFMyeVZLa3FyUkVTY3YtS0FPUUlfODVHVEFjWGRuVkdRVzBVMnJ4RXNwdnFaWHdUZDZjTW1OSmFHOG5TNlp0SXpUTU9rY0steWtsTjN6bURXQ3prdVJ3MEVPTnR3ZDlhZDhhOVVhRnBIaHBLbnFkU1QyZW8tbUNsb0owakI1c0FET0ktYWJWSng4Z2JKdFRsRG56TlFxeDRuaENtSm11dGd0RS1FYmfSAeMBQVVfeXFMTlBaaGt1OFdsVnBjeTJ2R1p1cFdXVDBMYk01QmtnSDRDU0F1SlBOdWNjM0RYMGtfMjNNUFk2NGNYM0R3TXJ4SmRKMVFUbVlJb25BS0VwZTZxbG5yVnpGR2RrQ2EwQUJJZjdVYVlmWm16dV9Ta0FVSWNmS2NCYVhyLUlxODJtUHFZdXdOcFVjdE16ajNnMHFTQTVySVN0dTJ6ZXlaZFpUNkc5dFU2Ylg0dDNoenI0OXQ4ZUlnMlE1cjNiMjJUQ0FjaVZBeVBXbUlXWk9sZlJaTEJkMTZ4Q21ocHhCbkU?oc=5",
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFRReFZlQWFMWWZCUFViZ0o3TzJzRlQ1Yk5Wd1ZsWXEwWmMwb2pXelJDV25rNURJUlNDTnRwWXlRU2ZoQWx0WGItbW4wOU1VS3hDRTRIUmd3NWpBV2x5Qk5aT0F5cVFiNXpNNnpXQU0xa1ZFOEY0aXJtUjl1NnRyb2VnQllBWllNQnVMV2NRcE1LZmN6MnVvb2NLZE9pSEpoa0o4Y3Z5ZWpRT1Ztb01KQWZfMXVOVmViNno1cFI5UkEtYXBMRmJZU0J30gHPAUFVX3lxTFB2eHNlSVQ0d3F0QUlUT3NHeXhsWndOTlc3ZjVaTGo5SWRVTWhUdEF5OHdCWTNOYzVYbnNKTldmbV9kbzNtek8tNjZZNHh3QkF1cnNPY2dOamZ6dzlNMjNQdGliUDV3ekEwQzVwNEpobHpDbm8yN3JUMmVncHZpQ3B5TWw1ZjZHQW1OQ2tkSjl6U082b25BanZPaTNmWE50ZkZCSEtWYWZzN0p0WXBTNlhWMkk5UDI2eWc2OGdPWkNpSDhYNEl2dnoxYUF6b2RhOA?oc=5",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRy1WVGJtY1VxQmRPQVRDWERXbkdoN0pDRl8yV3packlTcXA0cUNLRV8xVnc3N2h5dWxzenpWUEJ1V0h0dmFkZHBKOG5NX3B6YlNFbG02Y3lFZzBTaEpoZWhHeGNfWlRZTkhIbHp5a0pBTk5ZMWJEUjZfdVNSY3VyS2xLbG9NWnAxNDgwUjRqaWNBak1TaDhHTnVWSTh0akc5UVdJYjlUUmtEbjJQNy1OeGZRVjhwc3ViZW90QXNKeVVKNmdsaDVhSTlSYUxHUm5ndHdz0gHYAUFVX3lxTE1RNXFBcjFLRE91TENrdmhCODdqRHFoa0UwVTJzS0l1MzJmNl9iMXlSamxldW54ME9xY2liSjFoaU53UUxadnhCem0ybFVpWV9EYldmQnFWVFQtazZvSTFvQjFwYmVqT05vLWJWcFNrRVRfbkxuREEyUnpZM1R4Ti0zNnR4VHBiVHlFX09IRzNqZE5mMXBLU3hxR1M1d2YxWFMwVmRRdDhkZjdrNGJEYmJmR0RkMXZWeVJBU1hjdmY1eXJBX0xRTFhRSFlTWFc5eGNYVlMyOHg2RQ?oc=5"
-      ]
-    },
-    {
-      "title": "Kotak Mahindra Bank restores digital banking and UPI services after cloud infrastructure issue",
-      "score": 19.7,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMimgJBVV95cUxOY1pMbkxBZDBNUmVRUTBaNEh0RUpHb2tSLVdqQ3o1UFJ5N2N3WjdHdWdOemlTWFNTZmVaRkZfTGl5Q3FWV2Z2YXhYRklpam5ZbEJqNUVPSlRReGU3dGt0cUl3bFRNdjFZNXB5dEd2M0F5UUNvczVzRHdUSkJ5a09MZE5LMjNKWnBJYlJhbWU2d3VtdHJLN0xGMThIdzRfMW1JcnNIdk1nU0NKbndVZmxSRjBMN2JxY2JJZHVnTmFXbWRtdV83Ml9BVzFLWlFQc2hxdS0yRGNRM1ZPRU5vcWlZR0stb25NM2IxNVhpRE8tM2dLSXR4VFFsd1hFS1ExQllQWUQxQmlBZENYQ1BRaUZFcUdXaHdUUXFBTXfSAeoBQVVfeXFMT1V3dmRibm5SRnVkcmdkdjJhUUtMTldteVRHbUxiUUFmeko1VVowT3JtV2hnZUI4ZnZoc1pkWW5xTXFodmhPNVdpQWs4UU1mTEx2elJKdEhjVXlfaTRqdzhUSVFNWFM0cE1pRkg3c2V6aEFQUXR0NnBWR1M3eFJnWUZNV2djekJGUjA4elQ0aVVzeE9tSUtHYlgwVG9KSXd1eU94R3hRcGs4V1ZZOHdaRGxtb2N1eXh1VG1FZ3FSTTZ5d1R0TmNYUlpsbUFNSzg1Slh2X2RaWllBLUJlTk5wYWxnbHM1TjJpUDBn?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRElGTUdvdGxMTjVOOFBpRlZUaTZ3NUROM0xTWVhSWEVfT3VoRmY5NWd4Wk9JT0FwSFJfYlg3aEd2QWZ3OWhkNlBiYVFKOEJ1b0c4QTN0d214eE9DYjlmeTd4MTdGanMtaGIzc1ExVHA2Wk9hSUtNU3FPV19tUnlOdnhVMGg3MzVsNVNuMQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimgJBVV95cUxOY1pMbkxBZDBNUmVRUTBaNEh0RUpHb2tSLVdqQ3o1UFJ5N2N3WjdHdWdOemlTWFNTZmVaRkZfTGl5Q3FWV2Z2YXhYRklpam5ZbEJqNUVPSlRReGU3dGt0cUl3bFRNdjFZNXB5dEd2M0F5UUNvczVzRHdUSkJ5a09MZE5LMjNKWnBJYlJhbWU2d3VtdHJLN0xGMThIdzRfMW1JcnNIdk1nU0NKbndVZmxSRjBMN2JxY2JJZHVnTmFXbWRtdV83Ml9BVzFLWlFQc2hxdS0yRGNRM1ZPRU5vcWlZR0stb25NM2IxNVhpRE8tM2dLSXR4VFFsd1hFS1ExQllQWUQxQmlBZENYQ1BRaUZFcUdXaHdUUXFBTXfSAeoBQVVfeXFMT1V3dmRibm5SRnVkcmdkdjJhUUtMTldteVRHbUxiUUFmeko1VVowT3JtV2hnZUI4ZnZoc1pkWW5xTXFodmhPNVdpQWs4UU1mTEx2elJKdEhjVXlfaTRqdzhUSVFNWFM0cE1pRkg3c2V6aEFQUXR0NnBWR1M3eFJnWUZNV2djekJGUjA4elQ0aVVzeE9tSUtHYlgwVG9KSXd1eU94R3hRcGs4V1ZZOHdaRGxtb2N1eXh1VG1FZ3FSTTZ5d1R0TmNYUlpsbUFNSzg1Slh2X2RaWllBLUJlTk5wYWxnbHM1TjJpUDBn?oc=5"
-      ]
-    },
-    {
-      "title": "Realme 17 Ultra Teased In India With Active Cooling Fan: What We Know So Far",
-      "score": 19.46,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbVV6ZmtFRHE1MmdudGtrRkQxVGlLQS15RzRzNGFqQ3daa0xwWHJGLVdWUlZUcTlVSzBkdkJhU0lyamNsUXFRd2tqdjBMN3VhQjdaZ3Bwc0ZBTW1TY05UYnZMQlUtSW9LMFBoamFoTjJ6LUE1b3VjdzNaOE93dDczeVZ0UnM2VkJLZ0RmRVpuTEVmSnFZOEtEb1VuY20wSlJoTF9FMERwVUJXWWNFYk1HR1haSTNhOWRYa0NxZEVHU28yd9IBxwFBVV95cUxOaEtRSXY4QVlqbEp1QjhfanFDeTYyTHVnLXZmTzctMHFlcTlYM3RWdG04ZFFwOUtsV201UDNDSkIweFQ0S2U5Ni0tTVVFSlRFNmlQWnA2MkdZYzlsak14OXUtbjFUS19sbWJXM3hjOEYzd3JXY0FuN0RnbE5TU1BsUFVmTEJ1Ny1mM0tiWWJ1RTQ3Rk83eUlPR01wS2o4bmVhNTNiMS1PMUVLbjI4R0F4SDIyOVVXdFk4Sm1DSXV3azVWTURGc1o0?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbVV6ZmtFRHE1MmdudGtrRkQxVGlLQS15RzRzNGFqQ3daa0xwWHJGLVdWUlZUcTlVSzBkdkJhU0lyamNsUXFRd2tqdjBMN3VhQjdaZ3Bwc0ZBTW1TY05UYnZMQlUtSW9LMFBoamFoTjJ6LUE1b3VjdzNaOE93dDczeVZ0UnM2VkJLZ0RmRVpuTEVmSnFZOEtEb1VuY20wSlJoTF9FMERwVUJXWWNFYk1HR1haSTNhOWRYa0NxZEVHU28yd9IBxwFBVV95cUxOaEtRSXY4QVlqbEp1QjhfanFDeTYyTHVnLXZmTzctMHFlcTlYM3RWdG04ZFFwOUtsV201UDNDSkIweFQ0S2U5Ni0tTVVFSlRFNmlQWnA2MkdZYzlsak14OXUtbjFUS19sbWJXM3hjOEYzd3JXY0FuN0RnbE5TU1BsUFVmTEJ1Ny1mM0tiWWJ1RTQ3Rk83eUlPR01wS2o4bmVhNTNiMS1PMUVLbjI4R0F4SDIyOVVXdFk4Sm1DSXV3azVWTURGc1o0?oc=5",
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZk9kZEY3bHlGRzcyRkRVVzdtSmE1YWF5UUV6WWp4QkQtQU9LcGlnend3eDJGcHlDdFZvaF9TSUNWRHFyRzV2ZDE3MGRJbDdhd0k0ZXYtcUx5NW1TNUVaRHgtd0ZXVzNONTRZNExmUjBOVW1mMkFtVEJUUVBZazVYaFlwSDJlWXNsd2c?oc=5"
-      ]
-    },
-    {
-      "title": "Is Samsung preparing a new smartphone form factor? The company has registered the Z Flex trademark",
-      "score": 21.48,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BY1V3YUIxZlFsVFVBRkpIZ21QYzdRVHNERGY5VW96eWRGbi03eGFFai10TzZPSjJUbkJCeUdWcjI2WVl1d1lGVzJfbmItWG5uZTNoNW1Gc1dpek84SVo2VnFTLU5vQdIBa0FVX3lxTE1ZM1hTSHFKYS1LYUJWbk12aEF3aG1wS3JLOEo5N3dCNndzU19iaDJORGZYanM4Vk1qZTBLX2VLVUxQTl9OZGNka25JX2JTUnRLY0RWaEVnU3Y2QlhoZGkxRDFEVVpmMXR3RkNR?oc=5",
-        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BY1V3YUIxZlFsVFVBRkpIZ21QYzdRVHNERGY5VW96eWRGbi03eGFFai10TzZPSjJUbkJCeUdWcjI2WVl1d1lGVzJfbmItWG5uZTNoNW1Gc1dpek84SVo2VnFTLU5vQdIBa0FVX3lxTE1ZM1hTSHFKYS1LYUJWbk12aEF3aG1wS3JLOEo5N3dCNndzU19iaDJORGZYanM4Vk1qZTBLX2VLVUxQTl9OZGNka25JX2JTUnRLY0RWaEVnU3Y2QlhoZGkxRDFEVVpmMXR3RkNR?oc=5",
-        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BY1V3YUIxZlFsVFVBRkpIZ21QYzdRVHNERGY5VW96eWRGbi03eGFFai10TzZPSjJUbkJCeUdWcjI2WVl1d1lGVzJfbmItWG5uZTNoNW1Gc1dpek84SVo2VnFTLU5vQdIBa0FVX3lxTE1ZM1hTSHFKYS1LYUJWbk12aEF3aG1wS3JLOEo5N3dCNndzU19iaDJORGZYanM4Vk1qZTBLX2VLVUxQTl9OZGNka25JX2JTUnRLY0RWaEVnU3Y2QlhoZGkxRDFEVVpmMXR3RkNR?oc=5"
-      ]
-    },
-    {
-      "title": "iQOO 15R Price Increased by up to Rs 10,000 in India",
-      "score": 23.44,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QY2lSbGh4MTRod3ozSU1YMmtkNUtrWWRVV3FhMV9Eb2VaX2dPZEpJbUN0emx4MDFjOTNuMmFlcGlUTjltZ0FkTUVPeTB0N1FzR2xpX09kLWhyTDBUSkxBV1VJdVNtOWd5U1g5OGU2cElVeUhwOHVF?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlYjhBLXdUTkxPbWNFaWxtMFNkZndpN0ZNNl9FN3lnYko1V1hyajgwcVdjWFFMUEoxTFlzZVFEc0RvTl8zNWhVM052V3B1WFVXVE5hUjh5N0ZSRTlWWkgxWkwtcnpaNGFuc2M1TlVIWlFSc2PSAXhBVV95cUxOSlMtX1JFMXNCSWxCUkZKRWhvZTBRSC1JRVNxczRvd280dlpDcDA4a2ZXSksySzRWOVFNUC1JTGxkdy0ySU1ONWVOSzdUZ1p2LXUwS1BxeU5wTHpkb2JFRG9uSFk3M3hNUXhTMHg0WGE5UGp5ZVVVUUk?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbm8zRXNNQ09QVHJFek4yaHBNYXd3elJMdnVfM2FKcnNUc21CSW9sWlFhbHF4SktwSGZHMlI3TDZPdktRQXRLNEFkVzAtU2RhSUIwMlowX2QwbUhQeFJSTV9ieGpXY0NoOEJPNVZvcjdWZ21pU09VQXo1aHBZamVleHZ5TlBhZnhOSVJ5WllSRU9xT294VEZUT0V0MW9jVjNRRThR?oc=5"
-      ]
-    },
-    {
-      "title": "Lava Bold N4 Pro Launched at ₹9,499 with 7,000mAh Battery",
-      "score": 19.97,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JM3dENjJPMHh0Vy1wYzh4QkhoQnNWcHJabmZSYmVQbHhtTnB5a3F2MGtHZ292MnRLVnJSc0htWVkxVlNPWEFjdHNFS2RTTHQtdU5oTnhicy1wRU9WU2h3SzdYMWMtTmpJbDY3Q1RkWGxiLXN2X0NUZGxwQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb2ZubVozWkNlRFdQMjQ2bFpOemdMZ1JUZG9aelc3cDBmU0NyVHJjYlNYS2VZZmR4TjVzVHZvMWhqUGFBbDBSeldMb1YzWVR5VDNvN2wyZldPdzhYTWxvSjgwQldEbVhZUlZXejdFMllJZ0VWVS13VlpKTk9zNEZ4cWlpYjdhcnhwazhLMldOc25hUWh1X0dZTG1rNEpFZW5pVURUQ0V0Z2lNdm90cEt3SGVEN082Nk92SWFnQVdrc1JLWWJQUEVjU3MxYklSR3BOVTJTNDhad3FpYzZ4TU9zSm5teTdoYkRJdHfSAe8BQVVfeXFMTkJxTXNxdnVxdkJ2NkRnZlFDSzluOE9UZzhZejNnRWZMWDY2ZjVRSDdxNDZGeVM2a1FYOWJvNkRhYjBCZmJYWVZiall3Y0xWc29MWlJOZ3hFV0tudFZwU2QyQXR2ZHlENXFiNGxwdGJkejNqdFpoSkhfT3EyeVJQdDlkcWV6RkQyU29pR09HaDFmSThhYjRiS3JSUGxhbVItbkZQcjhNWk1mTVEzYW1JTUV0cGRWM01qSU83elZFdjFYZFROdmFoLVNTN082TWx6dXM1dFFsanVITEpIb0F4T2xHbGVldHB4cWN2Y0EwMTA?oc=5"
-      ]
-    },
-    {
-      "title": "Xiaomi 18T Could Launch in India Soon as Alleged Indian Variant Gets BIS Certification",
-      "score": 19.49,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSFR2RXlxOG1CVEJTZ2lEVkJ2Rk9aUFNzeEZSTGttRm1BQ29Xd1ZvQXdFZXJINW41TEp2UkFSVGZhWFlYT2xEZi04d1JZSTZ3blAzLWxtVUwxNDJmYTgtNzR2Q20yUzlIaFBNWHBsR21UNk9SUldZbG5ic1RRR3V1YWNod29vZzRqaEFCeVhOSk1paFdKcExkX0xuV1ZySmZ3ZkhvRWFDeG5PSVltNFBIeFJETnJoZVZY?oc=5",
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSFBISnhaM2kxR0hhRnEzU1Q2elNwVm1wdEdBSi1WeXk3T0h5aENEbktDQ2gtVVFaWDNoLW9ILUR2OW50SjhLXzdPbmhHdU93dy1IRzFOLWtHSjJIQjREbTlocjdsSjBZMVlOaHRJVkdVamIxdDdnSjNHUmd0T0U5LTBPV2tqWmpQc1BLZVdUbW11RlRoci1nTjFuSVJtR0lsZGtMOGpBaEpjS1dGaWVJczVaX3JJSDJkYWtzOU5BWWN6dkxKR1BaWkxxUTFaTnlNSEgyeVVLc1VKa09mS3lMVDYyUQ?oc=5"
-      ]
-    },
-    {
-      "title": "Solara Raises Rs 250 Cr From Faering Capital In First Institutional Funding Round",
-      "score": 21.71,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNHozdDNKLW54TTJFZC1QMHJyaml1cmlwVEt0ZEhybkpMMUJabDRRbDRTTXhWUS1leTNKX3VHeWRSWEljejExUDhuSkZYQV9mbURKQkFVTDdxTFhkZl9sWkNYWDJuTXM0emw1cEVKeDl1NDE2TXNnRGJaWHJuazNxZHJjTEhEbERraXBNYW95RU1DelVZclBpVDlhT29tLXhBdmxSdUhrQkNjbzM4WDY5NzZzSVFscWtzd3djdjVBWQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM3hudDlsOHhFMnNweG9YWmZzeEZZek44X3QwY2JKV2h1ZFBvVTQ0MnBKUExlRVFUcE5zQnZ5Y2NMaG9fUlV0aEpUaFlydlFzRjlWS3g4Y3dscDdCcDByVUVKLThmcUJUXzlyb1ZWREVFXzQ5dmNDQVRNVGxYQnAzcDQ4V3AzeUtEbmdOdHVKbWw4SUh5UDI5ZzFnMUhzMm1HLWgxT29scUoyN0U?oc=5",
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM3hudDlsOHhFMnNweG9YWmZzeEZZek44X3QwY2JKV2h1ZFBvVTQ0MnBKUExlRVFUcE5zQnZ5Y2NMaG9fUlV0aEpUaFlydlFzRjlWS3g4Y3dscDdCcDByVUVKLThmcUJUXzlyb1ZWREVFXzQ5dmNDQVRNVGxYQnAzcDQ4V3AzeUtEbmdOdHVKbWw4SUh5UDI5ZzFnMUhzMm1HLWgxT29scUoyN0U?oc=5"
-      ]
-    },
-    {
-      "title": "Is insurance the answer?",
-      "score": 21.25,
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "score": 22.03,
       "kinds": [
         "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Y1lGaDJrMmlkVUx4dlBzTFhuNzJyaFJzWndkdVo1a0xzVWkteFNjN0pfQlp2em01RHZRWWloRXctaWhMYl9HMFdESTZJUDBCSExNQlVsRVloN3dNeVE?oc=5",
-        "https://openai.com/index/is-insurance-the-answer"
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ob2dzQkt5SUxET3RSTWpTQ3o3MXZaVVd0RFl0NEY5dzdLVVVjTzhBaUVEWTBobWJUNjhtRm5mUG1zMGttc0ZvMGhDODRYSF9fa2F0cHFSNTVWUkYyRGVJYUI4WWpQVGZCRVRoZklKbnFBWmZxdVFGVmN3?oc=5",
+        "https://openai.com/business/customer-stories/meesho-code-review-codex"
+      ]
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "score": 24.23,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd193Zm5ERmxUYTFibkVSamZUOGZMT2hpbXVFTEJFWWJ5Z1JiQmNlcGtiMGpfcTJxRGs1V0FkUXpZa1hPT3lFelZCVU9HdEppM0ZDTDJQbjZoXzFYLU04NkFLTW4yR0ZEdkVqZkxFTzlLMDB0Si0yRWdoUmw1NV9LRVJ4czZFNmkzVHc?oc=5",
+        "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      ]
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "score": 24.3,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajNQMUV2VDlXNkxMMnhsMm5LQ3ZFSGxiRlNTeTlDQ2tpSE50Y1BoRGZDMzkzSUdzaG9XbHB1UWdXeURfeHVtMFhUMkF1bWZoTlhBZkk2VVpyalVMMVdYY2NGdGdaMGhoc3RUeE5BbkdtajRtNXVYNFZEZkpSMV9NOUVFV0RaYkd6aTZKaWMxTXkyYWhLUE43OUdDM2Q?oc=5",
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+      ]
+    },
+    {
+      "title": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation",
+      "score": 27.84,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTEQxSUlIR0h4V1hZS3dqZnd6QjJCVVY4akpNSlFVSGdXRmYxSWl5TTlqcHFiMEl6WGxtSTBfN3ZtNVp2c2VpTGJqaE80VlFNMmM3TlFubDRURE50QzhkOEl4WHBPSWJwbzZHNGk5X29ZYXB2RV9nMllRMm1Nenc4UmhkcHBDZFVLRVFkMklZdEN1NExLVUFnbHRUQ1ZleVNMbkIxZkFlejdWSmwxUEVfaV9jMnJxQThlNGpVYWVDazR1R2lxMGhHYzRFSjA1T194N0hsdy14RW9kLV8yTWUxbV9xQU85YkVrZE1jZXl3SmpJZUdyUl9CTtIB_gFBVV95cUxQNENKZG5QYlU1RmZ2WFY0clFkNHMtdnhBWnQ1cGJOQmRabVF6NTdsOUxCUll5QjVfZTNmdFVRSlowbG1wMjN4YVYxSHBQSWZaZlk4aXE2SVJtZmRGQ3FwQzBnZ0pMdlozZlZMTGNIamJoVWNCc2JEWWN2aF94ZExvWnM2QjVSLWFNTWRUNjNuTnpBdmltbV8zS0lWc1YxeE01Z3NvX3NlR2JQQUswalBKNGVCVXB2cHJVWk96Zlp5WldkLWNNdlZ5ZWFoVmpRWC0yOWtZVTVOemU4RTdNMDZINGMzaXAxWV9IY0tENXRZM2pqazJRcjlhMU9nRjl5Zw?oc=5"
+      ]
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "score": 26.18,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHVHd0R4M1NjckVCc1VLWFFvUV92M3FwOUVnbEttYkdkV2E2Rm0xYVRDWEtIaVBvZE5yYy1OSl9aTXdLQWFnRzdlYnVfS2hWUC16MGVFN0RGU2w4ZUxIa184aUFFSElGUmxyeXFNTWxLZEwyamx6Sk44MURVeG5DZTd6WnY0dnlscm9CNC1qcU5ucFVTT21PTW00dG1GVlZqRE5KM095OA?oc=5",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+      ]
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "score": 23.55,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVAxbW5PY29IajZMWWp5VS1GWG9qWmFmb2FfdFZqSzM4ekJuNGx0MG5URmxkNnVyQkNNaXpYZFFKYnFIbEFnaHZEMDJGYjc2YTcxWl85ZlRqdjBla3o5UE9CN0h3alM4enJISG9uLTF6dkZYdjBHMjhwdGRwbUEtQVF6UHJfUFZLMEZHa2NiSQ?oc=5",
+        "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+      ]
+    },
+    {
+      "title": "Motorola Signature 27 review",
+      "score": 29.71,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QSURqVHk3LUNfUnBFRk05dnFRbkNXeUxqZjNQcVZKOV9lWkVvT2diUC1rbzlpU1kwQ01KcjBuczVWWDNpQ1NrQ1ktYUVaNzRwVXRyek00UGtzMG14Q3VFb29RZGV4RUgyLUY0Y3c4bw?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QSURqVHk3LUNfUnBFRk05dnFRbkNXeUxqZjNQcVZKOV9lWkVvT2diUC1rbzlpU1kwQ01KcjBuczVWWDNpQ1NrQ1ktYUVaNzRwVXRyek00UGtzMG14Q3VFb29RZGV4RUgyLUY0Y3c4bw?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFFaWV6aFdkcnN6c291M2hFaTV3Y084SHVlM1NDUkhtYUZ5VXY5aUdtUWtSaDVYUmliMWxsUEpCa0JHY0VVZ2NxY1RHVnRQcy1tWnZjNExKLUd6bnpVNkhfcC03V3dOS0syeGRub2tyU05MRmJNMmNiX3F4aW1SOWtn?oc=5"
+      ]
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "score": 21.22,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5",
+        "https://openai.com/index/enterprise-ai-in-2027"
+      ]
+    },
+    {
+      "title": "New York Times expands AI content deal with Google amid copyright battles with AI firms",
+      "score": 21.52,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ3JsU3l4b3RHa21WLUV0RmhRRWtxYVROUjlRbVk2RDR6Q0FtbVFjaGIyeWJoMjJZRWViZWhmMHV2dzluLUh2Mnc5SGF3V015cnFBSVd1cGRxVXYyZ0pybS1mX1ozTzBMVXpLdGV1OHFydkdBb2twY0VwT3ItVTRTU0lDakM2YkRRR1l3NHlQaGNUeE1GVHdIMjM3MU1lWmN3cnh0NVloRFdoMnlpS1pMTTlXd09UQUVVQkgzdmdSUjhjUUpIb0lNbXN3Z3NFc1Ax0gHWAUFVX3lxTE5HTEd2Uks0M3Fva0d1TFNuOVF3ZTR2Q3hEYVZFSnRINGNpcjlSOFJodHd0RGhOdWw1OUs2N3I2S2c3eTdFMWxVY3lWV1BlTlVDZVJReC1Zc2JzV3AzZ0JqNnZlLWYtdEZIdHA4N1plT3o0RHNyamVsdjFlWE5MSG5FUHBmbmNWUTFZdlpzZGR6ajJ3WHVkMGktbW9LOEUwY1N4WlVVTWtQNXRxeDFHejc3Q1Y0OU83VlI5RmdkOXNFY25NNHdzcGVwVnVwWVRZUDlxT2IxLXc?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NWcGV4Sl8xLXhXb2Q1WVhHTU9HMHZLZ0FTWDRMWVpVcld6MEFSdjZ2dnZFbTdGdnZsWTJ0NlZxX3Z0amUxc25kLXU5XzBEMmdTcjNOZ1AxN21TMWdsNzBXWm5tNUxtMlZDVFlMVjJGZURPQUJCd3BpQXB0VjVtR2pmV2lVQ3EwMm5KbUNFSVB5RzlRbFphQ2daeUQwamRVY0kwRFVwVDFrVkxTaksw?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iYm53V0pmQ00wR1MxZS1HWUlpRTZ1cFhGMlhfMHVUYXdFMGN4dDBFOE5JWnFGdVhfMHhpejI4dm11STNCNVVXaEVISnUxNWlwMHRIaEdzNHpSejh0elZpYmZTOW9yQl9ZeWdLNHJOY1FQQURE?oc=5"
+      ]
+    },
+    {
+      "title": "The judgement bubble",
+      "score": 22.27,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yb3drMjQxcmF1eTZBZG5pc04ySkNhWllJamtnZmJpaWlfcGp4TXNRcDFVNmk2cGY1N2ZUSjBQSmtGamdOWDRhLUxxdXc1OVZZOUVFbi0wa3FiUQ?oc=5",
+        "https://openai.com/index/the-judgement-bubble"
+      ]
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "score": 22.26,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ?oc=5",
+        "https://openai.com/index/dynamic-weird-machine-programming"
+      ]
+    },
+    {
+      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "score": 21.76,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVlZa0tDZFBrOTJqX0FnaE42dTdPSGFCQWxuWnNvMjRPNm8xVXRvM3I0TlM3RTRYUVBVZXpFSGhzTS14ZUl2cy1QNzNDSk1EUXp2SUsxWUN0NjJDWmZiOVlMaUlVeWhyXzBXdXN5NnVtNlJ6Z3hJZU9BcVk4bW9CZ1A0NUk5TUxPQ1VYNFViNXFJdkFXSFHSAZsBQVVfeXFMTlFYU3BPbTFzNVE3aGZsLWlUY2Q3LUplMXpxMDE5SHd4aHM2MUktUzNHb3FNelZiRGE0WFhoTTRoMGRaRTN3SzMxcEhnTW9mZThielN6MGY4NGVsaHNKMmpGYlc0bXBnOE1uNkcwRXhrMG9qSTI4aHRab1NZWXBzUHdsMUJfaENLaC02NUM4Z2xGRTRtdG81Rmt6V1U?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNF9LUy0zNjlDNE9NaDM3SnBPRVBFZjk1cS0zcUZtT0Vsa3lRZHROZDhjaGhKUTd0eVowTEpoM1EwUTdKRUhvemE3TjlMNzQ1eVJyaFJQWlY3NTVBUENhcFVUc1NTRVB0RVNDd1lReGNFem8xMjQ4dlRBUklMUHdXNlVkRVl1Z2UtMWhEN3REaXRmVV8tS2F3QnJJYVBrR0ZxQWVpZ0wtNFppNXRNWE01cnlsTlg?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5"
       ]
     }
   ]

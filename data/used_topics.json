@@ -1,25 +1,5 @@
 [
   {
-    "title": "Topkiflare74/ai--manus2.0: AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
-    "category": "AI Tools You Should Know",
-    "date": "2026-11-15"
-  },
-  {
-    "title": "Why India’s indigenous AI models need better data for regional languages",
-    "category": "Future of Technology",
-    "date": "2026-11-15"
-  },
-  {
-    "title": "AI may deepen pricing pressure on Indian IT services before new demand offsets it: Report",
-    "category": "Trending Technology",
-    "date": "2026-11-15"
-  },
-  {
-    "title": "Space data centers could leave more satellites than stars in the night sky, a Columbia-led report warns",
-    "category": "Future of Technology",
-    "date": "2026-11-15"
-  },
-  {
     "title": "India's Bharat Semi raises $24M seed to build AI image sensors",
     "category": "Trending Technology",
     "date": "2026-11-16"
@@ -578,5 +558,10 @@
     "title": "Even AI agents get distracted by video games, study finds",
     "category": "AI Experiments",
     "date": "2026-12-15"
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "category": "Build With AI",
+    "date": "2026-12-16"
   }
 ]
