@@ -1,24 +1,35 @@
 {
-  "job_id": "2026-12-17-morning-0251",
-  "chosen": "Weekly scheduled AI scans for repositories",
-  "reason": "GitHub's official update enables developers to automate weekly AI scans across repositories, offering a practical hands-free tool to keep codebases secure and optimized.",
+  "job_id": "2026-12-17-evening-1701",
+  "chosen": "GitHub Copilot is now generally available in Xcode",
+  "reason": "iOS developers can now natively use GitHub Copilot inside Xcode to automate coding workflows and boost productivity.",
   "candidates": [
     {
-      "title": "Weekly scheduled AI scans for repositories",
-      "score": 20.62,
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "score": 18.41,
       "kinds": [
-        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
-        "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
+        "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+      ]
+    },
+    {
+      "title": "Google launches Titanium cybersecurity AI model, says it uncovered over 100 zero-day vulnerabilities in 48 hours",
+      "score": 18.56,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTlcyQzBwV2gzbHJHOWJncFhOa29WTE9pd1F5UlctUDFZMTZqVkxCS2hmSDhHRGpwZW9LTDlsdlY4YWowNjdPeWpxbTFzdWgzZFpnMXl0M2VXbVNCbGhKbjQwajYyUlpTVVA1YTctckVDcWRYNzRKQjljT0tZZEVrNFRqT0VyLXdocUE1SzZxUkJncTVRVC1Dd2tRd0wwWVBLaG1vMzlXcE0zM1RqeVlCUmxNc1ZKZHM4WVBuSnNjU3Fua3Y1a2IycERydzE3TVdGRjNPLWVJVzc0cF9HT2tpSks1ajItMHRmYndoVjFRd03SAfYBQVVfeXFMUFB0aUUwMVZxVXNkVTl4blBGYWg1ODZHek84UzY4b05zM1lQelV1Z2g0TXFZYzkxLXd1MXA1M0xObmwtdUFxX05vUDhlc1FpT09fY25DTGZNQURYRDlnZkdXQXNrQ2NBYk1mbjZraGFYcldBZ2VRWTFDLWdKSm9BMW9Wc0lqeC1sX1ROUENmNkUtUjF1OXN3RDE4M0JNa1dhMGVGMWZVMzV4STdLVDJ3RFZ4LVdhN2xKVV9Gb3pNRjUyRjByUjNOWWMybTg0ZV9EZkE5UjZfNTZTQXhZVFFEaDVBVUw2U0ZCc1ZuNV95Z1J4aWQxUk1B?oc=5",
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVlVTVGNWeThyVGVWUFJVX0dpWF94VjhfeVJZVFVBX2JEa25Za2RiOWo4NVRkbW1IVGtBRExNR2djUTB3dTNoU2lOU2VfOHBFT3g4eWdEX29YQjVGOEIzX1RTMDk4THJRV1UzeHBLc0tXR2w0OEFUQkhXQms2bWE4NTJWR3BqSTF5VHpRbzZpZTR4Q1cwWjBHbm81Y3RrNlpFcGgyOG1pY0dvYVJqd1lUeEUwQmQzX2s2MXB1Uld0QXRCYURpMXdGN1hBaVNrVy1hRWswSDRBZjZ3WmF1NThXekVEb2FNM3M3Q2hHdHJWZnp3bVBGX2laN9IB_gFBVV95cUxON1pFQlFWdVVPWldudUdKRENMOEh0UmJWbjZic0dxLVJjcDI4ZU40RkhzRzdrNHpkaXZGVzVlUVo5M0VCY3F6YTV4MXZ3em15Mmd2YzRiNE9GZWVfc2lxdlRXbHBQQV9WUU9tMmJxVVpMOGpzY0JkemdBT0J6WHJNaC1yNVhCZ3lVMmcxTkl6Nk5tOGhJaXJjdWt3YnhRWEFGWFIzSUdEOXNkNDhKMmhxcVl5NE11elN6UHQ3eGh3MU1MLW00Zll6eHktbHlnSDY0QkxWTldqanBjVjF3bV8yRDJ3TlFQQXo1ZUtKUHVGSmJyc3Y4STZESEJ0OWNGZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
       ]
     },
     {
       "title": "Assign code scanning alerts to agentic autofix via REST API",
-      "score": 22.59,
+      "score": 19.04,
       "kinds": [
         "backlog",
         "official"
@@ -30,136 +41,113 @@
       ]
     },
     {
-      "title": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
-      "score": 21.1,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3YwZFJ4ZWtRdHB0NlJXb1N5QUc1Q0hZR2ZZcUJwcFhaZmUwTmRwejNldGhVVG96RlZnaXFnYVFWR1ZkdUtqZVRlZm9idGFFbnp1c2JLcGo2YXA1dnhYQmtCUFdpZkdHbW9HRHBsUUVfdVpKZlJneGplWW1Rc19rSHBGYWpwaFhFWV95eEphMHpTTTZhSy1xbENzQl81Q0hOMXVZRg?oc=5"
-      ]
-    },
-    {
-      "title": "GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups",
-      "score": 22.41,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXRFOW5uSnBiTkZXa0hHUkNGU3NxcWhaS05KTTZpaGEwLVJSMGNfWllja1dPa0QyWmZtUXpYYVhWSVU5emtfTEF3LWRDNzlBOHVTcjdONHFOM3VGazJwQVR0TWtjTjNjQnZQMmF0QnozZDhFVEhLcmJNaUQzU1dyYUt2bDNjZksyS0JpVk5sME9XMkVpdjFveWg4QTNYbnRuT2lWakVzb09jRk0tNmtvZ1ZKcncxN1Nkcl9EV2VmZkVvODlkRmh2dzFaNkdBMFRueWVKRXkzZ0xIRUhBSEFXZnprRdIB6AFBVV95cUxPN0xVekV2VmpkbGVCZ3FqMW9NcGdqVm5CVkJTVUtnV1NEaGhZenFONlJEV1BuenNlTnM3TG5tZjBrZjZMUXhSZDNEQ3BqZDdabEQ1aGM3bTZPTWVZcFZBVDVQS0gyd3htU2xtYmZVTUFjMGpKM2dUQkl1RjlaSC12bld5RFNVOTg5YzEtc3ltUzBGNGVfOUZfWU9fNGZkVDRMcW0xTldxUTdrUm94ODNXQ0U4dXVoUkg3TzlIZ1NBamN1N1FTV0tYdHBvSndqRnUteEJDeWV3dGtEMndNbmlwMGNXREVEeGNI?oc=5",
-        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaHN0TzRtQTctNllCanZScVhadklZWkxMLVUxNmowMm1MSFpoS3BhTGtubmhaYTU5YnBiZFBaeGRhRm1oSDFSbi01Q3Jsc3djOEZBNEFmeUVOZjJ1NGhVM3ZjRXBPVHBnNjJjTzR5cDdCbTRYUW0xY0VxOW1QNHQwTFdlM3BvRHd0bUpkaERBQkljT0NDNUZPc2FqSlU4cTF5WG13YXh5YzUta254N2M0cVBScXpjT212TlhnM18tTHh5ZnNDUW5CSnhkODZsUGtYRXhLRDhSV1NZVEQ1MGxVVndaMC1CcjRiSGc1NVNPazVXYXBoZmg0TGZIUV8?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEx0Y3dieUVvREh2NzVhUE5iVE9rSkN6cEVaQlR5X1oyampOU3g2SWJGekpJd1lDQTlfS2RLVzFvbVEzaXJYZkVoWUY4T1dzdUlLOHNpM1VubmtLSWk3T0lSSkYta3A3TjlHVnBHbVJfaERvakJGYzFtQk0yVjYtSUNBWjRvZ2doa3dFNEF3cjZfbUNDYTVrVXc2VHJ5WFY4R0FB?oc=5"
-      ]
-    },
-    {
-      "title": "LG Bows 116-Inch Quad Color Micro RGB AI TV Ahead of CES",
-      "score": 19.92,
+      "title": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation",
+      "score": 19.5,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWc3bnBCdXRXSWg2U0pCSnJWZjh3Rk1tZTI2ZFRBc0l2N3FibzNNNGNta01tdXM2anJ2OHBqc1QtQUN3Q3FnN1UyQi05N2p3XzZnVWZXTVpHOUNHMThWQTVmMEZVcHJTTTAtWUJETGppbER5WXRrTHNzcldPWENpU0JZbmtJazBzLS10cWp1cHBsQjlXdklyMHln?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWc3bnBCdXRXSWg2U0pCSnJWZjh3Rk1tZTI2ZFRBc0l2N3FibzNNNGNta01tdXM2anJ2OHBqc1QtQUN3Q3FnN1UyQi05N2p3XzZnVWZXTVpHOUNHMThWQTVmMEZVcHJTTTAtWUJETGppbER5WXRrTHNzcldPWENpU0JZbmtJazBzLS10cWp1cHBsQjlXdklyMHln?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWc3bnBCdXRXSWg2U0pCSnJWZjh3Rk1tZTI2ZFRBc0l2N3FibzNNNGNta01tdXM2anJ2OHBqc1QtQUN3Q3FnN1UyQi05N2p3XzZnVWZXTVpHOUNHMThWQTVmMEZVcHJTTTAtWUJETGppbER5WXRrTHNzcldPWENpU0JZbmtJazBzLS10cWp1cHBsQjlXdklyMHln?oc=5"
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3?oc=5"
       ]
     },
     {
-      "title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
-      "score": 21.53,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWJhS2ZFbjh4NHhDRHRDbWp2ME1jQ1Qtd3pkYUJWc1ZRaWJnd09JdTNVbmE0ZlZRT0dyaWhReUVtVUdNa2VMQ2lCY0FGcjhmUnRTRWZCeXdMdTZkeVR5VEh3bFR1UzlDZkhPeDFOV3pWdlJCQ3dtTU5xeGFZZlBxZ3J3Y05QZGJ3ZDlFMTB4NkY4NGgzaFlZT0MxbUdMemJLcTdoWFdmcGk?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWJhS2ZFbjh4NHhDRHRDbWp2ME1jQ1Qtd3pkYUJWc1ZRaWJnd09JdTNVbmE0ZlZRT0dyaWhReUVtVUdNa2VMQ2lCY0FGcjhmUnRTRWZCeXdMdTZkeVR5VEh3bFR1UzlDZkhPeDFOV3pWdlJCQ3dtTU5xeGFZZlBxZ3J3Y05QZGJ3ZDlFMTB4NkY4NGgzaFlZT0MxbUdMemJLcTdoWFdmcGk?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWJhS2ZFbjh4NHhDRHRDbWp2ME1jQ1Qtd3pkYUJWc1ZRaWJnd09JdTNVbmE0ZlZRT0dyaWhReUVtVUdNa2VMQ2lCY0FGcjhmUnRTRWZCeXdMdTZkeVR5VEh3bFR1UzlDZkhPeDFOV3pWdlJCQ3dtTU5xeGFZZlBxZ3J3Y05QZGJ3ZDlFMTB4NkY4NGgzaFlZT0MxbUdMemJLcTdoWFdmcGk?oc=5"
-      ]
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "score": 22.08,
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "score": 22.12,
       "kinds": [
         "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvQzNNb2JWZk1JZ21JaDJPTlFyRW8tN29yZmpDcHpJdFlXSEhDTi1tcWRZd2YxWUg3dkR6STVyZjM3Si1vdVZnd21hREpLVDl5bHoxM19FRTlwa1NETHY2czhBbkk3S1NjWTdmbEYzVXlCaWp5?oc=5",
-        "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PNi13ZkJtei1PUGJRSXdpeWhFZmlTUWFGcU5yMVY5V1R6NjRGQWNzZmhrNUgzeFJKcF9hWjE3ZUFTNGl2RTI1THQtdHlQajJybGJINjlySklHWWFUVEduYXFkR3J5ZThvM0J5LU9yVQ?oc=5",
+        "https://openai.com/business/customer-stories/perfectted"
       ]
     },
     {
-      "title": "Chargze Raises Pre-Seed Funding Round to Accelerate EV Charging Expansion Across India",
-      "score": 19.99,
+      "title": "India Builds Own Military AI For Army, Keeps Foreign Tech Out. Here’s Why That Matters",
+      "score": 19.7,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN3JVaE51TjhraXh0OVlycTN3QUpYSkw5OU93OGU4YzBkQkFsblNzanFZRmRUaUhQUGVMSFV0SmZrRmpGNDVWS0RheV9jUloyeUxYTFphejhDSWVhM2ZjN05SN2dpNGo0TWlkYWV4S0M0b1E3cFFyNGlyWkRBa29RQVVmQ2JlbTVmTmZrV0tPcUZ5YXdRNXlTeGdkcDlCZmQ5ajFQaHRkMGJPRmpycF9oSGs2NTRPVzZzTUhOR2EtSU9fdWhlOGNmWVlJUTdmdw?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcW9HSVExWGUyYXhSTnZwT0VEUVN1dDBMTUFMQjJwOTJkSXU0ZFFZNzBqUWdJT2g0cGRXbGpXcnZCcGJTVjhrUkZnSVR6WENGZkNkRENqdEZCYmtlTzZYNE53bEZiTms5MHdJdXkxcHNoU3hLM1g2VTQxMlZaQ0JNcTB5bUVXYldGM0NhU0VsSlFFQjhLTi1sZlBsdnpyOVdPeS1aTEVRSGRGMkFhak81SlllSXM5QQ?oc=5",
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOTdaWlo5M25lWDQ1U2NqT1lJdlc5WTNpdkpUNXRtUGk2dnZlQ3IxTGVROGh4VmhuS1VZZHNIb0pKR3BidGlKaVRhVW5BY0dlc3R4REttVkFEckFOdW1POURVSGhodVYxRkxMazJhZlNQS3VyTG5uWW1IUGctTmlFejN0cGNVemtzWDFOWVc5SlI4Q2R2cENKMS00dEtTQlprSlJaR1RqWWJRN01ZNW45bmtB0gG3AUFVX3lxTE1VSVBTZk8zNEpBeWJDdGNpZktFaDVsUlZockRtTTMwdlo2eHR1dGhtWEFseTR3eGVpVEpmYnhPQllMSU1ES1E2am1GcGN2dldGTElEVnA3MVhhM1FsNXh5cHhJbFhnbmg4N2ItczlsQm9Wcm1CeWNlWjFiZGh6eUQ1ck80M0FkUXFyVFlaY1hudHFHclRPZjVLNThsZmVIaVNubGNpek5BTkg2dm5GTUQyR215UVo0aw?oc=5"
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWklCM2FDV1FvQ1hvWlZwOUlhanBaTWM2eE5kTGFlNkpZYXNQa3ctOEQ3cUNlbndHeWlhZU1wbU84a0RGWGljMWtvT3dGbGtDOC1PdUlyY196VU5aWGVvcXYyYzZudTJJNmFYM0ZiQkNvX3pCZGpYTDBIQzRvUDBsQXIyM2J1ZTd5dXFDa0RETWxhMlRxb1VaV1pqMnRQdm1yT3l3Wng2dTJJdGY2S3Z1cklPamdZaU13ekxKek1zdmNBZHl3?oc=5",
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYm9RVHFKTnNRUmlCb21Kc1lEVzZoa3g3SFRoUHlUZjhzQVZodlJRSXRkQzFYaE9idGpHOXNZSXB1SU5zekNacDU0VjNFRGRSVkRNOVNRdmczVTBEZDNEb0hpYktCcjJYcFJwbFFaTG9DUm82dDdNc2o1YWstMkVkQjlqN013UFFReHBYQzN0aVBIeWlobVlBM0JCOGo4dW5XNzA4d1M3SFU2MkZpZDJiaDZZLW8xX1lTNlhSWFlxY0gweEllVFBoX08yVm01Vm1FMTJoRmxHOEUzSUVZNTg1WGxCNGlFSGdtUnAxalJ30gHzAUFVX3lxTE1WSGx4OE9GYjFFVkFyT3l2Xy11MmhLblFCR3FvYk9NZXdVYlZwczg4SkEzaVZ5VkpPelMzLWRUU1BuaFlHb0xTMlY0NUVKUkV5bEFNQjZIX09ZLWF1MUM1a0E4V0hDSDU5X2doTVNvdDJ1bnJVV0NoY2dsVVoxZERhWVpJcHo1X2t5dmxac3IxLXZWYm1iZUR2VTRrZlZ1enA2VWszbmh3b0F2amRacDZQcng5dkZYd0NyYlpUZmEtNFdCZzhZSl8ySEZjbEh4ZUgtX1NXY2xjTVU5RUwtTFVfSlVCWmpvNW9kOFNzTTM2QkEzNA?oc=5"
       ]
     },
     {
-      "title": "New IP ranges for GitHub Enterprise Importer",
-      "score": 19.71,
+      "title": "Music labels seek to overturn OpenAI's landmark court win in India",
+      "score": 19.48,
       "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOW9jV2pkaHFyNE5ueXJYXzluUnVJOHpLWm1PX25hRHM3N1pQU21rX3RoUlFnZXF1VHAzdlRwQUhpem5KMlA0aE1BVmlqNEI2TzJFVExnLXBMV2xQY1cydjN5Zm1PSUxwb2prbHdUdlc1aVpROEpqMGJRUkwyelAzZ0FDd3ZwWTBnc0JnNG5JY2tjWEJhTDYzWllWcnBuUm5WcWNyYlRTaF81TC1EYTVTRFFnZUhCNjZENkN5c1BGR0dIMzJLd29jYlM2ZFpLTUgzZWc?oc=5"
+      ]
+    },
+    {
+      "title": "Your bank has new rules, no SMS alerts for UPI payments under Rs 500 anymore",
+      "score": 19.54,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPODYzSC14Zm1jc1dDRGZ3N3MwMlhFczVJYXpITHFrcXAwVFUtSTBVY2pRUVJ6dUpSbjFheXRhYzdDbnlRdHlyRVo0UV9leGdtaTAzeHF5aElYd0s2N1R0eVQ4SHpmbHFzR1hzUzl5bnBrU2xxMzVuX0oxZjdwWGRwZF9yVFB3aUlRSGRhbGhVOHRjQVlYSXRSelFGQUV5amd6dDAyUXNGbjMteXcyS0tnYi0yWmFDUjhnWWFDRVNlSU40VGt1U1FsQU5OajBMODJ2ZTg0d0hMQzNzdE9pelhn0gHfAUFVX3lxTE84NjNILXhmbWNzV0NEZnc3czAyWEVzNUlhekhMcWtxcDBUVS1JMFVjalFRUnp1SlJuMWF5dGFjN0NueVF0eXJFWjRRX2V4Z21pMDN4cXloSVh3SzY3VHR5VDhIemZscXNHWHNTOXlucGtTbHEzNW5fSjFmN3BYZHBkX3JUUHdpSVFIZGFsaFU4dGNBWVhJdFJ6UUZBRXlqZ3p0MDJRc0ZuMy15dzJLS2diLTJaYUNSOGdZYUNFU2VJTjRUa3VTUWxBTk5qMEw4MnZlODR3SExDM3N0T2l6WGc?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDZTVjFIRTZyU194VGJYRXB3RE05blFsdFYzU2F2Nk8xNWNKRmE3djh4bFo4UUtUSy1jQlFhdTRNZnNMaTZjVEw5bHdPRWZfRWw4cmN5a0ZRYWt6N0R0MXRZcEdNeDBjcjZlVHFBOXh4dGljaDZTZWpndVJ5dmlxaTY2Rkt6Q2M1TjhrM0k5ZDZBMEtvLVoxQmNnMzJVUi1rUHhMbC1XRndWMkxpRzYzYjk1SVFFeExqdVHSAb8BQVVfeXFMTmdDTS1KeldDaUpOT0o2X3l6d1hmWnVfNkdhcDFSd2xSZktWYTlrYTl2TFhtZkV6WVJfYl94MVNDQkItbmdIV2FTbnJvR19iR1hnekJZNVJmYS1nR0VLSmk2a0J6YVhDWmVqSzMzY0RlN1p6aVNMNXlYQk1LTjRnMTNNdHRZMFdBRGlCVkdwNWkyNWJkRlM4a3M3dVNyQUdnUDVORXhDUWhBS3dTZ2lVNnI4Zlg0eGNvOWJVZFUySW8?oc=5"
+      ]
+    },
+    {
+      "title": "UPI-based digital gold purchases double to cross Rs 31,000 crore in Jan-Nov",
+      "score": 18.82,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSHBXV3BudEVDai1Jc1hzeENGWklLZy1RRlZ5bWRqNW83cVVkaTNEVFpLWFJjRzNLdHFUNkp4UTYwN295V1QzbHJEMll2UUdxMk5NTlZKRHQ3T3FOQVpjc0xQa3owa1g4ZHZQN0dkREZBSVpiQWV1WnVYVWN0aGVYc2gyM203YTc0Z0dTWmJ2c0E5aTRabWsyQnpXMks0Z0RXdmVDbDFKSXBtYmw3SVNrVmpwLWRYQURCeGxVQjhrRTVCQjJMMUpwU2M1azB4SEtD0gHWAUFVX3lxTFB3bnE2WTlwOFFkdWY1cFlzYWZod1BwbTE4TW9TWTBGTGRyczA3X3Buc3RwdzJ1dnVnZzhNV2J4XzhJa0dYNjdadXVEREJkS0psclFMb1NjTDczVnZDWDM3UDgwajUtbnBzellGamlldVJ2RHVETkZEY1IzbVZsMmZkdXhnTDFTZ0lod25UQUhPd0NXcGFiWEtxUjJ5TUMzTVpMUUhObmtsS1dGaEwyU2dXOUZkVzNYX1d1RFhnUzRKLUFiLU1Mcy0wcWJQTnljY1o0ZkFhZEE?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUElVcGFkdWxTTjkwbENKbllzd1FTZGN4UldxQVl1aWVpTk1kemRNc2VaTElXTERoaXJFdDJ0bkZyd1F5NXgwOHRrbjQ2SHRyYVhLNVJWd2JDNEo2SmZnaUhjWGtWN0U1R0VJUGtuQ3ZBd3l5eDVzOGZiN0lLSkVNdXZuRkp6bW16eU9DSTNyTHZFMnFXc1VqcnhMM09GN1NjOU1tTA?oc=5"
+      ]
+    },
+    {
+      "title": "PhonePe retains lead with 11.1 Bn UPI transactions in Nov; G-Pay records 7.76 Bn",
+      "score": 17.97,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTl5R2dmeGRuczdSbVgwUFpfcHFyLVlrcG5LNElZRjdlSDVTLTlNQ21senNBdExpSVc4cnFGam40X1F3WXBfa2VVeXB4TTd4TGQ1eUZKZkxYb0pMUnNOTEpLWUVHTVpJQ0s4MUdONU1rUUpqUTc2QUxDT21RQm9oUXFkUU5zbkdQWEg0TXBkQ0lyeEc1SUk4WXNKZGxvSnA1Ym9Gc1ZwN281UmE0b09fQmFB0gGyAUFVX3lxTE01OXlHZ2Z4ZG5zN1JtWDBQWl9wcXItWWtwbks0SVlGN2VINVMtOU1DbWx6c0F0TGlJVzhycUZqbjRfUXdZcF9rZVV5cHhNN3hMZDV5RkpmTFhvSkxSc05MSktZRUdNWklDSzgxR041TWtRSmpRNzZBTENPbVFCb2hRcWRRTnNuR1BYSDRNcGRDSXJ4RzVJSThZc0pkbG9KcDVib0ZzVnA3bzVSYTRvT19CYUE?oc=5"
+      ]
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "score": 19.0,
+      "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/"
+        "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvQzNNb2JWZk1JZ21JaDJPTlFyRW8tN29yZmpDcHpJdFlXSEhDTi1tcWRZd2YxWUg3dkR6STVyZjM3Si1vdVZnd21hREpLVDl5bHoxM19FRTlwa1NETHY2czhBbkk3S1NjWTdmbEYzVXlCaWp5?oc=5"
       ]
     },
     {
-      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-      "score": 35.13,
-      "kinds": [
-        "backlog",
-        "community",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21HRFRaOUFoT1ZmWU42MGRWT25kQkc4LXlQWlRiNDJGbzRBX1pLZktBWC1iWlphOHJTdkV5Z1d5X3dEN0o2REt4SmZ2Y3BMSUFBU0pJXzdMMUxyY25MS3hNWmFfdGJVRTRMRjA2by1zVkFGTDFLd2NHWXJVc2RldkRfcnZmNV94UGNOb0hfc2xTaEdiRzMzME1tWlBiVlJkUjVXWVplcFVZZGpzTklpbk55cWlNWnd1YmpnNQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWowZDEyLXlpcDJHUXhLdmFNUTViVUlxdmlodlBoR21ETTNmc0k5ZmVlRVVNY2E4M2hqMVpEcFpLU3NHbzdhR0luRDQ5V2JjaFhELUFvT19YTDZGQmM1N1g3WU9NbFZZNTdfa0xIWnA0Nmd5amlzd0ltdW1BdTFHbVNrcFF3Uzg4VzBJUzkwVHNKV1FmM2lRNFB3?oc=5"
-      ]
-    },
-    {
-      "title": "2 Indians Caught With $200 Million Worth Of Stolen Nvidia Chips In US",
-      "score": 27.58,
+      "title": "Two Indians arrested with Nvidia chips worth over $200 million in stolen trucks",
+      "score": 21.85,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUJOb2lsS1hfQzBMWnR3NTlrRFF4U25vTWlmSG53LXlQeWMtb0NmZnVFNjd5SURRNWdSY1ZIeVRNVEd6VEFjMDNMNDFkbE1wbXFoN2xIQmU5Zy00T2FFNWFPMFVKSmR3UGh4WXFzOTV5MmJPVmEwektJWHN6M0RpTXR1eXZjWTNDMmk3bUNWUDdfQzZBUmYtQ0VrN1RScFpIdC1MYdIBrAFBVV95cUxQYm9DUHk2VDRzVXhvbW5UanpsTjhFUDc0Q0ZBR0twV1ktRGxfVUY3VUEyX0VhTjdNN2JWbkUxdWkwV1hsVTR2TTUxUW95UzFjeFFpRllWWkVYZmV6aUJkOUEwSko2Qzk2Rklfdl82NlVlbzlleF9FaFpCNW9kb2oxbHJiRXZZUGlidFJOQlB2ekk2d1o2RUcyRVY5X1pKUUM4YXNUallGdUpRSTE5?oc=5",
         "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnU2STd0d1cwY0t6TGpEMGw0TXM4ZTNZbGhwdXdtSXRuZFNYbVR5aU92YjAzX1JpSE1FbkktNzNLTGotQkkwRUs5NVdQY2cwRlZQcnRNdVIxX211WWkxd0UxcFdLblNSUHNfRldhUkpyR0NsUmFjeVdGc0RVUHk3TVd5elF0S1FsWUh3SUhMQmVuNWdfVFJLN0I3V180RHZUUGkzVmdVUm9CRm4taFFkZG1qRUJrcE13Z1FmaUFrdF8yMUdneEs5SC1uQzZ3SVlmV1A2QjZMc1JVd9IB4AFBVV95cUxPN3NHYUlyOUZTZERzZk0zWGtDVE9ZVExJTG9uSzkzVWJWRnc2d1dEUHRFQURrLTYwb3ZiYUFGSHMzc1F1UlY3R2JpVzJGcXBxTjdGZmZJRW9vb1J3RDRrOEFXMUU4RlctNE5BVlhVRHlmd1M0Q2VYQVlSdnJrVWZCU3BjQl9icFFSOVlTUjFPLWRCOC1MQlZtNWdCYXEyV0w0YVY4SVFrdWZxdnJHZnMzSnNhT2htUEZ2QjlQOURPbEozT1RDUUowV2EzRkdkMV9kZU10VGdWQnh6bFYycjZUSg?oc=5",
-        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWTQzNmpMNDNmX0FsU3RVRjFDOUpNMTZMcFVqU1BkNmRGdDBtM19PdEVaSnhrQmlqeHoyQTVnRnltRWVrTmxPeXJNSjV6TTRXenlBb0Y4MVFrSnFESDdFNE5keTVyT2Jqa1RIcWc1S0FscU51Vy02cE9KZlNZU1pYanZNVFlJTnRnOVlQaHFoWXN2bmtCc1R5MS1oTmpadktFVTNxUXl5Sk80d3cyMmljeVgxN2NtckZGTTc2VnlfUjF0MzBsdVVWeUw2Q1BhTDE4WFNxakhod0hTMWl2akU3UzB3c3pKM3lXdG5aNFVxWW1xWGpwd24w?oc=5"
-      ]
-    },
-    {
-      "title": "Xiaomi 18T Gets BIS Certification, May Launch In India Soon: Report",
-      "score": 19.33,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlNEa2JacFBDQTd1WDB6ZmJpYUZOQ1hWS2h5alRfSE5WdGVaOVNfcHpJSi1laUxoakFkd0dDVUhQaE0xcUtDRDdNSUQySm92dlVzVzg3VENIY0kzWlpTYmE3eXh0OWR2Z1pUY3lxUi1ObExrS283cGtOOG9qRFNteEgwVEtoc2NZQksweWZuTEhzendObzlXeFFpS29zSUtWMkw0SnBFUlU4OWxoTzR4bU5R?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2xpTTNkRFlaYmNYLWpwU3JTOTUwYTc1WnE2VmpnYVZZQ2lqdXdzY29EWlBqbWRXOFVidDA3MXZqNFhwRVhwek41VHpNTldvNUJRUHpfSDhaeFdvcWp4dUdRbVRGYzlKM0NrUUdBWlpBSG94UlBqZlNRREliUXBQdDIzcWhNSk9xV3p3Mi1fNEVwQW9mQ1k4Zm1DNA?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLW9BOGVzcUVubDB0aFVjWVZvRzZWRV93RTNJRmhrajR1UGlmMjdlTDdJV28wZ0Y5SU5kVHB4ajFkSWhlendzeFhJeWdQdnZyWnZaSjZZNzFUODNqS2tqeTM0eTEwNTZxRVZmN0M3T3lPYnZYa1U2a2lDVWg2TmZ4RjBQblVXeThnN0syUldEa1VScVk?oc=5"
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVFlNNVB2WGhQZU1Gd1lIbHE2UnRPajNzc01YQ01DQjRZdTlBTWQ2LUNsTkVvV1EwVjdVSVo5MmFPX3hCeGRzUHdselp4T3J6aFo3SFlKTTlWUUdRSndUbzhtLXEwUnJZSy1Bb1JJUjItSlpjRUYxOXF1amVhSVB1UVRfcS1sRWpOTEliMmZKMmQwU0Rqb0NjeHpPWHBWcmxsUXo3YzkxakZjYjREU1ZwenlUNG9MNjR5cXdJZ2RIQ3JJVENSYlM2OGFiRG5DU0lBRHVsOTQ4dzNpVXpYa0NkWlhhUklQZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWTQzNmpMNDNmX0FsU3RVRjFDOUpNMTZMcFVqU1BkNmRGdDBtM19PdEVaSnhrQmlqeHoyQTVnRnltRWVrTmxPeXJNSjV6TTRXenlBb0Y4MVFrSnFESDdFNE5keTVyT2Jqa1RIcWc1S0FscU51Vy02cE9KZlNZU1pYanZNVFlJTnRnOVlQaHFoWXN2bmtCc1R5MS1oTmpadktFVTNxUXl5Sk80d3cyMmljeVgxN2NtckZGTTc2VnlfUjF0MzBsdVVWeUw2Q1BhTDE4WFNxakhod0hTMWl2akU3UzB3c3pKM3lXdG5aNFVxWW1xWGpwd24w0gH8AUFVX3lxTE1iOS0ybGJSVHlHdnktMzhLalh2aDZNelRSR1Azc2lGZVNoYjlHRklMUXU1NEVMam4yYUhlb0RPOHBiZm12V2tiaHlManlpQzRjdFh5eDdWeDk1dTl4SjdwendVY0VCWERxdl9ncjRRbkM3WmRMTlp6dUt2cnJTaF9kdTJiV1h2cFZQcHB4ZFB4Q3JLYW1tSHN4UnZLc3pBM2xzNmx2NC1jZG1oc3BmaElmVWF6NmdVcm10eTBMYjlkR25kNUhxa2dJRmJ2RjNPWm9JVHNWMUZlZnBSakJTWU1iTVZRZ0pfTzZ3Z1dUMFAwclR3WFI3X0F0QXJrTg?oc=5"
       ]
     }
   ]
