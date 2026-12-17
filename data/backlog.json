@@ -1,16 +1,5 @@
 [
   {
-    "title": "Google launches Titanium cybersecurity AI model, says it uncovered over 100 zero-day vulnerabilities in 48 hours",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTlcyQzBwV2gzbHJHOWJncFhOa29WTE9pd1F5UlctUDFZMTZqVkxCS2hmSDhHRGpwZW9LTDlsdlY4YWowNjdPeWpxbTFzdWgzZFpnMXl0M2VXbVNCbGhKbjQwajYyUlpTVVA1YTctckVDcWRYNzRKQjljT0tZZEVrNFRqT0VyLXdocUE1SzZxUkJncTVRVC1Dd2tRd0wwWVBLaG1vMzlXcE0zM1RqeVlCUmxNc1ZKZHM4WVBuSnNjU3Fua3Y1a2IycERydzE3TVdGRjNPLWVJVzc0cF9HT2tpSks1ajItMHRmYndoVjFRd03SAfYBQVVfeXFMUFB0aUUwMVZxVXNkVTl4blBGYWg1ODZHek84UzY4b05zM1lQelV1Z2g0TXFZYzkxLXd1MXA1M0xObmwtdUFxX05vUDhlc1FpT09fY25DTGZNQURYRDlnZkdXQXNrQ2NBYk1mbjZraGFYcldBZ2VRWTFDLWdKSm9BMW9Wc0lqeC1sX1ROUENmNkUtUjF1OXN3RDE4M0JNa1dhMGVGMWZVMzV4STdLVDJ3RFZ4LVdhN2xKVV9Gb3pNRjUyRjByUjNOWWMybTg0ZV9EZkE5UjZfNTZTQXhZVFFEaDVBVUw2U0ZCc1ZuNV95Z1J4aWQxUk1B?oc=5",
-    "source": "Storyboard18",
-    "kind": "news",
-    "summary": " Google launches Titanium cybersecurity AI model, says it uncovered over 100 zero-day vulnerabilities in 48 hours &nbsp;&nbsp; Storyboard18 ",
-    "country": "IN",
-    "published": "2026-12-17T05:46:02+00:00",
-    "engagement": 0,
-    "saved": "2026-12-17T11:39:33.482979+00:00"
-  },
-  {
     "title": "Assign code scanning alerts to agentic autofix via REST API",
     "link": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
     "source": "GitHub Changelog",
@@ -19,61 +8,72 @@
     "country": "GLOBAL",
     "published": "2026-12-16T19:42:21+00:00",
     "engagement": 0,
-    "saved": "2026-12-17T11:39:33.482979+00:00"
-  },
-  {
-    "title": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
-    "source": "News On AIR",
-    "kind": "news",
-    "summary": " India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation &nbsp;&nbsp; News On AIR ",
-    "country": "IN",
-    "published": "2026-12-17T09:32:10+00:00",
-    "engagement": 0,
-    "saved": "2026-12-17T11:39:33.482979+00:00"
+    "saved": "2026-12-17T12:47:50.086442+00:00"
   },
   {
     "title": "PerfectTed is making AI everyone’s advantage",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PNi13ZkJtei1PUGJRSXdpeWhFZmlTUWFGcU5yMVY5V1R6NjRGQWNzZmhrNUgzeFJKcF9hWjE3ZUFTNGl2RTI1THQtdHlQajJybGJINjlySklHWWFUVEduYXFkR3J5ZThvM0J5LU9yVQ?oc=5",
+    "link": "https://openai.com/business/customer-stories/perfectted",
     "source": "OpenAI",
-    "kind": "news",
-    "summary": " PerfectTed is making AI everyone’s advantage &nbsp;&nbsp; OpenAI ",
-    "country": "IN",
-    "published": "2026-12-16T19:18:39+00:00",
+    "kind": "official",
+    "summary": " Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand. ",
+    "country": "GLOBAL",
+    "published": "2026-12-17T00:00:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-17T11:39:33.482979+00:00"
-  },
-  {
-    "title": "India Builds Own Military AI For Army, Keeps Foreign Tech Out. Here’s Why That Matters",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWklCM2FDV1FvQ1hvWlZwOUlhanBaTWM2eE5kTGFlNkpZYXNQa3ctOEQ3cUNlbndHeWlhZU1wbU84a0RGWGljMWtvT3dGbGtDOC1PdUlyY196VU5aWGVvcXYyYzZudTJJNmFYM0ZiQkNvX3pCZGpYTDBIQzRvUDBsQXIyM2J1ZTd5dXFDa0RETWxhMlRxb1VaV1pqMnRQdm1yT3l3Wng2dTJJdGY2S3Z1cklPamdZaU13ekxKek1zdmNBZHl3?oc=5",
-    "source": "NDTV Profit",
-    "kind": "news",
-    "summary": " India Builds Own Military AI For Army, Keeps Foreign Tech Out. Here’s Why That Matters &nbsp;&nbsp; NDTV Profit ",
-    "country": "IN",
-    "published": "2026-12-17T10:20:15+00:00",
-    "engagement": 0,
-    "saved": "2026-12-17T11:39:33.482979+00:00"
+    "saved": "2026-12-17T12:47:50.086442+00:00"
   },
   {
     "title": "Music labels seek to overturn OpenAI's landmark court win in India",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
     "source": "Reuters",
-    "kind": "news",
+    "kind": "backlog",
     "summary": " Music labels seek to overturn OpenAI's landmark court win in India &nbsp;&nbsp; Reuters ",
     "country": "IN",
     "published": "2026-12-17T09:27:47+00:00",
     "engagement": 0,
-    "saved": "2026-12-17T11:39:33.482979+00:00"
+    "saved": "2026-12-17T12:47:50.086442+00:00"
   },
   {
-    "title": "Your bank has new rules, no SMS alerts for UPI payments under Rs 500 anymore",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPODYzSC14Zm1jc1dDRGZ3N3MwMlhFczVJYXpITHFrcXAwVFUtSTBVY2pRUVJ6dUpSbjFheXRhYzdDbnlRdHlyRVo0UV9leGdtaTAzeHF5aElYd0s2N1R0eVQ4SHpmbHFzR1hzUzl5bnBrU2xxMzVuX0oxZjdwWGRwZF9yVFB3aUlRSGRhbGhVOHRjQVlYSXRSelFGQUV5amd6dDAyUXNGbjMteXcyS0tnYi0yWmFDUjhnWWFDRVNlSU40VGt1U1FsQU5OajBMODJ2ZTg0d0hMQzNzdE9pelhn0gHfAUFVX3lxTE84NjNILXhmbWNzV0NEZnc3czAyWEVzNUlhekhMcWtxcDBUVS1JMFVjalFRUnp1SlJuMWF5dGFjN0NueVF0eXJFWjRRX2V4Z21pMDN4cXloSVh3SzY3VHR5VDhIemZscXNHWHNTOXlucGtTbHEzNW5fSjFmN3BYZHBkX3JUUHdpSVFIZGFsaFU4dGNBWVhJdFJ6UUZBRXlqZ3p0MDJRc0ZuMy15dzJLS2diLTJaYUNSOGdZYUNFU2VJTjRUa3VTUWxBTk5qMEw4MnZlODR3SExDM3N0T2l6WGc?oc=5",
-    "source": "India Today",
-    "kind": "news",
-    "summary": " Your bank has new rules, no SMS alerts for UPI payments under Rs 500 anymore &nbsp;&nbsp; India Today ",
+    "title": "India Builds Own Military AI For Army, Keeps Foreign Tech Out. Here’s Why That Matters",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWklCM2FDV1FvQ1hvWlZwOUlhanBaTWM2eE5kTGFlNkpZYXNQa3ctOEQ3cUNlbndHeWlhZU1wbU84a0RGWGljMWtvT3dGbGtDOC1PdUlyY196VU5aWGVvcXYyYzZudTJJNmFYM0ZiQkNvX3pCZGpYTDBIQzRvUDBsQXIyM2J1ZTd5dXFDa0RETWxhMlRxb1VaV1pqMnRQdm1yT3l3Wng2dTJJdGY2S3Z1cklPamdZaU13ekxKek1zdmNBZHl3?oc=5",
+    "source": "NDTV Profit",
+    "kind": "backlog",
+    "summary": " India Builds Own Military AI For Army, Keeps Foreign Tech Out. Here’s Why That Matters &nbsp;&nbsp; NDTV Profit ",
     "country": "IN",
-    "published": "2026-12-17T07:32:52+00:00",
+    "published": "2026-12-17T10:20:15+00:00",
     "engagement": 0,
-    "saved": "2026-12-17T11:39:33.482979+00:00"
+    "saved": "2026-12-17T12:47:50.086442+00:00"
+  },
+  {
+    "title": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
+    "source": "News On AIR",
+    "kind": "backlog",
+    "summary": " India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation &nbsp;&nbsp; News On AIR ",
+    "country": "IN",
+    "published": "2026-12-17T09:32:10+00:00",
+    "engagement": 0,
+    "saved": "2026-12-17T12:47:50.086442+00:00"
+  },
+  {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "OpenAI",
+    "kind": "official",
+    "summary": " Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews. ",
+    "country": "GLOBAL",
+    "published": "2026-12-16T00:00:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-17T12:47:50.086442+00:00"
+  },
+  {
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "source": "OpenAI",
+    "kind": "official",
+    "summary": " Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation. ",
+    "country": "GLOBAL",
+    "published": "2026-12-16T00:00:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-17T12:47:50.086442+00:00"
   }
 ]

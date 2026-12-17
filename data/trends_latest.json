@@ -1,35 +1,23 @@
 {
-  "job_id": "2026-12-17-evening-1701",
-  "chosen": "GitHub Copilot is now generally available in Xcode",
-  "reason": "iOS developers can now natively use GitHub Copilot inside Xcode to automate coding workflows and boost productivity.",
+  "job_id": "2026-12-17-evening-1801",
+  "chosen": "How Gemini 4 is helping scientists accelerate their research",
+  "reason": "It highlights how Google's latest AI advancements are directly driving real-world scientific breakthroughs beyond typical chatbot applications.",
   "candidates": [
     {
-      "title": "GitHub Copilot is now generally available in Xcode",
-      "score": 18.41,
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "score": 17.0,
       "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
-      ]
-    },
-    {
-      "title": "Google launches Titanium cybersecurity AI model, says it uncovered over 100 zero-day vulnerabilities in 48 hours",
-      "score": 18.56,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTlcyQzBwV2gzbHJHOWJncFhOa29WTE9pd1F5UlctUDFZMTZqVkxCS2hmSDhHRGpwZW9LTDlsdlY4YWowNjdPeWpxbTFzdWgzZFpnMXl0M2VXbVNCbGhKbjQwajYyUlpTVVA1YTctckVDcWRYNzRKQjljT0tZZEVrNFRqT0VyLXdocUE1SzZxUkJncTVRVC1Dd2tRd0wwWVBLaG1vMzlXcE0zM1RqeVlCUmxNc1ZKZHM4WVBuSnNjU3Fua3Y1a2IycERydzE3TVdGRjNPLWVJVzc0cF9HT2tpSks1ajItMHRmYndoVjFRd03SAfYBQVVfeXFMUFB0aUUwMVZxVXNkVTl4blBGYWg1ODZHek84UzY4b05zM1lQelV1Z2g0TXFZYzkxLXd1MXA1M0xObmwtdUFxX05vUDhlc1FpT09fY25DTGZNQURYRDlnZkdXQXNrQ2NBYk1mbjZraGFYcldBZ2VRWTFDLWdKSm9BMW9Wc0lqeC1sX1ROUENmNkUtUjF1OXN3RDE4M0JNa1dhMGVGMWZVMzV4STdLVDJ3RFZ4LVdhN2xKVV9Gb3pNRjUyRjByUjNOWWMybTg0ZV9EZkE5UjZfNTZTQXhZVFFEaDVBVUw2U0ZCc1ZuNV95Z1J4aWQxUk1B?oc=5",
-        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVlVTVGNWeThyVGVWUFJVX0dpWF94VjhfeVJZVFVBX2JEa25Za2RiOWo4NVRkbW1IVGtBRExNR2djUTB3dTNoU2lOU2VfOHBFT3g4eWdEX29YQjVGOEIzX1RTMDk4THJRV1UzeHBLc0tXR2w0OEFUQkhXQms2bWE4NTJWR3BqSTF5VHpRbzZpZTR4Q1cwWjBHbm81Y3RrNlpFcGgyOG1pY0dvYVJqd1lUeEUwQmQzX2s2MXB1Uld0QXRCYURpMXdGN1hBaVNrVy1hRWswSDRBZjZ3WmF1NThXekVEb2FNM3M3Q2hHdHJWZnp3bVBGX2laN9IB_gFBVV95cUxON1pFQlFWdVVPWldudUdKRENMOEh0UmJWbjZic0dxLVJjcDI4ZU40RkhzRzdrNHpkaXZGVzVlUVo5M0VCY3F6YTV4MXZ3em15Mmd2YzRiNE9GZWVfc2lxdlRXbHBQQV9WUU9tMmJxVVpMOGpzY0JkemdBT0J6WHJNaC1yNVhCZ3lVMmcxTkl6Nk5tOGhJaXJjdWt3YnhRWEFGWFIzSUdEOXNkNDhKMmhxcVl5NE11elN6UHQ3eGh3MU1MLW00Zll6eHktbHlnSDY0QkxWTldqanBjVjF3bV8yRDJ3TlFQQXo1ZUtKUHVGSmJyc3Y4STZESEJ0OWNGZw?oc=5",
-        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
       ]
     },
     {
       "title": "Assign code scanning alerts to agentic autofix via REST API",
-      "score": 19.04,
+      "score": 18.79,
       "kinds": [
         "backlog",
         "official"
@@ -41,113 +29,115 @@
       ]
     },
     {
-      "title": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation",
-      "score": 19.5,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3?oc=5"
-      ]
-    },
-    {
       "title": "PerfectTed is making AI everyone’s advantage",
-      "score": 22.12,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PNi13ZkJtei1PUGJRSXdpeWhFZmlTUWFGcU5yMVY5V1R6NjRGQWNzZmhrNUgzeFJKcF9hWjE3ZUFTNGl2RTI1THQtdHlQajJybGJINjlySklHWWFUVEduYXFkR3J5ZThvM0J5LU9yVQ?oc=5",
-        "https://openai.com/business/customer-stories/perfectted"
-      ]
-    },
-    {
-      "title": "India Builds Own Military AI For Army, Keeps Foreign Tech Out. Here’s Why That Matters",
-      "score": 19.7,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWklCM2FDV1FvQ1hvWlZwOUlhanBaTWM2eE5kTGFlNkpZYXNQa3ctOEQ3cUNlbndHeWlhZU1wbU84a0RGWGljMWtvT3dGbGtDOC1PdUlyY196VU5aWGVvcXYyYzZudTJJNmFYM0ZiQkNvX3pCZGpYTDBIQzRvUDBsQXIyM2J1ZTd5dXFDa0RETWxhMlRxb1VaV1pqMnRQdm1yT3l3Wng2dTJJdGY2S3Z1cklPamdZaU13ekxKek1zdmNBZHl3?oc=5",
-        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYm9RVHFKTnNRUmlCb21Kc1lEVzZoa3g3SFRoUHlUZjhzQVZodlJRSXRkQzFYaE9idGpHOXNZSXB1SU5zekNacDU0VjNFRGRSVkRNOVNRdmczVTBEZDNEb0hpYktCcjJYcFJwbFFaTG9DUm82dDdNc2o1YWstMkVkQjlqN013UFFReHBYQzN0aVBIeWlobVlBM0JCOGo4dW5XNzA4d1M3SFU2MkZpZDJiaDZZLW8xX1lTNlhSWFlxY0gweEllVFBoX08yVm01Vm1FMTJoRmxHOEUzSUVZNTg1WGxCNGlFSGdtUnAxalJ30gHzAUFVX3lxTE1WSGx4OE9GYjFFVkFyT3l2Xy11MmhLblFCR3FvYk9NZXdVYlZwczg4SkEzaVZ5VkpPelMzLWRUU1BuaFlHb0xTMlY0NUVKUkV5bEFNQjZIX09ZLWF1MUM1a0E4V0hDSDU5X2doTVNvdDJ1bnJVV0NoY2dsVVoxZERhWVpJcHo1X2t5dmxac3IxLXZWYm1iZUR2VTRrZlZ1enA2VWszbmh3b0F2amRacDZQcng5dkZYd0NyYlpUZmEtNFdCZzhZSl8ySEZjbEh4ZUgtX1NXY2xjTVU5RUwtTFVfSlVCWmpvNW9kOFNzTTM2QkEzNA?oc=5"
-      ]
-    },
-    {
-      "title": "Music labels seek to overturn OpenAI's landmark court win in India",
-      "score": 19.48,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOW9jV2pkaHFyNE5ueXJYXzluUnVJOHpLWm1PX25hRHM3N1pQU21rX3RoUlFnZXF1VHAzdlRwQUhpem5KMlA0aE1BVmlqNEI2TzJFVExnLXBMV2xQY1cydjN5Zm1PSUxwb2prbHdUdlc1aVpROEpqMGJRUkwyelAzZ0FDd3ZwWTBnc0JnNG5JY2tjWEJhTDYzWllWcnBuUm5WcWNyYlRTaF81TC1EYTVTRFFnZUhCNjZENkN5c1BGR0dIMzJLd29jYlM2ZFpLTUgzZWc?oc=5"
-      ]
-    },
-    {
-      "title": "Your bank has new rules, no SMS alerts for UPI payments under Rs 500 anymore",
-      "score": 19.54,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPODYzSC14Zm1jc1dDRGZ3N3MwMlhFczVJYXpITHFrcXAwVFUtSTBVY2pRUVJ6dUpSbjFheXRhYzdDbnlRdHlyRVo0UV9leGdtaTAzeHF5aElYd0s2N1R0eVQ4SHpmbHFzR1hzUzl5bnBrU2xxMzVuX0oxZjdwWGRwZF9yVFB3aUlRSGRhbGhVOHRjQVlYSXRSelFGQUV5amd6dDAyUXNGbjMteXcyS0tnYi0yWmFDUjhnWWFDRVNlSU40VGt1U1FsQU5OajBMODJ2ZTg0d0hMQzNzdE9pelhn0gHfAUFVX3lxTE84NjNILXhmbWNzV0NEZnc3czAyWEVzNUlhekhMcWtxcDBUVS1JMFVjalFRUnp1SlJuMWF5dGFjN0NueVF0eXJFWjRRX2V4Z21pMDN4cXloSVh3SzY3VHR5VDhIemZscXNHWHNTOXlucGtTbHEzNW5fSjFmN3BYZHBkX3JUUHdpSVFIZGFsaFU4dGNBWVhJdFJ6UUZBRXlqZ3p0MDJRc0ZuMy15dzJLS2diLTJaYUNSOGdZYUNFU2VJTjRUa3VTUWxBTk5qMEw4MnZlODR3SExDM3N0T2l6WGc?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDZTVjFIRTZyU194VGJYRXB3RE05blFsdFYzU2F2Nk8xNWNKRmE3djh4bFo4UUtUSy1jQlFhdTRNZnNMaTZjVEw5bHdPRWZfRWw4cmN5a0ZRYWt6N0R0MXRZcEdNeDBjcjZlVHFBOXh4dGljaDZTZWpndVJ5dmlxaTY2Rkt6Q2M1TjhrM0k5ZDZBMEtvLVoxQmNnMzJVUi1rUHhMbC1XRndWMkxpRzYzYjk1SVFFeExqdVHSAb8BQVVfeXFMTmdDTS1KeldDaUpOT0o2X3l6d1hmWnVfNkdhcDFSd2xSZktWYTlrYTl2TFhtZkV6WVJfYl94MVNDQkItbmdIV2FTbnJvR19iR1hnekJZNVJmYS1nR0VLSmk2a0J6YVhDWmVqSzMzY0RlN1p6aVNMNXlYQk1LTjRnMTNNdHRZMFdBRGlCVkdwNWkyNWJkRlM4a3M3dVNyQUdnUDVORXhDUWhBS3dTZ2lVNnI4Zlg0eGNvOWJVZFUySW8?oc=5"
-      ]
-    },
-    {
-      "title": "UPI-based digital gold purchases double to cross Rs 31,000 crore in Jan-Nov",
-      "score": 18.82,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSHBXV3BudEVDai1Jc1hzeENGWklLZy1RRlZ5bWRqNW83cVVkaTNEVFpLWFJjRzNLdHFUNkp4UTYwN295V1QzbHJEMll2UUdxMk5NTlZKRHQ3T3FOQVpjc0xQa3owa1g4ZHZQN0dkREZBSVpiQWV1WnVYVWN0aGVYc2gyM203YTc0Z0dTWmJ2c0E5aTRabWsyQnpXMks0Z0RXdmVDbDFKSXBtYmw3SVNrVmpwLWRYQURCeGxVQjhrRTVCQjJMMUpwU2M1azB4SEtD0gHWAUFVX3lxTFB3bnE2WTlwOFFkdWY1cFlzYWZod1BwbTE4TW9TWTBGTGRyczA3X3Buc3RwdzJ1dnVnZzhNV2J4XzhJa0dYNjdadXVEREJkS0psclFMb1NjTDczVnZDWDM3UDgwajUtbnBzellGamlldVJ2RHVETkZEY1IzbVZsMmZkdXhnTDFTZ0lod25UQUhPd0NXcGFiWEtxUjJ5TUMzTVpMUUhObmtsS1dGaEwyU2dXOUZkVzNYX1d1RFhnUzRKLUFiLU1Mcy0wcWJQTnljY1o0ZkFhZEE?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUElVcGFkdWxTTjkwbENKbllzd1FTZGN4UldxQVl1aWVpTk1kemRNc2VaTElXTERoaXJFdDJ0bkZyd1F5NXgwOHRrbjQ2SHRyYVhLNVJWd2JDNEo2SmZnaUhjWGtWN0U1R0VJUGtuQ3ZBd3l5eDVzOGZiN0lLSkVNdXZuRkp6bW16eU9DSTNyTHZFMnFXc1VqcnhMM09GN1NjOU1tTA?oc=5"
-      ]
-    },
-    {
-      "title": "PhonePe retains lead with 11.1 Bn UPI transactions in Nov; G-Pay records 7.76 Bn",
-      "score": 17.97,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTl5R2dmeGRuczdSbVgwUFpfcHFyLVlrcG5LNElZRjdlSDVTLTlNQ21senNBdExpSVc4cnFGam40X1F3WXBfa2VVeXB4TTd4TGQ1eUZKZkxYb0pMUnNOTEpLWUVHTVpJQ0s4MUdONU1rUUpqUTc2QUxDT21RQm9oUXFkUU5zbkdQWEg0TXBkQ0lyeEc1SUk4WXNKZGxvSnA1Ym9Gc1ZwN281UmE0b09fQmFB0gGyAUFVX3lxTE01OXlHZ2Z4ZG5zN1JtWDBQWl9wcXItWWtwbks0SVlGN2VINVMtOU1DbWx6c0F0TGlJVzhycUZqbjRfUXdZcF9rZVV5cHhNN3hMZDV5RkpmTFhvSkxSc05MSktZRUdNWklDSzgxR041TWtRSmpRNzZBTENPbVFCb2hRcWRRTnNuR1BYSDRNcGRDSXJ4RzVJSThZc0pkbG9KcDVib0ZzVnA3bzVSYTRvT19CYUE?oc=5"
-      ]
-    },
-    {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "score": 19.0,
+      "score": 21.86,
       "kinds": [
         "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvQzNNb2JWZk1JZ21JaDJPTlFyRW8tN29yZmpDcHpJdFlXSEhDTi1tcWRZd2YxWUg3dkR6STVyZjM3Si1vdVZnd21hREpLVDl5bHoxM19FRTlwa1NETHY2czhBbkk3S1NjWTdmbEYzVXlCaWp5?oc=5"
+        "https://openai.com/business/customer-stories/perfectted",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PNi13ZkJtei1PUGJRSXdpeWhFZmlTUWFGcU5yMVY5V1R6NjRGQWNzZmhrNUgzeFJKcF9hWjE3ZUFTNGl2RTI1THQtdHlQajJybGJINjlySklHWWFUVEduYXFkR3J5ZThvM0J5LU9yVQ?oc=5"
       ]
     },
     {
-      "title": "Two Indians arrested with Nvidia chips worth over $200 million in stolen trucks",
-      "score": 21.85,
+      "title": "Music labels seek to overturn OpenAI's landmark court win in India",
+      "score": 15.22,
       "kinds": [
-        "news"
+        "backlog"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZnU2STd0d1cwY0t6TGpEMGw0TXM4ZTNZbGhwdXdtSXRuZFNYbVR5aU92YjAzX1JpSE1FbkktNzNLTGotQkkwRUs5NVdQY2cwRlZQcnRNdVIxX211WWkxd0UxcFdLblNSUHNfRldhUkpyR0NsUmFjeVdGc0RVUHk3TVd5elF0S1FsWUh3SUhMQmVuNWdfVFJLN0I3V180RHZUUGkzVmdVUm9CRm4taFFkZG1qRUJrcE13Z1FmaUFrdF8yMUdneEs5SC1uQzZ3SVlmV1A2QjZMc1JVd9IB4AFBVV95cUxPN3NHYUlyOUZTZERzZk0zWGtDVE9ZVExJTG9uSzkzVWJWRnc2d1dEUHRFQURrLTYwb3ZiYUFGSHMzc1F1UlY3R2JpVzJGcXBxTjdGZmZJRW9vb1J3RDRrOEFXMUU4RlctNE5BVlhVRHlmd1M0Q2VYQVlSdnJrVWZCU3BjQl9icFFSOVlTUjFPLWRCOC1MQlZtNWdCYXEyV0w0YVY4SVFrdWZxdnJHZnMzSnNhT2htUEZ2QjlQOURPbEozT1RDUUowV2EzRkdkMV9kZU10VGdWQnh6bFYycjZUSg?oc=5",
-        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVFlNNVB2WGhQZU1Gd1lIbHE2UnRPajNzc01YQ01DQjRZdTlBTWQ2LUNsTkVvV1EwVjdVSVo5MmFPX3hCeGRzUHdselp4T3J6aFo3SFlKTTlWUUdRSndUbzhtLXEwUnJZSy1Bb1JJUjItSlpjRUYxOXF1amVhSVB1UVRfcS1sRWpOTEliMmZKMmQwU0Rqb0NjeHpPWHBWcmxsUXo3YzkxakZjYjREU1ZwenlUNG9MNjR5cXdJZ2RIQ3JJVENSYlM2OGFiRG5DU0lBRHVsOTQ4dzNpVXpYa0NkWlhhUklQZw?oc=5",
-        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWTQzNmpMNDNmX0FsU3RVRjFDOUpNMTZMcFVqU1BkNmRGdDBtM19PdEVaSnhrQmlqeHoyQTVnRnltRWVrTmxPeXJNSjV6TTRXenlBb0Y4MVFrSnFESDdFNE5keTVyT2Jqa1RIcWc1S0FscU51Vy02cE9KZlNZU1pYanZNVFlJTnRnOVlQaHFoWXN2bmtCc1R5MS1oTmpadktFVTNxUXl5Sk80d3cyMmljeVgxN2NtckZGTTc2VnlfUjF0MzBsdVVWeUw2Q1BhTDE4WFNxakhod0hTMWl2akU3UzB3c3pKM3lXdG5aNFVxWW1xWGpwd24w0gH8AUFVX3lxTE1iOS0ybGJSVHlHdnktMzhLalh2aDZNelRSR1Azc2lGZVNoYjlHRklMUXU1NEVMam4yYUhlb0RPOHBiZm12V2tiaHlManlpQzRjdFh5eDdWeDk1dTl4SjdwendVY0VCWERxdl9ncjRRbkM3WmRMTlp6dUt2cnJTaF9kdTJiV1h2cFZQcHB4ZFB4Q3JLYW1tSHN4UnZLc3pBM2xzNmx2NC1jZG1oc3BmaElmVWF6NmdVcm10eTBMYjlkR25kNUhxa2dJRmJ2RjNPWm9JVHNWMUZlZnBSakJTWU1iTVZRZ0pfTzZ3Z1dUMFAwclR3WFI3X0F0QXJrTg?oc=5"
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5"
+      ]
+    },
+    {
+      "title": "India Builds Own Military AI For Army, Keeps Foreign Tech Out. Here’s Why That Matters",
+      "score": 15.44,
+      "kinds": [
+        "backlog"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWklCM2FDV1FvQ1hvWlZwOUlhanBaTWM2eE5kTGFlNkpZYXNQa3ctOEQ3cUNlbndHeWlhZU1wbU84a0RGWGljMWtvT3dGbGtDOC1PdUlyY196VU5aWGVvcXYyYzZudTJJNmFYM0ZiQkNvX3pCZGpYTDBIQzRvUDBsQXIyM2J1ZTd5dXFDa0RETWxhMlRxb1VaV1pqMnRQdm1yT3l3Wng2dTJJdGY2S3Z1cklPamdZaU13ekxKek1zdmNBZHl3?oc=5"
+      ]
+    },
+    {
+      "title": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation",
+      "score": 15.24,
+      "kinds": [
+        "backlog"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5"
+      ]
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "score": 15.0,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+      ]
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "score": 15.0,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      ]
+    },
+    {
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "score": 17.35,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/"
+      ]
+    },
+    {
+      "title": "Enterprise teams now support up to 15,000 members",
+      "score": 17.21,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/"
+      ]
+    },
+    {
+      "title": "The judgement bubble",
+      "score": 15.0,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://openai.com/index/the-judgement-bubble"
+      ]
+    },
+    {
+      "title": "New IP ranges for GitHub Enterprise Importer",
+      "score": 15.91,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/"
       ]
     }
   ]
