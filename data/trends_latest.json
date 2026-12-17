@@ -1,143 +1,155 @@
 {
-  "job_id": "2026-12-17-evening-1801",
-  "chosen": "How Gemini 4 is helping scientists accelerate their research",
-  "reason": "It highlights how Google's latest AI advancements are directly driving real-world scientific breakthroughs beyond typical chatbot applications.",
+  "job_id": "2026-12-17-evening-2248",
+  "chosen": "BHASHINI reaffirms commitment to inclusive language AI at Korea-India AI Dialogue 2026",
+  "reason": "India's Bhashini initiative showcases the practical future of inclusive Indic language AI models and expanding international AI partnerships.",
   "candidates": [
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "score": 17.0,
+      "title": "BHASHINI reaffirms commitment to inclusive language AI at Korea-India AI Dialogue 2026",
+      "score": 19.19,
       "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
-      ]
-    },
-    {
-      "title": "Assign code scanning alerts to agentic autofix via REST API",
-      "score": 18.79,
-      "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-        "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
-      ]
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "score": 21.86,
-      "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/business/customer-stories/perfectted",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PNi13ZkJtei1PUGJRSXdpeWhFZmlTUWFGcU5yMVY5V1R6NjRGQWNzZmhrNUgzeFJKcF9hWjE3ZUFTNGl2RTI1THQtdHlQajJybGJINjlySklHWWFUVEduYXFkR3J5ZThvM0J5LU9yVQ?oc=5"
-      ]
-    },
-    {
-      "title": "Music labels seek to overturn OpenAI's landmark court win in India",
-      "score": 15.22,
-      "kinds": [
-        "backlog"
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5"
-      ]
-    },
-    {
-      "title": "India Builds Own Military AI For Army, Keeps Foreign Tech Out. Here’s Why That Matters",
-      "score": 15.44,
-      "kinds": [
-        "backlog"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWklCM2FDV1FvQ1hvWlZwOUlhanBaTWM2eE5kTGFlNkpZYXNQa3ctOEQ3cUNlbndHeWlhZU1wbU84a0RGWGljMWtvT3dGbGtDOC1PdUlyY196VU5aWGVvcXYyYzZudTJJNmFYM0ZiQkNvX3pCZGpYTDBIQzRvUDBsQXIyM2J1ZTd5dXFDa0RETWxhMlRxb1VaV1pqMnRQdm1yT3l3Wng2dTJJdGY2S3Z1cklPamdZaU13ekxKek1zdmNBZHl3?oc=5"
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSWcwMUJua1VUMTludWdjU3N0NEtkS19XOERrWThlNU10TUNfc3FLejkta3BPR3EyMjhieFdWQlh4UXRTOUd3dTVXUzlJODl6LUdjWERwMFNnREJGRlNKNHVJNUxLeVZtRThPQV9FM2VwRFJfT3JSMV8xM3RLaGhrLWpqWlF1LVoxd1I0Z25YdmoyVThuYmZwUWxvVDlQRXBzOGFrMzJNMDBsVGt2Y0RhbDloUmhNVEFLdVNvT0R3OVRPeUJCTEVmaWhycUxISEtDRzNZaFItWm5BRE5XRTBXbXoxVW01VDV0NFdVVmJDdDd4d9IB9wFBVV95cUxNTy1UTE41clN2TmFZamozWDRURzZIREVKYTRwWDB1OUZkR211RjJVRzFsRjFaRTduNk01eF9SSXRuQmZHQUxBYmxyOV95ak1xRXNNN3ZwdmluYk5XcHhpbHdnRDQydEdtTVY0TmdMY2NseHVEZkJBS0ozVkk4TGNTcTg2MGxPTFcxanlNSExGQThCRWNKa0toZnJ6ZlZ2QmViMDBrSlM5VlQ1bmZ0NmZWRlBJYkhjZDBBa0t0SVhiLS1RcjJKZVNWMlVvYmdoT2t5bERaZGJIY2paOEdqWXdTazBlWGk5TEJ2Sm1HZGFjX09hWVhtTDdF?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XdkNlZ2UtRWJkOUhaRnhQY211QnFpb2paOVhxaTFzTmFxTTZ5dE9PNFdrXzA3MURNSzRaMExZNUt0UVl0a0pqWURGNHQyVUs3bG9MUDJncEhJT2VqVDU5REkxV2VKQ1piaWxJ?oc=5"
       ]
     },
     {
       "title": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation",
-      "score": 15.24,
+      "score": 21.57,
       "kinds": [
-        "backlog"
+        "backlog",
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5"
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3?oc=5"
       ]
     },
     {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "score": 15.0,
+      "title": "Vivo V80 FE Launch Today: Price, 50MP ZEISS Cameras, 7,000mAh Battery And Full Specifications",
+      "score": 24.0,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZQ1B3S1lOVzBHQmxyMEYyZ1FvTjRYV2NzZnRGUlc1bklUSWdPUEFuNDZZWXQzeVQtUThNa3hON2kxQ0hva2NXaWlqdTZFdGE5Tjdz?oc=5",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTDhhcU9SU1YzWjFGSlN3cUR4VkxlRTJhWF9aS0dONlBFS0ppUkE1ZGl4al80SkdmX1N0ek5SWEU5YzNCZWw3Z2NGN1VYSkgyVU5yeVdTSFJZdmFfZFFGbGR3aGVSWDFObklmTlVaV0w5ck1UNDRiMUxPeG5rbTdKNFg1UXpmd3lURkMzWlJxT1R1TnNORGdhV2p1amN2ZXFnR1BiRXM2ckU3UkVnampTZ0hWSktGLUxLRFh4aTFCTjcwRGdEdmRyWmNyeTNZUlR6?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQU1kaHBib1pHQTJZblFKSENtbkNXdjhtWlZnd0gzY1BPUzF3ZkMzMlpCY0tqTTg4dVlxZURfd2xObG5UNS1PWmRRa1RONkRjYTN4bWs5RDViOVZOS1RVUXY3MG04MUFXOGpPM3lyUWZmOWtuUll4UkZuWVpFTUlWZnBmNTBRUmh3cUU3Ymp1bFkwSTZtMzNSQ1BZR3dNeDBfZ2JFYm1oMVg3cDRLN2NKSFRGZEFZWkxlV2hzbUtsaw?oc=5"
+      ]
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "score": 20.17,
       "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
-        "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+        "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
       ]
     },
     {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "score": 15.0,
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "score": 20.76,
       "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
-        "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/"
       ]
     },
     {
-      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
-      "score": 17.35,
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "score": 20.87,
       "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/"
+        "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/"
       ]
     },
     {
-      "title": "Enterprise teams now support up to 15,000 members",
-      "score": 17.21,
+      "title": "YourNest Venture Capital Leads ₹10 Crore Funding in Clean Energy DeepTech Startup Hylan Power One",
+      "score": 23.23,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/"
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkc2d1lORHNFY0dfT2c2NldRcnNNN0Y5ZmVOeDdrYU1oUFZWOGhUVWZBajhUVGF5LWUxbG0ybmRfWTdUX2FTeFQtX1FEQ195eF9FZDhYaFlTc0dhY0RlTXNZM0daSVhFQ3hRLS16WExaVTBVQjNUd3A4cktQb1N3UDBkMFM3UQ?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3l6RU05LXhza1B4X1lsZW8zdWt6UVZDRGUxTnU5M014S3JXQzNScFRlTU5rdk0yMkgwOEpWeEF1cXZITkMtcTY2VmxXSTA4UlVQQVFyVTNGR2JDRzhMVFJLTEdESlA1RXo1RzVKaXIwM3UtZDdKbXFnbkNtXzNMLUdXMkEzR0t2RWNEQzZrYUJUZEU4YkYtTdIBngFBVV95cUxOSFhRYWgtdjZvdXB3Sk0yYkstQkQxUEg0VjJXTjBmRjFiSE4zWmJuWnNnNjhydDVDdnZPOUh4djZKZ1JDWHhEc3JKeTJqUV8za3JiUWtLa0VWRElsZGZITV9iQjVadXFaS2xzQWY5eFlIZk5rYU13Mk85eTF2MHBGaXhJSWNkUHAwbnl4SjkyUkpTSkRLNTZMS2hsRy1XUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcXRHVUg0QUJLWHlGTS1fRl9oTWx4amRMTzBrM1Q1RXV1aUJZRUFIZl9BZzZyanhCT29BVElWdUNsVjlFZms1bW04cDQ1OERFVWFWTElWTkZvTHRVblV4cnk4Y2Q2ZHplMnFLOTRIblduNF9BWF85bTJQanI3VGJJZGt5MDlhNlpZVU05akJmWWJlM0FTa2dJMzdMWmxaS1laZlVET0N1Qm5vTFJxNGVydm4wQ244azdpTFE1UzZQQm92ZU9vVFJ4T0t3?oc=5"
       ]
     },
     {
-      "title": "The judgement bubble",
-      "score": 15.0,
+      "title": "vivo V80 FE Launched in India at Rs. 52,999: Offers & Specs",
+      "score": 21.19,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://openai.com/index/the-judgement-bubble"
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUU5RVJWY3BxS1czaUpXMTVmaUh1UFdvTjFVMVRvbzNTQ2lLU3QyYXU4SjJUeVQ4Y09UX2dMZ3FVdlQ3UW9vZEVReGdRVEU0M1BsdlZYMkZSR012dmJUUEplRzltQXRvT1VMbmh0SHZScF9fNmw0eDRWZlhFcHZ2ZGt1YVd0eVVxSHd2R2lPeUh1SlNMWkYxcmQ1WDZpOV83ejZSN2xRRFVSTGxXRGY0RUxB?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQXBDYnhVYjg3M1duR3BtLS1xdnFWOGhQT0JDdmh5VUtDNFlQSFhscUVkQ0x0YTB6b1ZULTV4ZzF2aTl3TmJvODlqVGZuMHhGaktEVlU4eEJNUzdTc2NnVE4wLXhGWmFLUWhKZE1nSUh3NjU0N0ZHR3lvZkc0WjFwTG5uVWNHa0RteW5SSm1qYTk?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamFMYXp4ZXZrQjlDblJfbVNMNHhmNm5ZMXBfN3dkUkVDSERVTUk3QlAza2J5UmRRektFZW5NMGNIdFBRd0ZobzQySExOeEdRekVmS1MxQm5JTmxxaE1MNm5TbUtxVmdVbDYzbXRaQ3RZMG1XeHh6MGRURy1HOFlsSEw1MXEyNDRYS09FcE9HLXZ6WTJMOXJpMk9sWmFQUndRMThFNHFiVQ?oc=5"
       ]
     },
     {
-      "title": "New IP ranges for GitHub Enterprise Importer",
-      "score": 15.91,
+      "title": "‘Grand Theft Auto VI’ and Zelda Fuel 31% Jump in Game Spending",
+      "score": 19.17,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/"
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTBnT3lKWHZXMXRXYnJKbGxrNm81TldUY05WRS1FUWNSLWN4SFh4T0J6QWxvZ0dFYVdBZm1NNWQxaE90azFBWFl4SDhHQTE2LU1URUhCZE9iVm4wN3d0WjlWbmV0TktDQjVoY0lxUmN3TWhsRFJ5MkdCXzlGSkJXMkF2UWdGcGZmVmsyZDZ5RDlnckhmbWFWdGFPX05Nc2c5aWc0UnBR?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTBnT3lKWHZXMXRXYnJKbGxrNm81TldUY05WRS1FUWNSLWN4SFh4T0J6QWxvZ0dFYVdBZm1NNWQxaE90azFBWFl4SDhHQTE2LU1URUhCZE9iVm4wN3d0WjlWbmV0TktDQjVoY0lxUmN3TWhsRFJ5MkdCXzlGSkJXMkF2UWdGcGZmVmsyZDZ5RDlnckhmbWFWdGFPX05Nc2c5aWc0UnBR?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTBnT3lKWHZXMXRXYnJKbGxrNm81TldUY05WRS1FUWNSLWN4SFh4T0J6QWxvZ0dFYVdBZm1NNWQxaE90azFBWFl4SDhHQTE2LU1URUhCZE9iVm4wN3d0WjlWbmV0TktDQjVoY0lxUmN3TWhsRFJ5MkdCXzlGSkJXMkF2UWdGcGZmVmsyZDZ5RDlnckhmbWFWdGFPX05Nc2c5aWc0UnBR?oc=5"
+      ]
+    },
+    {
+      "title": "vivo V80 FE Launched in India: ZEISS Camera, Design, & More",
+      "score": 19.73,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNVlaYkxHR2R3SWtZX2JkdnFCZGZkSWcwVnp2ZXk0Ymtxd2NRNHRwZnJZSGgtOERHM1dHMmxaeWZGWm53VWtxcThSX293UlMwa0loTEYyNkxmczdhTXZiT19WVjc1MTF0dTdnM3JaZjZ5VlZMTHR0UlFwVDBVZlZFYUVnTXBHRVNxcEdsSGdvRlJ2WEdLbjVHZWZocXNnMUVDaFdaMFNTQTJwcEU2TFRGUnBPZFZjWHJTV203SDVPbGF1NFRXeHR2LWtrNEcxcFFyZzBTdmZHenVPazlYNWloVm5HOXFPS3VVOThXb3NuUGxpSGt0ZVE5M19YQldzOXZD?oc=5",
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kV0ZDYVhnbVUxRnJWNVhleURYVUJKZy1QMU80ZEhQckFieW43ZTNtcTZqdHAwSnRfM1NvNERXczNoYkFSbmVEdWZkUFYwemtvUkRWU3RB?oc=5",
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN0gtX2tQancwUVUyZTlKY0wzNWkxZDFHRkFud1E1RUFKZHFQQW5SYmJpdERaQ2VTVlB1Rk5ZRTBKdWtLZ09acTgtaXdicG1JeHMxVmR1VkUtN004M1ZQNGdvVVdXdGVDMC1JSjl0OFZLTERnb2xhSFo0enZNb2hEN0dVdWpaY1hpZUhNLU5ScUhieXNibVN0RGdpa3FTNGFzaHRRTWUteUhoaGF0ZWFKWWZ0bW52c0NFU0wyOGk5UzBzYWRqcUdGRlN6V2ttYlJoSHRBLWd2dEJndmdfYlpQMGpB0gHiAUFVX3lxTE83SC1fa1BqdzBRVTJlOUpjTDM1aTFkMUdGQW53UTVFQUpkcVBBblJiYml0RFpDZVNWUHVGTllFMEp1a0tnT1pxOC1pd2JwbUl4czFWZHVWRS03TTgzVlA0Z29VV1d0ZUMwLUlKOXQ4VktMRGdvbGFIWjR6dk1vaEQ3R1V1alpjWGllSE0tTlJxSGJ5c2JtU3REZ2lrcVM0YXNodFFNZS15SGhoYXRlYUpZZnRtbnZzQ0VTTDI4aTlTMHNhZGpxR0ZGU3pXa21iUmhIdEEtZ3Z0Qmd2Z19iWlAwakE?oc=5"
+      ]
+    },
+    {
+      "title": "Vivo schedules 23 December launch of V80 FE smartphone in India",
+      "score": 19.16,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHJiOXA1ZmtEUXFzc0RBMkFSR0RkeVNnRUJqV0ttRjMzRGpPRkx1Y2pqNC1EUHMwdDVwTzU5eEVsYVV3SHlQNVpDbUg4M3VMTmtSUmZ5Z0l3RDJvN2J2WTVlVFIyV1FJa2loWElIc0dGLW1UTUJBcDh4Nk1iWGliY0d5c0l0M05RY00tSEtJNDFFRmxrT1ZiZUJOamdSSHFxZVRxMENyX0R6dw?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3k0RTdFTDVBc24xeGdNZnp0UlUzUTg1THJPSnpMTE9aT0d1Ymc3NHNtaTRKRmxoRjhNNGhsS0FjMVZCU3RhOE95TU04M0o3SHZibmM0dVNCNm1MUDlXTzJMUEM1UjB0ak52ZEVvd1ZEVkhsbUJ6T0RzeWx4RXZvaDFFa1NrZER6UjNQMGlQWjN3cWsy?oc=5"
+      ]
+    },
+    {
+      "title": "Jewelbox Raises $3.9 Million in Series A Funding Led by Physis Capital",
+      "score": 19.29,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRzhRQXNGaWZlVm5qOVJRb193cEhBM3BidlVWbWRnSTgyeWtCa0pWR1c1T09GMEI0S3k0RGZZT0NINWxKdmEtOWxJOWJUV1NIei1zVVd5S2VKZlNLTlZfRndlZ1daTXFQWGVkT2RPZktUVjRsbV8xbXlSOTR6Z3owWmFfZDQ3LWpBZUVZZXMzWUR5dWxXbWYxU0N1S2c0Z1p4M2MwN1VLWm15VlFHN25j?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlRpei1leTY5bExYdVFkSUZ0WG95RWRuZTdZTENiTnpwZzl3VW9KcktUOThodW9zMW9XSlY2SFR6ZHc1SGUwTFJZV09lNDZTTC1jUmlkc0xOVzNBSmJvWkNzN2lJM25kRW1oRERoYVBMMEkwQXdnUHY4U2dSWTVzcmlFNU5qOVZRblpjQmpHNjFtbjhZVS1LRUhlM042bEhybWtFWHhJcy12dEdJWDNMLUVsMlRUVGFmZHc2M0x5Ukk?oc=5",
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWlF3SU1sdExpWnJrS1ViYTZaVWtsWUtnZ3BDWVQxcm1BTjQxWk9NSnhEX3BITVBTcXFYZ1FGUUgwb252ZmFzQUo3S05DWTZzbnFaajM0Tk1JNC1Gc2FJZnFBZjZCWGFZNk9DZzBJR3lIVmxzeDBkUFJNcGxzZUZiVFAzbFpFVHdQcVF1V2xwRHJiV1RaZVRHQzRYeTVoQUpyaEhwbkhwMnZkTWNiWFRreUhnR2xLSnFjMG1hckQyXzNYYzdvaWljNHNvNnJxSU0tQ1k0enRPRzB1NHfSAeABQVVfeXFMTl9RQzVPbXR4eWxvQ2pXY3dWN2ZtTFlvV2JGQ20xb3AzOXpxOFlhSUJwU0JFTElXcUlscEk3a2lXRGJ5RHZmRWNiS25La0RDVTdUZjdkd25sQU1PNGJacHZlclVWU1JjSE5WRVpVSWp6eDBteEFvWm9GNGJ1S041eUlSZlZJazFnbGk1aXRWMnBXaXl0OW1RakE4Y0xrN1dYWjc4OUxOVmk4WmhNa2l3YjJSdEZMbnVDbVNUTUk5N3lPSEgwdGlHMTA4N2g1Q1JMdmx1T3dkNFlsRVpIclFsMHA?oc=5"
       ]
     }
   ]

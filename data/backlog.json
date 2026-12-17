@@ -1,79 +1,79 @@
 [
   {
-    "title": "Assign code scanning alerts to agentic autofix via REST API",
-    "link": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-    "source": "GitHub Changelog",
-    "kind": "official",
-    "summary": " You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… \n The post  Assign code scanning alerts to agentic autofix via REST API  appeared first on  The GitHub Blog . ",
-    "country": "GLOBAL",
-    "published": "2026-12-16T19:42:21+00:00",
-    "engagement": 0,
-    "saved": "2026-12-17T12:47:50.086442+00:00"
-  },
-  {
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "link": "https://openai.com/business/customer-stories/perfectted",
-    "source": "OpenAI",
-    "kind": "official",
-    "summary": " Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand. ",
-    "country": "GLOBAL",
-    "published": "2026-12-17T00:00:00+00:00",
-    "engagement": 0,
-    "saved": "2026-12-17T12:47:50.086442+00:00"
-  },
-  {
-    "title": "Music labels seek to overturn OpenAI's landmark court win in India",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5",
-    "source": "Reuters",
-    "kind": "backlog",
-    "summary": " Music labels seek to overturn OpenAI's landmark court win in India &nbsp;&nbsp; Reuters ",
-    "country": "IN",
-    "published": "2026-12-17T09:27:47+00:00",
-    "engagement": 0,
-    "saved": "2026-12-17T12:47:50.086442+00:00"
-  },
-  {
-    "title": "India Builds Own Military AI For Army, Keeps Foreign Tech Out. Here’s Why That Matters",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWklCM2FDV1FvQ1hvWlZwOUlhanBaTWM2eE5kTGFlNkpZYXNQa3ctOEQ3cUNlbndHeWlhZU1wbU84a0RGWGljMWtvT3dGbGtDOC1PdUlyY196VU5aWGVvcXYyYzZudTJJNmFYM0ZiQkNvX3pCZGpYTDBIQzRvUDBsQXIyM2J1ZTd5dXFDa0RETWxhMlRxb1VaV1pqMnRQdm1yT3l3Wng2dTJJdGY2S3Z1cklPamdZaU13ekxKek1zdmNBZHl3?oc=5",
-    "source": "NDTV Profit",
-    "kind": "backlog",
-    "summary": " India Builds Own Military AI For Army, Keeps Foreign Tech Out. Here’s Why That Matters &nbsp;&nbsp; NDTV Profit ",
-    "country": "IN",
-    "published": "2026-12-17T10:20:15+00:00",
-    "engagement": 0,
-    "saved": "2026-12-17T12:47:50.086442+00:00"
-  },
-  {
     "title": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
     "source": "News On AIR",
-    "kind": "backlog",
+    "kind": "news",
     "summary": " India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation &nbsp;&nbsp; News On AIR ",
     "country": "IN",
-    "published": "2026-12-17T09:32:10+00:00",
+    "published": "2026-12-17T15:33:57+00:00",
     "engagement": 0,
-    "saved": "2026-12-17T12:47:50.086442+00:00"
+    "saved": "2026-12-17T17:27:56.040368+00:00"
   },
   {
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "source": "OpenAI",
-    "kind": "official",
-    "summary": " Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews. ",
-    "country": "GLOBAL",
-    "published": "2026-12-16T00:00:00+00:00",
+    "title": "Vivo V80 FE Launch Today: Price, 50MP ZEISS Cameras, 7,000mAh Battery And Full Specifications",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZQ1B3S1lOVzBHQmxyMEYyZ1FvTjRYV2NzZnRGUlc1bklUSWdPUEFuNDZZWXQzeVQtUThNa3hON2kxQ0hva2NXaWlqdTZFdGE5Tjdz?oc=5",
+    "source": "شبكة تواصل الإخبارية",
+    "kind": "news",
+    "summary": "   Vivo V80 FE Launch Today: Price, 50MP ZEISS Cameras, 7,000mAh Battery And Full Specifications &nbsp;&nbsp; شبكة تواصل الإخبارية    Make Christmas photos more IG-worthy with vivo V80 FE, now at P2,000 off &nbsp;&nbsp; BusinessMirror    Vivo V80 FE vs Samsung Galaxy A37 5G: How the two smartphones compare &nbsp;&nbsp; The Times of India    Vivo schedules 23 December launch of V80 FE smartphone in India &nbsp;&nbsp; Telecompaper    Vivo V80 FE vs Oppo Reno 16c vs Nothing 4a Pro: Price in India, camera, battery and other specs compared &nbsp;&nbsp; Digit   ",
+    "country": "PH",
+    "published": "2026-12-17T05:20:49+00:00",
     "engagement": 0,
-    "saved": "2026-12-17T12:47:50.086442+00:00"
+    "saved": "2026-12-17T17:27:56.040368+00:00"
   },
   {
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "source": "OpenAI",
+    "title": "What artists taught us about creative tools in 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "source": "Google AI",
     "kind": "official",
-    "summary": " Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation. ",
+    "summary": "Scrolling collage of various artistic works",
     "country": "GLOBAL",
-    "published": "2026-12-16T00:00:00+00:00",
+    "published": "2026-12-17T14:00:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-17T12:47:50.086442+00:00"
+    "saved": "2026-12-17T17:27:56.040368+00:00"
+  },
+  {
+    "title": "GitHub Code Quality checks billing before you enable it",
+    "link": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+    "source": "GitHub Changelog",
+    "kind": "official",
+    "summary": " On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi… \n The post  GitHub Code Quality checks billing before you enable it  appeared first on  The GitHub Blog . ",
+    "country": "GLOBAL",
+    "published": "2026-12-17T16:20:31+00:00",
+    "engagement": 0,
+    "saved": "2026-12-17T17:27:56.040368+00:00"
+  },
+  {
+    "title": "Secret risk assessments now show enterprise public leaks",
+    "link": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+    "source": "GitHub Changelog",
+    "kind": "official",
+    "summary": " You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is… \n The post  Secret risk assessments now show enterprise public leaks  appeared first on  The GitHub Blog . ",
+    "country": "GLOBAL",
+    "published": "2026-12-17T16:46:51+00:00",
+    "engagement": 0,
+    "saved": "2026-12-17T17:27:56.040368+00:00"
+  },
+  {
+    "title": "YourNest Venture Capital Leads ₹10 Crore Funding in Clean Energy DeepTech Startup Hylan Power One",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkc2d1lORHNFY0dfT2c2NldRcnNNN0Y5ZmVOeDdrYU1oUFZWOGhUVWZBajhUVGF5LWUxbG0ybmRfWTdUX2FTeFQtX1FEQ195eF9FZDhYaFlTc0dhY0RlTXNZM0daSVhFQ3hRLS16WExaVTBVQjNUd3A4cktQb1N3UDBkMFM3UQ?oc=5",
+    "source": "Indianweb2.com",
+    "kind": "news",
+    "summary": " YourNest Venture Capital Leads ₹10 Crore Funding in Clean Energy DeepTech Startup Hylan Power One &nbsp;&nbsp; Indianweb2.com ",
+    "country": "IN",
+    "published": "2026-12-17T07:42:00+00:00",
+    "engagement": 0,
+    "saved": "2026-12-17T17:27:56.040368+00:00"
+  },
+  {
+    "title": "vivo V80 FE Launched in India at Rs. 52,999: Offers & Specs",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUU5RVJWY3BxS1czaUpXMTVmaUh1UFdvTjFVMVRvbzNTQ2lLU3QyYXU4SjJUeVQ4Y09UX2dMZ3FVdlQ3UW9vZEVReGdRVEU0M1BsdlZYMkZSR012dmJUUEplRzltQXRvT1VMbmh0SHZScF9fNmw0eDRWZlhFcHZ2ZGt1YVd0eVVxSHd2R2lPeUh1SlNMWkYxcmQ1WDZpOV83ejZSN2xRRFVSTGxXRGY0RUxB?oc=5",
+    "source": "PaidFreeDroid",
+    "kind": "news",
+    "summary": " vivo V80 FE Launched in India at Rs. 52,999: Offers & Specs &nbsp;&nbsp; PaidFreeDroid ",
+    "country": "IN",
+    "published": "2026-12-17T10:01:43+00:00",
+    "engagement": 0,
+    "saved": "2026-12-17T17:27:56.040368+00:00"
   }
 ]
