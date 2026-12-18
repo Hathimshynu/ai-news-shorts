@@ -1,102 +1,76 @@
 {
-  "job_id": "2026-12-18-evening-1802",
-  "chosen": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-  "reason": "Freefall is an exciting open-source desktop voice-and-screen AI agent that works with any model, offering viewers a free, practical way to automate Mac workflows.",
+  "job_id": "2026-12-18-evening-2223",
+  "chosen": "Introducing EmbeddingGemma for Biomedicine",
+  "reason": "EmbeddingGemma brings a specialized biomedicine embedding model that lets Indian researchers quickly build AI‑driven health solutions.",
   "candidates": [
     {
-      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "score": 26.24,
-      "kinds": [
-        "backlog",
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/walidboulanouar/freefall",
-        "https://github.com/web-casa/divemakeup"
-      ]
-    },
-    {
-      "title": "Government to call Meta over WhatsApp banning rival AI agents: IT minister Ashwini Vaishnaw",
-      "score": 19.89,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdlR2dHZudGJZT3VrMktYWUZCQWxGUGpYNVpBbUMtLTlCNlFITXY0eHV1ZlN6cFVPejA1ZzhuVUQ1UWxDU25ZMi1NS3VrRmM0UlJEMzBCeUhuQmttSU9pamVmSkd2bWJpS2RJdy1Mc1cybUNZSnN0UHV3QmlMVjlwSzlsZ3VUMEZiWTdWc0xTV25scnJhX0xSSTNPeGY0UkVkQnBfQTFJM1hkWVdlMUluX3VYRzJLRFJwbC1RT0JoZzNXWTFKaGxZdi1xTHpfUThsWTZBTHF1Wmt2UGphRHI3ZmZjeWlqNUluZEdkVmlxT0RCX1hkYzFVUFZKdjZ3MFBweGg00gGIAkFVX3lxTE1WZ1BYNW53MXpaQXg4MlNoTzB4VXFuamw2OFp6US04U2d2ZGZMd1J2cWVnZnZnclVRYVVKdHdUd1V6SXpYcDNqYllhVUZaMXlMZDQxOFA3dnotMi1yamExWk9mOGlkSTgxSGRQOXJNbk9pc0xoRFloZzZLS2tscjlmMU41SjJYaVlDWm1NeFZHU1pVQUlOWFlaWjlDVUx1dW94bFFDc292YXNQNmdoUTNSWlpnMW9uc3R6aDM5bmczQjF5dEVrVzBncVVremxfYjhnallQRTc3bmlQNy1aRThIckZuN3BPbkFrdzRPdHEzc0lQS2wyY1hSek5OVHZZRXRjNUsxRGM1RQ?oc=5",
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbm1NSzJ2QjZWTVFIUUJHdFRkTklGLUZuMzFRMEpYU2hBN2M1aC1QMllXWk02YkpDRDJRVy1XdWtnb0dWSDBya2xxMTIxNk9BdDlXVG1hZU9xZXduZ2g4YnhDQkFMS192bFN0MWtLcS1MODRtTGlFeVdlTWc4TVU2WU5ERXN2STB2UWNvNUx5blJrREpKU21Gc3pRMWxpcEVWRjFuV25VdWI5bkhiYW9VeEpBT0ZJTkIzelZOd2hPcHRjTkhvcmJn0gHMAUFVX3lxTE1yN2VPX2dKNFF4cDZidnVnanVDM3BoZHFKZTl0NjN4d3BGR1RjQTIzOXFHYXNqckNvTnlYNVF6TWxtR29nZmtSQ2U2V3pqY1BGVkxHX0tXd0hNWm1qbXgtSzdQbDJaUjBRUGpFRUh5akU0R1dmbG5VQU5XV2dFU2I0RUM1RUFMYnV1Z1ozUkdENVR6OENqWnlDWWMxNnhPbllXY3VCMUZGbVNPZ1FWS2dBZW5tSWFmZFY1QWJ0VUJaeG1LcHo5TjFhb3Z1eg?oc=5"
-      ]
-    },
-    {
-      "title": "T-Series, Sony, Warner and Universal take OpenAI copyright battle to Delhi HC",
-      "score": 23.07,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZnlMNkNjQnJQSHl5X05YZTZfVkU0U29qa3NsRlA3aUpMNTZLZlNGcG04eENoVndvTFpPcGxfY1RkV2VqblVkUEUwOUZtZUlpQnVPLVRBN25PSjZLWUJYd1lrbW9VUU9PZ3NyVWxSVmxMYkFSeUZCZkcybF8zLTJHOFhuQmVsb21fNmlGUk9pekJ2VzliRTN2aXZhbkE4TGFraUpZaHVTS3dFclpRYkVV?oc=5",
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ3hSNDkySzNDOHJFOFpqb1BUVFBfVS1ZUktzR3hLQUFULVhWTkNoVm50QlEtaUhPc2ZTVTIxQ0pHMVNSZUpLaXFrb2VOZ3VEdTNRaTdjdVM5aEZmeXJvMzdtS1RGSHpGWno0NHNmZkYtY2lYZUJmczJmbHNzRk5DY2ZCand3MktqTlo1YmVkZFZRZXFuUm9rT2pvcU1HRnE4NGVUQkxham5IOVQ3Mk0wTlBld044SWVQVjVscEhJVHhfZkZNR2p1dmtqZllCT05BMHc?oc=5",
-        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT0djb1RFQk5pZ0FlR3FXNXY0TVlpQ2IwNmMxRDA4ZXlzN0xsYXU2MnJEUDA2bzE4QXB0RTRaTEw5VGMta0FCaEtqRHB1bndibXVWUFhGTVg4WnRHYVVQSVFlRkNQRUtiQU1CTXRUMm9mWDk5bE1nVkpSTV80SEh5bGZOSzRHWllUNU1nZWppc1l0MnlRYXptTHhKQXI1QlRlci1zVUtCeXNlV1lFR0JhaU53QnBVc0o5d3N0THE3a25GQ3pkcjBfazREMGtCcmY2UXBJdlFRdVlrczdEalRscDlMYmRrdw?oc=5"
-      ]
-    },
-    {
       "title": "Introducing EmbeddingGemma for Biomedicine",
-      "score": 22.25,
+      "score": 28.46,
       "kinds": [
         "backlog",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2NzUkRiUF80Ml9lQlBlTXRuX1pWMERWcHNnVE5pWnM4MjVwcTRNOG5qMXN1QmhXVkVXcmh1bVpuNUdEU3oyWldmRkVRRW05Zi14X0FOUGpZbUozVENBS1VjcnZpbU5xR1VXdHdDdWx6c2RkcWMycEpWX1k2TmRmWC04ankxMTBJMnJrNDBpSFpTQnBPeDZIdUVzWFBQWWVMaE1jc3lpVG9wdFdsSzk2dzhYWjduUEXSAbcBQVVfeXFMUEdjc1JEYlBfNDJfZUJQZU10bl9aVjBEVnBzZ1ROaVpzODI1cHE0TThuajFzdUJoV1ZFV3JodW1abjVHRFN6MlpXZkZFUUVtOWYteF9BTlBqWW1KM1RDQUtVY3J2aW1OcUdVV3R3Q3VsenNkZHFjMnBKVl9ZNk5kZlgtOGp5MTEwSTJyazQwaUhaU0JwT3g2SHVFc1hQUFllTGhNY3N5aVRvcHRXbEs5Nnc4WFo3blBF?oc=5",
         "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanZ3NHphLUkyN2dvYmFmZmd5WUNYMkhMaTFnVkY4eHFudVd3SGxLYzVYQXBGZG5kVFhEZWl6ZTRMY2IxVXgtOXg3ekt3TU9QaUd0QUhDenlPMW5CQi14Q19HMFRTeThRS3J6cXVhekNlVUduNGhGbnY3Y2g1TTdCT0VnRQ?oc=5"
+        "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
       ]
     },
     {
-      "title": "ChatGPT On The Apple Watch Gives You Access To OpenAI's Dots Personal Agents",
-      "score": 21.88,
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "score": 20.18,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE1GUFpfcDdGcnFaeldQZWNmU0dUNXlHWkIxaWN0RkVnV2N6NFZTTWI1c2xwbF9DX0VGaHVDN0pJblJSOEticE9IajhKZmsyNTN2TkY5aGNocE9fLVFhVkJpVF9NSExDMkQ1ekxzdXFVWkFLcWNZUTNmazFkeHI5Tnl2Q251RGgt?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE1GUFpfcDdGcnFaeldQZWNmU0dUNXlHWkIxaWN0RkVnV2N6NFZTTWI1c2xwbF9DX0VGaHVDN0pJblJSOEticE9IajhKZmsyNTN2TkY5aGNocE9fLVFhVkJpVF9NSExDMkQ1ekxzdXFVWkFLcWNZUTNmazFkeHI5Tnl2Q251RGgt?oc=5",
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tYnRPNWdNUjNBQjIwZm9YWHdvb3ZYYzVjcFlRVXNnNFk3RGZpSkJjX2Y0MGljUFpJblUtRFFNemsyOWlEaENwM3pXQVNIM19YYmpPZEpZWWdQcjBaakE?oc=5"
+        "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+      ]
+    },
+    {
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "score": 20.16,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
       ]
     },
     {
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "score": 26.1,
+      "score": 27.01,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRXJMWXBxY3dnQ1J5a2NPOXAxTGVvNHJvbjB3dmJoR1M5Smk0eTc3WjhYRW9NVkNzNDJXWWRXOWNpdXNERHlrWVBKcHBYM0luRHgza1BITGtkbFB0N2dOSlNUYWo0aVh5T3dvUm93RU9mck03RmMwdUR2TlNHVm0xTFJGemxKOVdzR2RKWTBwMDB4QWtUZ01WZklyUTdhR3AwRWp3b19VczBYMElCS0lxWlNxSFNyUlV1QlVicjZBdHlFM2wtd0xxdVRfRUk0SUlaeWpjanV3ZUg4RGF4R2JlZTBnOTIyRktreDNIRUV4REwyU3h4RVRMRjJPX2JDcDZPRjVaOXJFZWprNno5LU85N25Vekc4UVIw0gGeAkFVX3lxTFBjOVZWVjg0R0Y1MU5JWHc5Ti1jRlpxNkp4NTNQbXhMR05rdGd6ZWN6UjNNb3FrZks1bjIwSHhaRnVqcC1xMjJRVlhaaThUS3ZwQ3k0VnRIZnVsNTNsSGc4cGx6RW1HWF9QR3VCNWNhcXU1cy1wX2MzSG9GOVRsQjRiTjVQNkZjbHp1cW5BdlRET0k0aWxxRXZ4ZTdncTFDLXhpYW9USEVUTXpzY2dNNUI4X2hvM0gxanRiWlBudVhqLUozMnV2OUpwcDRBUDkwRFQ4dHUxMGtuMTNkaTNiblpPbVhlWWhOcTJqR1Q3T2RXMlRqZzZqR1dMTmEtaXVnU0Y3NE5YcmttMU1tR1FuYk52VTRjbWR0S2ZieU5LYWc?oc=5",
-        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRXJMWXBxY3dnQ1J5a2NPOXAxTGVvNHJvbjB3dmJoR1M5Smk0eTc3WjhYRW9NVkNzNDJXWWRXOWNpdXNERHlrWVBKcHBYM0luRHgza1BITGtkbFB0N2dOSlNUYWo0aVh5T3dvUm93RU9mck03RmMwdUR2TlNHVm0xTFJGemxKOVdzR2RKWTBwMDB4QWtUZ01WZklyUTdhR3AwRWp3b19VczBYMElCS0lxWlNxSFNyUlV1QlVicjZBdHlFM2wtd0xxdVRfRUk0SUlaeWpjanV3ZUg4RGF4R2JlZTBnOTIyRktreDNIRUV4REwyU3h4RVRMRjJPX2JDcDZPRjVaOXJFZWprNno5LU85N25Vekc4UVIw0gGeAkFVX3lxTFBjOVZWVjg0R0Y1MU5JWHc5Ti1jRlpxNkp4NTNQbXhMR05rdGd6ZWN6UjNNb3FrZks1bjIwSHhaRnVqcC1xMjJRVlhaaThUS3ZwQ3k0VnRIZnVsNTNsSGc4cGx6RW1HWF9QR3VCNWNhcXU1cy1wX2MzSG9GOVRsQjRiTjVQNkZjbHp1cW5BdlRET0k0aWxxRXZ4ZTdncTFDLXhpYW9USEVUTXpzY2dNNUI4X2hvM0gxanRiWlBudVhqLUozMnV2OUpwcDRBUDkwRFQ4dHUxMGtuMTNkaTNiblpPbVhlWWhOcTJqR1Q3T2RXMlRqZzZqR1dMTmEtaXVnU0Y3NE5YcmttMU1tR1FuYk52VTRjbWR0S2ZieU5LYWc?oc=5"
       ]
     },
     {
-      "title": "Vivo V80 FE Launched in India at Rs 52,999: Price, Specs, Camera and Sale Date",
-      "score": 19.49,
+      "title": "Vivo V80 FE Launched in India at ₹52,999: Specs & Price",
+      "score": 20.82,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MNWU0YXpMVmlueXNhTnBvTjdxZDdUSXl2X2FLOGZaQkwwUkVUT3BJS2t5Z3RlYjlfZUxXY1RCVjMtWkRGVFZVdWlTNlNobVVSUGhORm1iUEgta0RCeUZ6LWpmQ2ZuNlJZZ2tOdWRGRzZwNDRtWEh3Tm9RZw?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQXBDYnhVYjg3M1duR3BtLS1xdnFWOGhQT0JDdmh5VUtDNFlQSFhscUVkQ0x0YTB6b1ZULTV4ZzF2aTl3TmJvODlqVGZuMHhGaktEVlU4eEJNUzdTc2NnVE4wLXhGWmFLUWhKZE1nSUh3NjU0N0ZHR3lvZkc0WjFwTG5uVWNHa0RteW5SSm1qYTk?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5bFpLZno1UmJNZG9yZ1ZKVE5CaFFqWWZiQ2hGX3lDZkdsamEtQlRPdkVCN2U2SF9zVXgtODlzMXdhOWY5OWtvbEk3V0loYVlScUlBV09wWDZ1d1ZIYzhiQWFqWDZVbk9wbFRVdlp5bXlVVU15Ulg0RHBia19zTk0?oc=5",
         "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MNWU0YXpMVmlueXNhTnBvTjdxZDdUSXl2X2FLOGZaQkwwUkVUT3BJS2t5Z3RlYjlfZUxXY1RCVjMtWkRGVFZVdWlTNlNobVVSUGhORm1iUEgta0RCeUZ6LWpmQ2ZuNlJZZ2tOdWRGRzZwNDRtWEh3Tm9RZw?oc=5"
       ]
     },
     {
       "title": "Oppo Reno 17 Series India Launch Confirmed: Expected Price, Specifications And More",
-      "score": 23.68,
+      "score": 20.59,
       "kinds": [
         "backlog",
         "news"
@@ -105,59 +79,85 @@
       "links": [
         "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRm52MXVBSldhcVhqUndvOEl4b1huTDUzLXVUcHVHbUFTQjMzN1hiUDluLUd0OHNnNnFoMWVyQWZIZ3JVN3E3VFNNX2FsZktJT2RBS0prVFFvZUxENEpZNnFzRGhtR21majlWVVlldXpPRXVvbDRyeWJYNFhCWHVLLVJKcWdWOXhsQXBRdlg5MDFwbndtN25SQ2paQnhDbWp0em9LQ2ZXNERlMXZkOVMtZF9lNG1CNlNDSnpzYjBXbFIyXzBCLTZjeHh2QlRDeGJlOGxxUWFrNGpsdG1Ic2YxeNIB5gFBVV95cUxOY3BVbTF3M0ZfUjUxNWkyWF9PV1o5UE1TcjVNazZJS21aNUlMNnJtWTVYLWNZT3VjeFBWLU9ZODVUV3hCZGhhZng0YUlrRnBFZlA5TklaR1V4Y2RKRy0ybjVOTHpISENzX0RCbFhfSl9Pc21mS2RQdU9JX2JYSGFsVkxZU1BkeFZORC1GVF9hUjRPTGNFSXJOeWNXaTlvelFvdGV0WjdrQnBpZkhGWlFNcFlfbmRQcHZrcS1KZS1JQkhiMmNHaUVNbHFhZDRhQ1lUUy0tak9YMndETjR0Sk5ISDlPaXFpQQ?oc=5",
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMWVJWm4wZWZ5ZEQ2VDhWUGk0di1HSVpEQWZ3WmtCaXBFZFB3UVp0TF9vb0RoVUJuZmtqZi1XTXNNTmJWeXZJT05DTTFGa1BQdGNWdUEtMEFHTnZJa25JMXJKVHNCd0RROERHVkpDTkZTN3JVMzVRbllCN0hzTmZBRU83TlpWOGVvaHpwckx5WkZ1QU9VWmR5OHpZOGJ2YjJVOTAtQVFfN1ItQUJEZTM1UWJZYjVhSnJQTjUwOFdrMVNjd3laWFJj0gHOAUFVX3lxTE9WTWhtN2NpMlJBQmdIY3NpdlZYbW4tQ1kxdXQ5Y2wtbFhzU1g0ajEwVzZtekc5a2tMTUFMQW9NdVBNcG9KREgzRk5lTk4tbzZNVVc3MG5XdF9PTVplaEluWHV5X0lBT2ttYVFhZ21XckhRdHpHcHVBT09jbjVCd29GaV9wSXBJRWVFclZCWlRnWmw3Z0U1ZTBObGktVEIzSFA0RjZEYnhYdHJLSHBLSE9MdHc1cnR5aGR1a3owM05Cc05XQzBGQkptdjdOVDRB?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTzdnNDhmQkVKUnBkR09Iem9TTVBWOThKWFRBV1dYajExUjBJcU9HeWxGcy1HWmdlbldCWUFXSVp3STIwVkJJZWlzVnYyRzJFTWlkVTVDRktsa1BHdFhKbjdDOVRHOGo1QXNWdnhQUXZvLTU0Ym9mUVZQcmNLdFVCSFAtZkh6akNyZ0dySm9pR2JtWmtkSlBBTnBCaFVPdnNrejRwWlBmVEFCNWJmSlNsTGNNMTB2RHkzN2fSAccBQVVfeXFMTnhERkFhRUxDRUFWcEdvaFhZRWFONTMxTVg3YTY5aEJDcnhLcDZXX2RjdHF0YUh1cDkzNHVJLVNLbk5zWUhWQ05VT0dsV0JRN0ZIdjM3ZGlZYUZRcHNDakZ5QUd3SFJpNVNjeHl5Z0ozLWZkR0lXWWE4MmxPcDg1MXY0NXZrNUNuZVJYTml1RVRIMUhtRGVpdENOTk5sbWhMbGFySEtJQ0tBc3BQOTFjUkdrWDBscWpZc0MxN1I1MlpMcUlCVnJfdw?oc=5"
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRm52MXVBSldhcVhqUndvOEl4b1huTDUzLXVUcHVHbUFTQjMzN1hiUDluLUd0OHNnNnFoMWVyQWZIZ3JVN3E3VFNNX2FsZktJT2RBS0prVFFvZUxENEpZNnFzRGhtR21majlWVVlldXpPRXVvbDRyeWJYNFhCWHVLLVJKcWdWOXhsQXBRdlg5MDFwbndtN25SQ2paQnhDbWp0em9LQ2ZXNERlMXZkOVMtZF9lNG1CNlNDSnpzYjBXbFIyXzBCLTZjeHh2QlRDeGJlOGxxUWFrNGpsdG1Ic2YxeNIB5gFBVV95cUxOY3BVbTF3M0ZfUjUxNWkyWF9PV1o5UE1TcjVNazZJS21aNUlMNnJtWTVYLWNZT3VjeFBWLU9ZODVUV3hCZGhhZng0YUlrRnBFZlA5TklaR1V4Y2RKRy0ybjVOTHpISENzX0RCbFhfSl9Pc21mS2RQdU9JX2JYSGFsVkxZU1BkeFZORC1GVF9hUjRPTGNFSXJOeWNXaTlvelFvdGV0WjdrQnBpZkhGWlFNcFlfbmRQcHZrcS1KZS1JQkhiMmNHaUVNbHFhZDRhQ1lUUy0tak9YMndETjR0Sk5ISDlPaXFpQQ?oc=5"
       ]
     },
     {
-      "title": "OPPO Reno 17 series tipped to launch in India with a potential price hike",
-      "score": 19.96,
+      "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+      "score": 22.76,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWZvbEdKS1hCa3NDYUViSHZzT05xSzVDaUJOblRHd3hMV0Vhb3RkOGJCN3pYZGpVTGpyZWg1TGVtRVA4XzllOFExSHV6NjIwRzRmUlVidHlxTHQ2cUxmSnRFQ0QwOGxFTEc3UktSZDBLbEx3Nmp3OUdTbHY3WFJzdXZkWjAyZUk?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDk0S3NVbnMtLTNaVmhYN1o2OF91a1hIUVR5eDVRWjUwMU9lWEhrRUs0aEVkdFVCS3hDS0dDNFVrc1J2X0s3dUVaUjU1cDBmMXgtc0FsSXlDUVRFaEQ2dThPZXNoNTd1ekhXRlZVNzRKdFFRNy13bVNiT1lsYmdITXpJZGxMTzNwNW4zeTR0akNWQjZIbnhqQm9QS05oT1phcmFDQkxvU1puRVRwTEtVTXJPOWF5Szl3c0lWczhUeEE?oc=5",
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX3VrTXhwSkhKNDU0VjFPSkFoS2FvNk5HOUhhS1AwS1NJaHRpOXVNZElkUFVSSEZiay1kbXhpeEVYaUFQZEZBQnk3dTc2YzhJeWhWNVpjQXk3a25wUl9CT2o0TWU0aG5fV1pzdkFzYzFmRm14TWZYcEdGMFM0UEFlUFNlOWtvOFd1THlacEh4MGVRbllnb0RlNVI2UXJLSW9RXy0zRTF0SzV6dWkzaG44VURLeGNoMEw1dC1samNyTFFaMEVFN29Ra0MxeGd1cXN3MW9YbEZURnVVTE81RmZsZlJxd9IB6AFBVV95cUxOeUI5WEEtU1FVRF9wRUVsdHBVd2JuWDZhRnZVaGREOEhoV2hGVVVYTTNteTBfLVRGQzhYNmthUU1BaHhSLWVubFJrYWRFTWFHM1BLUnVJUUhPZmsySlgtdVBUQmJEMHVZUWtSNXZJTHhueTBoTEpkeDNnNl9qRTc5LXI4aWw4RmQyQ2tMdEVVN0pqOTdQNTJTX1ROVVJsNzRJYlo5RW9mZjZnOUFyelkxd19SLU9zLTFMQ3djcXo5Q1FidGxQT3ZudjdYNGRjS09LOHpMX0lLR1RFbmlVb2VxdHlHUjU2Y1Vj?oc=5"
+      ]
+    },
+    {
+      "title": "L Catterton leads ₹330 crore funding round in logistics startup Prozo",
+      "score": 22.69,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU0w4cDJabVRwaC1kNG9FelIyNXRMc0lqNnZnS1dzNEw5Sk9uLTlQWS1XcFpIZlJVdGJxcFhEVkJxbUZjZ1dId1RDRFlqWU5VeXliRnV2anlWcDEtazJUaEVwWXZQY1dxdzBSZHBzcTBnS1RyU0RLODBOZnVFWTEtcHFzbDVZU0Nnakgxa3FoTlY4Y3lYQm1mTWx1T0U1MHNscTFsS2hMRm9yZFU2UzlNaFN3enNVZ1k2NzQ0YUdYMkxRU3dVREx4X0sxbXNGZ9IB1AFBVV95cUxPQjJlLU8wSDhxdWRrZktCV1lSdTBsbTdDYUY1ZnEwWG9ZQWN3OE95VnBNTlpBZUY4WE1Fc05FdnB4WXBSeGlqX2lWX3NUd3dSVVdjZk1FRlRtU0RBaDhjUFNlaVVTcVNxUEpmZC1oaEJKRWxWSDNUMjh4djYxc1lYUkxlRW03M3Y4ajhyOVZYdUlBWTVfcXFsdkd0bGJyTkNxd3Q4LXNCdlNVekE1SGltTTJ3WEpLSFhwWHVvQl83YlZZQVFEMjEtZ3ljV3hqWUxmZmMzbQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRWoydVIydUVmZzJDZS1qTVUxVE9mNDlDLTBOSzMzYkpSTWh3S1RuN2d4RTBURjB3QnJOOHdjNjF4NDA0UlJKQmJSY1U4VEtCNjloY1ljWHh5UWRmWXJPMzRwWWRuUE1BQklKOXhueDVrY2FDeDdaOENGaVBlYVdwaS1rWG9jbWg3ZWRCTnkwQzZnNHRqRzJaNG5ZazRqREdqWkl3QmVDS1VrU0FJb3N2UGNPbDg0NkxiRXZKaEtjUUlKZDBMUXJUVnA4dTJNSGZJOS1oMFBTV2RCSmltSFJJNtIB5gFBVV95cUxNaHVBMkRIV2NNcEtGMmRCbFVrYndLZ0lDV2g0OGF5blNSTEFtYnhvVWNUanJTV293UzFtSF9ZRkFJSEx5RDdYRFF4blRHTzd1dEZIWnhkUnRjQnZyWWZBdTNxYjRFclJxdUtPcXl3TEswcHZvc3RjVktuUG1pS0o4eGxheWJGVUlXMWx0REIxRVI5RTQwaUdUdjNlUHpjdUQ5cFUzdFBXUTFIMGhQWEdHTEF1eEFqZWFrX1dlT29Fcmx1YllqMHBZWFZYLTFyUXdFVV9peVVRRkJGUkxHdmlENjNHeUdOdw?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbXJpU0dyWThNakxteUFmSW1UQll4WUtVZkc2STMwUEJ2RG5ZM2NQU1l5dWFPZXJzYnptb3h3cEkxNkFzWHp0ekhWc1VGMGpPd25zMEVtRUFBZWVUTVF6VE03N0RlOWVYM3VpdVNPdDBZb21GblZvakpVV253Wi1TYnhfOHI5NlVZeE84Z0pTcl9rbVBSYVEwWHEtNS1KaGk4YjJPa3FXX1FLMFRZSmhCVGN0V2ltQk9sTzNHN0pEeDJ2M3QtSlBCWVM4aEpYdkdtd3fSAdcBQVVfeXFMTkVQZlpYNXdTVnBPdDBXOVMtd1E0dkRPQzNxRFI3WHhWaVp4VVhZZTN4Q203ZkRJUTlxblljeWFocDZSVy1rMnhDVGJPenpqclVGaUNXdFczOXl1MXVrRW1FME5YSkE4VlYtVW5HNGJRUVdldlNwaG5EbnVXbThnX2VJZ3JwNTNSS2pVbTc0NENjQmE5dXJMdmZXZWlKWmtaRGE2X2NkLWtoVEJYMXNSTTVDOE96X0hKM2FfRC1JcTZmenY0VTdCWV9xNmZRSlhON0luSXFTdFU?oc=5"
+      ]
+    },
+    {
+      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+      "score": 19.83,
+      "kinds": [
+        "community",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1FIeHk2UlRuaUh1QjR5SXFxQnlaNGJGT3lYdDlmVW5wMFVDYmM1YXF5QmlxdWp3bG1qbUVBY000RURCVkI0TDdXems3Q1BPUWZIVHdhNUNFTUVVX0tDeVZNbFYxWFJfYnRlM1pxQUt2dTFKUl9aZmN2M2tmTy1lc0xHdUt2NEtUMW5Ya29JZWI3OEZlajJDSGtwV0U0MUU?oc=5",
+        "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138"
+      ]
+    },
+    {
+      "title": "Minecraft Dungeons now available on iOS",
+      "score": 19.89,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEtEc1dQU0NCbXZnY2pidGtSVzVGYXBZSVVHYnpfV0pzLXlweDVBME5DUjZqLTZ1VVpTOE9uRGZDMmpsT2FsLUtUcVVGSXJMNmQxajk3U29ISnlteWRodVRWRFJMNlppMVg0U2stSWxqQlN4Y1FxX2U2bDlwYmFOb0RQY2Fwdw?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEtEc1dQU0NCbXZnY2pidGtSVzVGYXBZSVVHYnpfV0pzLXlweDVBME5DUjZqLTZ1VVpTOE9uRGZDMmpsT2FsLUtUcVVGSXJMNmQxajk3U29ISnlteWRodVRWRFJMNlppMVg0U2stSWxqQlN4Y1FxX2U2bDlwYmFOb0RQY2Fwdw?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEtEc1dQU0NCbXZnY2pidGtSVzVGYXBZSVVHYnpfV0pzLXlweDVBME5DUjZqLTZ1VVpTOE9uRGZDMmpsT2FsLUtUcVVGSXJMNmQxajk3U29ISnlteWRodVRWRFJMNlppMVg0U2stSWxqQlN4Y1FxX2U2bDlwYmFOb0RQY2Fwdw?oc=5"
+      ]
+    },
+    {
+      "title": "MeitY plans to summon Meta over restrictions on third-party AI assistants on WhatsApp",
+      "score": 21.76,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbjlYMEpmeHhDb1pIY3BNNzM4MmhTWmF1bzYzTlRjUUlJQnI4TC1OdkpjcnZGQ1h3MVlmcHNWc0x6cTZtM19pcFBaRmota3RBV3Q3Y0tEX0pZb19NV3cxVmowcDNiQXZNM3h3Y1JIbmRacXdwOHVvQlFNVkFVZkNfa3U2RzFJSWJDSGsxenhKSWRobk9XcDluRmZlSnNSZVVGT1JlYllmQlVhb0RqQ2FjRw?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdVJzeWZfaUlpa3JybjMxVldxWWd2bGsxSTYxeENfbUFCM0R3azluTFZETkFEVHBiT0k4Z3Y0ZHAyYTk4UEJEU2VkYjhpQWIweno5V1kzR1ZpYnNNNkoxa1J1bEZtYkh6X2ZhZXNBZDk0bjZ4aXBVcmRiMUZQak5FSjVyUWNlTTN3WVliOXFvZnNHZXpheUtVZWxsRk9MdWJ1Z0wweFJMOE41c3ZkNmFGRUJqc0VlX1FhQzh5N1Jnbw?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzNobU1HVEtMWnFjcUs4djh2NlZMalFSaVlRYTc4dGVMQUp6cGg0cFg1NFVDVjB5Uk01a0pSS0FqVkt1VGtpN3YtTVNIa2k3N2xGaTQ5Z1BfNUg4OHllQXpldEZOcHJBYVRMd2cyY3JCbU00Z19zOVl4RTY4RU0xR3V3bG9hQTlIQUY1VThhbm1fNXluYUZ5YlhHTUJia0owRzNxVGE0QjY3UHBhai1lbHluRXNuZEk?oc=5"
+      ]
+    },
+    {
+      "title": "Indian government to question Meta over blocking rival AI agents on WhatsApp",
+      "score": 20.8,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQS1Vd3psaXZCRF94bzNQNzZ2cW0yTUJLcXFWNTJRZWlQUFN6MWtra1VybWMtaG9qSXlYQnVBekRtZUo5MUx5UUVhNWxsdVJERzZDQlpPM0ZackJuTzVFLW11eTJMRmJLTjEtRTF6TWtWVzZDazFGRmdNbVVQNjVLSUVBVnpaRXRCajZwZ0FlYVBPY1ktVmk0V1Y0cVBveFN1Q3NCeA?oc=5",
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOUQ5ZF9PZ2ZvVWdzSVpTUy1qWS0tcF93WG84Z0E1dkRrSlpxb3VkQ00xU0xoY2UyeURIQUY0Ni1yLU0taVByQkhKYTNVN2NSRHloX3p5dVVKUVRnUXRuTmc0U3ZwWHlqaFRUZ2lxSTRncUhrRlpERGU0NVFrMXZwQ3RMbUlsRHE1RURud3F4VjUyVnFxcTBRUUFuTHJ3azdCNkdyaE4wd1ZjTmwya2U0d0lYd2tSQTFnUUpQNGd6bVhYeFNZWDMwZlln?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQS1Vd3psaXZCRF94bzNQNzZ2cW0yTUJLcXFWNTJRZWlQUFN6MWtra1VybWMtaG9qSXlYQnVBekRtZUo5MUx5UUVhNWxsdVJERzZDQlpPM0ZackJuTzVFLW11eTJMRmJLTjEtRTF6TWtWVzZDazFGRmdNbVVQNjVLSUVBVnpaRXRCajZwZ0FlYVBPY1ktVmk0V1Y0cVBveFN1Q3NCeA?oc=5"
-      ]
-    },
-    {
-      "title": "Air India operates first international flight using indigenous sustainable fuel",
-      "score": 21.62,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNVFLYnhWRFB0RUFPUTZGSENESkZGZTVWVVZjVWNPZndOX2loQzZzZTBQVmJHODE3cU1RUUxtSDBIU0R5ZkE3cnRUWlNPTEk2alpvRzlMTlZuLUloYzlwSHZKUzlCWm9iZ2FoN2dqLW4yejhBV3BJV1JobHlNVkdObGRURGdFSjQxMTMxd2w3VUlPamp2ZzRmSUVoN29FaHdZWFg2R0RPMEJib0lJZ21UcTdVZ1Z3OF90S0hZR2F0YzU0elk3REF0QmZxV2JkREhSSnVsVUVTWdIB3gFBVV95cUxOa01IblkweHZJWnZqeXFpUURYVE9pRF9CTEpFUi1ZSEtZQzZpU0RsWDJGVndTSVlGTHI5QXpjLTdZb1pnWWpIY3U5b1JDU2JGN1AtNUpyeFRNVGh4ZGtEWXhicXlST0doSk1odHJTNDVWd1lUdVhVS0ZMWGdtVk1xYkVQc1J1TlJ2XzNfTFp5cHJjaHlNMWJMd1hzVWc3LTFIR0I1MHloWFJKR05BaTRQbWJzYWxRSGJaWEJXTzhuYklIWm1VSTRoODRzM3RTUC1HQzBzQnhLUmVHQmQ4cmc?oc=5",
-        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWS1sODJIRWFjS2lDSnZhZEF1YWRoQzJzcjBITDI4bWx2RWZ3OHVjaFJncTJfZVppdjFZUWFFLTJCU0pZS1NMc0VSc3NONTZGWTVndk0xQzlybkNFSjE1OTQ0aHRpTDFtT21lMDVZd1h1TFBjOUJaOGItTktROVc4QURQaHp0Q0RuLVF1X1RGSVpfS2hDcDBiNmpBb0VCSEFZVnZuMDA1d1hCaXJDMzV6NDU0WG9YQ3JPOXZiS0ZjaEdYc0VmcVZDcnhGbVBOQ0NibkxHVkgwWjJvbEdqdFdqX0dySXk?oc=5",
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNmR4RVZub013OFNHR3U4djVNdkJMb0JQRzhxa2xaSW1EVVJSZXk3cmt3eEJBZWtNUUdoYzNHWFRuQWY1ZnZBU3U4UVNocjFzS2U0WmpQZUZ5bk83STlmUFRXOUswaUtPVEZVMGZtSndQbjR1QnladElZTEljRDMtX0tiQTNtZThlWTZfQVlsRk5YX09GQnE2ck1QM05OUmZUTEh4VUNnckFWcDdLQjdkcWxndWJILUpRZlVENmw5OEpzX0hGU2s4WlpmZW1XYTdSbDhzLVBFRnZHTEp1d1dZ0gHmAUFVX3lxTE9aNVdsNFBicWFELXlwS05TdWpQU09EX2xGLUxZZEduV04yQlRMbHhHdkZ4bVBrcWc0VUZUME84bkhDVzd4MzZFMkV2TnF3eG5Da3UxS2V6YUc0QWpmU05aV25PV0FTeHczam42TDNmS2NOeGc3MFpUZks5NXQ4YjNEVHhxSWtmLXJMVjRFNEYyc1NTaU5NMk1EZ2tEZTlmQmx6M1lMREhsZ0hmWkYwNktzNmluSzdVY2daWlF4QWhYeGpEaE1rVDhsRXo2bnM1TWQyb0UxbHhxWnZZOWZxMXJIb1V1bThR?oc=5"
-      ]
-    },
-    {
-      "title": "81% of tax leaders seek AI-driven data validation as India's tax ecosystem evolves",
-      "score": 19.9,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiugJBVV95cUxOVVQza2xaeU5RbVlsNFpOM1g1NmZUN1k2dm8wQW4xdVhOTXYyNXAxdzV5T3JMNE5CZHBxdVUxeVdyUmV3ZHZBZVltWWNNdGdxN0MxYUlsdVB2ZHhnclRrcExfNms0cy0zdy04amJFVTJZY19sR1FUd1RyMi1QdDlxRVlreUFwRzZkcEtaWlJoMl8zd041UktISUtnN3FDMTg3aGplNUNmbGRDR2NQZlF0cWhERDQ3Ynk0bFhsS1huSTNOTlNpRkZxN2VDZ0R0d01HR0ZXN25ncF83UHo5eThKTllEdHlKcDBSU01VTnd5NmF5Q2RzZHhyOGhoR3VWOWVCbFdEazhLc2VGTGk0Q3ZOVEdwX1Yxb0lfd3NZMld1U0xhUlJGYkxEMVVwYVJIYVVlSUlCZ0EyTHE2QdIB9wFBVV95cUxPSHExUmxWZlhvU1BpRktaSFo1YkxVbjFURmxvdy15aGN1OHY3TkQycUl4UTZTTGdwNFQ1NnVaLTloZ0FFSXBSbWJkQzBTZ3EzWVRtaHphSXh6T3g5Z0FhbE1STnl1M3IwTmJBZWNRWmtKR2tGS1RoVjN5VTJxaGo1R0EtOWNHOEhvMUlGN3N3NUJ3YTl6MHFyNkpnUHBMWVZCMTVLandFOVlsb3RTeGFOV2k4MmZxMWJPSVdMNmhhanhpdDVYemdndHJOQmZka19xazRmdUhlN3VQNkl0TWZ5WEh3dXVzU1hhWUk4N2VFTDJiNDFDSFNF?oc=5",
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOGJqNkdpb3R3TTExUTFKRVdiWEx1YkdqS29xYzNJTmJBeV9IUXIxYk1wcFUwVEJ3VUZqckRoVjNTVm9fTHBFLXY0ZFdvUGZOeTV2LW94TVFDbF9kNFF4X1M2OExqNVVHUjFaYl9NeWJROHJIbWkxbXFxVTMwX1prYmhoR3YxMzB1TTNkOFFjbUIzajBfMERiZ01kMzZucWJRZmFTeEFxZC1FLWJFQWNsYTRNa0xMNkRZZmhaMWFwNVJZcldhcmNvT19EeGhwUTUzRHc0RWNTQmXSAd8BQVVfeXFMUHRBaTNFNUh2S0ljcTR0S2JpNWtNYnhBODc0Zm12RXZsZDNaRFF0MGp0b0RxV05QakFxWHFHeHViMUdxN1BXZ1Z3ZTlXQTFlcG9zMEdKMURYT193b1B3WVBkNjZ4NFl3S3N3V0pyVHJsTFFuNTNtVmJncnJVN2dWMTl5MGF4ekhiZnU5ek1HOUMyVjE4RS1hMV9xeEZVT01qVTBBakxIRG9IdE1zMkczRmkxd3FmMDAyRmVPdHJ2bkFFUlpwT0dMWWZHdUF5akJNMEhpVlVKRUZfMTlXQ3JIRQ?oc=5"
-      ]
-    },
-    {
-      "title": "Global post-election report",
-      "score": 20.24,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yTmxqa0xJNkZaTVNRRGRBTlZSMmV6N0VQbEs3VkZhTHI1WDNpSFpBbF8tTF82SHc0UTgydUNZaFNCakdWcmw5X1Q1Y05wTUlaVFhWMWFydTN1NHFIeWhRaERqZw?oc=5",
-        "https://openai.com/index/global-post-election-report"
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbm1NSzJ2QjZWTVFIUUJHdFRkTklGLUZuMzFRMEpYU2hBN2M1aC1QMllXWk02YkpDRDJRVy1XdWtnb0dWSDBya2xxMTIxNk9BdDlXVG1hZU9xZXduZ2g4YnhDQkFMS192bFN0MWtLcS1MODRtTGlFeVdlTWc4TVU2WU5ERXN2STB2UWNvNUx5blJrREpKU21Gc3pRMWxpcEVWRjFuV25VdWI5bkhiYW9VeEpBT0ZJTkIzelZOd2hPcHRjTkhvcmJn0gHMAUFVX3lxTE1yN2VPX2dKNFF4cDZidnVnanVDM3BoZHFKZTl0NjN4d3BGR1RjQTIzOXFHYXNqckNvTnlYNVF6TWxtR29nZmtSQ2U2V3pqY1BGVkxHX0tXd0hNWm1qbXgtSzdQbDJaUjBRUGpFRUh5akU0R1dmbG5VQU5XV2dFU2I0RUM1RUFMYnV1Z1ozUkdENVR6OENqWnlDWWMxNnhPbllXY3VCMUZGbVNPZ1FWS2dBZW5tSWFmZFY1QWJ0VUJaeG1LcHo5TjFhb3Z1eg?oc=5",
+        "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdlR2dHZudGJZT3VrMktYWUZCQWxGUGpYNVpBbUMtLTlCNlFITXY0eHV1ZlN6cFVPejA1ZzhuVUQ1UWxDU25ZMi1NS3VrRmM0UlJEMzBCeUhuQmttSU9pamVmSkd2bWJpS2RJdy1Mc1cybUNZSnN0UHV3QmlMVjlwSzlsZ3VUMEZiWTdWc0xTV25scnJhX0xSSTNPeGY0UkVkQnBfQTFJM1hkWVdlMUluX3VYRzJLRFJwbC1RT0JoZzNXWTFKaGxZdi1xTHpfUThsWTZBTHF1Wmt2UGphRHI3ZmZjeWlqNUluZEdkVmlxT0RCX1hkYzFVUFZKdjZ3MFBweGg00gGIAkFVX3lxTE1WZ1BYNW53MXpaQXg4MlNoTzB4VXFuamw2OFp6US04U2d2ZGZMd1J2cWVnZnZnclVRYVVKdHdUd1V6SXpYcDNqYllhVUZaMXlMZDQxOFA3dnotMi1yamExWk9mOGlkSTgxSGRQOXJNbk9pc0xoRFloZzZLS2tscjlmMU41SjJYaVlDWm1NeFZHU1pVQUlOWFlaWjlDVUx1dW94bFFDc292YXNQNmdoUTNSWlpnMW9uc3R6aDM5bmczQjF5dEVrVzBncVVremxfYjhnallQRTc3bmlQNy1aRThIckZuN3BPbkFrdzRPdHEzc0lQS2wyY1hSek5OVHZZRXRjNUsxRGM1RQ?oc=5"
       ]
     }
   ]
