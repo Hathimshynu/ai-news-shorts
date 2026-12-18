@@ -1,20 +1,5 @@
 [
   {
-    "title": "OpenAI offers free ChatGPT to academic researchers in India and here are the details",
-    "category": "AI Tools You Should Know",
-    "date": "2026-11-17"
-  },
-  {
-    "title": "Accenture, Google Cloud to Expand AI Education Across 1,000 Indian Institutions",
-    "category": "Breaking AI News",
-    "date": "2026-11-17"
-  },
-  {
-    "title": "GitHub Copilot Fusion updates: more availability, benchmarks, and models",
-    "category": "New AI Features",
-    "date": "2026-11-17"
-  },
-  {
     "title": "OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available",
     "category": "New AI Models",
     "date": "2026-11-18"
@@ -573,5 +558,10 @@
     "title": "BHASHINI reaffirms commitment to inclusive language AI at Korea-India AI Dialogue 2026",
     "category": "Breaking AI News",
     "date": "2026-12-17"
+  },
+  {
+    "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia",
+    "category": "New AI Models",
+    "date": "2026-12-18"
   }
 ]

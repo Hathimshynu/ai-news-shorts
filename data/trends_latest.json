@@ -1,155 +1,156 @@
 {
-  "job_id": "2026-12-17-evening-2248",
-  "chosen": "BHASHINI reaffirms commitment to inclusive language AI at Korea-India AI Dialogue 2026",
-  "reason": "India's Bhashini initiative showcases the practical future of inclusive Indic language AI models and expanding international AI partnerships.",
+  "job_id": "2026-12-18-evening-1701",
+  "chosen": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia",
+  "reason": "Mistral's partnership with Nvidia to launch lightweight Nano and Flash models brings high-speed, edge-ready AI that developers and tech enthusiasts can run efficiently.",
   "candidates": [
     {
-      "title": "BHASHINI reaffirms commitment to inclusive language AI at Korea-India AI Dialogue 2026",
-      "score": 19.19,
+      "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia",
+      "score": 28.73,
+      "kinds": [
+        "community",
+        "news"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3lOMXJCYUlIR253U195YmFSWXFKRjQ0Z29MWGZBZGRibm9mT3FwUHVLZ28xc0hPc3hTUlB1OUVERFpIT3Q3ZDh0ZWp6RTNoaWFrODZoZGVha0stQnpoYkhiemRhaFFiemYwRUJ1bDhCc0hNbGZ1WDRrRl9qa0p4ME9zUk1HX2ZLQnFRTUZQbE5oT1QwTkQyTFFpYnRjcUx6bTdqc2pqQ0dWTGFGd2dZUE52Wl9pRnJhMUhnY1FpcUF6R0I2dDlNSjZ5aTlPS1c3VWc4VHoxVE5VTTRpYVZ3aEcxbjJtWU12RnhpQkVR0gH0AUFVX3lxTE5yM0VzampLQ0hhYXAzYjBsMXNucVk4aTByTXIwWTN5NG5CTGN4SFVDVGF3d3dfWDE2N0xRRWQ5LUhGNkt3MXNGeHdxQ3B3ZVNldVpaNTI4bW9XRXBfcHB6ZWpqYTF6QWNQbGZpaFIyOWZKaVhia3JUeGhLcEhXZGlzUGJxMkpmVFBqdWNNbXBhcVdQcXlVTUZNNXdfVEsyMzJnZXdOTkh4RnMwREV1TVdOUHFEUi1pXzc0d19oVVh5YktCSWZ0TDVsd1NDZ3VTR21YLXo5QUJaQXFoOGtkWUpacVJqSGdneGNlNy1oZm9wcUxHdHI?oc=5",
+        "https://mistral.ai/news/mistral-5/"
+      ]
+    },
+    {
+      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "score": 26.49,
+      "kinds": [
+        "community",
+        "github"
+      ],
+      "primary": true,
+      "links": [
+        "https://github.com/web-casa/divemakeup",
+        "https://github.com/walidboulanouar/freefall"
+      ]
+    },
+    {
+      "title": "InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio",
+      "score": 20.7,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSWcwMUJua1VUMTludWdjU3N0NEtkS19XOERrWThlNU10TUNfc3FLejkta3BPR3EyMjhieFdWQlh4UXRTOUd3dTVXUzlJODl6LUdjWERwMFNnREJGRlNKNHVJNUxLeVZtRThPQV9FM2VwRFJfT3JSMV8xM3RLaGhrLWpqWlF1LVoxd1I0Z25YdmoyVThuYmZwUWxvVDlQRXBzOGFrMzJNMDBsVGt2Y0RhbDloUmhNVEFLdVNvT0R3OVRPeUJCTEVmaWhycUxISEtDRzNZaFItWm5BRE5XRTBXbXoxVW01VDV0NFdVVmJDdDd4d9IB9wFBVV95cUxNTy1UTE41clN2TmFZamozWDRURzZIREVKYTRwWDB1OUZkR211RjJVRzFsRjFaRTduNk01eF9SSXRuQmZHQUxBYmxyOV95ak1xRXNNN3ZwdmluYk5XcHhpbHdnRDQydEdtTVY0TmdMY2NseHVEZkJBS0ozVkk4TGNTcTg2MGxPTFcxanlNSExGQThCRWNKa0toZnJ6ZlZ2QmViMDBrSlM5VlQ1bmZ0NmZWRlBJYkhjZDBBa0t0SVhiLS1RcjJKZVNWMlVvYmdoT2t5bERaZGJIY2paOEdqWXdTazBlWGk5TEJ2Sm1HZGFjX09hWVhtTDdF?oc=5",
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XdkNlZ2UtRWJkOUhaRnhQY211QnFpb2paOVhxaTFzTmFxTTZ5dE9PNFdrXzA3MURNSzRaMExZNUt0UVl0a0pqWURGNHQyVUs3bG9MUDJncEhJT2VqVDU5REkxV2VKQ1piaWxJ?oc=5"
+        "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUWlCRHZ2eVBSRnFiYnNkUkY1WUNDcVNEWmZuR25VN00wVmhPQTNkTmY3TWlVRHlXQWVGNHRBXzlSdVNZSlFxQjZWSEpVaHlaUnVVbkFBdWFzRlUzVVBLSG5MWXMxek5JVFViZTBQNV9TQ3p6Uy1KTWNDVjlwd21YYml3RkxKWE81c3VGZ080b0pZR1BPTjRPMVdzOWw3ZEtaamRmaUhVbjM3WTRoa21kdnBtWUd0SlVaUUxUc050UGNvdTdUQ08wNnE2em5maU4zVHJVY1kwRFZmYnlEVEgyS0NXdkdLUHdZaU1PUUdINjZYclJURFZ4ckttYzhSQ25fbTQ5bkpJT0NFOFZkVnfSAdcBQVVfeXFMT1ZNejBlM1Z1bWR5QXlHTUtCRUhHY2EtRElxTWpaM2pGQlN4OEk2TUdjcGJZTzVDMTQxNEdlekFBODlmWUphYzdvdGpLZC05dkpRLVJSZWlrSEh2X2drZF9Gdl9QRXJNb2dpeWZSZ2hqSWxRc0pKUkUteTdlOThMeWtTWEtHNnBBSFRDTjhZYjE5eHBncF9LbFpLZjQ0eGJWWjcyTmc5bF9xTm9hSEp0OUFPZmhtQzdYcHFIakQzOXVsZWRkdS0yZ1JzanItNDVOR2g2Znk4R1U?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUGE0TzBKTzVGekRMZlBoSWpLb0ZIUmRoNG1TLWRrN080b1ZSUG5xSTZGWXdlT1gzMTVoTTU3RWNPRXFCVXNYZjRkWGR1VktwZHRBYWlpWWd2ZGl1UkRFUFlMNHcydWJWdWMzQnV5VkdNcVA1Z0pRV1VOSXBXd0NYdUd4bldtTXQwZ2s2S0dsaGM1V2RRaUctMlVhT3dCZzNRb1BCTDlsemVQU1JDYWJkZHNqbzlLNmRj?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR0J1ZUhnSzU0R2VfWFFVOW5KQWN6Tk41UFZpUUwydENkS0d3R0RrVUpmN29vZVhTVkt4QjF4T1I4LXQ4dE0tZDlzRjh6Tmx0c2tNeGotVVg4WEJ5emVRUV8yTk96aURRRThvekEwSHdpRkQxQVR6SXJ2d2liTXpHRElSS2ZQckUxQkZfdzA5eW1IZ0Ztb3VhYUFoODl3aTVsZWxiWDZNSnFlQmFZMmZQRzF2VElYNXpQbzBxYVY4OA?oc=5"
       ]
     },
     {
-      "title": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation",
-      "score": 21.57,
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "score": 22.5,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanZ3NHphLUkyN2dvYmFmZmd5WUNYMkhMaTFnVkY4eHFudVd3SGxLYzVYQXBGZG5kVFhEZWl6ZTRMY2IxVXgtOXg3ekt3TU9QaUd0QUhDenlPMW5CQi14Q19HMFRTeThRS3J6cXVhekNlVUduNGhGbnY3Y2g1TTdCT0VnRQ?oc=5",
+        "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      ]
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "score": 19.37,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      ]
+    },
+    {
+      "title": "Vivo V80 FE Launched in India at Rs 52,999: Price, Specs, Camera and Sale Date",
+      "score": 19.74,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3?oc=5"
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MNWU0YXpMVmlueXNhTnBvTjdxZDdUSXl2X2FLOGZaQkwwUkVUT3BJS2t5Z3RlYjlfZUxXY1RCVjMtWkRGVFZVdWlTNlNobVVSUGhORm1iUEgta0RCeUZ6LWpmQ2ZuNlJZZ2tOdWRGRzZwNDRtWEh3Tm9RZw?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUU5RVJWY3BxS1czaUpXMTVmaUh1UFdvTjFVMVRvbzNTQ2lLU3QyYXU4SjJUeVQ4Y09UX2dMZ3FVdlQ3UW9vZEVReGdRVEU0M1BsdlZYMkZSR012dmJUUEplRzltQXRvT1VMbmh0SHZScF9fNmw0eDRWZlhFcHZ2ZGt1YVd0eVVxSHd2R2lPeUh1SlNMWkYxcmQ1WDZpOV83ejZSN2xRRFVSTGxXRGY0RUxB?oc=5"
       ]
     },
     {
-      "title": "Vivo V80 FE Launch Today: Price, 50MP ZEISS Cameras, 7,000mAh Battery And Full Specifications",
-      "score": 24.0,
+      "title": "Oppo Reno 17 Series India Launch Confirmed: Expected Price, Specifications And More",
+      "score": 19.81,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZQ1B3S1lOVzBHQmxyMEYyZ1FvTjRYV2NzZnRGUlc1bklUSWdPUEFuNDZZWXQzeVQtUThNa3hON2kxQ0hva2NXaWlqdTZFdGE5Tjdz?oc=5",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTDhhcU9SU1YzWjFGSlN3cUR4VkxlRTJhWF9aS0dONlBFS0ppUkE1ZGl4al80SkdmX1N0ek5SWEU5YzNCZWw3Z2NGN1VYSkgyVU5yeVdTSFJZdmFfZFFGbGR3aGVSWDFObklmTlVaV0w5ck1UNDRiMUxPeG5rbTdKNFg1UXpmd3lURkMzWlJxT1R1TnNORGdhV2p1amN2ZXFnR1BiRXM2ckU3UkVnampTZ0hWSktGLUxLRFh4aTFCTjcwRGdEdmRyWmNyeTNZUlR6?oc=5",
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQU1kaHBib1pHQTJZblFKSENtbkNXdjhtWlZnd0gzY1BPUzF3ZkMzMlpCY0tqTTg4dVlxZURfd2xObG5UNS1PWmRRa1RONkRjYTN4bWs5RDViOVZOS1RVUXY3MG04MUFXOGpPM3lyUWZmOWtuUll4UkZuWVpFTUlWZnBmNTBRUmh3cUU3Ymp1bFkwSTZtMzNSQ1BZR3dNeDBfZ2JFYm1oMVg3cDRLN2NKSFRGZEFZWkxlV2hzbUtsaw?oc=5"
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRm52MXVBSldhcVhqUndvOEl4b1huTDUzLXVUcHVHbUFTQjMzN1hiUDluLUd0OHNnNnFoMWVyQWZIZ3JVN3E3VFNNX2FsZktJT2RBS0prVFFvZUxENEpZNnFzRGhtR21majlWVVlldXpPRXVvbDRyeWJYNFhCWHVLLVJKcWdWOXhsQXBRdlg5MDFwbndtN25SQ2paQnhDbWp0em9LQ2ZXNERlMXZkOVMtZF9lNG1CNlNDSnpzYjBXbFIyXzBCLTZjeHh2QlRDeGJlOGxxUWFrNGpsdG1Ic2YxeNIB5gFBVV95cUxOY3BVbTF3M0ZfUjUxNWkyWF9PV1o5UE1TcjVNazZJS21aNUlMNnJtWTVYLWNZT3VjeFBWLU9ZODVUV3hCZGhhZng0YUlrRnBFZlA5TklaR1V4Y2RKRy0ybjVOTHpISENzX0RCbFhfSl9Pc21mS2RQdU9JX2JYSGFsVkxZU1BkeFZORC1GVF9hUjRPTGNFSXJOeWNXaTlvelFvdGV0WjdrQnBpZkhGWlFNcFlfbmRQcHZrcS1KZS1JQkhiMmNHaUVNbHFhZDRhQ1lUUy0tak9YMndETjR0Sk5ISDlPaXFpQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTzdnNDhmQkVKUnBkR09Iem9TTVBWOThKWFRBV1dYajExUjBJcU9HeWxGcy1HWmdlbldCWUFXSVp3STIwVkJJZWlzVnYyRzJFTWlkVTVDRktsa1BHdFhKbjdDOVRHOGo1QXNWdnhQUXZvLTU0Ym9mUVZQcmNLdFVCSFAtZkh6akNyZ0dySm9pR2JtWmtkSlBBTnBCaFVPdnNrejRwWlBmVEFCNWJmSlNsTGNNMTB2RHkzN2fSAccBQVVfeXFMTnhERkFhRUxDRUFWcEdvaFhZRWFONTMxTVg3YTY5aEJDcnhLcDZXX2RjdHF0YUh1cDkzNHVJLVNLbk5zWUhWQ05VT0dsV0JRN0ZIdjM3ZGlZYUZRcHNDakZ5QUd3SFJpNVNjeHl5Z0ozLWZkR0lXWWE4MmxPcDg1MXY0NXZrNUNuZVJYTml1RVRIMUhtRGVpdENOTk5sbWhMbGFySEtJQ0tBc3BQOTFjUkdrWDBscWpZc0MxN1I1MlpMcUlCVnJfdw?oc=5"
       ]
     },
     {
-      "title": "What artists taught us about creative tools in 2026",
-      "score": 20.17,
+      "title": "OPPO Reno 17 series tipped to launch in India with a potential price hike",
+      "score": 18.21,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQS1Vd3psaXZCRF94bzNQNzZ2cW0yTUJLcXFWNTJRZWlQUFN6MWtra1VybWMtaG9qSXlYQnVBekRtZUo5MUx5UUVhNWxsdVJERzZDQlpPM0ZackJuTzVFLW11eTJMRmJLTjEtRTF6TWtWVzZDazFGRmdNbVVQNjVLSUVBVnpaRXRCajZwZ0FlYVBPY1ktVmk0V1Y0cVBveFN1Q3NCeA?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOUQ5ZF9PZ2ZvVWdzSVpTUy1qWS0tcF93WG84Z0E1dkRrSlpxb3VkQ00xU0xoY2UyeURIQUY0Ni1yLU0taVByQkhKYTNVN2NSRHloX3p5dVVKUVRnUXRuTmc0U3ZwWHlqaFRUZ2lxSTRncUhrRlpERGU0NVFrMXZwQ3RMbUlsRHE1RURud3F4VjUyVnFxcTBRUUFuTHJ3azdCNkdyaE4wd1ZjTmwya2U0d0lYd2tSQTFnUUpQNGd6bVhYeFNZWDMwZlln?oc=5"
       ]
     },
     {
-      "title": "GitHub Code Quality checks billing before you enable it",
-      "score": 20.76,
+      "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+      "score": 21.52,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/"
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWZvbEdKS1hCa3NDYUViSHZzT05xSzVDaUJOblRHd3hMV0Vhb3RkOGJCN3pYZGpVTGpyZWg1TGVtRVA4XzllOFExSHV6NjIwRzRmUlVidHlxTHQ2cUxmSnRFQ0QwOGxFTEc3UktSZDBLbEx3Nmp3OUdTbHY3WFJzdXZkWjAyZUk?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDk0S3NVbnMtLTNaVmhYN1o2OF91a1hIUVR5eDVRWjUwMU9lWEhrRUs0aEVkdFVCS3hDS0dDNFVrc1J2X0s3dUVaUjU1cDBmMXgtc0FsSXlDUVRFaEQ2dThPZXNoNTd1ekhXRlZVNzRKdFFRNy13bVNiT1lsYmdITXpJZGxMTzNwNW4zeTR0akNWQjZIbnhqQm9QS05oT1phcmFDQkxvU1puRVRwTEtVTXJPOWF5Szl3c0lWczhUeEE?oc=5",
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX3VrTXhwSkhKNDU0VjFPSkFoS2FvNk5HOUhhS1AwS1NJaHRpOXVNZElkUFVSSEZiay1kbXhpeEVYaUFQZEZBQnk3dTc2YzhJeWhWNVpjQXk3a25wUl9CT2o0TWU0aG5fV1pzdkFzYzFmRm14TWZYcEdGMFM0UEFlUFNlOWtvOFd1THlacEh4MGVRbllnb0RlNVI2UXJLSW9RXy0zRTF0SzV6dWkzaG44VURLeGNoMEw1dC1samNyTFFaMEVFN29Ra0MxeGd1cXN3MW9YbEZURnVVTE81RmZsZlJxd9IB6AFBVV95cUxOeUI5WEEtU1FVRF9wRUVsdHBVd2JuWDZhRnZVaGREOEhoV2hGVVVYTTNteTBfLVRGQzhYNmthUU1BaHhSLWVubFJrYWRFTWFHM1BLUnVJUUhPZmsySlgtdVBUQmJEMHVZUWtSNXZJTHhueTBoTEpkeDNnNl9qRTc5LXI4aWw4RmQyQ2tMdEVVN0pqOTdQNTJTX1ROVVJsNzRJYlo5RW9mZjZnOUFyelkxd19SLU9zLTFMQ3djcXo5Q1FidGxQT3ZudjdYNGRjS09LOHpMX0lLR1RFbmlVb2VxdHlHUjU2Y1Vj?oc=5"
+      ]
+    },
+    {
+      "title": "YourNest Leads ₹10 Crore Investment in Clean Energy DeepTech Startup Hylan Power One",
+      "score": 21.23,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGlQMzlZMHFiUFAwM0I0ZERRVlhmN01VYUhrN0NEbXYtZTdDYThhV05KWEl4ejY4UVZQVlZaX3dRQnIwNzQ5VjZ1RmxkZjliMmhncm1UdXNYWGdKQk1VQnlOU3QxcHZvM195SnJjR0lxM19Fb2NGUEJiZTJGTzIyM2twM2RjbjIxcE5WMjRRUFFHc0NPQTFTaE0ySlZZZVN3cEJHZmRPVkhUQ25rQ0pzVnlHVkE1elZ3WXNyZWttZGk1ak9Na0txYTNRSzJvYUsyblE?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkc2d1lORHNFY0dfT2c2NldRcnNNN0Y5ZmVOeDdrYU1oUFZWOGhUVWZBajhUVGF5LWUxbG0ybmRfWTdUX2FTeFQtX1FEQ195eF9FZDhYaFlTc0dhY0RlTXNZM0daSVhFQ3hRLS16WExaVTBVQjNUd3A4cktQb1N3UDBkMFM3UQ?oc=5"
       ]
     },
     {
       "title": "Secret risk assessments now show enterprise public leaks",
-      "score": 20.87,
+      "score": 18.31,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+        "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/"
+      ]
+    },
+    {
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "score": 18.36,
       "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/"
-      ]
-    },
-    {
-      "title": "YourNest Venture Capital Leads ₹10 Crore Funding in Clean Energy DeepTech Startup Hylan Power One",
-      "score": 23.23,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkc2d1lORHNFY0dfT2c2NldRcnNNN0Y5ZmVOeDdrYU1oUFZWOGhUVWZBajhUVGF5LWUxbG0ybmRfWTdUX2FTeFQtX1FEQ195eF9FZDhYaFlTc0dhY0RlTXNZM0daSVhFQ3hRLS16WExaVTBVQjNUd3A4cktQb1N3UDBkMFM3UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3l6RU05LXhza1B4X1lsZW8zdWt6UVZDRGUxTnU5M014S3JXQzNScFRlTU5rdk0yMkgwOEpWeEF1cXZITkMtcTY2VmxXSTA4UlVQQVFyVTNGR2JDRzhMVFJLTEdESlA1RXo1RzVKaXIwM3UtZDdKbXFnbkNtXzNMLUdXMkEzR0t2RWNEQzZrYUJUZEU4YkYtTdIBngFBVV95cUxOSFhRYWgtdjZvdXB3Sk0yYkstQkQxUEg0VjJXTjBmRjFiSE4zWmJuWnNnNjhydDVDdnZPOUh4djZKZ1JDWHhEc3JKeTJqUV8za3JiUWtLa0VWRElsZGZITV9iQjVadXFaS2xzQWY5eFlIZk5rYU13Mk85eTF2MHBGaXhJSWNkUHAwbnl4SjkyUkpTSkRLNTZMS2hsRy1XUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcXRHVUg0QUJLWHlGTS1fRl9oTWx4amRMTzBrM1Q1RXV1aUJZRUFIZl9BZzZyanhCT29BVElWdUNsVjlFZms1bW04cDQ1OERFVWFWTElWTkZvTHRVblV4cnk4Y2Q2ZHplMnFLOTRIblduNF9BWF85bTJQanI3VGJJZGt5MDlhNlpZVU05akJmWWJlM0FTa2dJMzdMWmxaS1laZlVET0N1Qm5vTFJxNGVydm4wQ244azdpTFE1UzZQQm92ZU9vVFJ4T0t3?oc=5"
-      ]
-    },
-    {
-      "title": "vivo V80 FE Launched in India at Rs. 52,999: Offers & Specs",
-      "score": 21.19,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUU5RVJWY3BxS1czaUpXMTVmaUh1UFdvTjFVMVRvbzNTQ2lLU3QyYXU4SjJUeVQ4Y09UX2dMZ3FVdlQ3UW9vZEVReGdRVEU0M1BsdlZYMkZSR012dmJUUEplRzltQXRvT1VMbmh0SHZScF9fNmw0eDRWZlhFcHZ2ZGt1YVd0eVVxSHd2R2lPeUh1SlNMWkYxcmQ1WDZpOV83ejZSN2xRRFVSTGxXRGY0RUxB?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQXBDYnhVYjg3M1duR3BtLS1xdnFWOGhQT0JDdmh5VUtDNFlQSFhscUVkQ0x0YTB6b1ZULTV4ZzF2aTl3TmJvODlqVGZuMHhGaktEVlU4eEJNUzdTc2NnVE4wLXhGWmFLUWhKZE1nSUh3NjU0N0ZHR3lvZkc0WjFwTG5uVWNHa0RteW5SSm1qYTk?oc=5",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamFMYXp4ZXZrQjlDblJfbVNMNHhmNm5ZMXBfN3dkUkVDSERVTUk3QlAza2J5UmRRektFZW5NMGNIdFBRd0ZobzQySExOeEdRekVmS1MxQm5JTmxxaE1MNm5TbUtxVmdVbDYzbXRaQ3RZMG1XeHh6MGRURy1HOFlsSEw1MXEyNDRYS09FcE9HLXZ6WTJMOXJpMk9sWmFQUndRMThFNHFiVQ?oc=5"
-      ]
-    },
-    {
-      "title": "‘Grand Theft Auto VI’ and Zelda Fuel 31% Jump in Game Spending",
-      "score": 19.17,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTBnT3lKWHZXMXRXYnJKbGxrNm81TldUY05WRS1FUWNSLWN4SFh4T0J6QWxvZ0dFYVdBZm1NNWQxaE90azFBWFl4SDhHQTE2LU1URUhCZE9iVm4wN3d0WjlWbmV0TktDQjVoY0lxUmN3TWhsRFJ5MkdCXzlGSkJXMkF2UWdGcGZmVmsyZDZ5RDlnckhmbWFWdGFPX05Nc2c5aWc0UnBR?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTBnT3lKWHZXMXRXYnJKbGxrNm81TldUY05WRS1FUWNSLWN4SFh4T0J6QWxvZ0dFYVdBZm1NNWQxaE90azFBWFl4SDhHQTE2LU1URUhCZE9iVm4wN3d0WjlWbmV0TktDQjVoY0lxUmN3TWhsRFJ5MkdCXzlGSkJXMkF2UWdGcGZmVmsyZDZ5RDlnckhmbWFWdGFPX05Nc2c5aWc0UnBR?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTBnT3lKWHZXMXRXYnJKbGxrNm81TldUY05WRS1FUWNSLWN4SFh4T0J6QWxvZ0dFYVdBZm1NNWQxaE90azFBWFl4SDhHQTE2LU1URUhCZE9iVm4wN3d0WjlWbmV0TktDQjVoY0lxUmN3TWhsRFJ5MkdCXzlGSkJXMkF2UWdGcGZmVmsyZDZ5RDlnckhmbWFWdGFPX05Nc2c5aWc0UnBR?oc=5"
-      ]
-    },
-    {
-      "title": "vivo V80 FE Launched in India: ZEISS Camera, Design, & More",
-      "score": 19.73,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNVlaYkxHR2R3SWtZX2JkdnFCZGZkSWcwVnp2ZXk0Ymtxd2NRNHRwZnJZSGgtOERHM1dHMmxaeWZGWm53VWtxcThSX293UlMwa0loTEYyNkxmczdhTXZiT19WVjc1MTF0dTdnM3JaZjZ5VlZMTHR0UlFwVDBVZlZFYUVnTXBHRVNxcEdsSGdvRlJ2WEdLbjVHZWZocXNnMUVDaFdaMFNTQTJwcEU2TFRGUnBPZFZjWHJTV203SDVPbGF1NFRXeHR2LWtrNEcxcFFyZzBTdmZHenVPazlYNWloVm5HOXFPS3VVOThXb3NuUGxpSGt0ZVE5M19YQldzOXZD?oc=5",
-        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kV0ZDYVhnbVUxRnJWNVhleURYVUJKZy1QMU80ZEhQckFieW43ZTNtcTZqdHAwSnRfM1NvNERXczNoYkFSbmVEdWZkUFYwemtvUkRWU3RB?oc=5",
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN0gtX2tQancwUVUyZTlKY0wzNWkxZDFHRkFud1E1RUFKZHFQQW5SYmJpdERaQ2VTVlB1Rk5ZRTBKdWtLZ09acTgtaXdicG1JeHMxVmR1VkUtN004M1ZQNGdvVVdXdGVDMC1JSjl0OFZLTERnb2xhSFo0enZNb2hEN0dVdWpaY1hpZUhNLU5ScUhieXNibVN0RGdpa3FTNGFzaHRRTWUteUhoaGF0ZWFKWWZ0bW52c0NFU0wyOGk5UzBzYWRqcUdGRlN6V2ttYlJoSHRBLWd2dEJndmdfYlpQMGpB0gHiAUFVX3lxTE83SC1fa1BqdzBRVTJlOUpjTDM1aTFkMUdGQW53UTVFQUpkcVBBblJiYml0RFpDZVNWUHVGTllFMEp1a0tnT1pxOC1pd2JwbUl4czFWZHVWRS03TTgzVlA0Z29VV1d0ZUMwLUlKOXQ4VktMRGdvbGFIWjR6dk1vaEQ3R1V1alpjWGllSE0tTlJxSGJ5c2JtU3REZ2lrcVM0YXNodFFNZS15SGhoYXRlYUpZZnRtbnZzQ0VTTDI4aTlTMHNhZGpxR0ZGU3pXa21iUmhIdEEtZ3Z0Qmd2Z19iWlAwakE?oc=5"
-      ]
-    },
-    {
-      "title": "Vivo schedules 23 December launch of V80 FE smartphone in India",
-      "score": 19.16,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHJiOXA1ZmtEUXFzc0RBMkFSR0RkeVNnRUJqV0ttRjMzRGpPRkx1Y2pqNC1EUHMwdDVwTzU5eEVsYVV3SHlQNVpDbUg4M3VMTmtSUmZ5Z0l3RDJvN2J2WTVlVFIyV1FJa2loWElIc0dGLW1UTUJBcDh4Nk1iWGliY0d5c0l0M05RY00tSEtJNDFFRmxrT1ZiZUJOamdSSHFxZVRxMENyX0R6dw?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3k0RTdFTDVBc24xeGdNZnp0UlUzUTg1THJPSnpMTE9aT0d1Ymc3NHNtaTRKRmxoRjhNNGhsS0FjMVZCU3RhOE95TU04M0o3SHZibmM0dVNCNm1MUDlXTzJMUEM1UjB0ak52ZEVvd1ZEVkhsbUJ6T0RzeWx4RXZvaDFFa1NrZER6UjNQMGlQWjN3cWsy?oc=5"
-      ]
-    },
-    {
-      "title": "Jewelbox Raises $3.9 Million in Series A Funding Led by Physis Capital",
-      "score": 19.29,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRzhRQXNGaWZlVm5qOVJRb193cEhBM3BidlVWbWRnSTgyeWtCa0pWR1c1T09GMEI0S3k0RGZZT0NINWxKdmEtOWxJOWJUV1NIei1zVVd5S2VKZlNLTlZfRndlZ1daTXFQWGVkT2RPZktUVjRsbV8xbXlSOTR6Z3owWmFfZDQ3LWpBZUVZZXMzWUR5dWxXbWYxU0N1S2c0Z1p4M2MwN1VLWm15VlFHN25j?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlRpei1leTY5bExYdVFkSUZ0WG95RWRuZTdZTENiTnpwZzl3VW9KcktUOThodW9zMW9XSlY2SFR6ZHc1SGUwTFJZV09lNDZTTC1jUmlkc0xOVzNBSmJvWkNzN2lJM25kRW1oRERoYVBMMEkwQXdnUHY4U2dSWTVzcmlFNU5qOVZRblpjQmpHNjFtbjhZVS1LRUhlM042bEhybWtFWHhJcy12dEdJWDNMLUVsMlRUVGFmZHc2M0x5Ukk?oc=5",
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWlF3SU1sdExpWnJrS1ViYTZaVWtsWUtnZ3BDWVQxcm1BTjQxWk9NSnhEX3BITVBTcXFYZ1FGUUgwb252ZmFzQUo3S05DWTZzbnFaajM0Tk1JNC1Gc2FJZnFBZjZCWGFZNk9DZzBJR3lIVmxzeDBkUFJNcGxzZUZiVFAzbFpFVHdQcVF1V2xwRHJiV1RaZVRHQzRYeTVoQUpyaEhwbkhwMnZkTWNiWFRreUhnR2xLSnFjMG1hckQyXzNYYzdvaWljNHNvNnJxSU0tQ1k0enRPRzB1NHfSAeABQVVfeXFMTl9RQzVPbXR4eWxvQ2pXY3dWN2ZtTFlvV2JGQ20xb3AzOXpxOFlhSUJwU0JFTElXcUlscEk3a2lXRGJ5RHZmRWNiS25La0RDVTdUZjdkd25sQU1PNGJacHZlclVWU1JjSE5WRVpVSWp6eDBteEFvWm9GNGJ1S041eUlSZlZJazFnbGk1aXRWMnBXaXl0OW1RakE4Y0xrN1dYWjc4OUxOVmk4WmhNa2l3YjJSdEZMbnVDbVNUTUk5N3lPSEgwdGlHMTA4N2g1Q1JMdmx1T3dkNFlsRVpIclFsMHA?oc=5"
+        "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/"
       ]
     }
   ]
