@@ -1,79 +1,79 @@
 [
   {
-    "title": "AI Scan adds alerts for weak and classical cryptography",
-    "link": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-    "source": "GitHub Changelog",
-    "kind": "official",
-    "summary": " You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). \n The post  AI Scan adds alerts for weak and classical cryptography  appeared first on  The GitHub Blog . ",
-    "country": "GLOBAL",
-    "published": "2026-12-18T13:37:18+00:00",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZEVqSXlVQXRoaXdfWG8tbkl5RUtvaWM5MnpZcUJ3OXBaTlU4ejRYcWNRaEFwa0QxaW0tSkswNmd5MzFvZzJqb2p3OEUwcnZ0WEc5V3cxc3FBeERHOUZTNlZaSQ?oc=5",
+    "source": "OpenAI",
+    "kind": "news",
+    "summary": " How we built Intelligent UI in ChatGPT &nbsp;&nbsp; OpenAI ",
+    "country": "IN",
+    "published": "2026-12-18T17:09:14+00:00",
     "engagement": 0,
-    "saved": "2026-12-18T17:05:19.365161+00:00"
+    "saved": "2026-12-19T11:40:55.050910+00:00"
   },
   {
-    "title": "Separate policy for Copilot in GitHub Mobile",
-    "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-    "source": "GitHub Changelog",
-    "kind": "official",
-    "summary": " You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. \n The post  Separate policy for Copilot in GitHub Mobile  appeared first on  The GitHub Blog . ",
-    "country": "GLOBAL",
-    "published": "2026-12-18T13:32:36+00:00",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11WmtyNkcxSnZlOWk4RDhCQzZ4VGx5NFRSTGcwZGJEODdlNTNqa1ZiSHJiTDdXR2p4amxGd2t0Z0Z2R0xxMXZIQnBlaTJxaERNbUsyd3laNkRrVEJ2VFU0?oc=5",
+    "source": "OpenAI",
+    "kind": "news",
+    "summary": " Qodo reviews code 1.5x as fast with 50% fewer tokens &nbsp;&nbsp; OpenAI ",
+    "country": "IN",
+    "published": "2026-12-18T23:40:13+00:00",
     "engagement": 0,
-    "saved": "2026-12-18T17:05:19.365161+00:00"
+    "saved": "2026-12-19T11:40:55.050910+00:00"
+  },
+  {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5",
+    "source": "OpenAI",
+    "kind": "news",
+    "summary": " How a small wealth firm puts ChatGPT, Codex, and dots to work &nbsp;&nbsp; OpenAI ",
+    "country": "IN",
+    "published": "2026-12-19T00:17:12+00:00",
+    "engagement": 0,
+    "saved": "2026-12-19T11:40:55.050910+00:00"
+  },
+  {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5",
+    "source": "blog.google",
+    "kind": "news",
+    "summary": " Google’s 2026 year in review: Research breakthroughs for the agentic era &nbsp;&nbsp; blog.google ",
+    "country": "IN",
+    "published": "2026-12-18T19:59:04+00:00",
+    "engagement": 0,
+    "saved": "2026-12-19T11:40:55.050910+00:00"
+  },
+  {
+    "title": "From better models to faster inference with Etched",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcUxiVlhqSDZiRFUxb3RGdmdYajdFMUxrYjJ0QWg5b0RLWlQ4SDY4V1dXeVZFVndVNnVYdjJNemxWWGxZalFRSUpNN1VHWWUybVptZmwyQUEtTUk5QTJiVFRVbDM?oc=5",
+    "source": "OpenAI",
+    "kind": "news",
+    "summary": " From better models to faster inference with Etched &nbsp;&nbsp; OpenAI ",
+    "country": "IN",
+    "published": "2026-12-18T22:28:49+00:00",
+    "engagement": 0,
+    "saved": "2026-12-19T11:40:55.050910+00:00"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UVU9FRk1kbGJ3cS0yVk9OcXhDT05ZX3NsUWt5cDdiNXh3cWp1N3h6MU1lRHgtUU1GYWNFbkJnN0ZReGdhbmlrdXh0S0dEai1EWThVYnlSTEdSc3pxbDUwUEV6YmhFOHc?oc=5",
+    "source": "OpenAI",
+    "kind": "news",
+    "summary": " Staying in the loop: Measuring human oversight of agent-mediated AI research &nbsp;&nbsp; OpenAI ",
+    "country": "IN",
+    "published": "2026-12-18T20:09:31+00:00",
+    "engagement": 0,
+    "saved": "2026-12-19T11:40:55.050910+00:00"
   },
   {
     "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRXJMWXBxY3dnQ1J5a2NPOXAxTGVvNHJvbjB3dmJoR1M5Smk0eTc3WjhYRW9NVkNzNDJXWWRXOWNpdXNERHlrWVBKcHBYM0luRHgza1BITGtkbFB0N2dOSlNUYWo0aVh5T3dvUm93RU9mck03RmMwdUR2TlNHVm0xTFJGemxKOVdzR2RKWTBwMDB4QWtUZ01WZklyUTdhR3AwRWp3b19VczBYMElCS0lxWlNxSFNyUlV1QlVicjZBdHlFM2wtd0xxdVRfRUk0SUlaeWpjanV3ZUg4RGF4R2JlZTBnOTIyRktreDNIRUV4REwyU3h4RVRMRjJPX2JDcDZPRjVaOXJFZWprNno5LU85N25Vekc4UVIw0gGeAkFVX3lxTFBjOVZWVjg0R0Y1MU5JWHc5Ti1jRlpxNkp4NTNQbXhMR05rdGd6ZWN6UjNNb3FrZks1bjIwSHhaRnVqcC1xMjJRVlhaaThUS3ZwQ3k0VnRIZnVsNTNsSGc4cGx6RW1HWF9QR3VCNWNhcXU1cy1wX2MzSG9GOVRsQjRiTjVQNkZjbHp1cW5BdlRET0k0aWxxRXZ4ZTdncTFDLXhpYW9USEVUTXpzY2dNNUI4X2hvM0gxanRiWlBudVhqLUozMnV2OUpwcDRBUDkwRFQ4dHUxMGtuMTNkaTNiblpPbVhlWWhOcTJqR1Q3T2RXMlRqZzZqR1dMTmEtaXVnU0Y3NE5YcmttMU1tR1FuYk52VTRjbWR0S2ZieU5LYWc?oc=5",
-    "source": "The Times of India",
-    "kind": "news",
-    "summary": " Google Finance app now available globally on iOS: Offers AI-powered insights, real-time market data and m &nbsp;&nbsp; The Times of India ",
-    "country": "IN",
-    "published": "2026-12-18T08:56:00+00:00",
+    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "source": "Google AI",
+    "kind": "official",
+    "summary": " The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "country": "GLOBAL",
+    "published": "2026-12-17T17:00:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-18T17:05:19.365161+00:00"
-  },
-  {
-    "title": "Vivo V80 FE Launched in India at ₹52,999: Specs & Price",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5bFpLZno1UmJNZG9yZ1ZKVE5CaFFqWWZiQ2hGX3lDZkdsamEtQlRPdkVCN2U2SF9zVXgtODlzMXdhOWY5OWtvbEk3V0loYVlScUlBV09wWDZ1d1ZIYzhiQWFqWDZVbk9wbFRVdlp5bXlVVU15Ulg0RHBia19zTk0?oc=5",
-    "source": "Business Outreach Magazine",
-    "kind": "news",
-    "summary": " Vivo V80 FE Launched in India at ₹52,999: Specs & Price &nbsp;&nbsp; Business Outreach Magazine ",
-    "country": "IN",
-    "published": "2026-12-18T12:09:52+00:00",
-    "engagement": 0,
-    "saved": "2026-12-18T17:05:19.365161+00:00"
-  },
-  {
-    "title": "Oppo Reno 17 Series India Launch Confirmed: Expected Price, Specifications And More",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRm52MXVBSldhcVhqUndvOEl4b1huTDUzLXVUcHVHbUFTQjMzN1hiUDluLUd0OHNnNnFoMWVyQWZIZ3JVN3E3VFNNX2FsZktJT2RBS0prVFFvZUxENEpZNnFzRGhtR21majlWVVlldXpPRXVvbDRyeWJYNFhCWHVLLVJKcWdWOXhsQXBRdlg5MDFwbndtN25SQ2paQnhDbWp0em9LQ2ZXNERlMXZkOVMtZF9lNG1CNlNDSnpzYjBXbFIyXzBCLTZjeHh2QlRDeGJlOGxxUWFrNGpsdG1Ic2YxeNIB5gFBVV95cUxOY3BVbTF3M0ZfUjUxNWkyWF9PV1o5UE1TcjVNazZJS21aNUlMNnJtWTVYLWNZT3VjeFBWLU9ZODVUV3hCZGhhZng0YUlrRnBFZlA5TklaR1V4Y2RKRy0ybjVOTHpISENzX0RCbFhfSl9Pc21mS2RQdU9JX2JYSGFsVkxZU1BkeFZORC1GVF9hUjRPTGNFSXJOeWNXaTlvelFvdGV0WjdrQnBpZkhGWlFNcFlfbmRQcHZrcS1KZS1JQkhiMmNHaUVNbHFhZDRhQ1lUUy0tak9YMndETjR0Sk5ISDlPaXFpQQ?oc=5",
-    "source": "Times Now",
-    "kind": "news",
-    "summary": " Oppo Reno 17 Series India Launch Confirmed: Expected Price, Specifications And More &nbsp;&nbsp; Times Now ",
-    "country": "IN",
-    "published": "2026-12-18T10:47:31+00:00",
-    "engagement": 0,
-    "saved": "2026-12-18T17:05:19.365161+00:00"
-  },
-  {
-    "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWZvbEdKS1hCa3NDYUViSHZzT05xSzVDaUJOblRHd3hMV0Vhb3RkOGJCN3pYZGpVTGpyZWg1TGVtRVA4XzllOFExSHV6NjIwRzRmUlVidHlxTHQ2cUxmSnRFQ0QwOGxFTEc3UktSZDBLbEx3Nmp3OUdTbHY3WFJzdXZkWjAyZUk?oc=5",
-    "source": "YourStory.com",
-    "kind": "news",
-    "summary": " Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments &nbsp;&nbsp; YourStory.com ",
-    "country": "IN",
-    "published": "2026-12-18T08:18:35+00:00",
-    "engagement": 0,
-    "saved": "2026-12-18T17:05:19.365161+00:00"
-  },
-  {
-    "title": "L Catterton leads ₹330 crore funding round in logistics startup Prozo",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU0w4cDJabVRwaC1kNG9FelIyNXRMc0lqNnZnS1dzNEw5Sk9uLTlQWS1XcFpIZlJVdGJxcFhEVkJxbUZjZ1dId1RDRFlqWU5VeXliRnV2anlWcDEtazJUaEVwWXZQY1dxdzBSZHBzcTBnS1RyU0RLODBOZnVFWTEtcHFzbDVZU0Nnakgxa3FoTlY4Y3lYQm1mTWx1T0U1MHNscTFsS2hMRm9yZFU2UzlNaFN3enNVZ1k2NzQ0YUdYMkxRU3dVREx4X0sxbXNGZ9IB1AFBVV95cUxPQjJlLU8wSDhxdWRrZktCV1lSdTBsbTdDYUY1ZnEwWG9ZQWN3OE95VnBNTlpBZUY4WE1Fc05FdnB4WXBSeGlqX2lWX3NUd3dSVVdjZk1FRlRtU0RBaDhjUFNlaVVTcVNxUEpmZC1oaEJKRWxWSDNUMjh4djYxc1lYUkxlRW03M3Y4ajhyOVZYdUlBWTVfcXFsdkd0bGJyTkNxd3Q4LXNCdlNVekE1SGltTTJ3WEpLSFhwWHVvQl83YlZZQVFEMjEtZ3ljV3hqWUxmZmMzbQ?oc=5",
-    "source": "BusinessLine",
-    "kind": "news",
-    "summary": " L Catterton leads ₹330 crore funding round in logistics startup Prozo &nbsp;&nbsp; BusinessLine ",
-    "country": "IN",
-    "published": "2026-12-18T11:38:24+00:00",
-    "engagement": 0,
-    "saved": "2026-12-18T17:05:19.365161+00:00"
+    "saved": "2026-12-19T11:40:55.050910+00:00"
   }
 ]

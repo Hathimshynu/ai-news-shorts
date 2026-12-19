@@ -1,20 +1,5 @@
 [
   {
-    "title": "OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available",
-    "category": "New AI Models",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "Put Gemini to work for you",
-    "category": "New AI Features",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-    "category": "New AI Models",
-    "date": "2026-11-18"
-  },
-  {
     "title": "Google Unveils Gemini 4 Neon, a Cheaper Frontier Model Aimed at Coding and Enterprise Workloads",
     "category": "New AI Models",
     "date": "2026-11-19"
@@ -573,5 +558,10 @@
     "title": "Introducing EmbeddingGemma for Biomedicine",
     "category": "New AI Models",
     "date": "2026-12-18"
+  },
+  {
+    "title": "Indian-origin engineer helps build Rattle, Anthropic's new language for AI code",
+    "category": "Future of Technology",
+    "date": "2026-12-19"
   }
 ]
