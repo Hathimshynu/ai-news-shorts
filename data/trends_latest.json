@@ -1,129 +1,114 @@
 {
-  "job_id": "2026-12-19-evening-1701",
-  "chosen": "Indian-origin engineer helps build Rattle, Anthropic's new language for AI code",
-  "reason": "It highlights Anthropic's new programming language built specifically for AI code alongside a strong Indian-origin developer angle that will intrigue tech enthusiasts and software engineers.",
+  "job_id": "2026-12-19-evening-1802",
+  "chosen": "How we built Intelligent UI in ChatGPT",
+  "reason": "An inside look at how OpenAI built interactive, intelligent UI components in ChatGPT gives viewers a compelling breakdown of the latest user-facing AI capabilities.",
   "candidates": [
     {
-      "title": "Indian-origin engineer helps build Rattle, Anthropic's new language for AI code",
-      "score": 30.7,
-      "kinds": [
-        "community",
-        "news"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNXU3eWhvUUJyMERmaDFrTzlTRkJ2SzlBa3BEd25xblBKblktZzlHOWZLVkx6ZGNCdjlVbDVsMkVlVUxjd19yRWxKS2Jvd0FVUHdnWTZydEp6aGVhUENTbEQwTlFYVmJnX2ExUUtkWDFRX2R3akh0dDFEUFpUdDByOV9DWkZVc2NBUGtFbHpkU1VyY2psY0dOWXcxUS0zRDA3amlsVlNkYUFJV1BjamwwSE9RSXBtRnota2xpSdIBwgFBVV95cUxQVjJRRGR3VklmaFdNRGR0LVBTc1dJTmhGZ3IxdEV0MVNfdktCb3VXcDA4bDF0cUtTY0EtTGlGZ0M1NFdudkV0RW50Zm1TdHd5WjhRYmRudDZST2tqTU1PekM5VnR4R1Vwc1JERlE1TzVVWTFNMUd5TjJxVFd0YzBlZUxjZUtITlJEV2otVzdfS0hUVVRhT1FKRV9rQlJ0TUJlSnhMRVktaUE3SUQyWkxWTlc0eUM2SVBrZkNxUUsyZDJTdw?oc=5",
-        "https://github.com/anthropics/rattle"
-      ]
-    },
-    {
       "title": "How we built Intelligent UI in ChatGPT",
-      "score": 20.41,
+      "score": 22.15,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZEVqSXlVQXRoaXdfWG8tbkl5RUtvaWM5MnpZcUJ3OXBaTlU4ejRYcWNRaEFwa0QxaW0tSkswNmd5MzFvZzJqb2p3OEUwcnZ0WEc5V3cxc3FBeERHOUZTNlZaSQ?oc=5",
-        "https://openai.com/index/how-we-built-intelligent-ui"
-      ]
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "score": 22.03,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11WmtyNkcxSnZlOWk4RDhCQzZ4VGx5NFRSTGcwZGJEODdlNTNqa1ZiSHJiTDdXR2p4amxGd2t0Z0Z2R0xxMXZIQnBlaTJxaERNbUsyd3laNkRrVEJ2VFU0?oc=5",
-        "https://openai.com/business/customer-stories/qodo"
-      ]
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "score": 22.19,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5",
-        "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+        "https://openai.com/index/how-we-built-intelligent-ui",
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZEVqSXlVQXRoaXdfWG8tbkl5RUtvaWM5MnpZcUJ3OXBaTlU4ejRYcWNRaEFwa0QxaW0tSkswNmd5MzFvZzJqb2p3OEUwcnZ0WEc5V3cxc3FBeERHOUZTNlZaSQ?oc=5"
       ]
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "score": 23.11,
+      "score": 24.86,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5",
-        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5"
+      ]
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "score": 23.78,
+      "kinds": [
+        "backlog",
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11WmtyNkcxSnZlOWk4RDhCQzZ4VGx5NFRSTGcwZGJEODdlNTNqa1ZiSHJiTDdXR2p4amxGd2t0Z0Z2R0xxMXZIQnBlaTJxaERNbUsyd3laNkRrVEJ2VFU0?oc=5",
+        "https://openai.com/business/customer-stories/qodo",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11WmtyNkcxSnZlOWk4RDhCQzZ4VGx5NFRSTGcwZGJEODdlNTNqa1ZiSHJiTDdXR2p4amxGd2t0Z0Z2R0xxMXZIQnBlaTJxaERNbUsyd3laNkRrVEJ2VFU0?oc=5"
+      ]
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "score": 23.94,
+      "kinds": [
+        "backlog",
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5",
+        "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5"
+      ]
+    },
+    {
+      "title": "Up To 50% Fewer Campus Jobs: How AI Is Quietly Closing IT's Entry-Level Door",
+      "score": 19.66,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNvaTA0a2gyMzl1eFUtODAwaUk5amRFM3dsdGR5T3BmSEx0eVZGbDRpYm15MWVOUmdZUGRyZDZzS2lYb0k3cEhqalJuME1oX3pLSnhKdk90RkszTXNDOFlHcVdUMWowQTlYUTNMVHRPRnBKNDJxR2tUeDVoelFReC05VlB0djdQNjV0cnhOYjlRWDVQNlJyVkIzR0c3X0lxT3dkZVlqdkNZci1wVFM5Q3h0Uk9neC1DNWfSAcIBQVVfeXFMTmZYNi1lejRRSHhZVDFGVkItelRwVUFDX1RNVTF3Z091YkNmOWhEc0dfV0FaZEFYcHFCanJ2cjhVR29STG9oVG91QnRMNFRWRnpxMlVMT2RGb2R0OC02S2dQamVVeVFwOEEtWHVVM2RIMW5YWFhHdTk1WUt4VUhTMXNQa1RacnNaaUhnNEoxZm5Taml3NHRoeUttYVFHY3lCeGcwWGFMOG12SlU5YUxqVVlBSDRMS1lIUVJTMnNmWExOX1E?oc=5",
+        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ0lLYkR3QktIbWVHSEgydFNMTS1NVy1UZUNya1NKQ0dOOHh6SnFYcm5kT3pHQXZsd2tmaEZOWXgwQVZEeklQLTNIOFU3a3hfZV9VUk5fT3QtZzRBWlB0d2tRVF8xUUdnYlV2emFOTkJjZ2RLQ3lUVDl4a3h3OXBNUlJ5QWVRcVp0T25MTlNQemRJTHlScWo4NWduSGVrcmlyYU43b0gwVDRGaG9INzVleW0tS29rZjlBZGdKUTZVUnlMQ2l3SDVTNGhpQnphWTZfWHA2WjZNOUpHVFMyY1JROEh3S1lKc1pLdVYzcDJ0bjB3V2w2aGx3TTNCZTg5d9IBgwJBVV95cUxOZTJOZEZjSkF1TUQ1M1JYeUFqWWdBcVRGejBQd0F2b1hCYVR3MUxmUkFYOGp0U1l6U3ZacnZzb2dXRkljNGdpQnR0eWZQdDNKXzRJUm9vVFRqd2tqNjhBblhuU09QUXAxT2prTHFQOXowQVg2ZzZ6NU01aFM2YWt3WWpqdDBKRUphaFFLc0VMRkJyZ3Uwa3hZaS1hVnJuc0UzRkRsRWEwUS1ETHVJekE2QlduYkw3cmtPYWpjYmFreWlfa2h5VVhmdFdoSVphcUNMaHlxdDByZzBjWEt5WllWLWkzVHlSVVBoUzIyUko5c2VQa05LMllfeWM1OEdUY2ZEUnpB?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNvaTA0a2gyMzl1eFUtODAwaUk5amRFM3dsdGR5T3BmSEx0eVZGbDRpYm15MWVOUmdZUGRyZDZzS2lYb0k3cEhqalJuME1oX3pLSnhKdk90RkszTXNDOFlHcVdUMWowQTlYUTNMVHRPRnBKNDJxR2tUeDVoelFReC05VlB0djdQNjV0cnhOYjlRWDVQNlJyVkIzR0c3X0lxT3dkZVlqdkNZci1wVFM5Q3h0Uk9neC1DNWfSAcIBQVVfeXFMTmZYNi1lejRRSHhZVDFGVkItelRwVUFDX1RNVTF3Z091YkNmOWhEc0dfV0FaZEFYcHFCanJ2cjhVR29STG9oVG91QnRMNFRWRnpxMlVMT2RGb2R0OC02S2dQamVVeVFwOEEtWHVVM2RIMW5YWFhHdTk1WUt4VUhTMXNQa1RacnNaaUhnNEoxZm5Taml3NHRoeUttYVFHY3lCeGcwWGFMOG12SlU5YUxqVVlBSDRMS1lIUVJTMnNmWExOX1E?oc=5"
       ]
     },
     {
       "title": "From better models to faster inference with Etched",
-      "score": 21.74,
+      "score": 23.48,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcUxiVlhqSDZiRFUxb3RGdmdYajdFMUxrYjJ0QWg5b0RLWlQ4SDY4V1dXeVZFVndVNnVYdjJNemxWWGxZalFRSUpNN1VHWWUybVptZmwyQUEtTUk5QTJiVFRVbDM?oc=5",
-        "https://openai.com/index/faster-inference-with-etched"
+        "https://openai.com/index/faster-inference-with-etched",
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcUxiVlhqSDZiRFUxb3RGdmdYajdFMUxrYjJ0QWg5b0RLWlQ4SDY4V1dXeVZFVndVNnVYdjJNemxWWGxZalFRSUpNN1VHWWUybVptZmwyQUEtTUk5QTJiVFRVbDM?oc=5"
       ]
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "score": 21.16,
+      "score": 22.9,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UVU9FRk1kbGJ3cS0yVk9OcXhDT05ZX3NsUWt5cDdiNXh3cWp1N3h6MU1lRHgtUU1GYWNFbkJnN0ZReGdhbmlrdXh0S0dEai1EWThVYnlSTEdSc3pxbDUwUEV6YmhFOHc?oc=5",
-        "https://openai.com/index/human-oversight-of-ai-research"
-      ]
-    },
-    {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "score": 21.0,
-      "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-        "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRXJMWXBxY3dnQ1J5a2NPOXAxTGVvNHJvbjB3dmJoR1M5Smk0eTc3WjhYRW9NVkNzNDJXWWRXOWNpdXNERHlrWVBKcHBYM0luRHgza1BITGtkbFB0N2dOSlNUYWo0aVh5T3dvUm93RU9mck03RmMwdUR2TlNHVm0xTFJGemxKOVdzR2RKWTBwMDB4QWtUZ01WZklyUTdhR3AwRWp3b19VczBYMElCS0lxWlNxSFNyUlV1QlVicjZBdHlFM2wtd0xxdVRfRUk0SUlaeWpjanV3ZUg4RGF4R2JlZTBnOTIyRktreDNIRUV4REwyU3h4RVRMRjJPX2JDcDZPRjVaOXJFZWprNno5LU85N25Vekc4UVIw0gGeAkFVX3lxTFBjOVZWVjg0R0Y1MU5JWHc5Ti1jRlpxNkp4NTNQbXhMR05rdGd6ZWN6UjNNb3FrZks1bjIwSHhaRnVqcC1xMjJRVlhaaThUS3ZwQ3k0VnRIZnVsNTNsSGc4cGx6RW1HWF9QR3VCNWNhcXU1cy1wX2MzSG9GOVRsQjRiTjVQNkZjbHp1cW5BdlRET0k0aWxxRXZ4ZTdncTFDLXhpYW9USEVUTXpzY2dNNUI4X2hvM0gxanRiWlBudVhqLUozMnV2OUpwcDRBUDkwRFQ4dHUxMGtuMTNkaTNiblpPbVhlWWhOcTJqR1Q3T2RXMlRqZzZqR1dMTmEtaXVnU0Y3NE5YcmttMU1tR1FuYk52VTRjbWR0S2ZieU5LYWc?oc=5"
-      ]
-    },
-    {
-      "title": "Vivo V80 FE Launched in India at ₹52,999: Specs & Price",
-      "score": 20.75,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5bFpLZno1UmJNZG9yZ1ZKVE5CaFFqWWZiQ2hGX3lDZkdsamEtQlRPdkVCN2U2SF9zVXgtODlzMXdhOWY5OWtvbEk3V0loYVlScUlBV09wWDZ1d1ZIYzhiQWFqWDZVbk9wbFRVdlp5bXlVVU15Ulg0RHBia19zTk0?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTdycFNtNFE5cHVVLU43clBqS3JKeGFXbnpEZkVWSlV2bWtSRDNhZGJodWc3ZFRkWjVaYnhYek1kbXVpZTZaMGZrdGJKWVhmUjM0MXF5amd4eXlqdnA1YzI5b2lmcW00dTY1SUpEeUFwVk5KamVKXzFaZFItdllGei00YzRxX20tSlZxcUlzbFdQbUx2NzdlSTNLNHFGaFpYVjlyVtIBpAFBVV95cUxQcTdycFNtNFE5cHVVLU43clBqS3JKeGFXbnpEZkVWSlV2bWtSRDNhZGJodWc3ZFRkWjVaYnhYek1kbXVpZTZaMGZrdGJKWVhmUjM0MXF5amd4eXlqdnA1YzI5b2lmcW00dTY1SUpEeUFwVk5KamVKXzFaZFItdllGei00YzRxX20tSlZxcUlzbFdQbUx2NzdlSTNLNHFGaFpYVjlyVg?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5bFpLZno1UmJNZG9yZ1ZKVE5CaFFqWWZiQ2hGX3lDZkdsamEtQlRPdkVCN2U2SF9zVXgtODlzMXdhOWY5OWtvbEk3V0loYVlScUlBV09wWDZ1d1ZIYzhiQWFqWDZVbk9wbFRVdlp5bXlVVU15Ulg0RHBia19zTk0?oc=5"
+        "https://openai.com/index/human-oversight-of-ai-research",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UVU9FRk1kbGJ3cS0yVk9OcXhDT05ZX3NsUWt5cDdiNXh3cWp1N3h6MU1lRHgtUU1GYWNFbkJnN0ZReGdhbmlrdXh0S0dEai1EWThVYnlSTEdSc3pxbDUwUEV6YmhFOHc?oc=5"
       ]
     },
     {
       "title": "Indian-origin researcher resigns from Google, warns AI safety falling behind rapid development",
-      "score": 23.91,
+      "score": 25.84,
       "kinds": [
         "news"
       ],
@@ -135,29 +120,55 @@
       ]
     },
     {
-      "title": "'Going too fast': Indian-origin Google engineer who led DeepMind team quits over AI safety fears",
-      "score": 21.59,
+      "title": "Market beyond your means",
+      "score": 20.15,
       "kinds": [
-        "news"
+        "news",
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ3ZGSVJlcS1xLXBlRVNUVWFDUXZPdkZiZmYyemZHSmllZlJIcVFTMHVOa19nVS1sNENsZEZfVTQ1cHF0WmRycjJ6c2FQV0lPSE1SRlR4SElUN2VyVUx3MVNiY1hUY1Vib3NnWkktX0UtaG1hTkN2S1o5UkVaT0NySDhTanJZTXZ6eE4tc0lFVTNZYy0yOEdwMks0clZOMEtaREhwYW4xVHVHelRMMnJmQkNmUzIwS18zMTZ3Y0N0bmExVnpIVDUtVEhaQ2d4MC0xSjQxdlV6NjUwYVJtekxhStIB7gFBVV95cUxOWDdwRmJLdDZQQUtFWERSQ241RURNclREX2RkSXFHYTdkOENUSXJJeFpfYTVoaVdZdmRnMXVEZGxsaUxfaHB5Q3Z5YndZeDc4MlRPNlFZUF9sbVR3Z29IRk9oR0luLUs0M2NaR1ByNUQ3WGdyR0N0dFlOeDk2UVNySXFKOWRtRlljeFJiXzgtaE14bV8yM3hVVWdxWkh2QklYa3JPNnRsRlJ6SjU5UE1sVW5CY2kwUmlKcmozemRhSTFNY2VRMFB4bmluZkkwUW1naGpFeC1YQ0lIQk1ZSWJudE5SYWJtYS1EMWNwNU13?oc=5",
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ3ZGSVJlcS1xLXBlRVNUVWFDUXZPdkZiZmYyemZHSmllZlJIcVFTMHVOa19nVS1sNENsZEZfVTQ1cHF0WmRycjJ6c2FQV0lPSE1SRlR4SElUN2VyVUx3MVNiY1hUY1Vib3NnWkktX0UtaG1hTkN2S1o5UkVaT0NySDhTanJZTXZ6eE4tc0lFVTNZYy0yOEdwMks0clZOMEtaREhwYW4xVHVHelRMMnJmQkNmUzIwS18zMTZ3Y0N0bmExVnpIVDUtVEhaQ2d4MC0xSjQxdlV6NjUwYVJtekxhStIB7gFBVV95cUxOWDdwRmJLdDZQQUtFWERSQ241RURNclREX2RkSXFHYTdkOENUSXJJeFpfYTVoaVdZdmRnMXVEZGxsaUxfaHB5Q3Z5YndZeDc4MlRPNlFZUF9sbVR3Z29IRk9oR0luLUs0M2NaR1ByNUQ3WGdyR0N0dFlOeDk2UVNySXFKOWRtRlljeFJiXzgtaE14bV8yM3hVVWdxWkh2QklYa3JPNnRsRlJ6SjU5UE1sVW5CY2kwUmlKcmozemRhSTFNY2VRMFB4bmluZkkwUW1naGpFeC1YQ0lIQk1ZSWJudE5SYWJtYS1EMWNwNU13?oc=5",
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWWlrODhIdG5od21Tek5LbGlMcHZHWU5mLXllR0VUeEJPdkpkSDhKUERWY09NU1p2ZU9wdmYwaTVnemU2dWdpek1tWS11dFpTRUNLZ2pIZWJTQXAtcWpyQWJ0bWNZQk02OWtydTNfVldiS3dyWmJ2MFNERGhQMHhpTXBWYWVRUF9IV3dmRHNYR3Z5QnpDeXJLUVRDQUNGbC1jR09QaVMwRVd5TGdObEs4RzdmTDZjVUYyYnJES1JqVnlPSndLQnYxT3J2SXBmV3JEdFNOWF8wRXc?oc=5"
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5",
+        "https://openai.com/index/market-beyond-your-means"
       ]
     },
     {
-      "title": "Indian-origin Google AI safety lead quits, warns industry risks an AI Chernobyl",
-      "score": 21.41,
+      "title": "Bank of Maharashtra cybersecurity incident: Bank says no material operational impact expected",
+      "score": 23.96,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcks0Y1JFbjNBMlM1ZlpjSDdGQ1pjb2ZEZWZfRTVDRERGNUpzVzJDOWlWUXktQ1huTlBMWFJaSVZnV2RJckg3OW5xM3dFNVVFY29iZE1rRjBiMUFldGdWdk5IVDhWalNTVEI1N2xpRHVETU15TDRud3ZJcjhrbXRSMkltLVR0aDh3TldPRGp2LTJKUmlFZC0wSmEzdjZ0cVkxVUNzOFFBaUNVbXlQek00Q3VONHdXNXhyT2czQWNnVTZscnZvMnkxb0VQWVNXUDlHNjNRWFFOZVdVUThuRmfSAeMBQVVfeXFMTmhXNGNlcnFWSTdOYXcxdjRnSWhiOV9VZlg3dVhHNm5CZ1VzdVFZSFd5T3R1Q2paZ2VLN1FqSTZsa2c3VGpEYWpUOXMzZTQtdE10VmFNUmR0SXN0VFltYjZuaFJKc3ZCeHdkTk15N09lV1hHRUwwNnZEcmw5dW5vRGdYUm1EVEszSndwdEpEUU9saDVRMUd5RjU0TWQ1WTF4RjFMMi10N3Q3dUw4RXFja19nN0t0cFhrakIzaHFONExFZFVLdWhzTjY4NExMSHVFTEFXYTBXRUxpcXJvWktCVm1NRkU?oc=5",
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcks0Y1JFbjNBMlM1ZlpjSDdGQ1pjb2ZEZWZfRTVDRERGNUpzVzJDOWlWUXktQ1huTlBMWFJaSVZnV2RJckg3OW5xM3dFNVVFY29iZE1rRjBiMUFldGdWdk5IVDhWalNTVEI1N2xpRHVETU15TDRud3ZJcjhrbXRSMkltLVR0aDh3TldPRGp2LTJKUmlFZC0wSmEzdjZ0cVkxVUNzOFFBaUNVbXlQek00Q3VONHdXNXhyT2czQWNnVTZscnZvMnkxb0VQWVNXUDlHNjNRWFFOZVdVUThuRmfSAeMBQVVfeXFMTmhXNGNlcnFWSTdOYXcxdjRnSWhiOV9VZlg3dVhHNm5CZ1VzdVFZSFd5T3R1Q2paZ2VLN1FqSTZsa2c3VGpEYWpUOXMzZTQtdE10VmFNUmR0SXN0VFltYjZuaFJKc3ZCeHdkTk15N09lV1hHRUwwNnZEcmw5dW5vRGdYUm1EVEszSndwdEpEUU9saDVRMUd5RjU0TWQ1WTF4RjFMMi10N3Q3dUw4RXFja19nN0t0cFhrakIzaHFONExFZFVLdWhzTjY4NExMSHVFTEFXYTBXRUxpcXJvWktCVm1NRkU?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTFPVFFyeTNBWEt1YzRiNEtUQU85ekhGWkVVLTNGNUdkc2N5NUNfcV9BQ19DeV8yeV95bGhQZDZKdDMyQldiVWhxcjZOWlphLVFNY1RLRjM3RE51SkVjdzJCLVlYdWpzVE8xZ1pWaTBnRllDeTczOWhYZUtXRDE3eTdlS29sZ0xDRmdDZFJIYTNuOVJDOTcteV9Jc0FwdFphaUNyYjZ3TmNydXotYlHSAbMBQVVfeXFMTlNsZnVWX3l1OU1ZbEpvZy02T3VrSEFKVDZkd2NOT1VtOEl6UDZ4RGxPdG9WQlp6SFBUVVJDdWVqcm9YWVZaQm9iWXRlZ0pCRGhLWWs3SE1CX25RWkhKaEd3TTZTTzVVWWZFRjdRN2NnZE44aUp1S3B6UFJTYTZ3UVVZVG83c1psUy1kRHJab3dxQ0ZYaWRLbTRQR283aUFuQ3oxdlgxSmsxRHZJSFJsODlsaG8?oc=5"
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPREtlaHByc3V3cVNEWUlpOG00bFhjOWtuVFJuRnlQUXROTFJPTU1hVmctTHBMX1NsYnFYa1RhOXprYnoyNFVicVB3LUltZ3dFQnJQUTJLaEdHNkN4TkU1VzdBWFc0cW5zZGNWMHJpTXBRMWNwUGhjR3UzN1BoVDVuWHZHektPb0hPNGV0dkpwUVp2cXIxNUdjdWhqSUtFV0gyWTV6bldsbmFEV0lTbFNJNlY5ZmROSDdab0dNN3VDVmdHN3B3SDVRdk04QUx0bG03UTJyb3VZVEFfWXhPV3BjaDdFU1B6RFlEWlVHUG1mbHdZd0NueWdmc9IB_wFBVV95cUxPdTQ5ZW41R2h6SF9GLS11ZHhSb3FFbndWWmVrQzcyblBWeGFHOENYU0lfa2t3OVo4SHhfa2ZTeU9xM0dqcDV0MmNTZDdVNGxvNGxnc1A1Q1BzM0hteHRBQnZ1cjJ0clFWdS14T3VNVk5tVVdhOEdLcEx0akhDUVdEOEVidGh3OHl2TmtZY3VRNGQwR2szbFZxMWozWlltOU5EY2FIdUhpcHk5RlBnQkJkcUlGblE0aXdfd0FNTVBMbXJfazJ5X0d4aU11NlVMTTRQRC1Pd2pEendJSlR6b2sxbzMtQUFIOHhZMmpGeldZSGRpazhEc2VXbnlIZG1IOFU?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFYwRUZHQjliX2x5ZnctNk0zQm44NFhrMEpLWWpnNklUMGpGZktwX2JyM2pkMEg5dU1CVER2V3hkUmY2bTE3c19oUWoxWnBlZjRMS3JiNk03MXdBVlZjdTVuRS1Rb3QtdjZfV2t4bEliQ3pxNVRUSW9jSVZUbUxXbnN5TC03b0tzZkVHaGJtbXQ5SEJOTUN1NjI2Y3RPcXVjNEdjV2UzNEhxX2Q0NnZ6ekpiOE9pYVd1SW5MbXMzTHZkdEprdUN0enRmWnDSAdQBQVVfeXFMT2FXSkR1Yng1dU9ydWE5TmttWFhPOWZQY0hiR3NUd1pCa3BKVDZSUmtKekUwV1RWYTRmODZuX0pvcThHWWJoXzFRbXd2RC1DLVlWZHNHZUgxeVJ0NFNrbWNGMnhTYnRPSXMyeklzUVFHejJEMzcxOVBIcTdFNmFUSW4wMGlIUkZYaUZ3MW5sdUV0eVZNVUc2bXZ2OTNVeVJjNnBmNU9hV0R2T2lLQXo5YTdUUmpDSWFyQ0RhbUVmMUhiUVpTUXVfb1pIVVhnV1dELS01cGk?oc=5",
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOHhoRUQ5NG1WUHJPLXNrOV9DRkVFNEJhdWY4Z1VEYW9QVjFiMEgxWC1ta1ZRblZYSlZqaVdJN1BMa0ZGVU5LU2Vha0hGZkY1eWgzWkNnWEVSQzVZUHh3aDNaMXhmVUNET3BZRjd3bTBsdE9PNGN3MFVwYlJIaEhtTUZDLXoxY3VXUHhRNFhsZ1VGNXU0MXdyNDN5cnEzWG5PUllLc2cwMXNxY3ozUzhONl9DTjhtWnYzVFZ2SDZFMlFCLWhieXJjbVJuWjJVSFg0czg4?oc=5"
+      ]
+    },
+    {
+      "title": "VPN Proxy Master Upgrades Membership Plans with Support for Up to 50 Devices",
+      "score": 19.78,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZERqNUFDLXJSVUlPRVFpaWJDMTN5bF9lbTBCNU43UVpYMU1GNzhqb1paUks4S2hQUDU1Q3FneVRWU3lLenBPLTVBRkFOVGkxY3RCOHN4THR4bURqSW96NUpJaURsSmFGRzdWdVprd08xYU5lQ0kzU0Z6amYxYmNMRXBUNlFJOW5odWhJcG1CbVBocnMya0ZOM2VUSnpMY1VLbjdSRkdOSFBaTHRuMG1vWXozaVljb0xiMzE5akJBaEVxVHBGaWg1SEhqa2RVa2czOWRF?oc=5",
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZERqNUFDLXJSVUlPRVFpaWJDMTN5bF9lbTBCNU43UVpYMU1GNzhqb1paUks4S2hQUDU1Q3FneVRWU3lLenBPLTVBRkFOVGkxY3RCOHN4THR4bURqSW96NUpJaURsSmFGRzdWdVprd08xYU5lQ0kzU0Z6amYxYmNMRXBUNlFJOW5odWhJcG1CbVBocnMya0ZOM2VUSnpMY1VLbjdSRkdOSFBaTHRuMG1vWXozaVljb0xiMzE5akJBaEVxVHBGaWg1SEhqa2RVa2czOWRF?oc=5",
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZERqNUFDLXJSVUlPRVFpaWJDMTN5bF9lbTBCNU43UVpYMU1GNzhqb1paUks4S2hQUDU1Q3FneVRWU3lLenBPLTVBRkFOVGkxY3RCOHN4THR4bURqSW96NUpJaURsSmFGRzdWdVprd08xYU5lQ0kzU0Z6amYxYmNMRXBUNlFJOW5odWhJcG1CbVBocnMya0ZOM2VUSnpMY1VLbjdSRkdOSFBaTHRuMG1vWXozaVljb0xiMzE5akJBaEVxVHBGaWg1SEhqa2RVa2czOWRF?oc=5"
+      ]
+    },
+    {
+      "title": "Nearly 100 Nvidia AI Chips Worth $604,833 Allegedly Stolen From Foxconn’s Taiwan Plant, Sold to China",
+      "score": 19.45,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTVpsblpLTHVCWlEyX1FNVERhYnlWMjl1a2V0clhIdS1EM1NJVFZBNjh1anhJc0hDd1BlVWszSkpITDQtdjBJMm51ckFzTDVsakw1NTVRbHZFSWFHczljamtaMmFkTzhESVdJYTJJRGp6VE5ZeXgya1o1NWhsS1hYT1IzRzByd3JGVkhraF9yYmFQbFRTcDlJekIxR3VNcmJaSlEtMWRobXF3NFJxWnA3QXNqNnhKNi14SERXclV1ZndJS1BYN1pmYjlIcEdiUmQ1bU9LM25sMHpuOUhFZm5yZjB4RFRyUHpNWnZRZGhkZ2NlYUo4Qzc1RjBvcHFTLTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGcydHR0TExxQ2ZRdjNWOUVjZ3hOajFjYk9nQWNpckp4RXJpb1VXTHQtNHpDLUJrU0hWZVhWYkd5MnJQQWJ2SHZHbEJKMjJlS0FFWG9nd2c1eEpQeFFPMkladmNDemRYRmFSWF84c2t5TkZLUDk3QXh1bzRxNnY2c0tMWXZqcHFIMDlKcEw1ZTJOU0k2WFJwUGc1Yk9CNWJpUld0VlBZTVZWakgwX3MzQ0pLV0hRdGUzeHdaWFNuaVJGallfWXB1VEVzZEV6OFJ6OUVXRdIB2gFBVV95cUxPV0d4ajV2bWdRVmo1UG1PdXl5eDUtOGFzUFRWcTloR25USzhxU1lhUmY2dVkyYjVKR19nVXg1YmdaTGJtdG92cDIxakU1cW53aUxmYnRmcDlGRHBRb1RIMGdXNmR5TlZoZXZCeG5aeF9VZVFWSHI1bEJFRVRwbjBCdEdOamlkVURJT0htX1FmR0J6Z0hqMUx0cEd4SXpKRHcxczU1WC0zWnlZVVNKWXJoZWVROWZUUW85YkJVdktaR2dPZTVLN3NqempaMTVjWnRSWVM5Z19KcWVrUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUVSQjRKVlJVR3JJR1BhRE9TelNqUXlMQTVubDF1QlVaeHZ1Mi1Vby1xRTJiUzFGdE95SGtaRXJWQTMyeWp0SHN0ZWd2UjNOMHg2RlRGZm82c09pUDdwN0RiUGtHUFdJenl6a1V1V3otV0lfYkEyRHBzUVVJLUtPQzFrMWhGRWZMS0o3ZlZLd2ltaDdyclUwc2wyQzRxUmNCY1FtcVlPSUNndFdjYW12OWJCVFFsT0FXLUtyY0Zad3JPRGpPa29uZXNXaTdUNHNuazVvbmt0SWVvR2M?oc=5"
       ]
     }
   ]
