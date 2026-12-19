@@ -1,39 +1,11 @@
 {
-  "job_id": "2026-12-19-evening-2130",
-  "chosen": "Gemini Helium Gives Google’s AI Assistant a Speed Boost, Including for Free Users",
-  "reason": "Gemini Helium speeds up Google’s AI Assistant for everyone, including free users, showing a tangible performance boost that viewers can experience today.",
+  "job_id": "2026-12-19-evening-2246",
+  "chosen": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "reason": "Qodo's latest official benchmark demonstrates a practical developer tool that speeds up automated code reviews while drastically cutting token consumption.",
   "candidates": [
     {
-      "title": "Gemini Helium Gives Google’s AI Assistant a Speed Boost, Including for Free Users",
-      "score": 27.88,
-      "kinds": [
-        "community",
-        "news"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQW5KYS1FYm9CYm4zWkhIMDFpVml4VFRieWZOaFN0bm9jM1RKTTVkamJnRDBmR3hlMURmTm53U2F5N2Q2UU9FMzhHZjRVTG5PM3JmMkNoM1VMMjhwYmp5WU5yNEZKVjFtQ1lIb2lzZnVhdk5oOWNBd3FSLUNvUmdSQkZGMXI4d2JDWHhqcnNQWEtNdlphQlgzUmlkclJuSUdiVFFOaWxEVG9RaE1hU1E?oc=5",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-      ]
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "score": 23.07,
-      "kinds": [
-        "backlog",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5",
-        "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5"
-      ]
-    },
-    {
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "score": 22.91,
+      "score": 22.6,
       "kinds": [
         "backlog",
         "news",
@@ -47,8 +19,23 @@
       ]
     },
     {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "score": 22.75,
+      "kinds": [
+        "backlog",
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5",
+        "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5"
+      ]
+    },
+    {
       "title": "From better models to faster inference with Etched",
-      "score": 22.62,
+      "score": 22.3,
       "kinds": [
         "backlog",
         "news",
@@ -62,22 +49,8 @@
       ]
     },
     {
-      "title": "Indian-origin Google DeepMind researcher resigns, warns AI safety is lagging",
-      "score": 28.97,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQU5IcGFiaVZyajdPXzBrNEt1NGU5TTlNYlc0VkJlc0FQeW9BOXlXakQ2ZkkwZmtNQzFCOU5MMGhNVUJlLWNBTUFXbkx0UHV3eUJabHA2dU94bkc3UnRuczdPbV8yMDY4TzllRjIxWEJYUUlaX3Q4d3Bwbi1vZlpjX2JUb25CWnp6ODBWMUJXdEszaFpPNjF6MzRLLUE5dllzRVVpOTA2NUp6VFQtTEFEb0VlSlN6V2pNd2J3cdIBygFBVV95cUxONjBwYU1oNHJ2cVh6UHFLbHY2cWJHQXE4MjRQaWQ0QXRmVjljaGFzYVBERTQxSEgwWW5KMi1UMlo1RmVzXzl4anRFQTJWZkNhT0JJbGNwWGE2cTdRNEVlay1oaGxLRm5lb0dFQllLRzF3c1YxRGtFVElKc3BiQlF3Z0VLcmd1N0d6ZGM3a25tV01tbDZQMzdIdW83VlR4NTMxYTdzdnVqcWlfWFgwZ2V1d005SmgtU2IzclBvV0hId2lpS3lMV0UtWjN3?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlFsODlTMjE0Y0VFYmVfLXQ3TVR1ejJMNm9QckNEaG81VEhHam1xT09DS3p5WVBhVnM4SnVFdjFvNGFTVFZxSWJmXzd3TnJHYllxcUFWQ3ZsVU5QNHlCTTc1ckdYc2U4bjJJZ3Y5bkRfM3ctUWxNTTVQRm1YdmF3TktBYlVmM1FfZHlBUTM4LUc3ZWVOMGd1UDQ4UzE0REVZVjRvbW9KbEY3eUpZcmJJa0pPTjZ4TU1UMDhB?oc=5",
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0xwX3lkMEZPZVVydTAwUGtjLVQybW1tQlcwN3FGbjlBUjhOczhBNGVWNXM4YjdoeFFmaV8wQXotbzVtX2poZUVxQzZ6NlE5TU1FOTJ3YktnQkVIdFV0eUg4eUk5STB2YzMxZTFMYXFERTdMc052b3F1bmlvY0c0N2NWd3RiTkFxTnFiTnZJX21hS2g4YjFmalZNdVBZdTMyOHBvbDJhYmtaNlc3aDMwSWVxcWdEbElCeHJXSi1CaGkyX3dPcnp1U08tT0gxanAtQnc?oc=5"
-      ]
-    },
-    {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "score": 22.04,
+      "score": 21.72,
       "kinds": [
         "backlog",
         "news",
@@ -91,35 +64,36 @@
       ]
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "score": 21.99,
-      "kinds": [
-        "backlog",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5"
-      ]
-    },
-    {
-      "title": "Up to 50% drop in placements: How AI is quietly shutting India's IT entry-level door",
-      "score": 20.79,
+      "title": "Up To 50% Fewer Campus Jobs: How AI Is Quietly Closing IT's Entry-Level Door",
+      "score": 20.48,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNvaTA0a2gyMzl1eFUtODAwaUk5amRFM3dsdGR5T3BmSEx0eVZGbDRpYm15MWVOUmdZUGRyZDZzS2lYb0k3cEhqalJuME1oX3pLSnhKdk90RkszTXNDOFlHcVdUMWowQTlYUTNMVHRPRnBKNDJxR2tUeDVoelFReC05VlB0djdQNjV0cnhOYjlRWDVQNlJyVkIzR0c3X0lxT3dkZVlqdkNZci1wVFM5Q3h0Uk9neC1DNWfSAcIBQVVfeXFMTmZYNi1lejRRSHhZVDFGVkItelRwVUFDX1RNVTF3Z091YkNmOWhEc0dfV0FaZEFYcHFCanJ2cjhVR29STG9oVG91QnRMNFRWRnpxMlVMT2RGb2R0OC02S2dQamVVeVFwOEEtWHVVM2RIMW5YWFhHdTk1WUt4VUhTMXNQa1RacnNaaUhnNEoxZm5Taml3NHRoeUttYVFHY3lCeGcwWGFMOG12SlU5YUxqVVlBSDRMS1lIUVJTMnNmWExOX1E?oc=5",
         "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ0lLYkR3QktIbWVHSEgydFNMTS1NVy1UZUNya1NKQ0dOOHh6SnFYcm5kT3pHQXZsd2tmaEZOWXgwQVZEeklQLTNIOFU3a3hfZV9VUk5fT3QtZzRBWlB0d2tRVF8xUUdnYlV2emFOTkJjZ2RLQ3lUVDl4a3h3OXBNUlJ5QWVRcVp0T25MTlNQemRJTHlScWo4NWduSGVrcmlyYU43b0gwVDRGaG9INzVleW0tS29rZjlBZGdKUTZVUnlMQ2l3SDVTNGhpQnphWTZfWHA2WjZNOUpHVFMyY1JROEh3S1lKc1pLdVYzcDJ0bjB3V2w2aGx3TTNCZTg5d9IBgwJBVV95cUxOZTJOZEZjSkF1TUQ1M1JYeUFqWWdBcVRGejBQd0F2b1hCYVR3MUxmUkFYOGp0U1l6U3ZacnZzb2dXRkljNGdpQnR0eWZQdDNKXzRJUm9vVFRqd2tqNjhBblhuU09QUXAxT2prTHFQOXowQVg2ZzZ6NU01aFM2YWt3WWpqdDBKRUphaFFLc0VMRkJyZ3Uwa3hZaS1hVnJuc0UzRkRsRWEwUS1ETHVJekE2QlduYkw3cmtPYWpjYmFreWlfa2h5VVhmdFdoSVphcUNMaHlxdDByZzBjWEt5WllWLWkzVHlSVVBoUzIyUko5c2VQa05LMllfeWM1OEdUY2ZEUnpB?oc=5",
-        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ0lLYkR3QktIbWVHSEgydFNMTS1NVy1UZUNya1NKQ0dOOHh6SnFYcm5kT3pHQXZsd2tmaEZOWXgwQVZEeklQLTNIOFU3a3hfZV9VUk5fT3QtZzRBWlB0d2tRVF8xUUdnYlV2emFOTkJjZ2RLQ3lUVDl4a3h3OXBNUlJ5QWVRcVp0T25MTlNQemRJTHlScWo4NWduSGVrcmlyYU43b0gwVDRGaG9INzVleW0tS29rZjlBZGdKUTZVUnlMQ2l3SDVTNGhpQnphWTZfWHA2WjZNOUpHVFMyY1JROEh3S1lKc1pLdVYzcDJ0bjB3V2w2aGx3TTNCZTg5d9IBgwJBVV95cUxOZTJOZEZjSkF1TUQ1M1JYeUFqWWdBcVRGejBQd0F2b1hCYVR3MUxmUkFYOGp0U1l6U3ZacnZzb2dXRkljNGdpQnR0eWZQdDNKXzRJUm9vVFRqd2tqNjhBblhuU09QUXAxT2prTHFQOXowQVg2ZzZ6NU01aFM2YWt3WWpqdDBKRUphaFFLc0VMRkJyZ3Uwa3hZaS1hVnJuc0UzRkRsRWEwUS1ETHVJekE2QlduYkw3cmtPYWpjYmFreWlfa2h5VVhmdFdoSVphcUNMaHlxdDByZzBjWEt5WllWLWkzVHlSVVBoUzIyUko5c2VQa05LMllfeWM1OEdUY2ZEUnpB?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNvaTA0a2gyMzl1eFUtODAwaUk5amRFM3dsdGR5T3BmSEx0eVZGbDRpYm15MWVOUmdZUGRyZDZzS2lYb0k3cEhqalJuME1oX3pLSnhKdk90RkszTXNDOFlHcVdUMWowQTlYUTNMVHRPRnBKNDJxR2tUeDVoelFReC05VlB0djdQNjV0cnhOYjlRWDVQNlJyVkIzR0c3X0lxT3dkZVlqdkNZci1wVFM5Q3h0Uk9neC1DNWfSAcIBQVVfeXFMTmZYNi1lejRRSHhZVDFGVkItelRwVUFDX1RNVTF3Z091YkNmOWhEc0dfV0FaZEFYcHFCanJ2cjhVR29STG9oVG91QnRMNFRWRnpxMlVMT2RGb2R0OC02S2dQamVVeVFwOEEtWHVVM2RIMW5YWFhHdTk1WUt4VUhTMXNQa1RacnNaaUhnNEoxZm5Taml3NHRoeUttYVFHY3lCeGcwWGFMOG12SlU5YUxqVVlBSDRMS1lIUVJTMnNmWExOX1E?oc=5"
+        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ0lLYkR3QktIbWVHSEgydFNMTS1NVy1UZUNya1NKQ0dOOHh6SnFYcm5kT3pHQXZsd2tmaEZOWXgwQVZEeklQLTNIOFU3a3hfZV9VUk5fT3QtZzRBWlB0d2tRVF8xUUdnYlV2emFOTkJjZ2RLQ3lUVDl4a3h3OXBNUlJ5QWVRcVp0T25MTlNQemRJTHlScWo4NWduSGVrcmlyYU43b0gwVDRGaG9INzVleW0tS29rZjlBZGdKUTZVUnlMQ2l3SDVTNGhpQnphWTZfWHA2WjZNOUpHVFMyY1JROEh3S1lKc1pLdVYzcDJ0bjB3V2w2aGx3TTNCZTg5d9IBgwJBVV95cUxOZTJOZEZjSkF1TUQ1M1JYeUFqWWdBcVRGejBQd0F2b1hCYVR3MUxmUkFYOGp0U1l6U3ZacnZzb2dXRkljNGdpQnR0eWZQdDNKXzRJUm9vVFRqd2tqNjhBblhuU09QUXAxT2prTHFQOXowQVg2ZzZ6NU01aFM2YWt3WWpqdDBKRUphaFFLc0VMRkJyZ3Uwa3hZaS1hVnJuc0UzRkRsRWEwUS1ETHVJekE2QlduYkw3cmtPYWpjYmFreWlfa2h5VVhmdFdoSVphcUNMaHlxdDByZzBjWEt5WllWLWkzVHlSVVBoUzIyUko5c2VQa05LMllfeWM1OEdUY2ZEUnpB?oc=5"
+      ]
+    },
+    {
+      "title": "Indian-origin Google DeepMind researcher resigns, warns AI safety is lagging",
+      "score": 29.33,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQU5IcGFiaVZyajdPXzBrNEt1NGU5TTlNYlc0VkJlc0FQeW9BOXlXakQ2ZkkwZmtNQzFCOU5MMGhNVUJlLWNBTUFXbkx0UHV3eUJabHA2dU94bkc3UnRuczdPbV8yMDY4TzllRjIxWEJYUUlaX3Q4d3Bwbi1vZlpjX2JUb25CWnp6ODBWMUJXdEszaFpPNjF6MzRLLUE5dllzRVVpOTA2NUp6VFQtTEFEb0VlSlN6V2pNd2J3cdIBygFBVV95cUxONjBwYU1oNHJ2cVh6UHFLbHY2cWJHQXE4MjRQaWQ0QXRmVjljaGFzYVBERTQxSEgwWW5KMi1UMlo1RmVzXzl4anRFQTJWZkNhT0JJbGNwWGE2cTdRNEVlay1oaGxLRm5lb0dFQllLRzF3c1YxRGtFVElKc3BiQlF3Z0VLcmd1N0d6ZGM3a25tV01tbDZQMzdIdW83VlR4NTMxYTdzdnVqcWlfWFgwZ2V1d005SmgtU2IzclBvV0hId2lpS3lMV0UtWjN3?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0xwX3lkMEZPZVVydTAwUGtjLVQybW1tQlcwN3FGbjlBUjhOczhBNGVWNXM4YjdoeFFmaV8wQXotbzVtX2poZUVxQzZ6NlE5TU1FOTJ3YktnQkVIdFV0eUg4eUk5STB2YzMxZTFMYXFERTdMc052b3F1bmlvY0c0N2NWd3RiTkFxTnFiTnZJX21hS2g4YjFmalZNdVBZdTMyOHBvbDJhYmtaNlc3aDMwSWVxcWdEbElCeHJXSi1CaGkyX3dPcnp1U08tT0gxanAtQnc?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0xwX3lkMEZPZVVydTAwUGtjLVQybW1tQlcwN3FGbjlBUjhOczhBNGVWNXM4YjdoeFFmaV8wQXotbzVtX2poZUVxQzZ6NlE5TU1FOTJ3YktnQkVIdFV0eUg4eUk5STB2YzMxZTFMYXFERTdMc052b3F1bmlvY0c0N2NWd3RiTkFxTnFiTnZJX21hS2g4YjFmalZNdVBZdTMyOHBvbDJhYmtaNlc3aDMwSWVxcWdEbElCeHJXSi1CaGkyX3dPcnp1U08tT0gxanAtQnc?oc=5"
       ]
     },
     {
       "title": "Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’",
-      "score": 20.35,
+      "score": 20.04,
       "kinds": [
         "news"
       ],
@@ -132,7 +106,7 @@
     },
     {
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "score": 20.06,
+      "score": 20.42,
       "kinds": [
         "community",
         "news"
@@ -144,10 +118,23 @@
       ]
     },
     {
-      "title": "Bank of Maharashtra cybersecurity incident: Bank says no material operational impact expected",
-      "score": 25.77,
+      "title": "India, Morocco discuss trade expansion, cooperation in AI, semiconductors and infrastructure",
+      "score": 19.76,
       "kinds": [
         "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmNTQUJIQTdIYllmMHhHLU9FM2pOdld2dC14MHU5YXgwUF83TU5OaTEtOEZQZU5kR3YwM1BEaVl5eXVSTW1ORDA4NTkxdlpfbW04c3RBNVpSMlJJWHpreTZsVk5TanEyVlFBeEJsdU1GdzMySUhkQW84QjlFdWluVWRGWnFER3BJTk9Mc2pYTG9kek5NajFlcnZEUXNQajFBMFJweG9uVkZoaDhiaFpPLXlKVU96dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOEFKbnl3WkROTy1Ec1BQOWk5Q2ZOM0xHTGE5N3dOUHRHdnJFcGZEYllXMUI0dkRaUUtuX1VaV3ZDWGNxdlVCdmJDdEFOOGU3aF9aQk9wc0htaDh3NW5RVDZfUFFyWFRyMUF2V3FlRW5Ic085c0NBVVJGaWV2LWExMFlUUW5YREVqNGxsV19QTVNwTUtjUXdVeEhGX1lfRW5mMTZKT2ZOaGg2QUtoeDJGR3o2ZjJtRXlCb1FYbDVjb2_SAcQBQVVfeXFMUFR3alY4d3NDWXgwVW44bzJWc0htc3dVYS0taTVMLVpxdFJOWGswSG50UGVpNTRlR3gyMmVfOThRX3lkNmNncDdDREp0QWVTQWRoQlRwRUd4amxMMFIzZjBhWVNZWHdsTDNZS3psdE5RbENxRkFWVGtvZG82OHlwR2RQX01WRm0tZGJHY1F5RDFDV0lBcVNaZlVDVGx3cnBCbGZZSzNHMFJJYUE1dm5GX01PV3BWR0wzOXlna1Nycm9jamNOSA?oc=5"
+      ]
+    },
+    {
+      "title": "Bank of Maharashtra cybersecurity incident: Bank says no material operational impact expected",
+      "score": 29.77,
+      "kinds": [
+        "news",
+        "search"
       ],
       "primary": false,
       "links": [
@@ -158,7 +145,7 @@
     },
     {
       "title": "Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment",
-      "score": 21.6,
+      "score": 21.29,
       "kinds": [
         "news"
       ],
@@ -167,6 +154,18 @@
         "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWlpKeWowMmc1S0gwLVptdkh3SjllQUVNajJzaHM2TDZRcDVvcE9xLWxQZ3BzYnpRWXRzOENObGdMZWtWUHNTSVdjNFpucGFtc2VkRC1ESmYxTTkyZWFrQjR6cnFyTFFldHVBQi1nY1k2T1I3d1ZKSzdMQzJqbmdzY2xFT3pZbjNjaVJmM1F1WjhWNUV5MlVndVJiYw?oc=5",
         "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0lOWWR4TFV4ckR1M3ZPZFJ4SHlRMlp5T0F4N3lWVEkxX3dzeld2UWlFU2JodEZHYjVoQ1Z5dU01RWhHZm9kbloxMmdic19OeWFJQXQyX2VnM3VVYnZmNWF6RDNqdkJYT1pSTVdEdjZqZEViQnRJbmV3WEtPa0tUejV5ZVVMcDVuWWFFZ1RkU2s2dU50aUQ0TW5qU3EtMjFRZmpyTWR6elVXcEFaSzRRUkJEWllRWXFiNXVfOEtqRW5pYzltX2k5bmFNOU0yU2MtNFZSQlF6M0JyaWhXZUNR0gHkAUFVX3lxTE5oS1J4czRlbFNuaHZaTnlaRmJqVlF3dS1ISkZQTUpULXlaWE1VNFJ2NmNTRW02Wm5DNE9uN2lhUFV1WXdjdVctbWRUdWxXRy0zT1NLZ2tZejRZekRsWkNxZW81Q2lleEdwVTBzQ0s3eVFwVi1wdDdrUTBBZWJmQUFFcUlTcFNWWkpGNXBuWEVYVmFqXzRLMVJwdkgyLXVaMURvZVlzUmJUMFA2LUlkUDlONVUyVUUxTlNlVUtrMzVrTW5GS2k0d2xSZ1dWajlqR0ljVVI4UWFOVnJGRS1hRkRzY1pCMw?oc=5",
         "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUtBLUVhOE1jRXlXVk1fSVpGajhqNWhtT3F6OEJWeXdCLTRfRTNQcjA4dG1Ucmp0cDdRUWFWWUJmT2F1MjNtMEZTVXNuVmlUMXUteVhzN0tHWTczYVpTYkhRZWFDbll2WDJsWXQ2c2lSNG1ObjdyZXBOLURWRnRybVVGOXlRNWlkcTNaa3owSzF4cXBHc1NURUN2SDJoQUgxaWdzdGtEODRKdTRkMmM1aURTa00?oc=5"
+      ]
+    },
+    {
+      "title": "Air India files police complaint over alleged theft of aircraft parts worth Rs 2.5 crore; FIR names 15 peo",
+      "score": 19.58,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiugJBVV95cUxPVExQM2NVS19fcUE1Y1pNNUoycHI4UDZWRFRXeEVJTGpTMDROd1dQbEJMWFpIUEgyRk14bTA4ZVN1R2FMU0ltUXZvblhBREJLTzJ3MXJqYlMyb1BXMS1HZkJJdDNVTnlNRmhnVnU2SG1PcThhbUVRekJRZ0xOX2I4elFVZVNzb3BTUlZfRGtPbFpVZVRJOVdlNGhzRlZ2d05OSTI4SlJObk8yNVRtUHN5d24yRFlXV1RGbmFVWldRc1VlUEJpRi0wMTlZeW93aW1fc2VTNkd4NEJyaEhIQWNhMGJfRmFlRFZNZ1RXeDREeVJJM3RnckozbjFfVzdmVHNuSU1BblNja1dlR0JVdVNTSEtLRHg5TWZuVXhDaEVOdDFrdElHeGl2T21YMUxsV0J3M2QxNW1qWTlqUdIBvwJBVV95cUxQVnhteksyMEVZUWJxVThPTFJIWkkyRlc3Q3lFNHRIc3JDMGFQREdrOHlJNjUzNkYwRVp2ang3TUNHaV9fbldHMHhEYXNFcUJSXzZacXhyd08zbEF6VzFESUZQZDJ0cXZZMkMtNmVpMElIMEF4ang5ek5JVk9IN2w0d0tubXJDR1RYWFA0eXoxeVI3NEJ3bEU2S3dQTEU2Z1ZLR3phYm92N3Z3eVp5SlMzNWg3dlpDdjV3Tko1R2pQdXRoNkNzSl9tdi1zbzZKN2x2djVvZlBHVTdWbXFKX1RuSFFtbU9lVlRZYTZnLUFXamtXdnl0dHVnNy1xWlVmY0JMUjNwRHNpT2RpZV94Z3lKTWxJTUJtNldyeGEyUXZLbkNTSU95a1RCc05qZ0U0UGFvTWNYM0tQUTJZeUQ1cjlr?oc=5",
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcHJwdkNVVXpBZXUwTUx4TVVBaFBuY1FDVEJBYWZDV1NFNHg2NDA2WXZoekZPamlYSTZfNHVPQXRNWGlBMmh4SllRXzhqWGw3aFFVR0JjR3RvOXRVdFBOQzRPd2RvWW53cXk1ZlVzNmZjV3ZKdkZscmJnVzkyc1FMSVdlNEc4eFlCRERMWktXaDNQWlZzSEZSWFA3Yk5IX2tFeVBVOFZjOTVpZ3RGNXJmM1BORFM5TzB6X0RlekdOYlZDLTBKYTNPWnhrY0pDenJiNWQ3MDE2YmpoSUEySWsxSU5FbFpzMldp?oc=5"
       ]
     }
   ]
