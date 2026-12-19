@@ -1,56 +1,24 @@
 {
-  "job_id": "2026-12-19-evening-1802",
-  "chosen": "How we built Intelligent UI in ChatGPT",
-  "reason": "An inside look at how OpenAI built interactive, intelligent UI components in ChatGPT gives viewers a compelling breakdown of the latest user-facing AI capabilities.",
+  "job_id": "2026-12-19-evening-2130",
+  "chosen": "Gemini Helium Gives Google’s AI Assistant a Speed Boost, Including for Free Users",
+  "reason": "Gemini Helium speeds up Google’s AI Assistant for everyone, including free users, showing a tangible performance boost that viewers can experience today.",
   "candidates": [
     {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "score": 22.15,
+      "title": "Gemini Helium Gives Google’s AI Assistant a Speed Boost, Including for Free Users",
+      "score": 27.88,
       "kinds": [
-        "backlog",
-        "news",
-        "official"
+        "community",
+        "news"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZEVqSXlVQXRoaXdfWG8tbkl5RUtvaWM5MnpZcUJ3OXBaTlU4ejRYcWNRaEFwa0QxaW0tSkswNmd5MzFvZzJqb2p3OEUwcnZ0WEc5V3cxc3FBeERHOUZTNlZaSQ?oc=5",
-        "https://openai.com/index/how-we-built-intelligent-ui",
-        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZEVqSXlVQXRoaXdfWG8tbkl5RUtvaWM5MnpZcUJ3OXBaTlU4ejRYcWNRaEFwa0QxaW0tSkswNmd5MzFvZzJqb2p3OEUwcnZ0WEc5V3cxc3FBeERHOUZTNlZaSQ?oc=5"
-      ]
-    },
-    {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "score": 24.86,
-      "kinds": [
-        "backlog",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5",
-        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5"
-      ]
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "score": 23.78,
-      "kinds": [
-        "backlog",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11WmtyNkcxSnZlOWk4RDhCQzZ4VGx5NFRSTGcwZGJEODdlNTNqa1ZiSHJiTDdXR2p4amxGd2t0Z0Z2R0xxMXZIQnBlaTJxaERNbUsyd3laNkRrVEJ2VFU0?oc=5",
-        "https://openai.com/business/customer-stories/qodo",
-        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11WmtyNkcxSnZlOWk4RDhCQzZ4VGx5NFRSTGcwZGJEODdlNTNqa1ZiSHJiTDdXR2p4amxGd2t0Z0Z2R0xxMXZIQnBlaTJxaERNbUsyd3laNkRrVEJ2VFU0?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQW5KYS1FYm9CYm4zWkhIMDFpVml4VFRieWZOaFN0bm9jM1RKTTVkamJnRDBmR3hlMURmTm53U2F5N2Q2UU9FMzhHZjRVTG5PM3JmMkNoM1VMMjhwYmp5WU5yNEZKVjFtQ1lIb2lzZnVhdk5oOWNBd3FSLUNvUmdSQkZGMXI4d2JDWHhqcnNQWEtNdlphQlgzUmlkclJuSUdiVFFOaWxEVG9RaE1hU1E?oc=5",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
       ]
     },
     {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "score": 23.94,
+      "score": 23.07,
       "kinds": [
         "backlog",
         "news",
@@ -64,21 +32,23 @@
       ]
     },
     {
-      "title": "Up To 50% Fewer Campus Jobs: How AI Is Quietly Closing IT's Entry-Level Door",
-      "score": 19.66,
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "score": 22.91,
       "kinds": [
-        "news"
+        "backlog",
+        "news",
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNvaTA0a2gyMzl1eFUtODAwaUk5amRFM3dsdGR5T3BmSEx0eVZGbDRpYm15MWVOUmdZUGRyZDZzS2lYb0k3cEhqalJuME1oX3pLSnhKdk90RkszTXNDOFlHcVdUMWowQTlYUTNMVHRPRnBKNDJxR2tUeDVoelFReC05VlB0djdQNjV0cnhOYjlRWDVQNlJyVkIzR0c3X0lxT3dkZVlqdkNZci1wVFM5Q3h0Uk9neC1DNWfSAcIBQVVfeXFMTmZYNi1lejRRSHhZVDFGVkItelRwVUFDX1RNVTF3Z091YkNmOWhEc0dfV0FaZEFYcHFCanJ2cjhVR29STG9oVG91QnRMNFRWRnpxMlVMT2RGb2R0OC02S2dQamVVeVFwOEEtWHVVM2RIMW5YWFhHdTk1WUt4VUhTMXNQa1RacnNaaUhnNEoxZm5Taml3NHRoeUttYVFHY3lCeGcwWGFMOG12SlU5YUxqVVlBSDRMS1lIUVJTMnNmWExOX1E?oc=5",
-        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ0lLYkR3QktIbWVHSEgydFNMTS1NVy1UZUNya1NKQ0dOOHh6SnFYcm5kT3pHQXZsd2tmaEZOWXgwQVZEeklQLTNIOFU3a3hfZV9VUk5fT3QtZzRBWlB0d2tRVF8xUUdnYlV2emFOTkJjZ2RLQ3lUVDl4a3h3OXBNUlJ5QWVRcVp0T25MTlNQemRJTHlScWo4NWduSGVrcmlyYU43b0gwVDRGaG9INzVleW0tS29rZjlBZGdKUTZVUnlMQ2l3SDVTNGhpQnphWTZfWHA2WjZNOUpHVFMyY1JROEh3S1lKc1pLdVYzcDJ0bjB3V2w2aGx3TTNCZTg5d9IBgwJBVV95cUxOZTJOZEZjSkF1TUQ1M1JYeUFqWWdBcVRGejBQd0F2b1hCYVR3MUxmUkFYOGp0U1l6U3ZacnZzb2dXRkljNGdpQnR0eWZQdDNKXzRJUm9vVFRqd2tqNjhBblhuU09QUXAxT2prTHFQOXowQVg2ZzZ6NU01aFM2YWt3WWpqdDBKRUphaFFLc0VMRkJyZ3Uwa3hZaS1hVnJuc0UzRkRsRWEwUS1ETHVJekE2QlduYkw3cmtPYWpjYmFreWlfa2h5VVhmdFdoSVphcUNMaHlxdDByZzBjWEt5WllWLWkzVHlSVVBoUzIyUko5c2VQa05LMllfeWM1OEdUY2ZEUnpB?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNvaTA0a2gyMzl1eFUtODAwaUk5amRFM3dsdGR5T3BmSEx0eVZGbDRpYm15MWVOUmdZUGRyZDZzS2lYb0k3cEhqalJuME1oX3pLSnhKdk90RkszTXNDOFlHcVdUMWowQTlYUTNMVHRPRnBKNDJxR2tUeDVoelFReC05VlB0djdQNjV0cnhOYjlRWDVQNlJyVkIzR0c3X0lxT3dkZVlqdkNZci1wVFM5Q3h0Uk9neC1DNWfSAcIBQVVfeXFMTmZYNi1lejRRSHhZVDFGVkItelRwVUFDX1RNVTF3Z091YkNmOWhEc0dfV0FaZEFYcHFCanJ2cjhVR29STG9oVG91QnRMNFRWRnpxMlVMT2RGb2R0OC02S2dQamVVeVFwOEEtWHVVM2RIMW5YWFhHdTk1WUt4VUhTMXNQa1RacnNaaUhnNEoxZm5Taml3NHRoeUttYVFHY3lCeGcwWGFMOG12SlU5YUxqVVlBSDRMS1lIUVJTMnNmWExOX1E?oc=5"
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11WmtyNkcxSnZlOWk4RDhCQzZ4VGx5NFRSTGcwZGJEODdlNTNqa1ZiSHJiTDdXR2p4amxGd2t0Z0Z2R0xxMXZIQnBlaTJxaERNbUsyd3laNkRrVEJ2VFU0?oc=5",
+        "https://openai.com/business/customer-stories/qodo",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11WmtyNkcxSnZlOWk4RDhCQzZ4VGx5NFRSTGcwZGJEODdlNTNqa1ZiSHJiTDdXR2p4amxGd2t0Z0Z2R0xxMXZIQnBlaTJxaERNbUsyd3laNkRrVEJ2VFU0?oc=5"
       ]
     },
     {
       "title": "From better models to faster inference with Etched",
-      "score": 23.48,
+      "score": 22.62,
       "kinds": [
         "backlog",
         "news",
@@ -92,8 +62,22 @@
       ]
     },
     {
+      "title": "Indian-origin Google DeepMind researcher resigns, warns AI safety is lagging",
+      "score": 28.97,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQU5IcGFiaVZyajdPXzBrNEt1NGU5TTlNYlc0VkJlc0FQeW9BOXlXakQ2ZkkwZmtNQzFCOU5MMGhNVUJlLWNBTUFXbkx0UHV3eUJabHA2dU94bkc3UnRuczdPbV8yMDY4TzllRjIxWEJYUUlaX3Q4d3Bwbi1vZlpjX2JUb25CWnp6ODBWMUJXdEszaFpPNjF6MzRLLUE5dllzRVVpOTA2NUp6VFQtTEFEb0VlSlN6V2pNd2J3cdIBygFBVV95cUxONjBwYU1oNHJ2cVh6UHFLbHY2cWJHQXE4MjRQaWQ0QXRmVjljaGFzYVBERTQxSEgwWW5KMi1UMlo1RmVzXzl4anRFQTJWZkNhT0JJbGNwWGE2cTdRNEVlay1oaGxLRm5lb0dFQllLRzF3c1YxRGtFVElKc3BiQlF3Z0VLcmd1N0d6ZGM3a25tV01tbDZQMzdIdW83VlR4NTMxYTdzdnVqcWlfWFgwZ2V1d005SmgtU2IzclBvV0hId2lpS3lMV0UtWjN3?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlFsODlTMjE0Y0VFYmVfLXQ3TVR1ejJMNm9QckNEaG81VEhHam1xT09DS3p5WVBhVnM4SnVFdjFvNGFTVFZxSWJmXzd3TnJHYllxcUFWQ3ZsVU5QNHlCTTc1ckdYc2U4bjJJZ3Y5bkRfM3ctUWxNTTVQRm1YdmF3TktBYlVmM1FfZHlBUTM4LUc3ZWVOMGd1UDQ4UzE0REVZVjRvbW9KbEY3eUpZcmJJa0pPTjZ4TU1UMDhB?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0xwX3lkMEZPZVVydTAwUGtjLVQybW1tQlcwN3FGbjlBUjhOczhBNGVWNXM4YjdoeFFmaV8wQXotbzVtX2poZUVxQzZ6NlE5TU1FOTJ3YktnQkVIdFV0eUg4eUk5STB2YzMxZTFMYXFERTdMc052b3F1bmlvY0c0N2NWd3RiTkFxTnFiTnZJX21hS2g4YjFmalZNdVBZdTMyOHBvbDJhYmtaNlc3aDMwSWVxcWdEbElCeHJXSi1CaGkyX3dPcnp1U08tT0gxanAtQnc?oc=5"
+      ]
+    },
+    {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "score": 22.9,
+      "score": 22.04,
       "kinds": [
         "backlog",
         "news",
@@ -107,68 +91,82 @@
       ]
     },
     {
-      "title": "Indian-origin researcher resigns from Google, warns AI safety falling behind rapid development",
-      "score": 25.84,
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "score": 21.99,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5"
+      ]
+    },
+    {
+      "title": "Up to 50% drop in placements: How AI is quietly shutting India's IT entry-level door",
+      "score": 20.79,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ0lLYkR3QktIbWVHSEgydFNMTS1NVy1UZUNya1NKQ0dOOHh6SnFYcm5kT3pHQXZsd2tmaEZOWXgwQVZEeklQLTNIOFU3a3hfZV9VUk5fT3QtZzRBWlB0d2tRVF8xUUdnYlV2emFOTkJjZ2RLQ3lUVDl4a3h3OXBNUlJ5QWVRcVp0T25MTlNQemRJTHlScWo4NWduSGVrcmlyYU43b0gwVDRGaG9INzVleW0tS29rZjlBZGdKUTZVUnlMQ2l3SDVTNGhpQnphWTZfWHA2WjZNOUpHVFMyY1JROEh3S1lKc1pLdVYzcDJ0bjB3V2w2aGx3TTNCZTg5d9IBgwJBVV95cUxOZTJOZEZjSkF1TUQ1M1JYeUFqWWdBcVRGejBQd0F2b1hCYVR3MUxmUkFYOGp0U1l6U3ZacnZzb2dXRkljNGdpQnR0eWZQdDNKXzRJUm9vVFRqd2tqNjhBblhuU09QUXAxT2prTHFQOXowQVg2ZzZ6NU01aFM2YWt3WWpqdDBKRUphaFFLc0VMRkJyZ3Uwa3hZaS1hVnJuc0UzRkRsRWEwUS1ETHVJekE2QlduYkw3cmtPYWpjYmFreWlfa2h5VVhmdFdoSVphcUNMaHlxdDByZzBjWEt5WllWLWkzVHlSVVBoUzIyUko5c2VQa05LMllfeWM1OEdUY2ZEUnpB?oc=5",
+        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ0lLYkR3QktIbWVHSEgydFNMTS1NVy1UZUNya1NKQ0dOOHh6SnFYcm5kT3pHQXZsd2tmaEZOWXgwQVZEeklQLTNIOFU3a3hfZV9VUk5fT3QtZzRBWlB0d2tRVF8xUUdnYlV2emFOTkJjZ2RLQ3lUVDl4a3h3OXBNUlJ5QWVRcVp0T25MTlNQemRJTHlScWo4NWduSGVrcmlyYU43b0gwVDRGaG9INzVleW0tS29rZjlBZGdKUTZVUnlMQ2l3SDVTNGhpQnphWTZfWHA2WjZNOUpHVFMyY1JROEh3S1lKc1pLdVYzcDJ0bjB3V2w2aGx3TTNCZTg5d9IBgwJBVV95cUxOZTJOZEZjSkF1TUQ1M1JYeUFqWWdBcVRGejBQd0F2b1hCYVR3MUxmUkFYOGp0U1l6U3ZacnZzb2dXRkljNGdpQnR0eWZQdDNKXzRJUm9vVFRqd2tqNjhBblhuU09QUXAxT2prTHFQOXowQVg2ZzZ6NU01aFM2YWt3WWpqdDBKRUphaFFLc0VMRkJyZ3Uwa3hZaS1hVnJuc0UzRkRsRWEwUS1ETHVJekE2QlduYkw3cmtPYWpjYmFreWlfa2h5VVhmdFdoSVphcUNMaHlxdDByZzBjWEt5WllWLWkzVHlSVVBoUzIyUko5c2VQa05LMllfeWM1OEdUY2ZEUnpB?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNvaTA0a2gyMzl1eFUtODAwaUk5amRFM3dsdGR5T3BmSEx0eVZGbDRpYm15MWVOUmdZUGRyZDZzS2lYb0k3cEhqalJuME1oX3pLSnhKdk90RkszTXNDOFlHcVdUMWowQTlYUTNMVHRPRnBKNDJxR2tUeDVoelFReC05VlB0djdQNjV0cnhOYjlRWDVQNlJyVkIzR0c3X0lxT3dkZVlqdkNZci1wVFM5Q3h0Uk9neC1DNWfSAcIBQVVfeXFMTmZYNi1lejRRSHhZVDFGVkItelRwVUFDX1RNVTF3Z091YkNmOWhEc0dfV0FaZEFYcHFCanJ2cjhVR29STG9oVG91QnRMNFRWRnpxMlVMT2RGb2R0OC02S2dQamVVeVFwOEEtWHVVM2RIMW5YWFhHdTk1WUt4VUhTMXNQa1RacnNaaUhnNEoxZm5Taml3NHRoeUttYVFHY3lCeGcwWGFMOG12SlU5YUxqVVlBSDRMS1lIUVJTMnNmWExOX1E?oc=5"
+      ]
+    },
+    {
+      "title": "Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’",
+      "score": 20.35,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRDlJVlpjLUwxVUVBOGRFRkppU3NTcjJpdjlPbG5uSmtsYTR6LWpGYm5kMFRZTkN5TjY4QmJlbmVVLVotOGU3N1ZzQjBPT1Vra25IZFlOY19MS2ZXVk81eF9mckp0bHE5QjVzLW5oTnlTZmRSNTJ4a21iNUZ5OWpDRUpQNW5ZLXFkbmhwZHBySjRHSE5VbjA0V3p2a3dmNXp3YlZHSUJsd1hwRE1TY0g1RkhZRE9OMUJwQnpYaS10ZkZwZkY2Zl9uTzY4WlB5bTR4clVjRUMtejd4MHZzVFc3dDJ6WERaQ0k5OGJUNnNXMUFodXVydkJZVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQU5IcGFiaVZyajdPXzBrNEt1NGU5TTlNYlc0VkJlc0FQeW9BOXlXakQ2ZkkwZmtNQzFCOU5MMGhNVUJlLWNBTUFXbkx0UHV3eUJabHA2dU94bkc3UnRuczdPbV8yMDY4TzllRjIxWEJYUUlaX3Q4d3Bwbi1vZlpjX2JUb25CWnp6ODBWMUJXdEszaFpPNjF6MzRLLUE5dllzRVVpOTA2NUp6VFQtTEFEb0VlSlN6V2pNd2J3cdIBygFBVV95cUxONjBwYU1oNHJ2cVh6UHFLbHY2cWJHQXE4MjRQaWQ0QXRmVjljaGFzYVBERTQxSEgwWW5KMi1UMlo1RmVzXzl4anRFQTJWZkNhT0JJbGNwWGE2cTdRNEVlay1oaGxLRm5lb0dFQllLRzF3c1YxRGtFVElKc3BiQlF3Z0VLcmd1N0d6ZGM3a25tV01tbDZQMzdIdW83VlR4NTMxYTdzdnVqcWlfWFgwZ2V1d005SmgtU2IzclBvV0hId2lpS3lMV0UtWjN3?oc=5",
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0xwX3lkMEZPZVVydTAwUGtjLVQybW1tQlcwN3FGbjlBUjhOczhBNGVWNXM4YjdoeFFmaV8wQXotbzVtX2poZUVxQzZ6NlE5TU1FOTJ3YktnQkVIdFV0eUg4eUk5STB2YzMxZTFMYXFERTdMc052b3F1bmlvY0c0N2NWd3RiTkFxTnFiTnZJX21hS2g4YjFmalZNdVBZdTMyOHBvbDJhYmtaNlc3aDMwSWVxcWdEbElCeHJXSi1CaGkyX3dPcnp1U08tT0gxanAtQnc?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTFPVFFyeTNBWEt1YzRiNEtUQU85ekhGWkVVLTNGNUdkc2N5NUNfcV9BQ19DeV8yeV95bGhQZDZKdDMyQldiVWhxcjZOWlphLVFNY1RLRjM3RE51SkVjdzJCLVlYdWpzVE8xZ1pWaTBnRllDeTczOWhYZUtXRDE3eTdlS29sZ0xDRmdDZFJIYTNuOVJDOTcteV9Jc0FwdFphaUNyYjZ3TmNydXotYlHSAbMBQVVfeXFMTlNsZnVWX3l1OU1ZbEpvZy02T3VrSEFKVDZkd2NOT1VtOEl6UDZ4RGxPdG9WQlp6SFBUVVJDdWVqcm9YWVZaQm9iWXRlZ0pCRGhLWWs3SE1CX25RWkhKaEd3TTZTTzVVWWZFRjdRN2NnZE44aUp1S3B6UFJTYTZ3UVVZVG83c1psUy1kRHJab3dxQ0ZYaWRLbTRQR283aUFuQ3oxdlgxSmsxRHZJSFJsODlsaG8?oc=5",
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcks0Y1JFbjNBMlM1ZlpjSDdGQ1pjb2ZEZWZfRTVDRERGNUpzVzJDOWlWUXktQ1huTlBMWFJaSVZnV2RJckg3OW5xM3dFNVVFY29iZE1rRjBiMUFldGdWdk5IVDhWalNTVEI1N2xpRHVETU15TDRud3ZJcjhrbXRSMkltLVR0aDh3TldPRGp2LTJKUmlFZC0wSmEzdjZ0cVkxVUNzOFFBaUNVbXlQek00Q3VONHdXNXhyT2czQWNnVTZscnZvMnkxb0VQWVNXUDlHNjNRWFFOZVdVUThuRmfSAeMBQVVfeXFMTmhXNGNlcnFWSTdOYXcxdjRnSWhiOV9VZlg3dVhHNm5CZ1VzdVFZSFd5T3R1Q2paZ2VLN1FqSTZsa2c3VGpEYWpUOXMzZTQtdE10VmFNUmR0SXN0VFltYjZuaFJKc3ZCeHdkTk15N09lV1hHRUwwNnZEcmw5dW5vRGdYUm1EVEszSndwdEpEUU9saDVRMUd5RjU0TWQ1WTF4RjFMMi10N3Q3dUw4RXFja19nN0t0cFhrakIzaHFONExFZFVLdWhzTjY4NExMSHVFTEFXYTBXRUxpcXJvWktCVm1NRkU?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5"
       ]
     },
     {
-      "title": "Market beyond your means",
-      "score": 20.15,
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "score": 20.06,
       "kinds": [
-        "news",
-        "official"
+        "community",
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5",
-        "https://openai.com/index/market-beyond-your-means"
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+        "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
       ]
     },
     {
       "title": "Bank of Maharashtra cybersecurity incident: Bank says no material operational impact expected",
-      "score": 23.96,
+      "score": 25.77,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPREtlaHByc3V3cVNEWUlpOG00bFhjOWtuVFJuRnlQUXROTFJPTU1hVmctTHBMX1NsYnFYa1RhOXprYnoyNFVicVB3LUltZ3dFQnJQUTJLaEdHNkN4TkU1VzdBWFc0cW5zZGNWMHJpTXBRMWNwUGhjR3UzN1BoVDVuWHZHektPb0hPNGV0dkpwUVp2cXIxNUdjdWhqSUtFV0gyWTV6bldsbmFEV0lTbFNJNlY5ZmROSDdab0dNN3VDVmdHN3B3SDVRdk04QUx0bG03UTJyb3VZVEFfWXhPV3BjaDdFU1B6RFlEWlVHUG1mbHdZd0NueWdmc9IB_wFBVV95cUxPdTQ5ZW41R2h6SF9GLS11ZHhSb3FFbndWWmVrQzcyblBWeGFHOENYU0lfa2t3OVo4SHhfa2ZTeU9xM0dqcDV0MmNTZDdVNGxvNGxnc1A1Q1BzM0hteHRBQnZ1cjJ0clFWdS14T3VNVk5tVVdhOEdLcEx0akhDUVdEOEVidGh3OHl2TmtZY3VRNGQwR2szbFZxMWozWlltOU5EY2FIdUhpcHk5RlBnQkJkcUlGblE0aXdfd0FNTVBMbXJfazJ5X0d4aU11NlVMTTRQRC1Pd2pEendJSlR6b2sxbzMtQUFIOHhZMmpGeldZSGRpazhEc2VXbnlIZG1IOFU?oc=5",
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFYwRUZHQjliX2x5ZnctNk0zQm44NFhrMEpLWWpnNklUMGpGZktwX2JyM2pkMEg5dU1CVER2V3hkUmY2bTE3c19oUWoxWnBlZjRMS3JiNk03MXdBVlZjdTVuRS1Rb3QtdjZfV2t4bEliQ3pxNVRUSW9jSVZUbUxXbnN5TC03b0tzZkVHaGJtbXQ5SEJOTUN1NjI2Y3RPcXVjNEdjV2UzNEhxX2Q0NnZ6ekpiOE9pYVd1SW5MbXMzTHZkdEprdUN0enRmWnDSAdQBQVVfeXFMT2FXSkR1Yng1dU9ydWE5TmttWFhPOWZQY0hiR3NUd1pCa3BKVDZSUmtKekUwV1RWYTRmODZuX0pvcThHWWJoXzFRbXd2RC1DLVlWZHNHZUgxeVJ0NFNrbWNGMnhTYnRPSXMyeklzUVFHejJEMzcxOVBIcTdFNmFUSW4wMGlIUkZYaUZ3MW5sdUV0eVZNVUc2bXZ2OTNVeVJjNnBmNU9hV0R2T2lLQXo5YTdUUmpDSWFyQ0RhbUVmMUhiUVpTUXVfb1pIVVhnV1dELS01cGk?oc=5",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOHhoRUQ5NG1WUHJPLXNrOV9DRkVFNEJhdWY4Z1VEYW9QVjFiMEgxWC1ta1ZRblZYSlZqaVdJN1BMa0ZGVU5LU2Vha0hGZkY1eWgzWkNnWEVSQzVZUHh3aDNaMXhmVUNET3BZRjd3bTBsdE9PNGN3MFVwYlJIaEhtTUZDLXoxY3VXUHhRNFhsZ1VGNXU0MXdyNDN5cnEzWG5PUllLc2cwMXNxY3ozUzhONl9DTjhtWnYzVFZ2SDZFMlFCLWhieXJjbVJuWjJVSFg0czg4?oc=5"
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnBXa19rMVBFX19ybF9xbkozRVJ6UFBEckxoQmJoVFg3c2VFUTJnTmhQbl9YbUd2MnFNOVI3X2pGM21NOWpTUHlGbFFYUnItZm1Qa1ZHUnVHVmVYMzVnbmNmSW9YWDJaREVRa1JFSFFsQXhHVlJ4V29WZjcycjc5d2htTkFwVy1tTlo4UVFjaXZpRG15eldRMFJTdlRSRHdjbmx5b2UxVlgwSFU2RlZoSzM0dDFaMTNYRXdnNzJYUnJ4YS03X3BWVUFTYkltUmppYUHSAd8BQVVfeXFMTVJ1MVJIREJlWTlfLXZrLWFzczlmWTFhOE5oa3ZKX3FkSVg4bGV4WmxEYXFOZE4xUXVKcEIxOXAxR0ZrOVFjb1lDeG5JNENVVkR4U0V6MGl3VGF4Yk9CN0thYUI1UzdpS1FLckVPU2FsNmYwd3RIMG5xbWlFVFVnZlJ1dXVlc3NzUzk3cnF2T2pobWNlRnp1TC1MR1ZNZ3BBdU1qbTIzMkJDYklUa2EzUDRlNFU5ckQzWUxXQTdHTzQ5MzF0eDZrNnhjWVphVXNIRGgyTFMtdG1JcU1KOUFlRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFYwRUZHQjliX2x5ZnctNk0zQm44NFhrMEpLWWpnNklUMGpGZktwX2JyM2pkMEg5dU1CVER2V3hkUmY2bTE3c19oUWoxWnBlZjRMS3JiNk03MXdBVlZjdTVuRS1Rb3QtdjZfV2t4bEliQ3pxNVRUSW9jSVZUbUxXbnN5TC03b0tzZkVHaGJtbXQ5SEJOTUN1NjI2Y3RPcXVjNEdjV2UzNEhxX2Q0NnZ6ekpiOE9pYVd1SW5MbXMzTHZkdEprdUN0enRmWnDSAdQBQVVfeXFMT2FXSkR1Yng1dU9ydWE5TmttWFhPOWZQY0hiR3NUd1pCa3BKVDZSUmtKekUwV1RWYTRmODZuX0pvcThHWWJoXzFRbXd2RC1DLVlWZHNHZUgxeVJ0NFNrbWNGMnhTYnRPSXMyeklzUVFHejJEMzcxOVBIcTdFNmFUSW4wMGlIUkZYaUZ3MW5sdUV0eVZNVUc2bXZ2OTNVeVJjNnBmNU9hV0R2T2lLQXo5YTdUUmpDSWFyQ0RhbUVmMUhiUVpTUXVfb1pIVVhnV1dELS01cGk?oc=5"
       ]
     },
     {
-      "title": "VPN Proxy Master Upgrades Membership Plans with Support for Up to 50 Devices",
-      "score": 19.78,
+      "title": "Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment",
+      "score": 21.6,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZERqNUFDLXJSVUlPRVFpaWJDMTN5bF9lbTBCNU43UVpYMU1GNzhqb1paUks4S2hQUDU1Q3FneVRWU3lLenBPLTVBRkFOVGkxY3RCOHN4THR4bURqSW96NUpJaURsSmFGRzdWdVprd08xYU5lQ0kzU0Z6amYxYmNMRXBUNlFJOW5odWhJcG1CbVBocnMya0ZOM2VUSnpMY1VLbjdSRkdOSFBaTHRuMG1vWXozaVljb0xiMzE5akJBaEVxVHBGaWg1SEhqa2RVa2czOWRF?oc=5",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZERqNUFDLXJSVUlPRVFpaWJDMTN5bF9lbTBCNU43UVpYMU1GNzhqb1paUks4S2hQUDU1Q3FneVRWU3lLenBPLTVBRkFOVGkxY3RCOHN4THR4bURqSW96NUpJaURsSmFGRzdWdVprd08xYU5lQ0kzU0Z6amYxYmNMRXBUNlFJOW5odWhJcG1CbVBocnMya0ZOM2VUSnpMY1VLbjdSRkdOSFBaTHRuMG1vWXozaVljb0xiMzE5akJBaEVxVHBGaWg1SEhqa2RVa2czOWRF?oc=5",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZERqNUFDLXJSVUlPRVFpaWJDMTN5bF9lbTBCNU43UVpYMU1GNzhqb1paUks4S2hQUDU1Q3FneVRWU3lLenBPLTVBRkFOVGkxY3RCOHN4THR4bURqSW96NUpJaURsSmFGRzdWdVprd08xYU5lQ0kzU0Z6amYxYmNMRXBUNlFJOW5odWhJcG1CbVBocnMya0ZOM2VUSnpMY1VLbjdSRkdOSFBaTHRuMG1vWXozaVljb0xiMzE5akJBaEVxVHBGaWg1SEhqa2RVa2czOWRF?oc=5"
-      ]
-    },
-    {
-      "title": "Nearly 100 Nvidia AI Chips Worth $604,833 Allegedly Stolen From Foxconn’s Taiwan Plant, Sold to China",
-      "score": 19.45,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTVpsblpLTHVCWlEyX1FNVERhYnlWMjl1a2V0clhIdS1EM1NJVFZBNjh1anhJc0hDd1BlVWszSkpITDQtdjBJMm51ckFzTDVsakw1NTVRbHZFSWFHczljamtaMmFkTzhESVdJYTJJRGp6VE5ZeXgya1o1NWhsS1hYT1IzRzByd3JGVkhraF9yYmFQbFRTcDlJekIxR3VNcmJaSlEtMWRobXF3NFJxWnA3QXNqNnhKNi14SERXclV1ZndJS1BYN1pmYjlIcEdiUmQ1bU9LM25sMHpuOUhFZm5yZjB4RFRyUHpNWnZRZGhkZ2NlYUo4Qzc1RjBvcHFTLTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGcydHR0TExxQ2ZRdjNWOUVjZ3hOajFjYk9nQWNpckp4RXJpb1VXTHQtNHpDLUJrU0hWZVhWYkd5MnJQQWJ2SHZHbEJKMjJlS0FFWG9nd2c1eEpQeFFPMkladmNDemRYRmFSWF84c2t5TkZLUDk3QXh1bzRxNnY2c0tMWXZqcHFIMDlKcEw1ZTJOU0k2WFJwUGc1Yk9CNWJpUld0VlBZTVZWakgwX3MzQ0pLV0hRdGUzeHdaWFNuaVJGallfWXB1VEVzZEV6OFJ6OUVXRdIB2gFBVV95cUxPV0d4ajV2bWdRVmo1UG1PdXl5eDUtOGFzUFRWcTloR25USzhxU1lhUmY2dVkyYjVKR19nVXg1YmdaTGJtdG92cDIxakU1cW53aUxmYnRmcDlGRHBRb1RIMGdXNmR5TlZoZXZCeG5aeF9VZVFWSHI1bEJFRVRwbjBCdEdOamlkVURJT0htX1FmR0J6Z0hqMUx0cEd4SXpKRHcxczU1WC0zWnlZVVNKWXJoZWVROWZUUW85YkJVdktaR2dPZTVLN3NqempaMTVjWnRSWVM5Z19KcWVrUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUVSQjRKVlJVR3JJR1BhRE9TelNqUXlMQTVubDF1QlVaeHZ1Mi1Vby1xRTJiUzFGdE95SGtaRXJWQTMyeWp0SHN0ZWd2UjNOMHg2RlRGZm82c09pUDdwN0RiUGtHUFdJenl6a1V1V3otV0lfYkEyRHBzUVVJLUtPQzFrMWhGRWZMS0o3ZlZLd2ltaDdyclUwc2wyQzRxUmNCY1FtcVlPSUNndFdjYW12OWJCVFFsT0FXLUtyY0Zad3JPRGpPa29uZXNXaTdUNHNuazVvbmt0SWVvR2M?oc=5"
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWlpKeWowMmc1S0gwLVptdkh3SjllQUVNajJzaHM2TDZRcDVvcE9xLWxQZ3BzYnpRWXRzOENObGdMZWtWUHNTSVdjNFpucGFtc2VkRC1ESmYxTTkyZWFrQjR6cnFyTFFldHVBQi1nY1k2T1I3d1ZKSzdMQzJqbmdzY2xFT3pZbjNjaVJmM1F1WjhWNUV5MlVndVJiYw?oc=5",
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0lOWWR4TFV4ckR1M3ZPZFJ4SHlRMlp5T0F4N3lWVEkxX3dzeld2UWlFU2JodEZHYjVoQ1Z5dU01RWhHZm9kbloxMmdic19OeWFJQXQyX2VnM3VVYnZmNWF6RDNqdkJYT1pSTVdEdjZqZEViQnRJbmV3WEtPa0tUejV5ZVVMcDVuWWFFZ1RkU2s2dU50aUQ0TW5qU3EtMjFRZmpyTWR6elVXcEFaSzRRUkJEWllRWXFiNXVfOEtqRW5pYzltX2k5bmFNOU0yU2MtNFZSQlF6M0JyaWhXZUNR0gHkAUFVX3lxTE5oS1J4czRlbFNuaHZaTnlaRmJqVlF3dS1ISkZQTUpULXlaWE1VNFJ2NmNTRW02Wm5DNE9uN2lhUFV1WXdjdVctbWRUdWxXRy0zT1NLZ2tZejRZekRsWkNxZW81Q2lleEdwVTBzQ0s3eVFwVi1wdDdrUTBBZWJmQUFFcUlTcFNWWkpGNXBuWEVYVmFqXzRLMVJwdkgyLXVaMURvZVlzUmJUMFA2LUlkUDlONVUyVUUxTlNlVUtrMzVrTW5GS2k0d2xSZ1dWajlqR0ljVVI4UWFOVnJGRS1hRkRzY1pCMw?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUtBLUVhOE1jRXlXVk1fSVpGajhqNWhtT3F6OEJWeXdCLTRfRTNQcjA4dG1Ucmp0cDdRUWFWWUJmT2F1MjNtMEZTVXNuVmlUMXUteVhzN0tHWTczYVpTYkhRZWFDbll2WDJsWXQ2c2lSNG1ObjdyZXBOLURWRnRybVVGOXlRNWlkcTNaa3owSzF4cXBHc1NURUN2SDJoQUgxaWdzdGtEODRKdTRkMmM1aURTa00?oc=5"
       ]
     }
   ]
