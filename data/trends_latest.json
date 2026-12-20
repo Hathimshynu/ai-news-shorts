@@ -1,63 +1,13 @@
 {
-  "job_id": "2026-12-20-evening-1701",
-  "chosen": "Introducing GPT-Live-1.2 with full-duplex video",
-  "reason": "Full-duplex real-time video AI represents a major leap in conversational multimodal intelligence that viewers can see and prepare for immediately.",
+  "job_id": "2026-12-20-evening-1802",
+  "chosen": "'AI Chernobyl': Why Indian researcher Neel Nanda quit Google DeepMind, warns that AI is advancing faster",
+  "reason": "Prominent Indian AI researcher Neel Nanda's departure from Google DeepMind and his 'AI Chernobyl' warning offer a compelling, high-stakes discussion on rapid AI advancement that will deeply engage viewers.",
   "candidates": [
     {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "score": 24.13,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWkZmNzFFaXhUUzRBNGhFclBVWDc4eXFxR3AyLUNWVEN6VHBmckpFTU9QQWgydlMwcUlmbXdNb19rTWxvdm5KVzRPVWRhR3U4MThSOHpvM0dTTkd5RXh2ZW5OTnVXeTRVVWhZZFNZb1FYd1ZMUGNveFRYZVhRMkpBdmFHaWpMMWFCc1h0T2ptQ2VsMFFIeEdMc3ZyLS14QTRlbkpqV2UtZ1R1d21QVDFrVDZQb2tLOC16ZjZKQXk2UWduUy1PVWNTUG1tdUxNUTVNNHhxNFlQWllrRFhKemtvekdVNNIBrAFBVV95cUxPMUxqcVluNzFWUXE2ZXhPVXd6bGx5ZG05Q3RTZXYtaEsyQk5fNnNrd05kb1NiVDVYbmdKS3VLZ0RPNUZ5cDlIdTYzdlpfMUx6ODE0b0t3X3hZTVBpU2NtdEJFejl2eGFGOGNhWlFXa19xaVNaaXBocmRIaXZ0d3Z6TV9qa0FkX1AxR2FHcFp5RFhwVE1sNTFLbm9NZmdkSlVwMW4wdzFBYjFNVVNI?oc=5",
-        "https://openai.com/index/introducing-gpt-live-1-2"
-      ]
-    },
-    {
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "score": 25.79,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRG1aNUtUdzhWbm9YQnBqWHk0dWV5YmtPcjZYUGZWSnpLRFBoVnp1Z08xNk5OTXNYUVgxV3BiNzZxZDQ3N3owWl9SbHBPZmczQXNtZU1yZE95VEtLa09hVnNoTUVNeDJrV3VtbVZpNlNXSGpUUk9Iak8yS1RtR3pTQU1SSndWbnpaQV9KUE8tbjJHYW10ckZB?oc=5",
-        "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
-      ]
-    },
-    {
-      "title": "AI disruption could turn Indian IT firms into global AI deployment partners: Report",
-      "score": 19.68,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcnZjT0YtQmNvT3BEUHF0MHNhRGJrNnAweTlnaGpLZjcwTThicUJJV1g0cHZaVFZtMVJaY2tHcEJuNmpxaC0yZTJkTXA0dTlPWTN3bC1mS25XSmVmcTNMNGhueHZSY09OdkNBcGFOV0c5WVlvMUJwbDVGT2h0ckJaUWY4ckRTYmxDZHhTT2gzT2FOdGlSV2NPa2Vlc2ZpYmRIYm1zRkdjLW9XcnprbXMzcHVmck5DTENKNUlQSEVZczJjTUhPTUhPZGhsb0c4Z2FMMFdzbdIB2gFBVV95cUxPWlljLThXb3dPaEpXb1FMRXhSSEhxSUpmS2FLWGdlcHppMVZKU2FESG4xYTJESEI4dWNqenRHNzdaUjNJcXNMdElMUGZEUldZRzdzdENid1pIVzJjSjJKS1hZRFpnWjFYZFRaclMzRTNCQXN6NEhXUERnRXBkOWNrekd4Z3pUT01pelVQak9qTG5ReGc2cjVYZVBrVHg2RDN6Tm81bHczRnpndy1ld2JuWjg4bWpHVkRrZXFkUm5lWFdKbk1TcjRDbFFRcFlLY0h4VzdCU1hmY1lxZw?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTVYdFJyV2pSdlpzb3hyVlU3X0tmOXlIWkVhb3R2STJKV2tCSXp5LWdvazYydnRxSkx2WkNzQTlZVlFsbHRyR0VuSU1NWE1memFqakJ6dlgwZi1GcmZnMThFaWdhYlRWWDJOeW50aTBiMFJKUHY5RkRfNjRMS0xSWGktUUxYZDdjdE05bXZLMV9ZSVZ4Q3A2YUNyakNmUVNucUxtNDc0bWpjSnNrZ3NpQnRrdWxnTG5DVUFvd01rSk9rd0Y1TFpNVzI0QnBqR2M?oc=5"
-      ]
-    },
-    {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "score": 22.62,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UUklsR0FHeDdlb2cwXzZmN2g3MlhBeGsxZFNnVXFnTjg0N09EUmFaM2VzVE9WVktmZlJGeE0tSDdmLWxBbWFJTlZKcWtXYmxrS2xkWmd4dmFWWGY5Yl9peEhBeWJRaHpGc2Y2RE54VWZ2WnNVbDhfbHJ3?oc=5",
-        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
-      ]
-    },
-    {
       "title": "'AI Chernobyl': Why Indian researcher Neel Nanda quit Google DeepMind, warns that AI is advancing faster",
-      "score": 23.1,
+      "score": 22.85,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -68,22 +18,63 @@
       ]
     },
     {
-      "title": "Indian-origin researcher resigns from Google",
-      "score": 19.72,
+      "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "score": 18.0,
+      "kinds": [
+        "github"
+      ],
+      "primary": true,
+      "links": [
+        "https://github.com/Bndrwe/bob"
+      ]
+    },
+    {
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "score": 25.54,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRG1aNUtUdzhWbm9YQnBqWHk0dWV5YmtPcjZYUGZWSnpLRFBoVnp1Z08xNk5OTXNYUVgxV3BiNzZxZDQ3N3owWl9SbHBPZmczQXNtZU1yZE95VEtLa09hVnNoTUVNeDJrV3VtbVZpNlNXSGpUUk9Iak8yS1RtR3pTQU1SSndWbnpaQV9KUE8tbjJHYW10ckZB?oc=5"
+      ]
+    },
+    {
+      "title": "AI disruption could turn Indian IT firms into global AI deployment partners: Report",
+      "score": 21.43,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHk0RWFlaTZ0QWQ5Q2VhRDJlLXgxQmxIQU42ZXV0TVBZZFNqeFBsWHVsbXdnMlhCZTFVUEloaHE3N0wyT3htWW5fNWtNSGN1dW5zU1BVSk55OGxSd3QzV0hScFJ2VDBsRGM2aDdQXzF5bkZBczFxVHVCajNOVzRsSGMxTVdpQTRwMi1wcHVn?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQU5IcGFiaVZyajdPXzBrNEt1NGU5TTlNYlc0VkJlc0FQeW9BOXlXakQ2ZkkwZmtNQzFCOU5MMGhNVUJlLWNBTUFXbkx0UHV3eUJabHA2dU94bkc3UnRuczdPbV8yMDY4TzllRjIxWEJYUUlaX3Q4d3Bwbi1vZlpjX2JUb25CWnp6ODBWMUJXdEszaFpPNjF6MzRLLUE5dllzRVVpOTA2NUp6VFQtTEFEb0VlSlN6V2pNd2J3cdIBygFBVV95cUxONjBwYU1oNHJ2cVh6UHFLbHY2cWJHQXE4MjRQaWQ0QXRmVjljaGFzYVBERTQxSEgwWW5KMi1UMlo1RmVzXzl4anRFQTJWZkNhT0JJbGNwWGE2cTdRNEVlay1oaGxLRm5lb0dFQllLRzF3c1YxRGtFVElKc3BiQlF3Z0VLcmd1N0d6ZGM3a25tV01tbDZQMzdIdW83VlR4NTMxYTdzdnVqcWlfWFgwZ2V1d005SmgtU2IzclBvV0hId2lpS3lMV0UtWjN3?oc=5"
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTVYdFJyV2pSdlpzb3hyVlU3X0tmOXlIWkVhb3R2STJKV2tCSXp5LWdvazYydnRxSkx2WkNzQTlZVlFsbHRyR0VuSU1NWE1memFqakJ6dlgwZi1GcmZnMThFaWdhYlRWWDJOeW50aTBiMFJKUHY5RkRfNjRMS0xSWGktUUxYZDdjdE05bXZLMV9ZSVZ4Q3A2YUNyakNmUVNucUxtNDc0bWpjSnNrZ3NpQnRrdWxnTG5DVUFvd01rSk9rd0Y1TFpNVzI0QnBqR2M?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcnZjT0YtQmNvT3BEUHF0MHNhRGJrNnAweTlnaGpLZjcwTThicUJJV1g0cHZaVFZtMVJaY2tHcEJuNmpxaC0yZTJkTXA0dTlPWTN3bC1mS25XSmVmcTNMNGhueHZSY09OdkNBcGFOV0c5WVlvMUJwbDVGT2h0ckJaUWY4ckRTYmxDZHhTT2gzT2FOdGlSV2NPa2Vlc2ZpYmRIYm1zRkdjLW9XcnprbXMzcHVmck5DTENKNUlQSEVZczJjTUhPTUhPZGhsb0c4Z2FMMFdzbdIB2gFBVV95cUxPWlljLThXb3dPaEpXb1FMRXhSSEhxSUpmS2FLWGdlcHppMVZKU2FESG4xYTJESEI4dWNqenRHNzdaUjNJcXNMdElMUGZEUldZRzdzdENid1pIVzJjSjJKS1hZRFpnWjFYZFRaclMzRTNCQXN6NEhXUERnRXBkOWNrekd4Z3pUT01pelVQak9qTG5ReGc2cjVYZVBrVHg2RDN6Tm81bHczRnpndy1ld2JuWjg4bWpHVkRrZXFkUm5lWFdKbk1TcjRDbFFRcFlLY0h4VzdCU1hmY1lxZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcnZjT0YtQmNvT3BEUHF0MHNhRGJrNnAweTlnaGpLZjcwTThicUJJV1g0cHZaVFZtMVJaY2tHcEJuNmpxaC0yZTJkTXA0dTlPWTN3bC1mS25XSmVmcTNMNGhueHZSY09OdkNBcGFOV0c5WVlvMUJwbDVGT2h0ckJaUWY4ckRTYmxDZHhTT2gzT2FOdGlSV2NPa2Vlc2ZpYmRIYm1zRkdjLW9XcnprbXMzcHVmck5DTENKNUlQSEVZczJjTUhPTUhPZGhsb0c4Z2FMMFdzbdIB2gFBVV95cUxPWlljLThXb3dPaEpXb1FMRXhSSEhxSUpmS2FLWGdlcHppMVZKU2FESG4xYTJESEI4dWNqenRHNzdaUjNJcXNMdElMUGZEUldZRzdzdENid1pIVzJjSjJKS1hZRFpnWjFYZFRaclMzRTNCQXN6NEhXUERnRXBkOWNrekd4Z3pUT01pelVQak9qTG5ReGc2cjVYZVBrVHg2RDN6Tm81bHczRnpndy1ld2JuWjg4bWpHVkRrZXFkUm5lWFdKbk1TcjRDbFFRcFlLY0h4VzdCU1hmY1lxZw?oc=5"
+      ]
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "score": 24.37,
+      "kinds": [
+        "backlog",
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UUklsR0FHeDdlb2cwXzZmN2g3MlhBeGsxZFNnVXFnTjg0N09EUmFaM2VzVE9WVktmZlJGeE0tSDdmLWxBbWFJTlZKcWtXYmxrS2xkWmd4dmFWWGY5Yl9peEhBeWJRaHpGc2Y2RE54VWZ2WnNVbDhfbHJ3?oc=5",
+        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UUklsR0FHeDdlb2cwXzZmN2g3MlhBeGsxZFNnVXFnTjg0N09EUmFaM2VzVE9WVktmZlJGeE0tSDdmLWxBbWFJTlZKcWtXYmxrS2xkWmd4dmFWWGY5Yl9peEhBeWJRaHpGc2Y2RE54VWZ2WnNVbDhfbHJ3?oc=5"
       ]
     },
     {
       "title": "Google Search sign-in requirement and limited results",
-      "score": 21.86,
+      "score": 23.69,
       "kinds": [
+        "backlog",
         "community",
         "news"
       ],
@@ -95,68 +86,79 @@
       ]
     },
     {
-      "title": "Oppo Enco X to launch in India on January 18",
-      "score": 22.39,
+      "title": "UPI could deepen India’s economic ties with Euro markets: Report",
+      "score": 19.23,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUVmRzlJanVoVWQ0ek1oUXZUb2JRN19WR05XdHJHSmw3T05QMkhIT2J3Z2FGdGdNWlRMaEVNaG8wYnlNYVZHV2tpV2FPUkR5UEVxM0I1TVRlSzdRLVZkXzQ2a1VudzJLeVFpVGdEakNkclZNSUg5MzVWWWJpY3E3dWwzWlQ1X3U4TVBuTXhDbWFKOFJWQmFacFhaaW1HbzRWcTBv?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZwQUl5SFNJNGVNc2JGRlJjSXNZVnpvdXllbnFfRlkwd3AydFRaZkJkcG1OeU5uWHJMLTBEUVAteXpRZHhfVERXZU5WRzlfT2dGYlJuMTVNTm5JRzZUcDl5eXdHWWsyS3loc1BBck1yOXdXMWVfejR6NWpGSV9tMmFHZlFQMEZNYmhZQVRtSWFCUXo5RmtLR1ZSM2dJUEhEVURUYXBB?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmtJQllJOWlTUmx6STV6SmZQRjJRMndMd1BWX09XWTNJMm41b0tINEJydnFLVnpqZV9QcHJtV3RXUlFhRUtiSEZHckpHNTl3RzV6RzJCVTJzR3BzUVFnV1FJNkxDOFdmYkpfSWdLN0xnMi14d1FVd3hoZW9iU2lKbDNweUc2M1dmSEZUag?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc1VDZzZFZTN2UldVVHJGbDdJYVh5b0VWRHRYVzBDcnd2NHdacURia0ZwUy11TDNrZ1BnZ3BYaDEyd1l0N0hlVjBtZS1fazdKTjZTR0RjT25ZQXp4Yjh5R2h4YnJ1N0JYWGhOZlB4Uy16Y09JZnJJaXFWdFMxNlUzdXZiby1RYktEczZMWjBWY3JKMHNXVzU3MTdsSnJaMy1pS1llQQ?oc=5"
+      ]
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "score": 17.93,
+      "kinds": [
+        "community"
+      ],
+      "primary": true,
+      "links": [
+        "https://github.com/the-shop/mitnc"
+      ]
+    },
+    {
+      "title": "RBI Governor urges banks to strengthen cybersecurity, speed-up complaint resolution",
+      "score": 19.08,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGlOVloxYjl0ZWkteHVmSDc1d0dKLWxXbVFRYklBRWdqcmkxUkpxc0k2RU9mcmFYakJuU1drdy1NMVhTamItNGhjczd2QTNuYjFLSUZMV2M5YjJGbVNuUzNzZGJ5MWV5bVNVS091QVNnNzJBNWlxdGVCbWd2NEpYS1VLcTgzT0dUejkwT05JSV9uUVN1MVhMN0djYzFQTFVmYTBnRVlR?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVjlqdy10cTlKVW5HdktMQ2hZNkktRkpYQlBnWTlMWVNfUXRiVm5XYWl3WGZ0TGxJbUk1MUFMRl9zdWRTNW1tUmZjMFpLZHFSNEJEbG5rU2VaWXZxM0I2SzZVdFMzUzFZNHJhWk5OeC1nV3I4X055WGp0MVNuNFNQTGtXci1WekRjbUlyVUVxTUl2bGhXLXNLMjBWOWlSRXNDem43UWhFWnR0M2tiQUtaeU5uT3U4a1VJd2xF?oc=5",
+        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd3p2OWEzTE1CQXV6Zk1tdjYyUEg1SDdIQ0t0VTJLVjBFeGwxZWJDUXBIYmFrNDhhZnJxS2xTb2VETFVxa0NNZ3Zha1pmb1ZvY2Q2cDIzNkMzY2xXaGx2bE1CQkRIbTIxZ2xNZTZwaHVTLW5MT2psa0VNaDlTbUFrMGJfQVdKRGJ4cE1vTE1adkthQjRScXFNRzZNazF0ODFzbF9MTFZsMXJuYjNjcUxrSDJ0bkRkRTliT2gzeVpqTkZyd1ZEVWMyWndEaVdkTGkxV3dhOGJaQkFZV1lBVEZEdDNZbnJieHR2T2ZrakJOc3oxdWdSdGc?oc=5"
+      ]
+    },
+    {
+      "title": "OPPO Reno 17 Series Set to Launch in India Soon",
+      "score": 20.14,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
         "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGSDY3Tko5dm8xcGJvWUt5NjZLZ1RtSlV6YktqQzNNRHVLSThDd09hblJ3VDB5ZmlXZm03RFFYamoxa0tVelV6ZXhmbkp1R3p1M0kxYnVIVHBlbnEtMGY5X01aUnFXaXozTmRGcVFQSXRWSWxhaEdveDBfZ2lRdw?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMmVDLUl2cnFlaHNsQ3VETFUxZEJ0Wm1rMmJTQjZGbk5RcnRxTVVjRmlUUG9qa3FWem9KQ1d0THpTNHd3bmtGMlVMTUhXZlFCTG9aMlVQU08xSnh1ZXFmNFR6TGNNelBUYkJJbDZhZU94RUNkeVZHVzcxdU1RWExfbXkzeEZ5YW52Njdjdw?oc=5"
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUVmRzlJanVoVWQ0ek1oUXZUb2JRN19WR05XdHJHSmw3T05QMkhIT2J3Z2FGdGdNWlRMaEVNaG8wYnlNYVZHV2tpV2FPUkR5UEVxM0I1TVRlSzdRLVZkXzQ2a1VudzJLeVFpVGdEakNkclZNSUg5MzVWWWJpY3E3dWwzWlQ1X3U4TVBuTXhDbWFKOFJWQmFacFhaaW1HbzRWcTBv?oc=5"
       ]
     },
     {
-      "title": "Column | 4 surprisingly hopeful things we learned about the brain this year",
-      "score": 19.76,
+      "title": "Move Everything to a New PC With Laplink’s PC Transfer Kit for $63",
+      "score": 17.87,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanAxR01WX0w1cUk4TGxmZVY1YTZLWmhqNkg0cW1tSFRGbmZnNmM4NHZYRFZuRmRuN0JiU1dTeENnVGJKWGwxMlJGYlNUX25xeHZoWWRHcENPRndjRkRDUVdDUVE3ck53N0VJN0dEX3ZoSEJzWkhGRzg2YUxCWm1zekd2eksyQWhqUlVaYjF4UlJvbFBzWWVVbk51Zl9Nc3NNenNlYnFaMnpZdUw5YldSSGw1UlQ?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanAxR01WX0w1cUk4TGxmZVY1YTZLWmhqNkg0cW1tSFRGbmZnNmM4NHZYRFZuRmRuN0JiU1dTeENnVGJKWGwxMlJGYlNUX25xeHZoWWRHcENPRndjRkRDUVdDUVE3ck53N0VJN0dEX3ZoSEJzWkhGRzg2YUxCWm1zekd2eksyQWhqUlVaYjF4UlJvbFBzWWVVbk51Zl9Nc3NNenNlYnFaMnpZdUw5YldSSGw1UlQ?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanAxR01WX0w1cUk4TGxmZVY1YTZLWmhqNkg0cW1tSFRGbmZnNmM4NHZYRFZuRmRuN0JiU1dTeENnVGJKWGwxMlJGYlNUX25xeHZoWWRHcENPRndjRkRDUVdDUVE3ck53N0VJN0dEX3ZoSEJzWkhGRzg2YUxCWm1zekd2eksyQWhqUlVaYjF4UlJvbFBzWWVVbk51Zl9Nc3NNenNlYnFaMnpZdUw5YldSSGw1UlQ?oc=5"
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSURaeGhRdkYxYzdkVnVFZUYwUXd0TXpIOUttM01OY0xWSzdoa0ZjaDU3cVY4S0RRdm0wOGt0TUVwU1B4dlFydW1zV19FZW1PNDVqOWQyZmJPX1JrZ0FYVEs1eXpCNGlqcV9SRVN0NTdYOEZORExfVGtWQUZlQ2FBNW02Wk1ISEQ5SzFZd1pjTFNjS05LLTB3?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSURaeGhRdkYxYzdkVnVFZUYwUXd0TXpIOUttM01OY0xWSzdoa0ZjaDU3cVY4S0RRdm0wOGt0TUVwU1B4dlFydW1zV19FZW1PNDVqOWQyZmJPX1JrZ0FYVEs1eXpCNGlqcV9SRVN0NTdYOEZORExfVGtWQUZlQ2FBNW02Wk1ISEQ5SzFZd1pjTFNjS05LLTB3?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSURaeGhRdkYxYzdkVnVFZUYwUXd0TXpIOUttM01OY0xWSzdoa0ZjaDU3cVY4S0RRdm0wOGt0TUVwU1B4dlFydW1zV19FZW1PNDVqOWQyZmJPX1JrZ0FYVEs1eXpCNGlqcV9SRVN0NTdYOEZORExfVGtWQUZlQ2FBNW02Wk1ISEQ5SzFZd1pjTFNjS05LLTB3?oc=5"
       ]
     },
     {
-      "title": "Linear Optics And Detectors Build A Three-component Cat Qubit",
-      "score": 19.75,
+      "title": "MSABR-Net: multi-scale attention and boundary refinement for kidney stone segmentation and quantitative analysis of CT images",
+      "score": 19.25,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPZWwxcnBScGw3UlcwcUN1WVBoaVpOU3FGWFVCRzJkenVUVmNJUDg1b2V6REltLXhmdkhIamdFZlNGMTJXTmc3d3lkdTc1VHFYc0trbWtuN1QzbEQtcnA0dXdodTl3R09GbDRKUXM3eDZ3QndFWmV3Ug?oc=5",
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPZWwxcnBScGw3UlcwcUN1WVBoaVpOU3FGWFVCRzJkenVUVmNJUDg1b2V6REltLXhmdkhIamdFZlNGMTJXTmc3d3lkdTc1VHFYc0trbWtuN1QzbEQtcnA0dXdodTl3R09GbDRKUXM3eDZ3QndFWmV3Ug?oc=5",
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPZWwxcnBScGw3UlcwcUN1WVBoaVpOU3FGWFVCRzJkenVUVmNJUDg1b2V6REltLXhmdkhIamdFZlNGMTJXTmc3d3lkdTc1VHFYc0trbWtuN1QzbEQtcnA0dXdodTl3R09GbDRKUXM3eDZ3QndFWmV3Ug?oc=5"
-      ]
-    },
-    {
-      "title": "VOCl's A_g^1 Phonon Rotates 90 Degrees With Energy Tuning",
-      "score": 19.75,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZNkZNdzJVR2pPV3hWM25kZHA2V1VSazU5X0JrZHBBVDVDaWxnelFZQTFYMkhvVjFUaGpYSmp4YlRKZ1dhdkZjYzlGU2U2VVhtc1UtdzlQYXRER1hFbV9JS2pzbmJ6LU9aWHJQanIwN0F2QmpKUms3WkViT3JpWkk?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZNkZNdzJVR2pPV3hWM25kZHA2V1VSazU5X0JrZHBBVDVDaWxnelFZQTFYMkhvVjFUaGpYSmp4YlRKZ1dhdkZjYzlGU2U2VVhtc1UtdzlQYXRER1hFbV9JS2pzbmJ6LU9aWHJQanIwN0F2QmpKUms3WkViT3JpWkk?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZNkZNdzJVR2pPV3hWM25kZHA2V1VSazU5X0JrZHBBVDVDaWxnelFZQTFYMkhvVjFUaGpYSmp4YlRKZ1dhdkZjYzlGU2U2VVhtc1UtdzlQYXRER1hFbV9JS2pzbmJ6LU9aWHJQanIwN0F2QmpKUms3WkViT3JpWkk?oc=5"
-      ]
-    },
-    {
-      "title": "Quantum Dipolar Condensates Hollow Out Earlier Than Predicted, Simulations Show",
-      "score": 19.75,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpxQkZaNnZ1WHlrN3pHUEZfbVBrcFpPcEFzMXhjTTIzZlVaRFI0UDhfQkxwVmM3eWZXNy1Gd2FfUUkzN2VmSGhBVWJBTnJqZHBoZVNEQmp3RVAtY1pDLTU1V2stUDhOSFFVUDY5TWhVNFhXdFM2UmUzRzFLMmROdkVNVkRpUnM?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpxQkZaNnZ1WHlrN3pHUEZfbVBrcFpPcEFzMXhjTTIzZlVaRFI0UDhfQkxwVmM3eWZXNy1Gd2FfUUkzN2VmSGhBVWJBTnJqZHBoZVNEQmp3RVAtY1pDLTU1V2stUDhOSFFVUDY5TWhVNFhXdFM2UmUzRzFLMmROdkVNVkRpUnM?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWpxQkZaNnZ1WHlrN3pHUEZfbVBrcFpPcEFzMXhjTTIzZlVaRFI0UDhfQkxwVmM3eWZXNy1Gd2FfUUkzN2VmSGhBVWJBTnJqZHBoZVNEQmp3RVAtY1pDLTU1V2stUDhOSFFVUDY5TWhVNFhXdFM2UmUzRzFLMmROdkVNVkRpUnM?oc=5"
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UbFo4UHZrSzYtOUZzMWJ0NTRaZHlDR1lLX0NyUUl5LWpfWmllaTBKbVg0UmdubElycHlkWks4SThBb3BLSXdyNTR1YWVlS0RuUWthZW5ucGpUa3U3c1FV?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UbFo4UHZrSzYtOUZzMWJ0NTRaZHlDR1lLX0NyUUl5LWpfWmllaTBKbVg0UmdubElycHlkWks4SThBb3BLSXdyNTR1YWVlS0RuUWthZW5ucGpUa3U3c1FV?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UbFo4UHZrSzYtOUZzMWJ0NTRaZHlDR1lLX0NyUUl5LWpfWmllaTBKbVg0UmdubElycHlkWks4SThBb3BLSXdyNTR1YWVlS0RuUWthZW5ucGpUa3U3c1FV?oc=5"
       ]
     }
   ]
