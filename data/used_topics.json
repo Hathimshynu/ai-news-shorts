@@ -1,20 +1,5 @@
 [
   {
-    "title": "Google Unveils Gemini 4 Neon, a Cheaper Frontier Model Aimed at Coding and Enterprise Workloads",
-    "category": "New AI Models",
-    "date": "2026-11-19"
-  },
-  {
-    "title": "The Gemini app is now available on lower-memory Android devices.",
-    "category": "New AI Features",
-    "date": "2026-11-19"
-  },
-  {
-    "title": "Introducing ChatGPT for Sales",
-    "category": "New AI Features",
-    "date": "2026-11-19"
-  },
-  {
     "title": "Advancing chip design with OpenAI models",
     "category": "Breaking AI News",
     "date": "2026-11-20"
@@ -578,5 +563,10 @@
     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
     "category": "AI Tools You Should Know",
     "date": "2026-12-19"
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "category": "New AI Models",
+    "date": "2026-12-20"
   }
 ]
