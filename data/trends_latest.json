@@ -1,78 +1,39 @@
 {
-  "job_id": "2026-12-20-evening-2147",
-  "chosen": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
-  "reason": "Developers and AI builders will love this ultra-lightweight, dependency-free 1.1 MB 3D engine built specifically for autonomous AI agents to model and render scenes.",
+  "job_id": "2026-12-20-evening-2259",
+  "chosen": "Block Anthropic traffic from your websites",
+  "reason": "It shows Indian website owners how to block Anthropic’s AI traffic, saving bandwidth and protecting data while leveraging a new AI‑related feature.",
   "candidates": [
     {
-      "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
-      "score": 20.0,
-      "kinds": [
-        "backlog",
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/Bndrwe/bob",
-        "https://github.com/Bndrwe/bob"
-      ]
-    },
-    {
-      "title": "AI disruption could turn Indian IT firms into global AI deployment partners: Report",
-      "score": 20.49,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcnZjT0YtQmNvT3BEUHF0MHNhRGJrNnAweTlnaGpLZjcwTThicUJJV1g0cHZaVFZtMVJaY2tHcEJuNmpxaC0yZTJkTXA0dTlPWTN3bC1mS25XSmVmcTNMNGhueHZSY09OdkNBcGFOV0c5WVlvMUJwbDVGT2h0ckJaUWY4ckRTYmxDZHhTT2gzT2FOdGlSV2NPa2Vlc2ZpYmRIYm1zRkdjLW9XcnprbXMzcHVmck5DTENKNUlQSEVZczJjTUhPTUhPZGhsb0c4Z2FMMFdzbQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcnZjT0YtQmNvT3BEUHF0MHNhRGJrNnAweTlnaGpLZjcwTThicUJJV1g0cHZaVFZtMVJaY2tHcEJuNmpxaC0yZTJkTXA0dTlPWTN3bC1mS25XSmVmcTNMNGhueHZSY09OdkNBcGFOV0c5WVlvMUJwbDVGT2h0ckJaUWY4ckRTYmxDZHhTT2gzT2FOdGlSV2NPa2Vlc2ZpYmRIYm1zRkdjLW9XcnprbXMzcHVmck5DTENKNUlQSEVZczJjTUhPTUhPZGhsb0c4Z2FMMFdzbQ?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTVYdFJyV2pSdlpzb3hyVlU3X0tmOXlIWkVhb3R2STJKV2tCSXp5LWdvazYydnRxSkx2WkNzQTlZVlFsbHRyR0VuSU1NWE1memFqakJ6dlgwZi1GcmZnMThFaWdhYlRWWDJOeW50aTBiMFJKUHY5RkRfNjRMS0xSWGktUUxYZDdjdE05bXZLMV9ZSVZ4Q3A2YUNyakNmUVNucUxtNDc0bWpjSnNrZ3NpQnRrdWxnTG5DVUFvd01rSk9rd0Y1TFpNVzI0QnBqR2M?oc=5"
-      ]
-    },
-    {
       "title": "Block Anthropic traffic from your websites",
-      "score": 21.13,
+      "score": 23.78,
       "kinds": [
+        "backlog",
         "community"
       ],
       "primary": true,
       "links": [
+        "https://github.com/LEXUGE/robotic",
         "https://github.com/LEXUGE/robotic"
       ]
     },
     {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "score": 23.43,
-      "kinds": [
-        "backlog",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UUklsR0FHeDdlb2cwXzZmN2g3MlhBeGsxZFNnVXFnTjg0N09EUmFaM2VzVE9WVktmZlJGeE0tSDdmLWxBbWFJTlZKcWtXYmxrS2xkWmd4dmFWWGY5Yl9peEhBeWJRaHpGc2Y2RE54VWZ2WnNVbDhfbHJ3?oc=5",
-        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UUklsR0FHeDdlb2cwXzZmN2g3MlhBeGsxZFNnVXFnTjg0N09EUmFaM2VzVE9WVktmZlJGeE0tSDdmLWxBbWFJTlZKcWtXYmxrS2xkWmd4dmFWWGY5Yl9peEhBeWJRaHpGc2Y2RE54VWZ2WnNVbDhfbHJ3?oc=5"
-      ]
-    },
-    {
-      "title": "Changes in UPI Rules from January 2027",
-      "score": 19.07,
+      "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+      "score": 19.72,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE9UQVlMLUlBTmtjRFVnSDFuZzdXOWptOUF5QXptaEJjT3NJNnVSSnpmMkY4ckZMcTdfMFBBN0dCRHFrck0yLTRtZDBUbU8xdzh6V1ZFMmJuWkJSeGh6X0pSWUgwQW11cU50YTNTSEkxaHFjQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE9UQVlMLUlBTmtjRFVnSDFuZzdXOWptOUF5QXptaEJjT3NJNnVSSnpmMkY4ckZMcTdfMFBBN0dCRHFrck0yLTRtZDBUbU8xdzh6V1ZFMmJuWkJSeGh6X0pSWUgwQW11cU50YTNTSEkxaHFjQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmhwVlhtMzllXzFSdFJhOFJ6ajljNDVyaXpOZHg1QjRkR2hETkh2aVRRdkl2Wi1qdFk3bUw0c0phZWVDR2FxdWZ0cjc5ZGpLUEhmWjEyRUFxRHBidWN3aWdaQmhSYWl2aldkM0V0TnJDcEJ4Z2lKRmRzbXRUdFhWcld3ZEd5V1ktYTdpZG1RZFlNcllfLXBtRDNfR2dxb3paRzM4c0V5NA?oc=5"
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN1V6b1B1Vk50X0pvSGRST1RrcXM4cmYxWU5ENmxJYmwxck1KZ3RIQVVNV1dmWlRyOXdJWUJvMW5YaV96bEpCZHdiNmkwb3FleHdvNV8xRS00bWt4cHZyWV8xZnZKWXprS1ZORzdUWkJwNUhheGtFd0VEc1JnQjRSa0tRNXlpV1I1NGM2eEwyWHVreS1BVmtNcWdVUVNzX3FIazJjZDBxakRKVFNSbUg1RmVhRGkxV3JvR3pzX0k1N0xlZFgy?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdmNJU3p4ZEFIZjBGcGRVdFgwUVM1aXNTeGJnbnhsdW9FUzJGeTFiRXc3eXNMMUpVOEFJUk9SZEFfT1RIMGVtQjU5Tmd5SU13LVIyQ0diM3FkZlZlcFFfU1FmM01ZSmN1OG9KUmFnbFM4NzNLaUd3dmtjb3ZfMGVtNzA5THdacVVvNkRNZkNJWEJYYnJmdjkwWnhhWU9OTEJhU3JB?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSTAyV0RFNGZ2b0pxem9DRFVsU0NUbUIzYmdxaUpPOVl2ODIxY0pXVXAtTm1KN1VvZUt2Sm5nU19MLVd0d2pNaFJTVHFxMGY2eUk2Rms3QmpXYy1qUlFyQnF5NTFvTjRoaG9lT20xWTduWTBJall6bW45VXFlN1dvczdjZ3VnYldmeXZIR3h5OEdqcVk4R1RfMVdZLW9ORWJjdGtSMF9WUzEyelNBeUpxczNmZi1XTzZ2WG8w?oc=5"
       ]
     },
     {
       "title": "SpaceX Struggles to Keep Users Locked Into Grok in AI Coding Tool",
-      "score": 17.93,
+      "score": 21.62,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -83,23 +44,22 @@
       ]
     },
     {
-      "title": "UPI could deepen India’s economic ties with Euro markets: Report",
-      "score": 18.29,
+      "title": "Successful Development of Crew Module Up-righting System (CMUS) for Gaganyaan G1 mission",
+      "score": 19.88,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZwQUl5SFNJNGVNc2JGRlJjSXNZVnpvdXllbnFfRlkwd3AydFRaZkJkcG1OeU5uWHJMLTBEUVAteXpRZHhfVERXZU5WRzlfT2dGYlJuMTVNTm5JRzZUcDl5eXdHWWsyS3loc1BBck1yOXdXMWVfejR6NWpGSV9tMmFHZlFQMEZNYmhZQVRtSWFCUXo5RmtLR1ZSM2dJUEhEVURUYXBB?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc1VDZzZFZTN2UldVVHJGbDdJYVh5b0VWRHRYVzBDcnd2NHdacURia0ZwUy11TDNrZ1BnZ3BYaDEyd1l0N0hlVjBtZS1fazdKTjZTR0RjT25ZQXp4Yjh5R2h4YnJ1N0JYWGhOZlB4Uy16Y09JZnJJaXFWdFMxNlUzdXZiby1RYktEczZMWjBWY3JKMHNXVzU3MTdsSnJaMy1pS1llQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZwQUl5SFNJNGVNc2JGRlJjSXNZVnpvdXllbnFfRlkwd3AydFRaZkJkcG1OeU5uWHJMLTBEUVAteXpRZHhfVERXZU5WRzlfT2dGYlJuMTVNTm5JRzZUcDl5eXdHWWsyS3loc1BBck1yOXdXMWVfejR6NWpGSV9tMmFHZlFQMEZNYmhZQVRtSWFCUXo5RmtLR1ZSM2dJUEhEVURUYXBB?oc=5"
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbG9DMDE4YWswd2ZYZDBTaGc4UmdOekJqejB1SnR3ZWFObE8zeWVHX3ZMNkdNdm1rYmZ2VDdobllhSlpLN1FmSVIybDZjTWtOQXBvZFZLMWlMbDhIeTZTSFhJTzNkWXhaenZMTDZvbWo2UmtIeEF0STlmaDhGNEZrVm1TQ2ZNcnM?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTRzakE3eFdETUN3bnpRMkQ5UUhrcDJvTkJrR2h5d1BRWkVZRmFJUEcxTjVCOGNkMF8tRTNrTjJSelNWakp3VXFPa2JIV1hGZm90NzJhYlBpVFZJdGpEV1VEYjNkSHU4RThsR1JLUHBGX0tHT01xVkhPbE14SkN3RUVOWllLNkFLN3VNdllrWEI4bjhQSWRfVlRSSndLeGU3a0RCT21lbmNQUERadEtYTjhiUXRCeEdZZlhXSi1qUGlNQdIBxgFBVV95cUxQN25VUXhzVHEwbW5LTnY4enA4X2UtUTViRHI4MzM2WWxfU3g4Q1lUc0dyYlNMUklYNnh4Y21oYl8ySXNfSzF6bjJHaVNjZklqc19RYTRwaWtvZV9NbzFRUVQyamFFUXBzU0Yxd09YYjJQVHR3dmVZcVlZZlJjUFJIRjNVMlYtaERqMk03SHRaeDdhWjhmOEdQWVN0T2J5dDlSWXhxRzM1TDlQMlZjZlUwdXhCWHY1ZGNRLUZhLXZVZDVEV1lMU2c?oc=5"
       ]
     },
     {
       "title": "Hisense Takes On LG With World’s First Multi-Primary RGB MiniLED TV",
-      "score": 23.09,
+      "score": 24.79,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -110,20 +70,35 @@
       ]
     },
     {
-      "title": "Samvit Seminar in Hyderabad: ‘Artificial Intelligence & Bhārat’ book released in English & Telugu",
-      "score": 19.18,
+      "title": "Changes in UPI Rules from January 2027",
+      "score": 20.77,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE9UQVlMLUlBTmtjRFVnSDFuZzdXOWptOUF5QXptaEJjT3NJNnVSSnpmMkY4ckZMcTdfMFBBN0dCRHFrck0yLTRtZDBUbU8xdzh6V1ZFMmJuWkJSeGh6X0pSWUgwQW11cU50YTNTSEkxaHFjQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE9UQVlMLUlBTmtjRFVnSDFuZzdXOWptOUF5QXptaEJjT3NJNnVSSnpmMkY4ckZMcTdfMFBBN0dCRHFrck0yLTRtZDBUbU8xdzh6V1ZFMmJuWkJSeGh6X0pSWUgwQW11cU50YTNTSEkxaHFjQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmhwVlhtMzllXzFSdFJhOFJ6ajljNDVyaXpOZHg1QjRkR2hETkh2aVRRdkl2Wi1qdFk3bUw0c0phZWVDR2FxdWZ0cjc5ZGpLUEhmWjEyRUFxRHBidWN3aWdaQmhSYWl2aldkM0V0TnJDcEJ4Z2lKRmRzbXRUdFhWcld3ZEd5V1ktYTdpZG1RZFlNcllfLXBtRDNfR2dxb3paRzM4c0V5NA?oc=5"
+      ]
+    },
+    {
+      "title": "Best storage deals: Save on Sandisk, Samsung, Lexar",
+      "score": 19.65,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcm1fSHpoS0l4WWRCUUd2M1JyMWtYZTRjVTZxM0VKQlRYVjRZQTR0THo2dy1IZ05hcV9KX2EyYk5JTUd1MllXdE9OMzRrSjZ1UHJTdFhhV3Vjal9qcEFab1FFU00xVDhGT1BKdWJOTGQtb3oyalN0bmpKeGdQZFhNd20zaC1TRzNPal9GM0wydzhDV3lWNS1BcnNWdk5RV1paZ0FsU2c5XzdONmhhN2l1OWw5RzlmRDF5UnZ6dnpnVG1sZlZIRUVkR2VfbUM3MkM1T0poR9IB2gFBVV95cUxON2k4akNqQ0R0aWlXbkFlWVZhS1NtZVo0VVV4TnduUmFtWWZNNTJDeUhyQzVlNWxOVkYtLUhra0J6Q0g2YXo5T1BDdTlIUm41bTRfY2VsVGc5QzUxVjhtaU95NnFUOXM3SnlrLThtamNxejcySm5CZkhjb3g2d2t2dmxWRlBxdzRkbkFZMUNVcGFHRWlfQlh4ZnJxY0l3cHUzWGdPaXpBelJudE1BM2hRZDd1bW53bldUNlVvOGRvdDAyeEIxaEJzVkRaMHdYaWtkcWwtNkpyWUQ3QQ?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdmRqVlNkODRzakVSWUs4OHpRMzdzZzRNYmdvMVNVR2t5UUR1cEVKeEt4UEdKLXlyZ3p0SWlhZDhuNW9lZjlTQWQzQ2I2c0g3VTlLY0lmS3ZnNmlPQXE1U0xzeGRSdnlxdXRhQ1lpenhESkZtSThQMTZrSWYtcjdDM1ZFY2xlOHdzR1Rxc2w5d1Z2Y1g2WW90X2ZpTFRDamV3RXA3YXkzRHp6SnNQRXlXeUtZRU1fOURNVGRjR3d3amVyNm5xVkE?oc=5"
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBERk9obWZMYnA3X3ZfZWRpUkMtQ2dNZUJfS3pGTVhuSEJLMThoNDZuTlZQMml0cTcxQlIxckxaQklnQWtISDFiS3NndW5UV3ZJUFFUVUtOX2RIYy1wYmwwZ0ZaVnVwcy15dXBKSjY0ZHUyYlBuWEE?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBERk9obWZMYnA3X3ZfZWRpUkMtQ2dNZUJfS3pGTVhuSEJLMThoNDZuTlZQMml0cTcxQlIxckxaQklnQWtISDFiS3NndW5UV3ZJUFFUVUtOX2RIYy1wYmwwZ0ZaVnVwcy15dXBKSjY0ZHUyYlBuWEE?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBERk9obWZMYnA3X3ZfZWRpUkMtQ2dNZUJfS3pGTVhuSEJLMThoNDZuTlZQMml0cTcxQlIxckxaQklnQWtISDFiS3NndW5UV3ZJUFFUVUtOX2RIYy1wYmwwZ0ZaVnVwcy15dXBKSjY0ZHUyYlBuWEE?oc=5"
       ]
     },
     {
       "title": "Amazon Super Sunday sale is loaded with deals on chargers from Anker, Ugreen, Baseus, and more",
-      "score": 19.87,
+      "score": 19.57,
       "kinds": [
         "news"
       ],
@@ -135,21 +110,33 @@
       ]
     },
     {
-      "title": "Formex Introduces Two New Essence And Leggera 41 Space Rock Watches",
-      "score": 18.93,
+      "title": "Nextchem acquires metal recovery specialist MEAB to strengthen its position in critical raw materials",
+      "score": 19.38,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdFQ4NDRib3JEcDVwd3gtbTUyRG5TaHo0RGEtcEw0VDlodUxkZjdYb1ItNmdIRnRaN2VFYTV5clRVREdVTWR4RWdzc3JOWUwwOTc0UG52aHQteW5lb2hsZjRQZXhTR01UZHhuZi1iTEY1Vm51Z1ZVb2ZUY1N1SElMRlduX0thd3dKbEwyU0xR?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdFQ4NDRib3JEcDVwd3gtbTUyRG5TaHo0RGEtcEw0VDlodUxkZjdYb1ItNmdIRnRaN2VFYTV5clRVREdVTWR4RWdzc3JOWUwwOTc0UG52aHQteW5lb2hsZjRQZXhTR01UZHhuZi1iTEY1Vm51Z1ZVb2ZUY1N1SElMRlduX0thd3dKbEwyU0xR?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdFQ4NDRib3JEcDVwd3gtbTUyRG5TaHo0RGEtcEw0VDlodUxkZjdYb1ItNmdIRnRaN2VFYTV5clRVREdVTWR4RWdzc3JOWUwwOTc0UG52aHQteW5lb2hsZjRQZXhTR01UZHhuZi1iTEY1Vm51Z1ZVb2ZUY1N1SElMRlduX0thd3dKbEwyU0xR?oc=5"
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTVMbUN1V0NaOVpnSUFob0VZM2ptdktVaTRzd2JkUjBLaWl4Q19mQlNkR09ieXE1VXVsOC0tZ3lYS3BhU3UwZFlzcjV1VnV0WU84b29VSm5pMWlxWmc4YW5CRGJnVmFoMHR1UDNtNEo4emlGcmF1bFlIcFJUaHM2TWlyOVJTX0pTVEsxSVFnVUhmaUpiOHFzS0pCdF95QWYzczRtYWJFMG5UemxEVjFlTTZQNS12RkJSNWlweWJxZnZaVm93UkZnRzFsM2ZnXzhoay1HeDBn?oc=5",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTVMbUN1V0NaOVpnSUFob0VZM2ptdktVaTRzd2JkUjBLaWl4Q19mQlNkR09ieXE1VXVsOC0tZ3lYS3BhU3UwZFlzcjV1VnV0WU84b29VSm5pMWlxWmc4YW5CRGJnVmFoMHR1UDNtNEo4emlGcmF1bFlIcFJUaHM2TWlyOVJTX0pTVEsxSVFnVUhmaUpiOHFzS0pCdF95QWYzczRtYWJFMG5UemxEVjFlTTZQNS12RkJSNWlweWJxZnZaVm93UkZnRzFsM2ZnXzhoay1HeDBn?oc=5",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTVMbUN1V0NaOVpnSUFob0VZM2ptdktVaTRzd2JkUjBLaWl4Q19mQlNkR09ieXE1VXVsOC0tZ3lYS3BhU3UwZFlzcjV1VnV0WU84b29VSm5pMWlxWmc4YW5CRGJnVmFoMHR1UDNtNEo4emlGcmF1bFlIcFJUaHM2TWlyOVJTX0pTVEsxSVFnVUhmaUpiOHFzS0pCdF95QWYzczRtYWJFMG5UemxEVjFlTTZQNS12RkJSNWlweWJxZnZaVm93UkZnRzFsM2ZnXzhoay1HeDBn?oc=5"
+      ]
+    },
+    {
+      "title": "BCCI says no financial loss after Bank of Maharashtra cyber fraud",
+      "score": 18.89,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZHk5eTV4Mm00VV9tdDZwNjJsTjM0U2t4eHkwTHhxTk9fWXVoMy1ScmM1dVdGZkhHdG1sQmZueEJ6aXE5X2dxMkFyWk9YNzREZms3ZTJkclFBaHdNS1dHeFhTaW0wYTJKNlJXQXY0TUh1enhfTTJWVktDem5kVUtfUjdnenRUYVdpVVQ0LWZsVjZlMWlOcm94elR1RjM2cHQtY2stWGVQdjdHMkU5SldrUEhuY1Fxa3pDSHVjcGg0dEQtUllkeVR3XzhSd0XSAdIBQVVfeXFMTkxfWnpRWk1ZX3BqeTlhajZZTW5KMHcyRTVxTGYxZ2JBVzY2MnMyTkFBS1NvTHlUUEl2TTZobnU1RkFfTTZDdXh3UDc3bl9WRm9HUHdLVEJwQ09wN21iT0JWVHdEcndsTlZhTjR6dE9UczZZSW1LRFJxdVMyZG9PMUJ2dy1RcnVSM3dMWG95ZDlneTA4MUN1RUYxQ1FqRkpZZGhXV0xhTTJhRXAzSHB1bV96TUhULUlRWVpTM2NucnFtdUJDQ1hJakdDbDlWNUZ4dUZn?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeUE2UWhyaEthVnhZRmV2MHhWc0tBbGZ4T0NnTXNVVlhZNmdnUGN5QnFzOG4zWDRVM2pOUmRnVUwwU015LVdJWGR1ZzRfYUZCWTFhdmRGOTBZYzIzTjJ1d25YRVBZMEJhV2c0YWo3M28zUUxRcmx5cHdwdVl3NThoaWNBemxKRS1zZXhKTQ?oc=5"
       ]
     },
     {
       "title": "All Fortnite Winterfest 2026 presents and gifts list",
-      "score": 21.83,
+      "score": 21.53,
       "kinds": [
         "news"
       ],
@@ -158,6 +145,19 @@
         "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iRS05bTNpaTgzZzFNSVc3cV9QLXpEWXc4WkRNclFBbjc1dkg4WVNFc2hsRi1QZTJUdnp2ZHREaG1GRm00WlhqWEdndEFMWmxwUjVtUTZxc3ZZSmQxZU45NmozbUFJMmM?oc=5",
         "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iRS05bTNpaTgzZzFNSVc3cV9QLXpEWXc4WkRNclFBbjc1dkg4WVNFc2hsRi1QZTJUdnp2ZHREaG1GRm00WlhqWEdndEFMWmxwUjVtUTZxc3ZZSmQxZU45NmozbUFJMmM?oc=5",
         "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iRS05bTNpaTgzZzFNSVc3cV9QLXpEWXc4WkRNclFBbjc1dkg4WVNFc2hsRi1QZTJUdnp2ZHREaG1GRm00WlhqWEdndEFMWmxwUjVtUTZxc3ZZSmQxZU45NmozbUFJMmM?oc=5"
+      ]
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "score": 19.67,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUdfVHR2a0VDSHJLanlsalVvdS1zY3M4UGZNZGRfX3U2b19PcFRNcHd6Nm1nNFhDQ3d4azdpeFNBeGw1b1d5b1NGTlV4TXJndkhDSkU1QWsxd1BCWGp6TXFtbUxJWWFiNFBfMS0zb0tkSmtnZm14TGxOb0tta2VpTVpGSy1GZVZTQWJIaE5qMTh0MmozVTJNUGhoVmM3bGZYZFV5eFhiOHdrYnVKYnVfbkprNG4?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUdfVHR2a0VDSHJLanlsalVvdS1zY3M4UGZNZGRfX3U2b19PcFRNcHd6Nm1nNFhDQ3d4azdpeFNBeGw1b1d5b1NGTlV4TXJndkhDSkU1QWsxd1BCWGp6TXFtbUxJWWFiNFBfMS0zb0tkSmtnZm14TGxOb0tta2VpTVpGSy1GZVZTQWJIaE5qMTh0MmozVTJNUGhoVmM3bGZYZFV5eFhiOHdrYnVKYnVfbkprNG4?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUdfVHR2a0VDSHJLanlsalVvdS1zY3M4UGZNZGRfX3U2b19PcFRNcHd6Nm1nNFhDQ3d4azdpeFNBeGw1b1d5b1NGTlV4TXJndkhDSkU1QWsxd1BCWGp6TXFtbUxJWWFiNFBfMS0zb0tkSmtnZm14TGxOb0tta2VpTVpGSy1GZVZTQWJIaE5qMTh0MmozVTJNUGhoVmM3bGZYZFV5eFhiOHdrYnVKYnVfbkprNG4?oc=5"
       ]
     }
   ]
