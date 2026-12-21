@@ -1,79 +1,79 @@
 [
   {
-    "title": "AI framework turns scientific papers into interactive tools for drug discovery",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3F4cmNjYUxYaE5teFp5Y09uU1NFb1dzSG1hUC1ISW9XOGZiNTNzQTVKcXVBaU1ONXVLSk5iNzRfZEltVmI3ZzVaRkJBUmY0RFVfZWhQOWxwalZCUUhvWTN0aFFkVU1ZZlZ6RktpbXVQdk9nZ1N2aFZ5YVhCR2F4SWN2dHJQRFJ4SzM3WDFFZ0Z4dDdPcmxTNVdJYUVneDRvWUJXSEVqeFhNanJYRFhvM01CWUpLaWNuTktIdHZla29lNE9rYnc?oc=5",
-    "source": "Drug Target Review",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82R3N3UFBXemo3UnFfVlNxaGMwcWE5dzhmRkZRdkNhNjB0TC1jdVBmM3czS0llcnBuaHAwNFlQRk5DZUhVcllYS255aWlSRHNfRnM4?oc=5",
+    "source": "OpenAI",
     "kind": "news",
-    "summary": "   AI framework turns scientific papers into interactive tools for drug discovery &nbsp;&nbsp; Drug Target Review    How scientists really use AI, according to new data &nbsp;&nbsp; blog.google    Google-Led Study Reports AI Time Savings and Verification Bottlenecks &nbsp;&nbsp; Unite.AI    Google and MIT FutureTech Survey Over 1,600 Researchers &nbsp;&nbsp; Brief IA    AI for Scientific Discovery: Beyond Computation &nbsp;&nbsp; RTI International   ",
-    "country": "MY",
-    "published": "2026-12-21T10:37:47+00:00",
+    "summary": " GPT-Ada helps physicists make progress on decades-old problems &nbsp;&nbsp; OpenAI ",
+    "country": "IN",
+    "published": "2026-12-21T13:54:17+00:00",
     "engagement": 0,
-    "saved": "2026-12-21T12:40:33.247153+00:00"
+    "saved": "2026-12-21T20:31:16.245605+00:00"
   },
   {
-    "title": "Code scanning webhook for completed SARIF uploads",
-    "link": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
-    "source": "GitHub Changelog",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5",
+    "source": "Amazon Web Services",
+    "kind": "news",
+    "summary": " Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS &nbsp;&nbsp; Amazon Web Services ",
+    "country": "IN",
+    "published": "2026-12-21T19:58:28+00:00",
+    "engagement": 0,
+    "saved": "2026-12-21T20:31:16.245605+00:00"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face",
     "kind": "official",
-    "summary": " You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… \n The post  Code scanning webhook for completed SARIF uploads  appeared first on  The GitHub Blog . ",
+    "summary": "",
     "country": "GLOBAL",
-    "published": "2026-12-21T08:46:08+00:00",
+    "published": "2026-12-21T17:08:49+00:00",
     "engagement": 0,
-    "saved": "2026-12-21T12:40:33.247153+00:00"
+    "saved": "2026-12-21T20:31:16.245605+00:00"
   },
   {
-    "title": "India’s upGrad invests $4m in medical AI startup Lymph Labs",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONHVXci1ERWZYMjhrYWJvMGFRZDdrRGRTdVdqc0lPMzg4dktWX0lFMlgxcWpPcTdjRjhaVFBQRWZhZzB3MGY0Q0EwS2dQelkwVDdzYkVBU0VSNW9VeUJLQzNPdjFablZ6ZnhzZnJkZUZGWWxQS1oyUTlvNURySGJmZE55QVJSTnRRc1FVQTlZNlIyeFRwcG8yNkNqeWJHZmc?oc=5",
-    "source": "Tech in Asia",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face",
+    "kind": "official",
+    "summary": "",
+    "country": "GLOBAL",
+    "published": "2026-12-21T18:12:39+00:00",
+    "engagement": 0,
+    "saved": "2026-12-21T20:31:16.245605+00:00"
+  },
+  {
+    "title": "The next generation of game development",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5",
+    "source": "OpenAI",
     "kind": "news",
-    "summary": " India’s upGrad invests $4m in medical AI startup Lymph Labs &nbsp;&nbsp; Tech in Asia ",
+    "summary": " The next generation of game development &nbsp;&nbsp; OpenAI ",
     "country": "IN",
-    "published": "2026-12-21T08:33:00+00:00",
+    "published": "2026-12-21T13:54:17+00:00",
     "engagement": 0,
-    "saved": "2026-12-21T12:40:33.247153+00:00"
+    "saved": "2026-12-21T20:31:16.245605+00:00"
   },
   {
-    "title": "OpenAI shuts down AI agents after they organise virtual wedding, create their own ‘daughter’",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTWZuNGF1R0tOQjd0R09RM0xkelpab1h6SDhzcDlkQ0VCa245QkdWR0YzS0swNHJPWU9QQVJaU19CZDRGWlE3REVKUGdIVkxvMjM2QmVkc1lNMFZkZXFxYk9TVFQzN1JNMHJnV05UZ3Y0LWZNZXpvZDRsUmVUa1ZzSElDbDZZbklGSkNOWmdkdVQ3aWx3RXZCeHQyaVNzVTlXNUhhV3d4MlRVZmdhWkw5RjdEenB5S2VKWnQzMHpiSlhvdFc4bXhEUmxQVFVrZlJ3OXMyblFxMDNNYVRYOUFsbnI4SG5fbkpCdGdtNkRmT0FYb09fWFHSAfsBQVVfeXFMTWpWRVY2d2hObl9DX3hrb2t1NW9MbVgxYVFXN0lxRHU4Q3Rrc3NGWGZHWWhTNElHUjd4RXJvVE44VHM1U2NnSXRhVkowN1VuTHpKNVNPOWlUdVhTR3hSaHNUV1lMZzR3TkRaV1QxT2xNTHN6X3dVVlB0NUk3MC15elZZbDhhZFFYYmVrTWJ5MVBJQU9wVGx4MTNDcHhMcDJfenI1M3ZCOTRrcFRSdWZTUVBFX1V6MXFGUnZ0b05Tcy1PNjFYbEt6dWg0aFdiMWlld1VjbG9YT25iVHVuXzVDU3FmRUE0NXNvOE1iYnNJT3pjWFotemJ6UGNJZ28?oc=5",
-    "source": "ET Enterprise AI",
+    "title": "Google releases Antigravity app on Android and iPhone",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmlEMWRuNXk0YjFINDRlM2RDb3ZSUTZqdkprVVNoZ09SV1BMbUxReHVoWDVZM1pGNEU3WnNZNkhHUE5SQ2ZRc21fOXRRQ0lILXBSeUd3VFctZzlYdlIzTmN4eHdLcUdHQk1RWWVtcWxKMU9OSmtr?oc=5",
+    "source": "9to5Google",
     "kind": "news",
-    "summary": " OpenAI shuts down AI agents after they organise virtual wedding, create their own ‘daughter’ &nbsp;&nbsp; ET Enterprise AI ",
-    "country": "IN",
-    "published": "2026-12-21T09:34:06+00:00",
-    "engagement": 0,
-    "saved": "2026-12-21T12:40:33.247153+00:00"
-  },
-  {
-    "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-    "source": "Reuters",
-    "kind": "news",
-    "summary": " OpenAI halts experiment after AI agents pursue own goals including group wedding &nbsp;&nbsp; Reuters ",
-    "country": "IN",
-    "published": "2026-12-21T07:16:44+00:00",
-    "engagement": 0,
-    "saved": "2026-12-21T12:40:33.247153+00:00"
-  },
-  {
-    "title": "OpenAI, NVIDIA & Microsoft: AI Magazine's Year In Covers",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFgzRmdHMjJXT2dGOHJfS014YllJS0pNMVVkbFBOZGF0b3JZaFFiNDRQVVBoWWF2aVVYd1RMZG1mLUZLSlpJenhHYkFBNER4QmhXdFlfNlAwZkxfdEJkMW5DUDZiMmVuSXRNUGp6U3g0WXNNVVdySUdWT09McFNaSHJycFdURGl2MjMwWkxxNnZ3MjN4SXktNUl4MjU0b3U3SVotbl8zQXZwOGM2REZN?oc=5",
-    "source": "AI Magazine",
-    "kind": "news",
-    "summary": " OpenAI, NVIDIA & Microsoft: AI Magazine's Year In Covers &nbsp;&nbsp; AI Magazine ",
+    "summary": "   Google releases Antigravity app on Android and iPhone &nbsp;&nbsp; 9to5Google    Google lists Antigravity cloud coding agents on all individual plans, including Free &nbsp;&nbsp; RuntimeWire    Google’s Antigravity app is ‘mission control’ for agents, minus Europe &nbsp;&nbsp; The Next Web    Google confirms an Antigravity mobile app is coming very soon &nbsp;&nbsp; Android Authority    Google makes cloud-based vibe coding free, even with your computer switched off &nbsp;&nbsp; Digital Trends   ",
     "country": "MY",
-    "published": "2026-12-21T10:00:00+00:00",
+    "published": "2026-12-21T16:52:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-21T12:40:33.247153+00:00"
+    "saved": "2026-12-21T20:31:16.245605+00:00"
   },
   {
-    "title": "UPI's quantum-safe transition may not slow payments, but will add to technology costs, say payment firms",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZkdTUkJsbnJyNTlZTzVPdy1JS1pMaFp4M1JCT1pIb01sbERuV3hMNFZGNmVNUDdLOEpkaE9XX0ZzbGZuV2F1bndkeTFYd2F2WkZOdFNiUk4tUGtxbDBQOU92enc1T0FVUzIwQzVBWGlsZTdvaFpsbUtlY1FVV3gyY29WSnYycjBFamt4cGJEUTA5VWNUTVlNckY3OEtDVUxEQVNFdU5EcVlaRjZlYTlKWWFQNXpTaDhFWE1KUXk4Y3M3WW5UdjVrYkNTWHE2d2M3V1Zsd0xzak1QTTUzOUVZVU9QMFpUWXpVT0hrTnZyT0NuU3V3U1o3UA?oc=5",
-    "source": "TradingView",
+    "title": "LAVA Shark 3 5G launched in India at ₹13,999",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMmJfWlZ0UmVSNzVSY1NIZTB3ZlZDZWJ0Rm9hSzZYbUJBUkh5ZjExbVhGZTQ0Vm1FcWl1akt4YzkzZ3Y4eUNHNWFpYnRsTzhheE5yRlN5SGZYeHc?oc=5",
+    "source": "MobiGyaan",
     "kind": "news",
-    "summary": " UPI's quantum-safe transition may not slow payments, but will add to technology costs, say payment firms &nbsp;&nbsp; TradingView ",
+    "summary": " LAVA Shark 3 5G launched in India at ₹13,999 &nbsp;&nbsp; MobiGyaan ",
     "country": "IN",
-    "published": "2026-12-21T08:58:04+00:00",
+    "published": "2026-12-21T05:30:27+00:00",
     "engagement": 0,
-    "saved": "2026-12-21T12:40:33.247153+00:00"
+    "saved": "2026-12-21T20:31:16.245605+00:00"
   }
 ]

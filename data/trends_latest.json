@@ -1,162 +1,162 @@
 {
-  "job_id": "2026-12-21-evening-1801",
-  "chosen": "teresamelendez/kling-ai-video-luma-dream-machine-kit: Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-  "reason": "The Kling‑AI/Luma Dream Machine kit lets creators instantly generate AI‑powered video content, a hands‑on tool viewers can try today and share their results.",
+  "job_id": "2026-12-22-morning-0153",
+  "chosen": "Introducing OpenAI Voyager",
+  "reason": "OpenAI's official release of Voyager introduces powerful new agentic AI capabilities that offer viewers a fascinating look into the future of autonomous systems.",
   "candidates": [
     {
-      "title": "teresamelendez/kling-ai-video-luma-dream-machine-kit: Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-      "score": 19.21,
+      "title": "Introducing OpenAI Voyager",
+      "score": 30.37,
       "kinds": [
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit",
-        "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit"
-      ]
-    },
-    {
-      "title": "AI framework turns scientific papers into interactive tools for drug discovery",
-      "score": 21.52,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3F4cmNjYUxYaE5teFp5Y09uU1NFb1dzSG1hUC1ISW9XOGZiNTNzQTVKcXVBaU1ONXVLSk5iNzRfZEltVmI3ZzVaRkJBUmY0RFVfZWhQOWxwalZCUUhvWTN0aFFkVU1ZZlZ6RktpbXVQdk9nZ1N2aFZ5YVhCR2F4SWN2dHJQRFJ4SzM3WDFFZ0Z4dDdPcmxTNVdJYUVneDRvWUJXSEVqeFhNanJYRFhvM01CWUpLaWNuTktIdHZla29lNE9rYnc?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3F4cmNjYUxYaE5teFp5Y09uU1NFb1dzSG1hUC1ISW9XOGZiNTNzQTVKcXVBaU1ONXVLSk5iNzRfZEltVmI3ZzVaRkJBUmY0RFVfZWhQOWxwalZCUUhvWTN0aFFkVU1ZZlZ6RktpbXVQdk9nZ1N2aFZ5YVhCR2F4SWN2dHJQRFJ4SzM3WDFFZ0Z4dDdPcmxTNVdJYUVneDRvWUJXSEVqeFhNanJYRFhvM01CWUpLaWNuTktIdHZla29lNE9rYnc?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3F4cmNjYUxYaE5teFp5Y09uU1NFb1dzSG1hUC1ISW9XOGZiNTNzQTVKcXVBaU1ONXVLSk5iNzRfZEltVmI3ZzVaRkJBUmY0RFVfZWhQOWxwalZCUUhvWTN0aFFkVU1ZZlZ6RktpbXVQdk9nZ1N2aFZ5YVhCR2F4SWN2dHJQRFJ4SzM3WDFFZ0Z4dDdPcmxTNVdJYUVneDRvWUJXSEVqeFhNanJYRFhvM01CWUpLaWNuTktIdHZla29lNE9rYnc?oc=5"
-      ]
-    },
-    {
-      "title": "Code scanning webhook for completed SARIF uploads",
-      "score": 22.06,
-      "kinds": [
-        "backlog",
+        "community",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
-        "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
+        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5",
+        "https://openai.com/index/voyager",
+        "https://openai.com/index/voyager/"
       ]
     },
     {
-      "title": "India’s upGrad invests $4m in medical AI startup Lymph Labs",
-      "score": 19.03,
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "score": 29.2,
+      "kinds": [
+        "community",
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82R3N3UFBXemo3UnFfVlNxaGMwcWE5dzhmRkZRdkNhNjB0TC1jdVBmM3czS0llcnBuaHAwNFlQRk5DZUhVcllYS255aWlSRHNfRnM4?oc=5",
+        "https://openai.com/index/gpt-ada-physics",
+        "https://openai.com/index/gpt-ada-physics/"
+      ]
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "score": 20.73,
+      "kinds": [
+        "community",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5",
+        "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+      ]
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "score": 20.19,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      ]
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "score": 20.45,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      ]
+    },
+    {
+      "title": "The next generation of game development",
+      "score": 23.38,
+      "kinds": [
+        "news",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5",
+        "https://openai.com/index/next-generation-game-development"
+      ]
+    },
+    {
+      "title": "Google releases Antigravity app on Android and iPhone",
+      "score": 22.39,
+      "kinds": [
+        "community",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmlEMWRuNXk0YjFINDRlM2RDb3ZSUTZqdkprVVNoZ09SV1BMbUxReHVoWDVZM1pGNEU3WnNZNkhHUE5SQ2ZRc21fOXRRQ0lILXBSeUd3VFctZzlYdlIzTmN4eHdLcUdHQk1RWWVtcWxKMU9OSmtr?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmlEMWRuNXk0YjFINDRlM2RDb3ZSUTZqdkprVVNoZ09SV1BMbUxReHVoWDVZM1pGNEU3WnNZNkhHUE5SQ2ZRc21fOXRRQ0lILXBSeUd3VFctZzlYdlIzTmN4eHdLcUdHQk1RWWVtcWxKMU9OSmtr?oc=5",
+        "https://antigravity.google/blog/antigravity-mobile/"
+      ]
+    },
+    {
+      "title": "LAVA Shark 3 5G launched in India at ₹13,999",
+      "score": 23.84,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxONHVXci1ERWZYMjhrYWJvMGFRZDdrRGRTdVdqc0lPMzg4dktWX0lFMlgxcWpPcTdjRjhaVFBQRWZhZzB3MGY0Q0EwS2dQelkwVDdzYkVBU0VSNW9VeUJLQzNPdjFablZ6ZnhzZnJkZUZGWWxQS1oyUTlvNURySGJmZE55QVJSTnRRc1FVQTlZNlIyeFRwcG8yNkNqeWJHZmc?oc=5",
-        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWJ6OHRBMTViQ3ExTnFkVnJvZ1pLeHpLYTdHWTVjenRYU0hnMWVIOFlOdjRxczB2c255RUJsZk03SWFMRUo4aGJaVHhKbHFPajg0dkx1TlZCSURqd2N0bzNEZGJmeUtVdktQVEVicHkyaGdZb3JCSlZfY0tiT2Z0NDF3NV9NQTkybzVIUE80SXZRZFpCd0dSWkM1NVlIZG9xd3R1d2pYUjA0UHBRVEN0Q0FJSTRyVjlVbUprN21Nakp4cDJBLTl0TUNsdHZfSkJIaUlDZTJfYUxrcFppaDVLV25VZmtITHNfTkFZVWhPUdIB9AFBVV95cUxPMThlYTBzME13S01iTGE3Sk8zSjU0T0NYVXFGclRUd1hyNEFGVjJrZjNReEdmVm1ZOVlPbWoxZHNYQ243cGptOEtjeW0zSDhZemNITkFNb1FFNUtCYXZWdVZoVUdncHJlTW5vNTloVTJ1bGh0c0J4cU0zWTlId3BQLUVfLXhuOG9xTjAxTlJ1T3pOTGUtOHJjTE00a0hsUWxhR1dKVEtYR1poaE5DTEhrVTdMdUE5aGFyNTBNTFNyRGtxSXpjRlpfREhGeDVPRDFWbGFCaUhFaWlfeWRGMk9vWUI0bkl2MTdQQWI4cjR6RHhCSDFv?oc=5"
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMmJfWlZ0UmVSNzVSY1NIZTB3ZlZDZWJ0Rm9hSzZYbUJBUkh5ZjExbVhGZTQ0Vm1FcWl1akt4YzkzZ3Y4eUNHNWFpYnRsTzhheE5yRlN5SGZYeHc?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdEYzWGpzZVhWWXdjN0NBcDhJT1h0OUo1VkhVSUQ1cnk1S2xkOXlTZjVfcU5TTG5hQ1M5eFQwRjBjYWttbEZMME1VUU1mWG85aExLX3lzNDBjYXJXQVpNOVVRS3VlRzViYmE5VnFUeVBKSWdrVGczSWxGdXBlRUJUQ3ViSXd0VTR0T056c0dVVjg0MUtHVWdrdUszNHdlN1lQRmFLaFpPY3B0RUxY?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcXpaUFFBQXZhQjRWX2M5a0FXLUhTV2NLZmQ1cjVNUmFHRkg0QUhKdUpQaWpyRjR4TW1EWEZkanhEQ0RsM2p6X25NRVI1T19Ba2xCbnA3aGJsZ0NtV1FDUUd4dDVvX0p6UTNGX1M3RkFNM2d2ZG5FTW9NUmxPMkFhUS1oeHltTmE2NTVuaDdWOE5NUWdVQTFn0gGcAUFVX3lxTFB1U3h0ZGhBcGNWcjdYcEV0cEh5Y1FTeGN1YW9oclNXbF9ZWUpqbjVUNkRTams5U2lOeE1uTW1UaVJ0aGJ0M2dKRW1TbUZyX0tiODZvMnhMMDd2bmpDQjFrcm54aUx4cld6NEVXeDRZeWlCN2ZIOEdCbWRaaVUzX2xfejlCLUZjRkd2dWRTWmtyRWNmWHAwd0UtNVFSMQ?oc=5"
       ]
     },
     {
-      "title": "OpenAI shuts down AI agents after they organise virtual wedding, create their own ‘daughter’",
-      "score": 23.69,
+      "title": "Issue timeline preview on by default and draft issue status",
+      "score": 20.43,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/"
+      ]
+    },
+    {
+      "title": "upGrad invests ₹38 crore in medical AI startup Lymph Labs, its first venture investment",
+      "score": 21.2,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTWZuNGF1R0tOQjd0R09RM0xkelpab1h6SDhzcDlkQ0VCa245QkdWR0YzS0swNHJPWU9QQVJaU19CZDRGWlE3REVKUGdIVkxvMjM2QmVkc1lNMFZkZXFxYk9TVFQzN1JNMHJnV05UZ3Y0LWZNZXpvZDRsUmVUa1ZzSElDbDZZbklGSkNOWmdkdVQ3aWx3RXZCeHQyaVNzVTlXNUhhV3d4MlRVZmdhWkw5RjdEenB5S2VKWnQzMHpiSlhvdFc4bXhEUmxQVFVrZlJ3OXMyblFxMDNNYVRYOUFsbnI4SG5fbkpCdGdtNkRmT0FYb09fWFHSAfsBQVVfeXFMTWpWRVY2d2hObl9DX3hrb2t1NW9MbVgxYVFXN0lxRHU4Q3Rrc3NGWGZHWWhTNElHUjd4RXJvVE44VHM1U2NnSXRhVkowN1VuTHpKNVNPOWlUdVhTR3hSaHNUV1lMZzR3TkRaV1QxT2xNTHN6X3dVVlB0NUk3MC15elZZbDhhZFFYYmVrTWJ5MVBJQU9wVGx4MTNDcHhMcDJfenI1M3ZCOTRrcFRSdWZTUVBFX1V6MXFGUnZ0b05Tcy1PNjFYbEt6dWg0aFdiMWlld1VjbG9YT25iVHVuXzVDU3FmRUE0NXNvOE1iYnNJT3pjWFotemJ6UGNJZ28?oc=5",
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHBQc1VDODVOaGFBRHNEWmxBN3hDU2tlcGJQXzBsb2Zfc1lyU3c5dnNsZl9XcF9ISHBEVHRpLU15NjNNOFVwOF9fVG1teFYxWWRjWFE2SnFiczdpRE1KRmpZalkzbUJCNGZqOExVN2FGeXE1ZUNhZ29ZOHdEVVpKRVRRa1BJUjlyTW5jZXZ0MHQ2R043WXBmWWFfMVlENElCNnc?oc=5",
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbWY0RUVpaVRJX05heF9yc2I4d1BUS0NsaHBqdmFsblpLOVk5cE5nS0c4bmd3U1B6WFdLN1BxcHFuQ0o4LS1LUW9jdUFybDd3bVpzbG1vWFJFSktBYnNieDBua0lUenVzX2h1LWFSa2xBTEZ4azBRSWtnaElhZjROZERBUGRyN0VZXzR2LUl0NEE0RHRvYzFORFVlVWEwU3JuN2diV0NBMGhUVy1MeFY1ajJVRU56aEc0eEt6WHBhblhweGg4bUZwWkhXZjFIQzB3TXotX3puUzA?oc=5"
-      ]
-    },
-    {
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-      "score": 23.34,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUWdUai1vbTg3NkdyYmpQQjJ1QlNYa0FydWZzaDV3S2p0LXFGNS02bFV0YnUxblNQMU5sT0h5SUJEZzZybFUxdHZSMUQ1MjVnbXJlWktTQ1M4ZkxCaVBySlZkTFdFNEV1ZlF1ZzFmMzlnNjNNeGFQX2Q0YUp0Q1FfdHNVWjRYcXVLS2JweGhPWHk3eGY2XzJma09nS1RlWjBzZjAxVlZvX0FoZ0dsQzZoWUE3MTdQSkhPU3hxSkJ1dlUydW1aaXpWUdIBzwFBVV95cUxOT011LXlBNEF6SHBDZmFlOEZLUFBLRGFhdDRJdTE4RmhjUnBWTzRUdjlrbXd6cWM0S3Y5dWJURE1MZEJidC1rUGs2WWRTcWFULXpZckZyQ2lia1VkSTEyN0ZqUGw2a0FscUtIcDdZNmxQQWFEX0ZrVTBSV1RXb1plczF4TXJFNUpuVnFHcFVpcmQzbjgwc3FoMHZEdEFxajJSSTZULVVoMTJtbklRTUJtSTNpcjNPZ1lCVklabV9xcktvYndHSlc1enJWMVFVTkk?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd0pJekdVXzV2cWlRbUVpWklIZXVjbDBvM3puWDFoRUpJOGVQYWVIcGVDMjNFSjNqVzZoMzFRN3EtXzZJbkk0aWdfWDNIRHR5YWJKR1dPLUxHYlZ6S2VEWmUwRm1JWDNDaXhNRzkyWThsVk9pbGozajE1R0ZQMDFlWE11dEtsUdIBhgFBVV95cUxNMmE3ZlN1a1EyN091U2ZGTmttTmVXUHlydDJ4S2hQeWdyNUFRTzh1bTFHLWdXeEEzZVNxeWFvUHNaNVptWm1qSnJES2h6eEh1NDM5NVRhMS11SnVYQkNhRmZSbldVRm1rMjNLeDhaUGNBNHVXeXhUNzRaeVMtMHg1bDZTWmNtZw?oc=5"
-      ]
-    },
-    {
-      "title": "OpenAI, NVIDIA & Microsoft: AI Magazine's Year In Covers",
-      "score": 19.37,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFgzRmdHMjJXT2dGOHJfS014YllJS0pNMVVkbFBOZGF0b3JZaFFiNDRQVVBoWWF2aVVYd1RMZG1mLUZLSlpJenhHYkFBNER4QmhXdFlfNlAwZkxfdEJkMW5DUDZiMmVuSXRNUGp6U3g0WXNNVVdySUdWT09McFNaSHJycFdURGl2MjMwWkxxNnZ3MjN4SXktNUl4MjU0b3U3SVotbl8zQXZwOGM2REZN?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFgzRmdHMjJXT2dGOHJfS014YllJS0pNMVVkbFBOZGF0b3JZaFFiNDRQVVBoWWF2aVVYd1RMZG1mLUZLSlpJenhHYkFBNER4QmhXdFlfNlAwZkxfdEJkMW5DUDZiMmVuSXRNUGp6U3g0WXNNVVdySUdWT09McFNaSHJycFdURGl2MjMwWkxxNnZ3MjN4SXktNUl4MjU0b3U3SVotbl8zQXZwOGM2REZN?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFgzRmdHMjJXT2dGOHJfS014YllJS0pNMVVkbFBOZGF0b3JZaFFiNDRQVVBoWWF2aVVYd1RMZG1mLUZLSlpJenhHYkFBNER4QmhXdFlfNlAwZkxfdEJkMW5DUDZiMmVuSXRNUGp6U3g0WXNNVVdySUdWT09McFNaSHJycFdURGl2MjMwWkxxNnZ3MjN4SXktNUl4MjU0b3U3SVotbl8zQXZwOGM2REZN?oc=5"
-      ]
-    },
-    {
-      "title": "UPI's quantum-safe transition may not slow payments, but will add to technology costs, say payment firms",
-      "score": 23.15,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZkdTUkJsbnJyNTlZTzVPdy1JS1pMaFp4M1JCT1pIb01sbERuV3hMNFZGNmVNUDdLOEpkaE9XX0ZzbGZuV2F1bndkeTFYd2F2WkZOdFNiUk4tUGtxbDBQOU92enc1T0FVUzIwQzVBWGlsZTdvaFpsbUtlY1FVV3gyY29WSnYycjBFamt4cGJEUTA5VWNUTVlNckY3OEtDVUxEQVNFdU5EcVlaRjZlYTlKWWFQNXpTaDhFWE1KUXk4Y3M3WW5UdjVrYkNTWHE2d2M3V1Zsd0xzak1QTTUzOUVZVU9QMFpUWXpVT0hrTnZyT0NuU3V3U1o3UA?oc=5",
-        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ1B6dHV6azNMS3RfVmpSbXktR09UcG1XWlpjMUxUYzRNdXFNVGZZOUkwWHJfLVBrNzhYWHRLM3NIdll5Q0dMMGVXU2tZa2ViU1BJM0cyREhndDI0LXpRZ0NNRVA0aTNqY0dwZ29rNHJwZHN2WENLUmJkNFBaZWpDcC1GUnJLYTRwLWZmNUtsUkc4dU1oN21OV2VTOGQ2Wi13ZnllLV9NS3U4cVJ6MW5PdE5MSFlDREprWDBEZUdoV2ItY1BYQXE3LVlXNm1yYXRUV2FELVlrbW5RVnBRd2t2UDhYSGRnekxBd19YNG5EMFNDU2dPbkNr0gH8AUFVX3lxTFBvY1hRX0kzeU44ejVMYWFNVnc2SlZZRXE1d3Awa05zQ0dQRmd6RUpTOGxVX1FydWdvLXVVamdua0xHQXRYMXJRNE12SlBvcElIRmUzdHJOaUIyS1NQWkVUVWlNV1RkR3UxRWx4dldKZlJaR3VBTjZTNFRnX1Y4dEZYdTRZOUVTYURVVDRuQm5GSTA5TFlyZkVZNVVWNVhnQjduaDFrTXYxR1dhVDRkMlZqYkJrZGlfbTY1NFBxc2VDeENBaDNvSm9rb3BwbTU3MXhfQngyTURrMzdGR2xkdHlHTUNBRjQwaDI5Qy1NazR1Vkk2T2JqeDltdEdBQg?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd0VSVkNlMmpiZGNtSzBkYWJFQUEwRHk3WWdNdzVHVHZGUHpYUUZIcm1adGtBbWtfQm5vRDRTajFUUDdqSXliN0dvWUdTVWJsVDQ0bHlXUFFuSGw4SkJiU1lmZ1lwa2lERnRjZWdzc2xwdWJGbUdyTjdSYmdfa0pPWFQ0U0RTM3ItYjFFOWx5WFhwWVAzX0IySXp0U0xYYzlnX0hCaV9DQ2t2N29UTG80OXFXSVBsWU9aTS1N?oc=5"
-      ]
-    },
-    {
-      "title": "India-Canada UPI Linkage: How a Payment System Connection Could Help Indian Travellers, Students and Families",
-      "score": 22.26,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWEFYNG9rUE1KdTBYT21iTU1mcVNILWphcnE4ZE5YbG9tSGpMQ0dPVW9yNTcwM3R5akpnUXhubXg0MVMwMnNqTXh6WXVRVmRVUDZvSmx0Q0V6cTlmaDZxdF9EVlZiUFg5Q2laX2pocGYycUE4SjRnV1ZJSE9fcVRFa085VzdSVUNmQ3dmbXVObFJZanEyLWZiajRWOGxKWnF3Q3FYSWVMUnlIQ3A3dkZTN3RTUEhzOFpJeTJ0NWFzVUEwejBUWThSd3hab3VNM29EejIzOG14WlpXcS0xV3VydGljcFNWZ2Ju?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHJteVlGcFQwTThJbnBINVFlV2xabWx1eUIxcEdJaDRIMG9TbVN5cmp2SHBCYmo2RkFBVW5ucVd3eXYzMFdOc1pVcDlocDRqT05kdmRDcUtqR3lTeWFUalg0UmNrT082djFFSkZieTkwMFZLdF8td25YT2xsdWNRSm9fVUFpUDFzS1BRYUpoWm5rcGZwSGh4SkVPQlJSYndTTnRoaksxQ0x0NTdGM0NVSEdIYk02YlFVWUE?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeDA3ZTljWU5QbTlEdlFLb3hmcGdDdWJyYzBnaGtoZzBvUUQySUJZUnI3SFZWWThwdzAtWFlvc1lmQmgwWmROSExpUHFUQldVWHlWaC1FTnlQZmVIdk9xZnpPaF82WXJhQ042TExPZWk4RWg1Uld0b2ZUTzhaU1VXVlRKUmZId1lNcng2Zy02UkdXR3ZTc1VCT0o0dDVINjN5NWxqQWZNeE9LZTItNEE3bE9TNUlXNTMwMlllLVFSQVJUbEXSAcgBQVVfeXFMTjJvbUZqVVpfZ1VKSmdQYjRQbUtXWG5RTVpCdVc5cmJ6OW5ZaGxXTkhYNHhVbkx6U3FVM28tYWdGVlRQY3NtMmJtRFpNTUxLUGx1SjBFYzVodGpVSFZNck9ad3p6QWNaa2Vqd2VFSDFZbkNkbHBCTzJWTElpWUZjUnkyandQT3dWRHZpLXVhVXMwTDNzRjJNUFEzTVEtZWd0Y1VKY2JRT0hOSndEOElHSXY0S3l3OHg1SE1FMzUzWEdJUEs1NkRxcmM?oc=5"
-      ]
-    },
-    {
-      "title": "UPI frauds rise to record high 19.45 lakh cases worth Rs 1,701 crore in April-Nov",
-      "score": 19.82,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVAwLUZsMDdqenBCdHZDTVQ4YzFDNDdXMjB1RFllX0ZvRTZaT1lVUGVTMV9FNjRTdjRqalVZZ2hvUldXVzlTeDlDd1kxQ2NYMUx4dG1UaFZzOXd4QXlIWjVpTllGSE1xRDlsWktpLXZhaDFwakZMZnRzV2lhcTRTaFR0cDkyellQamJWa2lnRzh2dHp5a0ZMMzllcnhmY3E4Tjl6U19DRV91d9IBsAFBVV95cUxNcUczT2xsT3NXelhRcHZUdGlab0tjUlFMNU9ZUmF6OVVLRTRRQjYwWkZZdFdmbDZMd2FwQV9tN09kREdkaGljOUVrT1NCZkxhMFNuRWVreHg2Z1RKZU5qT3V3UlJoZjJHZ2t2ZkdxN0p6RlpPdlRwMWpiVDVKM3ZIQjJoeTVXUXd1ZW1oMkNxTTFId0owdWtvMFctdG94TWE3MDZSWjRRbEp3cnltMWRYVg?oc=5",
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41M0VRcXM3QTFBYjZKTnlScUpXeDZlQUFtZmIzYUtlOUh0My1ndVdPaHZqTHVwZWhIQ1E1My1DQ01mY01ReFFGaWRhREE0eTJMYzR5bG9XNFRhY0IybFdhczBB?oc=5"
-      ]
-    },
-    {
-      "title": "MeitY Startup Hub’s GENESIS Investor Connect Series Debuts in Lucknow, Bringing 50+ Startups and 20+ Investors Together",
-      "score": 19.69,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wTDlWUjR0SlpYdmVualZpalNpVW9LbnVQMGFSMW9vVURjYWpCbzVVWlNYbU16bUE3UU1kSnZibG5RUWk0VkdGR1VvWTk3MDlFNGNyQWpqcHB2TGduYXNMN0ptNVk1YWVoYjVj?oc=5",
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeHUtRlEwUEtUQm5uREJnR3pvVjNUSmlNOTVfU1UwX1lxUkdlNGp1Rlh5UFk3MzB2SzltVlRHMXBtMUo3OGRfMGdKYjA4NGlfWVVDcW56VTFnVUIyV0Z4OU82WnEtbHlWMmN1eUtSTlNWeWxFSG1seHFHRVN4VEZjSTZBeUNKWl9KUzZoalVoLVFiZjB1ckQyUkRKc3JubVZOMGR3cmxTMDdNbUJUOTlTMWZhaTRhZTRVUVlNdFVJQ0pxeFNhaFFKOVk2TnjSAdABQVVfeXFMTVgwRWRXQmlIM0FxT0V6M0dvazhiWkFpaU9FR2Y5SnQ1c1p6LWwyS2tfRTA3cVpOSEgzX21DZ3ZPX0lnYS1QdUJwemI2MFktZVZWeUVabWJkMzFnSjZ2aEt0bFJBcmtRNzQtUUdyem9UQUJyTFliLVkxZlRmX0JWZVhNWElMZ2tvQjlpdzZTRnE4YTJYTzhPaTNNcHZxOE9saWhBRFBSYW16MU1zSzZrdnIyeGlfWWM4VXAwZEtSV3hKYk9HZEtyekJKYlA4NHcyNQ?oc=5"
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWJ6OHRBMTViQ3ExTnFkVnJvZ1pLeHpLYTdHWTVjenRYU0hnMWVIOFlOdjRxczB2c255RUJsZk03SWFMRUo4aGJaVHhKbHFPajg0dkx1TlZCSURqd2N0bzNEZGJmeUtVdktQVEVicHkyaGdZb3JCSlZfY0tiT2Z0NDF3NV9NQTkybzVIUE80SXZRZFpCd0dSWkM1NVlIZG9xd3R1d2pYUjA0UHBRVEN0Q0FJSTRyVjlVbUprN21Nakp4cDJBLTl0TUNsdHZfSkJIaUlDZTJfYUxrcFppaDVLV25VZmtITHNfTkFZVWhPUdIB9AFBVV95cUxPMThlYTBzME13S01iTGE3Sk8zSjU0T0NYVXFGclRUd1hyNEFGVjJrZjNReEdmVm1ZOVlPbWoxZHNYQ243cGptOEtjeW0zSDhZemNITkFNb1FFNUtCYXZWdVZoVUdncHJlTW5vNTloVTJ1bGh0c0J4cU0zWTlId3BQLUVfLXhuOG9xTjAxTlJ1T3pOTGUtOHJjTE00a0hsUWxhR1dKVEtYR1poaE5DTEhrVTdMdUE5aGFyNTBNTFNyRGtxSXpjRlpfREhGeDVPRDFWbGFCaUhFaWlfeWRGMk9vWUI0bkl2MTdQQWI4cjR6RHhCSDFv?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFJrbHBwUG9BckVFU2RiM29mcUd0TF9YR2J0TlVYcDE3X3VNamtRTVVvZVFETjlLbjhsaVZ2MDVwY0hoM3JEb2RWVWdPTW9ORnlrd2FWdy1IcmR3ZjFhMlpxWXMxeDQzaTlxUGpMWk45ZnBKQWp3djBWX3lJblZKd1lsS1F2eElTNjlRWUF2UUJ2SVpCR3BPTHFiUG16Z3M?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxONHVXci1ERWZYMjhrYWJvMGFRZDdrRGRTdVdqc0lPMzg4dktWX0lFMlgxcWpPcTdjRjhaVFBQRWZhZzB3MGY0Q0EwS2dQelkwVDdzYkVBU0VSNW9VeUJLQzNPdjFablZ6ZnhzZnJkZUZGWWxQS1oyUTlvNURySGJmZE55QVJSTnRRc1FVQTlZNlIyeFRwcG8yNkNqeWJHZmc?oc=5"
       ]
     },
     {
       "title": "Nootie Raises Rs 11.3 Crore Led by Kairon Capital to Expand Pet Care Business",
-      "score": 19.57,
+      "score": 22.15,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2w0Sk9ROHRBQXE2cjdYbHo4TUhlMTVaSkdwY2hoV0d6SC1RREl3djU5U1J1UTRadm43VHFFSkUzcGRDcGpSbnlXdFQyMUJHNmZBSEFKaHhIVjR4WF9YRHpJV1ZjdEIxaWZ2aXluTjlhY0NfcnpHOVVpZjNHX0lhdjFHQ0gzckV3V2YwQmVCbEJZdTlrdEk1V3M0RVR1Rnh5NXpaSEtn?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM2lBLUowbmxXOGEzZHlzUTkwUHVuRzc0MWZHclk0UXdMYV9nOHBIb2Zya01ZWkptaVk5VFlta1lNMG9BT2Q0aGZDWFdtZTZnQzFMODN3ZUI1dTBfSkRieUFZd1RoaUpfNlNEQWhxQWdMRVg0aUl1R2N4UHkxZ3dSVVNVclRBanVRWkJxYUhtRjMtYS15SXJLSmRzdnhlVFNhM3djODJRTF9RRHlOaVlDMjlIOVdaX01OTEczaXI3UEdWTldqdExQd0xONVdwYVU?oc=5",
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa20wLWc5dGhMRU41X1hvSUhfbWNZNDN1REdYeDNlLUhqejJxOXNHS3JYWTY5LXZiVVV2VkZlVkpsa1JyZGxBVEotbndDN01OSkphSmxYRDh2aEZ6cEtmYzA5cEl3T0xCOVNHaVVUeDUyeDVVQlp1bW1wRjM5WTlTZDZxODE4TE4zZjMwelowZndqSTJPT2VWUWFzUWVKRXgzM0J0TmVMbFNFMUZxV1hiYjAzZ01VVFowY3M1M0xVRDVqVmFObkNZb0xB0gHKAUFVX3lxTE9rbTAtZzl0aExFTjVfWG9JSF9tY1k0M3VER1h4M2UtSGp6MnE5c0dLclhZNjktdmJVVXZWRmVWSmxrUnJkbEFUSi1ud0M3TU5KSmFKbFhEOHZoRnpwS2ZjMDlwSXdPTEI5U0dpVVR4NTJ4NVVCWnVtbXBGMzlZOVNkNnE4MThMTjNmMzB6WjBmd2pJMk9PZVZRYXNRZUpFeDMzQnROZUxsU0UxRnFXWGJiMDNnTVVUWjBjczUzTFVENWpWYU5uQ1lvTEE?oc=5"
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWNXUWV0d2FrM3VMTzFEQnhQUS1CX0FLWk9weXpOY2xHc25BLXlBbGJnSzhjdlVQY1I0V3hoUm1GNk55aXJ5LXRLUWlmaG1vcUdSSFp0X1VET2huNjRkb1BpcW0wYVR1WGJ5ZEplZkZmSjdMVFNac0YyLWxOYWQ2cm1BN0U3QmFjU2kxUHM3Szg4RnMxT3JOT0pZOEctc204bEZhQS0yTk5JZTNoUVRxWWJDaw?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM2lBLUowbmxXOGEzZHlzUTkwUHVuRzc0MWZHclk0UXdMYV9nOHBIb2Zya01ZWkptaVk5VFlta1lNMG9BT2Q0aGZDWFdtZTZnQzFMODN3ZUI1dTBfSkRieUFZd1RoaUpfNlNEQWhxQWdMRVg0aUl1R2N4UHkxZ3dSVVNVclRBanVRWkJxYUhtRjMtYS15SXJLSmRzdnhlVFNhM3djODJRTF9RRHlOaVlDMjlIOVdaX01OTEczaXI3UEdWTldqdExQd0xONVdwYVU?oc=5"
+      ]
+    },
+    {
+      "title": "UPI frauds touch ₹1,701 crore in first eight months of FY27: Govt data",
+      "score": 21.16,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOclVoeDFkUWhqQVlYcDZaX2k1dm9nR0EzWGhxWFNGWmpDbzJ6dVY0YnNwNGhmWEQwZkhWRm1VRFN3S2FFQkxwNmltSUt5OE1zSXNkQW1mZkF3Z1Q2V1FkZzlaWXFfLTBLR2dvX3FjbDV5NExzNENta0hBd05nTlMwVG5vcU8tNWxTSWFBY1ZEQ1N6ZkRiaEJscnZRWEdlRTVnNmQzOWZFX2I4VDR2YlByR3V1eXV6X2txNzJ0VWRERWpaTmZzNWotRm5xUFBzNHJ00gHWAUFVX3lxTE4tTDE0cWFFdUVrellTT3I1VlFJcmpFX0FDU1VnZXREY2VKUjhUcGluWW5jWUw0YVU0ZUFUQzhkQjByeHhQNkE0dG05SGVUdUtfNW9KR2I4MmxLODhGZDhMRDM2QXlIUlgzcDYyNjRZMjVUZ2xFT25kX08tRVVZT0xMZVBwTVgySWhBemFYMG5OZUlwR3B5SmU2a3kwaTBxbzQ1d1VfcWJXa010QkwyUUZJdDk2R2tPdEJHbzNuQVh4SzRVUll3aE9la1czNVFfZzY0RUMzYlE?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1NWdUpOOWNzYngtc1U4Wk14a0hObFNUUVVxaTVHUXdtTTdwYm9GclFTWGVLcmNKYXB1bjE4NzVnQVdNd3lwcXRZZmdlZ29aUHZEUTJIVGVKdWpTZDdQcV9adFA1azEtekpqMDdNNzNJcWMyREJpd0ItLWJ2eFc1Zg?oc=5",
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT3o3TmkyVHNrNUdrZXhTSXhWdTk4a21hNi1RS0N4VlRIeTVvRUZSZGc5OG1GQmJaZTByUWw4NFNmZkxISGk3SXVCRW5HdVplNDlFWWp1cUxqM0t2ZjVfWUdrOXR6WGpRazVwVlFSbVA0NkoxSlh0N3ZLWjByLVlJZk8zRVdmeFkwUjNRam9QcnlVZkNubmpIU1QzM0lwdjFNY0hwakVNbkpTQnJGaWdLSmNuV0JUOFNJd245Ql93WFBQcGJ6NVhsQVQzT2otYk1TYzdJ0gHgAUFVX3lxTE1jU004S0EwNERPb3NEdjBodnZvYW5SeEVyUEUtcDFKUjZibjB4ay1KczJNaUw1WkdrNl9EOEthX2d4QW5RcGxuc1ZwRWZOa1ZrcUtlMG5YLTZhaFlJcHhaYmNaaWJvVnJnTTBkcDUzdW9CRG40bFliazlfcVVjRWIzOURZRmY5cEdWY01qcGw1Zm9RMUtvNEhiUDJTR2hxWmtBcTJ0T0N4VzlRd0tMUVhrOW5vOGVNT0g3UEVlVkw2LUlZNHJqaTJoalpKVDFUNm9Uc21OWGY2N21PUGx4Z0tr?oc=5"
       ]
     }
   ]
