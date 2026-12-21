@@ -1,163 +1,157 @@
 {
-  "job_id": "2026-12-20-evening-2259",
-  "chosen": "Block Anthropic traffic from your websites",
-  "reason": "It shows Indian website owners how to block Anthropic’s AI traffic, saving bandwidth and protecting data while leveraging a new AI‑related feature.",
+  "job_id": "2026-12-21-evening-1701",
+  "chosen": "Sudhendra/pretrain-index: Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+  "reason": "A new open‑source pre‑training knowledge‑base lets creators quickly build AI‑powered apps, offering a practical tool viewers can start using today.",
   "candidates": [
     {
-      "title": "Block Anthropic traffic from your websites",
-      "score": 23.78,
+      "title": "Sudhendra/pretrain-index: Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "score": 18.0,
       "kinds": [
-        "backlog",
-        "community"
+        "github"
       ],
       "primary": true,
       "links": [
-        "https://github.com/LEXUGE/robotic",
-        "https://github.com/LEXUGE/robotic"
+        "https://github.com/Sudhendra/pretrain-index",
+        "https://github.com/Sudhendra/pretrain-index"
       ]
     },
     {
-      "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
-      "score": 19.72,
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "score": 20.31,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
+      ]
+    },
+    {
+      "title": "AI framework turns scientific papers into interactive tools for drug discovery",
+      "score": 19.77,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN1V6b1B1Vk50X0pvSGRST1RrcXM4cmYxWU5ENmxJYmwxck1KZ3RIQVVNV1dmWlRyOXdJWUJvMW5YaV96bEpCZHdiNmkwb3FleHdvNV8xRS00bWt4cHZyWV8xZnZKWXprS1ZORzdUWkJwNUhheGtFd0VEc1JnQjRSa0tRNXlpV1I1NGM2eEwyWHVreS1BVmtNcWdVUVNzX3FIazJjZDBxakRKVFNSbUg1RmVhRGkxV3JvR3pzX0k1N0xlZFgy?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdmNJU3p4ZEFIZjBGcGRVdFgwUVM1aXNTeGJnbnhsdW9FUzJGeTFiRXc3eXNMMUpVOEFJUk9SZEFfT1RIMGVtQjU5Tmd5SU13LVIyQ0diM3FkZlZlcFFfU1FmM01ZSmN1OG9KUmFnbFM4NzNLaUd3dmtjb3ZfMGVtNzA5THdacVVvNkRNZkNJWEJYYnJmdjkwWnhhWU9OTEJhU3JB?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSTAyV0RFNGZ2b0pxem9DRFVsU0NUbUIzYmdxaUpPOVl2ODIxY0pXVXAtTm1KN1VvZUt2Sm5nU19MLVd0d2pNaFJTVHFxMGY2eUk2Rms3QmpXYy1qUlFyQnF5NTFvTjRoaG9lT20xWTduWTBJall6bW45VXFlN1dvczdjZ3VnYldmeXZIR3h5OEdqcVk4R1RfMVdZLW9ORWJjdGtSMF9WUzEyelNBeUpxczNmZi1XTzZ2WG8w?oc=5"
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3F4cmNjYUxYaE5teFp5Y09uU1NFb1dzSG1hUC1ISW9XOGZiNTNzQTVKcXVBaU1ONXVLSk5iNzRfZEltVmI3ZzVaRkJBUmY0RFVfZWhQOWxwalZCUUhvWTN0aFFkVU1ZZlZ6RktpbXVQdk9nZ1N2aFZ5YVhCR2F4SWN2dHJQRFJ4SzM3WDFFZ0Z4dDdPcmxTNVdJYUVneDRvWUJXSEVqeFhNanJYRFhvM01CWUpLaWNuTktIdHZla29lNE9rYnc?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3F4cmNjYUxYaE5teFp5Y09uU1NFb1dzSG1hUC1ISW9XOGZiNTNzQTVKcXVBaU1ONXVLSk5iNzRfZEltVmI3ZzVaRkJBUmY0RFVfZWhQOWxwalZCUUhvWTN0aFFkVU1ZZlZ6RktpbXVQdk9nZ1N2aFZ5YVhCR2F4SWN2dHJQRFJ4SzM3WDFFZ0Z4dDdPcmxTNVdJYUVneDRvWUJXSEVqeFhNanJYRFhvM01CWUpLaWNuTktIdHZla29lNE9rYnc?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3F4cmNjYUxYaE5teFp5Y09uU1NFb1dzSG1hUC1ISW9XOGZiNTNzQTVKcXVBaU1ONXVLSk5iNzRfZEltVmI3ZzVaRkJBUmY0RFVfZWhQOWxwalZCUUhvWTN0aFFkVU1ZZlZ6RktpbXVQdk9nZ1N2aFZ5YVhCR2F4SWN2dHJQRFJ4SzM3WDFFZ0Z4dDdPcmxTNVdJYUVneDRvWUJXSEVqeFhNanJYRFhvM01CWUpLaWNuTktIdHZla29lNE9rYnc?oc=5"
       ]
     },
     {
-      "title": "SpaceX Struggles to Keep Users Locked Into Grok in AI Coding Tool",
-      "score": 21.62,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEJ5Zm1IRHRWWXN2aEw4Z0FjSzFQT2c0b0JFQTVGRWFHU20tZy15cDFZZ2NFTjd3bDdxbGNWUUwtU0NvQXdiWkJwRGtIZnhveGEwYk9uaXdMTHBDakJXX3pnenNQclBSQWFiamYybmdyU0NEcE1sT19YQ21JZDYyeFF4Q2xQZHZRNmZmTkUxemQxS3U2Zzl3X3V3?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEJ5Zm1IRHRWWXN2aEw4Z0FjSzFQT2c0b0JFQTVGRWFHU20tZy15cDFZZ2NFTjd3bDdxbGNWUUwtU0NvQXdiWkJwRGtIZnhveGEwYk9uaXdMTHBDakJXX3pnenNQclBSQWFiamYybmdyU0NEcE1sT19YQ21JZDYyeFF4Q2xQZHZRNmZmTkUxemQxS3U2Zzl3X3V3?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEJ5Zm1IRHRWWXN2aEw4Z0FjSzFQT2c0b0JFQTVGRWFHU20tZy15cDFZZ2NFTjd3bDdxbGNWUUwtU0NvQXdiWkJwRGtIZnhveGEwYk9uaXdMTHBDakJXX3pnenNQclBSQWFiamYybmdyU0NEcE1sT19YQ21JZDYyeFF4Q2xQZHZRNmZmTkUxemQxS3U2Zzl3X3V3?oc=5"
-      ]
-    },
-    {
-      "title": "Successful Development of Crew Module Up-righting System (CMUS) for Gaganyaan G1 mission",
-      "score": 19.88,
+      "title": "Lava Shark 3 5G Launched in India With Vayu AI, 6,000mAh Battery: Price, Features",
+      "score": 21.59,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbG9DMDE4YWswd2ZYZDBTaGc4UmdOekJqejB1SnR3ZWFObE8zeWVHX3ZMNkdNdm1rYmZ2VDdobllhSlpLN1FmSVIybDZjTWtOQXBvZFZLMWlMbDhIeTZTSFhJTzNkWXhaenZMTDZvbWo2UmtIeEF0STlmaDhGNEZrVm1TQ2ZNcnM?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTRzakE3eFdETUN3bnpRMkQ5UUhrcDJvTkJrR2h5d1BRWkVZRmFJUEcxTjVCOGNkMF8tRTNrTjJSelNWakp3VXFPa2JIV1hGZm90NzJhYlBpVFZJdGpEV1VEYjNkSHU4RThsR1JLUHBGX0tHT01xVkhPbE14SkN3RUVOWllLNkFLN3VNdllrWEI4bjhQSWRfVlRSSndLeGU3a0RCT21lbmNQUERadEtYTjhiUXRCeEdZZlhXSi1qUGlNQdIBxgFBVV95cUxQN25VUXhzVHEwbW5LTnY4enA4X2UtUTViRHI4MzM2WWxfU3g4Q1lUc0dyYlNMUklYNnh4Y21oYl8ySXNfSzF6bjJHaVNjZklqc19RYTRwaWtvZV9NbzFRUVQyamFFUXBzU0Yxd09YYjJQVHR3dmVZcVlZZlJjUFJIRjNVMlYtaERqMk03SHRaeDdhWjhmOEdQWVN0T2J5dDlSWXhxRzM1TDlQMlZjZlUwdXhCWHY1ZGNRLUZhLXZVZDVEV1lMU2c?oc=5"
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM2swczFCb1ZraU9OdEVXSm93aDc2a29XT1JCOVpYUVFwUlNDMFRYWWs4MU5YVkpqZkcteXN5eTBsVUxKcFVWb2VKR2Vzb1YyZkxHWDFvMXl3enpubFhzTTNyUTJrUDhIMFYydlNxTVpQU3p0Z2w3WlhDYlZzTTg4a0dpeEpYLVE3ZHV5Vk5fLXIzTWJCOWdaRHFDM1NfVVJCOHZlR1ZqUy15UmVIRU5MMmNaMnFRbXgzUFpHVtIBwgFBVV95cUxOdnZJXzNtNkw2TWxVemxGMUJta014V0VoVkZIek91ZEFwdU5zWVYzSzZTbzYwZFlVOG9pUDZOVFBSMEJqRDYtclRyYnhSR2hZZ1h4WDRiNG1CUjQ5UUdUUVRNSUw1MGlQc3RrTGhCcWU5V00xdWFmSm5nQXVJSkFPaTZkZzlJZllTbFBENWFmYmRsMmp5M2JFRTNyRWxaLVZNdGpUd2tIV0NWTGpZc1U0OWg5TzFaV2xsR0hFUG9ZMjV1UQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMmJfWlZ0UmVSNzVSY1NIZTB3ZlZDZWJ0Rm9hSzZYbUJBUkh5ZjExbVhGZTQ0Vm1FcWl1akt4YzkzZ3Y4eUNHNWFpYnRsTzhheE5yRlN5SGZYeHc?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcXpaUFFBQXZhQjRWX2M5a0FXLUhTV2NLZmQ1cjVNUmFHRkg0QUhKdUpQaWpyRjR4TW1EWEZkanhEQ0RsM2p6X25NRVI1T19Ba2xCbnA3aGJsZ0NtV1FDUUd4dDVvX0p6UTNGX1M3RkFNM2d2ZG5FTW9NUmxPMkFhUS1oeHltTmE2NTVuaDdWOE5NUWdVQTFn0gGcAUFVX3lxTFB1U3h0ZGhBcGNWcjdYcEV0cEh5Y1FTeGN1YW9oclNXbF9ZWUpqbjVUNkRTams5U2lOeE1uTW1UaVJ0aGJ0M2dKRW1TbUZyX0tiODZvMnhMMDd2bmpDQjFrcm54aUx4cld6NEVXeDRZeWlCN2ZIOEdCbWRaaVUzX2xfejlCLUZjRkd2dWRTWmtyRWNmWHAwd0UtNVFSMQ?oc=5"
       ]
     },
     {
-      "title": "Hisense Takes On LG With World’s First Multi-Primary RGB MiniLED TV",
-      "score": 24.79,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEZnbmExV2t1aEpsQWcxR0F1bVc0UmE0VGVsQkFDeWxyQnNGRDQxQnFPVnNmZ3Z6RFpKV1FjQmN2Z3ZmLXVJMW9lbUt1RjcwZ1AteVZ3eW5lWno3dVdHRUswM1ZQVVFfWFMzaFVqUE9nczR2S25kdnRFR1l4dFNWZTVyeGhKZE5jX0c2SEktdmpndFNrV3YwaGc0WEY4eXp6S1VET01seTVfYUozZVhEQlRoN0lZb2p0dVE?oc=5",
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GNmdaNzhNTE9PanBXRnZqdzd6OUx3ODNmcldUWVZSUGI3Q0tjU0hRcW00WEMyWDJ4eVpmU182cXZHM1poaHlwUmdWOXd5SkQ2ZXhURVk2WUx3eEkyeXdEeDE2ZllwblI5dWloclEwS29KZUNvV1dGcA?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEZnbmExV2t1aEpsQWcxR0F1bVc0UmE0VGVsQkFDeWxyQnNGRDQxQnFPVnNmZ3Z6RFpKV1FjQmN2Z3ZmLXVJMW9lbUt1RjcwZ1AteVZ3eW5lWno3dVdHRUswM1ZQVVFfWFMzaFVqUE9nczR2S25kdnRFR1l4dFNWZTVyeGhKZE5jX0c2SEktdmpndFNrV3YwaGc0WEY4eXp6S1VET01seTVfYUozZVhEQlRoN0lZb2p0dVE?oc=5"
-      ]
-    },
-    {
-      "title": "Changes in UPI Rules from January 2027",
-      "score": 20.77,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE9UQVlMLUlBTmtjRFVnSDFuZzdXOWptOUF5QXptaEJjT3NJNnVSSnpmMkY4ckZMcTdfMFBBN0dCRHFrck0yLTRtZDBUbU8xdzh6V1ZFMmJuWkJSeGh6X0pSWUgwQW11cU50YTNTSEkxaHFjQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE9UQVlMLUlBTmtjRFVnSDFuZzdXOWptOUF5QXptaEJjT3NJNnVSSnpmMkY4ckZMcTdfMFBBN0dCRHFrck0yLTRtZDBUbU8xdzh6V1ZFMmJuWkJSeGh6X0pSWUgwQW11cU50YTNTSEkxaHFjQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmhwVlhtMzllXzFSdFJhOFJ6ajljNDVyaXpOZHg1QjRkR2hETkh2aVRRdkl2Wi1qdFk3bUw0c0phZWVDR2FxdWZ0cjc5ZGpLUEhmWjEyRUFxRHBidWN3aWdaQmhSYWl2aldkM0V0TnJDcEJ4Z2lKRmRzbXRUdFhWcld3ZEd5V1ktYTdpZG1RZFlNcllfLXBtRDNfR2dxb3paRzM4c0V5NA?oc=5"
-      ]
-    },
-    {
-      "title": "Best storage deals: Save on Sandisk, Samsung, Lexar",
-      "score": 19.65,
+      "title": "UPI's quantum-safe transition may not slow payments, but will add to technology costs, say payment firms",
+      "score": 21.4,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBERk9obWZMYnA3X3ZfZWRpUkMtQ2dNZUJfS3pGTVhuSEJLMThoNDZuTlZQMml0cTcxQlIxckxaQklnQWtISDFiS3NndW5UV3ZJUFFUVUtOX2RIYy1wYmwwZ0ZaVnVwcy15dXBKSjY0ZHUyYlBuWEE?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBERk9obWZMYnA3X3ZfZWRpUkMtQ2dNZUJfS3pGTVhuSEJLMThoNDZuTlZQMml0cTcxQlIxckxaQklnQWtISDFiS3NndW5UV3ZJUFFUVUtOX2RIYy1wYmwwZ0ZaVnVwcy15dXBKSjY0ZHUyYlBuWEE?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBERk9obWZMYnA3X3ZfZWRpUkMtQ2dNZUJfS3pGTVhuSEJLMThoNDZuTlZQMml0cTcxQlIxckxaQklnQWtISDFiS3NndW5UV3ZJUFFUVUtOX2RIYy1wYmwwZ0ZaVnVwcy15dXBKSjY0ZHUyYlBuWEE?oc=5"
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZkdTUkJsbnJyNTlZTzVPdy1JS1pMaFp4M1JCT1pIb01sbERuV3hMNFZGNmVNUDdLOEpkaE9XX0ZzbGZuV2F1bndkeTFYd2F2WkZOdFNiUk4tUGtxbDBQOU92enc1T0FVUzIwQzVBWGlsZTdvaFpsbUtlY1FVV3gyY29WSnYycjBFamt4cGJEUTA5VWNUTVlNckY3OEtDVUxEQVNFdU5EcVlaRjZlYTlKWWFQNXpTaDhFWE1KUXk4Y3M3WW5UdjVrYkNTWHE2d2M3V1Zsd0xzak1QTTUzOUVZVU9QMFpUWXpVT0hrTnZyT0NuU3V3U1o3UA?oc=5",
+        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ1B6dHV6azNMS3RfVmpSbXktR09UcG1XWlpjMUxUYzRNdXFNVGZZOUkwWHJfLVBrNzhYWHRLM3NIdll5Q0dMMGVXU2tZa2ViU1BJM0cyREhndDI0LXpRZ0NNRVA0aTNqY0dwZ29rNHJwZHN2WENLUmJkNFBaZWpDcC1GUnJLYTRwLWZmNUtsUkc4dU1oN21OV2VTOGQ2Wi13ZnllLV9NS3U4cVJ6MW5PdE5MSFlDREprWDBEZUdoV2ItY1BYQXE3LVlXNm1yYXRUV2FELVlrbW5RVnBRd2t2UDhYSGRnekxBd19YNG5EMFNDU2dPbkNr0gH8AUFVX3lxTFBvY1hRX0kzeU44ejVMYWFNVnc2SlZZRXE1d3Awa05zQ0dQRmd6RUpTOGxVX1FydWdvLXVVamdua0xHQXRYMXJRNE12SlBvcElIRmUzdHJOaUIyS1NQWkVUVWlNV1RkR3UxRWx4dldKZlJaR3VBTjZTNFRnX1Y4dEZYdTRZOUVTYURVVDRuQm5GSTA5TFlyZkVZNVVWNVhnQjduaDFrTXYxR1dhVDRkMlZqYkJrZGlfbTY1NFBxc2VDeENBaDNvSm9rb3BwbTU3MXhfQngyTURrMzdGR2xkdHlHTUNBRjQwaDI5Qy1NazR1Vkk2T2JqeDltdEdBQg?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd0VSVkNlMmpiZGNtSzBkYWJFQUEwRHk3WWdNdzVHVHZGUHpYUUZIcm1adGtBbWtfQm5vRDRTajFUUDdqSXliN0dvWUdTVWJsVDQ0bHlXUFFuSGw4SkJiU1lmZ1lwa2lERnRjZWdzc2xwdWJGbUdyTjdSYmdfa0pPWFQ0U0RTM3ItYjFFOWx5WFhwWVAzX0IySXp0U0xYYzlnX0hCaV9DQ2t2N29UTG80OXFXSVBsWU9aTS1N?oc=5"
       ]
     },
     {
-      "title": "Amazon Super Sunday sale is loaded with deals on chargers from Anker, Ugreen, Baseus, and more",
-      "score": 19.57,
+      "title": "India-Canada UPI Linkage: How a Payment System Connection Could Help Indian Travellers, Students and Families",
+      "score": 20.51,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE83MzJMeHREZmZfTnpkYzZCZzdoNmE3S1EzeUFRZU50b3VIZXJTUlowUmRzX05sR3IxWnBQTUFTUjBIR2E4WlF4anI2WWIxUkp3dUJrMFZqRHVGQkxWSXMwZjFZaVprQmZZekpKVWJtUDVzVUtRMDhZODEtOA?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE83MzJMeHREZmZfTnpkYzZCZzdoNmE3S1EzeUFRZU50b3VIZXJTUlowUmRzX05sR3IxWnBQTUFTUjBIR2E4WlF4anI2WWIxUkp3dUJrMFZqRHVGQkxWSXMwZjFZaVprQmZZekpKVWJtUDVzVUtRMDhZODEtOA?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE83MzJMeHREZmZfTnpkYzZCZzdoNmE3S1EzeUFRZU50b3VIZXJTUlowUmRzX05sR3IxWnBQTUFTUjBIR2E4WlF4anI2WWIxUkp3dUJrMFZqRHVGQkxWSXMwZjFZaVprQmZZekpKVWJtUDVzVUtRMDhZODEtOA?oc=5"
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWEFYNG9rUE1KdTBYT21iTU1mcVNILWphcnE4ZE5YbG9tSGpMQ0dPVW9yNTcwM3R5akpnUXhubXg0MVMwMnNqTXh6WXVRVmRVUDZvSmx0Q0V6cTlmaDZxdF9EVlZiUFg5Q2laX2pocGYycUE4SjRnV1ZJSE9fcVRFa085VzdSVUNmQ3dmbXVObFJZanEyLWZiajRWOGxKWnF3Q3FYSWVMUnlIQ3A3dkZTN3RTUEhzOFpJeTJ0NWFzVUEwejBUWThSd3hab3VNM29EejIzOG14WlpXcS0xV3VydGljcFNWZ2Ju?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHJteVlGcFQwTThJbnBINVFlV2xabWx1eUIxcEdJaDRIMG9TbVN5cmp2SHBCYmo2RkFBVW5ucVd3eXYzMFdOc1pVcDlocDRqT05kdmRDcUtqR3lTeWFUalg0UmNrT082djFFSkZieTkwMFZLdF8td25YT2xsdWNRSm9fVUFpUDFzS1BRYUpoWm5rcGZwSGh4SkVPQlJSYndTTnRoaksxQ0x0NTdGM0NVSEdIYk02YlFVWUE?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeDA3ZTljWU5QbTlEdlFLb3hmcGdDdWJyYzBnaGtoZzBvUUQySUJZUnI3SFZWWThwdzAtWFlvc1lmQmgwWmROSExpUHFUQldVWHlWaC1FTnlQZmVIdk9xZnpPaF82WXJhQ042TExPZWk4RWg1Uld0b2ZUTzhaU1VXVlRKUmZId1lNcng2Zy02UkdXR3ZTc1VCT0o0dDVINjN5NWxqQWZNeE9LZTItNEE3bE9TNUlXNTMwMlllLVFSQVJUbEXSAcgBQVVfeXFMTjJvbUZqVVpfZ1VKSmdQYjRQbUtXWG5RTVpCdVc5cmJ6OW5ZaGxXTkhYNHhVbkx6U3FVM28tYWdGVlRQY3NtMmJtRFpNTUxLUGx1SjBFYzVodGpVSFZNck9ad3p6QWNaa2Vqd2VFSDFZbkNkbHBCTzJWTElpWUZjUnkyandQT3dWRHZpLXVhVXMwTDNzRjJNUFEzTVEtZWd0Y1VKY2JRT0hOSndEOElHSXY0S3l3OHg1SE1FMzUzWEdJUEs1NkRxcmM?oc=5"
       ]
     },
     {
-      "title": "Nextchem acquires metal recovery specialist MEAB to strengthen its position in critical raw materials",
-      "score": 19.38,
+      "title": "OpenAI Halts AI Experiment After Agents Stage Virtual Wedding And Create ‘Daughter’ Model",
+      "score": 29.94,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTVMbUN1V0NaOVpnSUFob0VZM2ptdktVaTRzd2JkUjBLaWl4Q19mQlNkR09ieXE1VXVsOC0tZ3lYS3BhU3UwZFlzcjV1VnV0WU84b29VSm5pMWlxWmc4YW5CRGJnVmFoMHR1UDNtNEo4emlGcmF1bFlIcFJUaHM2TWlyOVJTX0pTVEsxSVFnVUhmaUpiOHFzS0pCdF95QWYzczRtYWJFMG5UemxEVjFlTTZQNS12RkJSNWlweWJxZnZaVm93UkZnRzFsM2ZnXzhoay1HeDBn?oc=5",
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTVMbUN1V0NaOVpnSUFob0VZM2ptdktVaTRzd2JkUjBLaWl4Q19mQlNkR09ieXE1VXVsOC0tZ3lYS3BhU3UwZFlzcjV1VnV0WU84b29VSm5pMWlxWmc4YW5CRGJnVmFoMHR1UDNtNEo4emlGcmF1bFlIcFJUaHM2TWlyOVJTX0pTVEsxSVFnVUhmaUpiOHFzS0pCdF95QWYzczRtYWJFMG5UemxEVjFlTTZQNS12RkJSNWlweWJxZnZaVm93UkZnRzFsM2ZnXzhoay1HeDBn?oc=5",
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTVMbUN1V0NaOVpnSUFob0VZM2ptdktVaTRzd2JkUjBLaWl4Q19mQlNkR09ieXE1VXVsOC0tZ3lYS3BhU3UwZFlzcjV1VnV0WU84b29VSm5pMWlxWmc4YW5CRGJnVmFoMHR1UDNtNEo4emlGcmF1bFlIcFJUaHM2TWlyOVJTX0pTVEsxSVFnVUhmaUpiOHFzS0pCdF95QWYzczRtYWJFMG5UemxEVjFlTTZQNS12RkJSNWlweWJxZnZaVm93UkZnRzFsM2ZnXzhoay1HeDBn?oc=5"
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbWY0RUVpaVRJX05heF9yc2I4d1BUS0NsaHBqdmFsblpLOVk5cE5nS0c4bmd3U1B6WFdLN1BxcHFuQ0o4LS1LUW9jdUFybDd3bVpzbG1vWFJFSktBYnNieDBua0lUenVzX2h1LWFSa2xBTEZ4azBRSWtnaElhZjROZERBUGRyN0VZXzR2LUl0NEE0RHRvYzFORFVlVWEwU3JuN2diV0NBMGhUVy1MeFY1ajJVRU56aEc0eEt6WHBhblhweGg4bUZwWkhXZjFIQzB3TXotX3puUzA?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUWdUai1vbTg3NkdyYmpQQjJ1QlNYa0FydWZzaDV3S2p0LXFGNS02bFV0YnUxblNQMU5sT0h5SUJEZzZybFUxdHZSMUQ1MjVnbXJlWktTQ1M4ZkxCaVBySlZkTFdFNEV1ZlF1ZzFmMzlnNjNNeGFQX2Q0YUp0Q1FfdHNVWjRYcXVLS2JweGhPWHk3eGY2XzJma09nS1RlWjBzZjAxVlZvX0FoZ0dsQzZoWUE3MTdQSkhPU3hxSkJ1dlUydW1aaXpWUdIBzwFBVV95cUxOT011LXlBNEF6SHBDZmFlOEZLUFBLRGFhdDRJdTE4RmhjUnBWTzRUdjlrbXd6cWM0S3Y5dWJURE1MZEJidC1rUGs2WWRTcWFULXpZckZyQ2lia1VkSTEyN0ZqUGw2a0FscUtIcDdZNmxQQWFEX0ZrVTBSV1RXb1plczF4TXJFNUpuVnFHcFVpcmQzbjgwc3FoMHZEdEFxajJSSTZULVVoMTJtbklRTUJtSTNpcjNPZ1lCVklabV9xcktvYndHSlc1enJWMVFVTkk?oc=5"
       ]
     },
     {
-      "title": "BCCI says no financial loss after Bank of Maharashtra cyber fraud",
-      "score": 18.89,
+      "title": "OPPO Reno 17’s India price leaks ahead of potential January 7 launch",
+      "score": 21.6,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZHk5eTV4Mm00VV9tdDZwNjJsTjM0U2t4eHkwTHhxTk9fWXVoMy1ScmM1dVdGZkhHdG1sQmZueEJ6aXE5X2dxMkFyWk9YNzREZms3ZTJkclFBaHdNS1dHeFhTaW0wYTJKNlJXQXY0TUh1enhfTTJWVktDem5kVUtfUjdnenRUYVdpVVQ0LWZsVjZlMWlOcm94elR1RjM2cHQtY2stWGVQdjdHMkU5SldrUEhuY1Fxa3pDSHVjcGg0dEQtUllkeVR3XzhSd0XSAdIBQVVfeXFMTkxfWnpRWk1ZX3BqeTlhajZZTW5KMHcyRTVxTGYxZ2JBVzY2MnMyTkFBS1NvTHlUUEl2TTZobnU1RkFfTTZDdXh3UDc3bl9WRm9HUHdLVEJwQ09wN21iT0JWVHdEcndsTlZhTjR6dE9UczZZSW1LRFJxdVMyZG9PMUJ2dy1RcnVSM3dMWG95ZDlneTA4MUN1RUYxQ1FqRkpZZGhXV0xhTTJhRXAzSHB1bV96TUhULUlRWVpTM2NucnFtdUJDQ1hJakdDbDlWNUZ4dUZn?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeUE2UWhyaEthVnhZRmV2MHhWc0tBbGZ4T0NnTXNVVlhZNmdnUGN5QnFzOG4zWDRVM2pOUmRnVUwwU015LVdJWGR1ZzRfYUZCWTFhdmRGOTBZYzIzTjJ1d25YRVBZMEJhV2c0YWo3M28zUUxRcmx5cHdwdVl3NThoaWNBemxKRS1zZXhKTQ?oc=5"
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TZzJnOWVvZzFJRjRNRml1WFlqeGRKcW1kV0lqYTZBWEhxcW1hRWxJQnpTM040ZWNnQXUtTUh0Y25yb284a1k2Z0pkSVF3UEV2RFE4VXVSbGRpRnZkb1JRSGZkN1kzNzVfWV9iedIBckFVX3lxTE5Wa0x5S0h4MndjQlF6MFRMRThza3NGNjBZTGZ5cXZBR0JiUXNncXgycVJ0RFJuNkx2UjRObC01czBkSFdXazRVMWRDNFRYQ2JYbk8tNUotNTBaMnVyajJmZWhNcFd3UHBtOFZHNEdHS2lzQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQkIzWFRpTm5uNFZQVFI0eUFFTEVpT29DUXZMZm1rUTNXUWVreWJPRzlfM1liY3RkMVFEd2Z6UXJ5SWFUY1FSb05mWDJfcTViN2lLTllFbTRNdFlDMHZObjBlVmFfMklXVi1TTTZkeHpKSHlja25RdHRORXdzRjR2VEZxOW8yNWdGX2R5RWdpZHE3aF9hcFJYOGNyWVJXSDBXZkMxR3Jnem81eXNKRlZIWHJ3YkM?oc=5",
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY2hjV2VUU2ZpUy1sZnJTQzg5N3hERE1BYVRORDA3Y285Qk05TkVvZ1oyWlhEd2lFa1ltRFpHQVpwX013UnNSNlhpWnAwOXAyXy10MTk2NEV1MXlDU0RFM2lzamFKOERLY2tHRFlWNVF4TUJCWVlGdWNVdUxJMVZzT01rUVhuQk1RYWJjMEFIN0Y5Qmp3QTFVbVV5dHo5cDRLOGxFOGEtTG9nOVZhWDRTcW1CMXdJeDAtdVA4dHdhV0R2dUVYUjJzak9hQUphcy1DbFFnelFvdWlqWEnSAeIBQVVfeXFMT1cwNThCWjIzSmxGRkhCU1FUTkQ0SlpuSVdmTU1SajhEMVRxeW5aSHV6cE41cXN5VDBrcnZFQi1Za3lOVHVNWEZTRnlpM0d6MlVBM0F4RnJlVGhDYTd0QXplRWZBdzhEMGxXWjF5S1RieDlqY3Nna0Vxak1Lbk5kcXdoRjMxOG43Rk0zSVZXSUw4V0ZaZ3ZRUnFqcWktZ0EwYURGQ25EQVpvQWVwclI2ZkhrNXAxWFh5OS1TOWpjY1lTc3EyU2RjM1JZRjJQOWN1MWhXWWFLTkNOMDdQUGx4ZEpKQQ?oc=5"
       ]
     },
     {
-      "title": "All Fortnite Winterfest 2026 presents and gifts list",
-      "score": 21.53,
+      "title": "OpenAI, NVIDIA & Microsoft: AI Magazine's Year In Covers",
+      "score": 19.62,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iRS05bTNpaTgzZzFNSVc3cV9QLXpEWXc4WkRNclFBbjc1dkg4WVNFc2hsRi1QZTJUdnp2ZHREaG1GRm00WlhqWEdndEFMWmxwUjVtUTZxc3ZZSmQxZU45NmozbUFJMmM?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iRS05bTNpaTgzZzFNSVc3cV9QLXpEWXc4WkRNclFBbjc1dkg4WVNFc2hsRi1QZTJUdnp2ZHREaG1GRm00WlhqWEdndEFMWmxwUjVtUTZxc3ZZSmQxZU45NmozbUFJMmM?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iRS05bTNpaTgzZzFNSVc3cV9QLXpEWXc4WkRNclFBbjc1dkg4WVNFc2hsRi1QZTJUdnp2ZHREaG1GRm00WlhqWEdndEFMWmxwUjVtUTZxc3ZZSmQxZU45NmozbUFJMmM?oc=5"
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFgzRmdHMjJXT2dGOHJfS014YllJS0pNMVVkbFBOZGF0b3JZaFFiNDRQVVBoWWF2aVVYd1RMZG1mLUZLSlpJenhHYkFBNER4QmhXdFlfNlAwZkxfdEJkMW5DUDZiMmVuSXRNUGp6U3g0WXNNVVdySUdWT09McFNaSHJycFdURGl2MjMwWkxxNnZ3MjN4SXktNUl4MjU0b3U3SVotbl8zQXZwOGM2REZN?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFgzRmdHMjJXT2dGOHJfS014YllJS0pNMVVkbFBOZGF0b3JZaFFiNDRQVVBoWWF2aVVYd1RMZG1mLUZLSlpJenhHYkFBNER4QmhXdFlfNlAwZkxfdEJkMW5DUDZiMmVuSXRNUGp6U3g0WXNNVVdySUdWT09McFNaSHJycFdURGl2MjMwWkxxNnZ3MjN4SXktNUl4MjU0b3U3SVotbl8zQXZwOGM2REZN?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFgzRmdHMjJXT2dGOHJfS014YllJS0pNMVVkbFBOZGF0b3JZaFFiNDRQVVBoWWF2aVVYd1RMZG1mLUZLSlpJenhHYkFBNER4QmhXdFlfNlAwZkxfdEJkMW5DUDZiMmVuSXRNUGp6U3g0WXNNVVdySUdWT09McFNaSHJycFdURGl2MjMwWkxxNnZ3MjN4SXktNUl4MjU0b3U3SVotbl8zQXZwOGM2REZN?oc=5"
       ]
     },
     {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "score": 19.67,
+      "title": "Motorola Razr Flex 27 looks stunning in new hands-on video ahead of CES launch (Update: Another one)",
+      "score": 19.03,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUdfVHR2a0VDSHJLanlsalVvdS1zY3M4UGZNZGRfX3U2b19PcFRNcHd6Nm1nNFhDQ3d4azdpeFNBeGw1b1d5b1NGTlV4TXJndkhDSkU1QWsxd1BCWGp6TXFtbUxJWWFiNFBfMS0zb0tkSmtnZm14TGxOb0tta2VpTVpGSy1GZVZTQWJIaE5qMTh0MmozVTJNUGhoVmM3bGZYZFV5eFhiOHdrYnVKYnVfbkprNG4?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUdfVHR2a0VDSHJLanlsalVvdS1zY3M4UGZNZGRfX3U2b19PcFRNcHd6Nm1nNFhDQ3d4azdpeFNBeGw1b1d5b1NGTlV4TXJndkhDSkU1QWsxd1BCWGp6TXFtbUxJWWFiNFBfMS0zb0tkSmtnZm14TGxOb0tta2VpTVpGSy1GZVZTQWJIaE5qMTh0MmozVTJNUGhoVmM3bGZYZFV5eFhiOHdrYnVKYnVfbkprNG4?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUdfVHR2a0VDSHJLanlsalVvdS1zY3M4UGZNZGRfX3U2b19PcFRNcHd6Nm1nNFhDQ3d4azdpeFNBeGw1b1d5b1NGTlV4TXJndkhDSkU1QWsxd1BCWGp6TXFtbUxJWWFiNFBfMS0zb0tkSmtnZm14TGxOb0tta2VpTVpGSy1GZVZTQWJIaE5qMTh0MmozVTJNUGhoVmM3bGZYZFV5eFhiOHdrYnVKYnVfbkprNG4?oc=5"
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMl9aZ295bS1WcVc2MnVMajVnQUVYOU54RnlZQU5pY1QxRkFjdnhLQ2lrRTdjMnpkQlV2QVB5OGU0XzRCSkVlQW03eTFhU3hvNzEtMzY3RDJvMHB3N0NLeEhPVmJJYk80a2ZEVG5NWnhzN3BDcHlhX2N6MU5ZZllqb1pBeF96ZHplQVpV?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXNUaEJBUzJRT05QZDN3TmdTemRwMVRyVmhqZ1RfcWt3REZFOERTYW1jVzFuREg0SVJ5eVRrX3JkM2tnQXA3UlRzV0FSaDdLWGtEQ0p3b3ZJYld2RElCYjJOOUZ5MWJOUHFhajU5LVNKS21pNFZZVTE5S3BRYXhKSllZeExEVy0zek0yQjdEVDRraXVtbDl2S0lwcDk5YXM?oc=5"
+      ]
+    },
+    {
+      "title": "Iran bans GTA VI over violence, sex and 'unconventional relationships'",
+      "score": 19.27,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSEtTZG1jQnpNdTFid2pFQzkxV2p5UklQYnZRVk1YaFVPYWsyQkxYZWlaSHVvRzBlNG9RRkZJekNlMm1hSnRlMGw1dU83OWlpQ2NMSV9vVmc2SUtZRV9GTDVSLWJ4dGg2MXNhTU1UODhIRmlmWjZlN0hmV2JOYl80akowenVqOVJBMFFmd1dzNUdxQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU0lzWE1rQ2QwVjRDbUtxYmZCQV9xMm5mcTRndW9ocmI2bXBCNWt1bjdQaGNfT2ZlcXF5aUFzdnlZem9kRVEzZGR6clI0MVd5alY3Sl9UOWJaSEhLS2pMV0VzcVRnbUlwUnFrLTZHQmQxRHJLQTlqTnoyUlRvTG5tRkpoS0tKMm4zQzhDZGJ0OHDSAZYBQVVfeXFMTUVKdVktbmZkT2UxbGhadzZXVUFmTmIxa05RUDk1NVdZdlFPOFhsRzVXS2NlTlVreXpSNnNWX2hpaS02OEY5R0lEdkZSdUpybTFrejVyNnVNMEpXTEEzUDZpZ18yTXpYa3NwdzRaTjFQVVlNNWp6OGVkWk1LYVU5eHVWSUZpZkpXSW1WNzJ1bGt6YV9DOUpn?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU0lzWE1rQ2QwVjRDbUtxYmZCQV9xMm5mcTRndW9ocmI2bXBCNWt1bjdQaGNfT2ZlcXF5aUFzdnlZem9kRVEzZGR6clI0MVd5alY3Sl9UOWJaSEhLS2pMV0VzcVRnbUlwUnFrLTZHQmQxRHJLQTlqTnoyUlRvTG5tRkpoS0tKMm4zQzhDZGJ0OHDSAZYBQVVfeXFMTUVKdVktbmZkT2UxbGhadzZXVUFmTmIxa05RUDk1NVdZdlFPOFhsRzVXS2NlTlVreXpSNnNWX2hpaS02OEY5R0lEdkZSdUpybTFrejVyNnVNMEpXTEEzUDZpZ18yTXpYa3NwdzRaTjFQVVlNNWp6OGVkWk1LYVU5eHVWSUZpZkpXSW1WNzJ1bGt6YV9DOUpn?oc=5"
+      ]
+    },
+    {
+      "title": "Air India crash report will be made public once probe is complete, government says",
+      "score": 19.93,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUWFlZnFoU3NHZ1VlMkJya0M5WmYzT0x5VkE0bHVpbUZDVmc1dkwxZ1BEcUxUUUNtdmhxeS1pYTBmbWZMbC1YRGpFYkFkbDliLVVjLVJwN1pNNVYzQ0pJMHpva3FWci1SY0hlQk0xRWNwLVIyM2dKb3lXREFSb1I5YXp5QXhNRm8yUzB4WXRYUlpiQkprdlhqaEthQTlLQVpPd1VDM1VSUlUzUTl6Ynk4X2Y5XzZERkZybHAxTnIyM2txWTZ2dU1sRUN4SnRYaE53Z2JnUDBMN241bkNJbzlQRFMzc2FhOU8tWllmd1NuSF9Rb3AtV2I3MzRmZUlaTU9HYjNfbzY5em5XMDDSAZACQVVfeXFMTm4zTks2WnFKWjhLc3lOdHlfamtWd0J3SnlLRXFMTGZLRFltcHB2eVVyWHVkeGxkVWdieXl5WG5sSVlXVEpGUUtvbUhLQXMwSFY0bVZIOExTanlzZXFrbEVtelBxalBydkpTdWRPUTAxZWVvbGJvOTd0b0ZtQi1ySWJ5bHRCM1AtZHRTdHhSaXY2bk9ic1N2MEx5RXp6VFNydmxUUDhDSEtrNkI4ejZZclp5MGVjYzhJTnZrR2ROZDhTZUw2aGZRczg3bW83NXJETTJPZzExSHhFUmlIR3V3dDFrZ2diMVRxQzhPczZEb3lPc01rNEVYLWllUFUzb0FSZVJLYkpNdl9BZDVlZ2xibEo?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMC1FS2FqQVdIWDV6X2xyZzJkUFNuRUVpbnZqdlFCSlN6UWpYQVo5ZUdwSkdsN0c0ZUl1VFV5dDhzMDZ5S3NORWpfMExNZGdfVk03Vk4wUUdGaDlTdzFDVHNGRGdtTHV1RlFVMkFBS19US0FKRzYzcTJIazZJdDZOUEoyR095am9VRURmdmUzYk9NM2tyZUw1NDZZNWo2aHlZZ2g2Z0FFRDA3MGhHblVMZkFzNXZaTnZWc3VENGdDWHk2Zw?oc=5"
       ]
     }
   ]
