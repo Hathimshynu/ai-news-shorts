@@ -1,108 +1,85 @@
 {
-  "job_id": "2026-12-22-evening-1801",
-  "chosen": "70 of our most helpful tips and prompts of 2026",
-  "reason": "It gives viewers ready‑to‑use AI prompts they can try today, boosting productivity and sparking shareable content.",
+  "job_id": "2026-12-22-evening-2337",
+  "chosen": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+  "reason": "India's antitrust probe into WhatsApp for restricting third-party AI agents directly impacts how millions of Indian users access tools like ChatGPT and Perplexity inside their favorite messaging app.",
   "candidates": [
     {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "score": 23.07,
-      "kinds": [
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5taFF4Q0Y0YWVWU2ZQMm9qVmFpUzJsT2p1VV92RWFTaXM0WUk2eVotcTdFN0tkXzZGNUZoOTludzR1U0hYcjgxbDBGM0dGdEFKQlZJR0xZTkdTLS01RDhsZHhBeTBWSmtuMkdOdzltM1g4UUVROHN4NWRWYTM?oc=5",
-        "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
-      ]
-    },
-    {
-      "title": "The next generation of game development",
-      "score": 21.34,
-      "kinds": [
-        "backlog",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5",
-        "https://openai.com/index/next-generation-game-development",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5"
-      ]
-    },
-    {
-      "title": "Google brings connected apps to AI Mode in India, lets you chat and shop together",
-      "score": 21.5,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVDI3ZWZmY1ZJMVVjN1NmTzNJZWE1NEYtUm9Oczd1cnVibVdXdWpmYk5zVExuSnBHTEZ6UEp5TmQ0R3ZtM2tvMnI3QzI4WldnUDZCdFdhOEp4WUVhUWZMQkpQVnRMMWR4MndvTzRXOWJwMDNKTE5GbXVDd2RtQjRuRjBGUFBhSTlnbk5ERmwwRlRia1RZRFNiRFhRb3JPVjVXZGNBUjdCV1FuQ1ZqNzBwUtIBtgFBVV95cUxOWUo5SUczSE5fdWQ4dEJjcnowMV9Sc3R0YnhtWTFFczIzRF9UVVNBeDRGTE1tUjV1bWhJOFBlNmxKYWtOamlJLVVDT1hBYzNpekJ0bHhxSGVjTEExbXhvRm5HY1lmREZCWVE3Wm5KVmpxbzNTRzdXT01TQUtGWjUwUjBzSENHLTFkMmZZNkd5V3NOYXhVc0N3cWdGVmVuOXpISXA5eURpMEJicmdET2xoNmExSVJtQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSE1IT29GSkJad0NVczZ2bmcwTmFPbElhMHFTcklGTnZxVGtwcEgxRF9hTVRuLXg0RF9aa01CZEpBYzZubDI2Z2k0SGNuazU3TG52OVFxX2Y4VkNWV1R5eVFick93VW1ia2pMaEs0OXF1anVwWVhpYXctT3loaTl2WklUNHc5UHdkMHlJX0dONmJvUHlIX3FQQUVta25kV0xrd1ZHM0tnaE1pd1JCMGZNemxESU1hUHBQczFIZnZYUzhkQdIBwgFBVV95cUxNSE1IT29GSkJad0NVczZ2bmcwTmFPbElhMHFTcklGTnZxVGtwcEgxRF9hTVRuLXg0RF9aa01CZEpBYzZubDI2Z2k0SGNuazU3TG52OVFxX2Y4VkNWV1R5eVFick93VW1ia2pMaEs0OXF1anVwWVhpYXctT3loaTl2WklUNHc5UHdkMHlJX0dONmJvUHlIX3FQQUVta25kV0xrd1ZHM0tnaE1pd1JCMGZNemxESU1hUHBQczFIZnZYUzhkQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVDI3ZWZmY1ZJMVVjN1NmTzNJZWE1NEYtUm9Oczd1cnVibVdXdWpmYk5zVExuSnBHTEZ6UEp5TmQ0R3ZtM2tvMnI3QzI4WldnUDZCdFdhOEp4WUVhUWZMQkpQVnRMMWR4MndvTzRXOWJwMDNKTE5GbXVDd2RtQjRuRjBGUFBhSTlnbk5ERmwwRlRia1RZRFNiRFhRb3JPVjVXZGNBUjdCV1FuQ1ZqNzBwUtIBtgFBVV95cUxOWUo5SUczSE5fdWQ4dEJjcnowMV9Sc3R0YnhtWTFFczIzRF9UVVNBeDRGTE1tUjV1bWhJOFBlNmxKYWtOamlJLVVDT1hBYzNpekJ0bHhxSGVjTEExbXhvRm5HY1lmREZCWVE3Wm5KVmpxbzNTRzdXT01TQUtGWjUwUjBzSENHLTFkMmZZNkd5V3NOYXhVc0N3cWdGVmVuOXpISXA5eURpMEJicmdET2xoNmExSVJtQQ?oc=5"
-      ]
-    },
-    {
-      "title": "India ChatGPT's largest market by weekly active users: OpenAI report",
-      "score": 20.73,
+      "title": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+      "score": 24.73,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdTVrUHpzRlpIRmk3di04WXlISW1yOUFFejlTTzlzUTVaMTA0cXhmbFA4Z0xBdkd2WDFfd2sybkV6d1ZKYnprdXBDOGZOT0hJS011N2RoNVp1eTZNNU1wQ1JKbnFkSTNhVUxGOWJWbnZMSVl1X1F3OWxUZEYtVnE4cU1FaGdRY1JnbUtCelBuNDZjX3ozaU9NSllzcGVTNTlyal9jaW95Y0VXdEptdnNlLUV1aUc2TGhxN0JKN0lEcXFSVnhrbk9rQ0U3aFJqcG81SS1YdUFLYzJFdjJ0dW9BRTU4Z1lXbzdhckNIUNIB8gFBVV95cUxNdktiVlFkRWhnYVNCWGpkeExoYm9Mc1VhUE56RmdQb0hmeWNuZWVyMnUzaUhBVFlkVW50eGx4bkp6WGgzTnVnbUh2RlJ0R0ZYN3VRWkJiWUFabzh2RXNrSkxPNFM0bnhTLWNXdGx1cEZ2U3J5VE1WaHFEcmVCWFVFaTFGTElBamZhTkJrSm44NVN4MFRuUjJ2V3ZIWThoRnFKOWEtZmoxeFEzdVI2MXVyUzU5cTlVWkppWVhfeVd2MVZobmRMMHUwdUVWNC1KREZjNW9LTDJqVWY0aXF3a1RlS1VxS3pna1Njd2xRMEs2ajFmZw?oc=5",
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcy1LdXVVQ2JRX0IybEJYYjVpTWM0b1prWUthTzBVM1IxcGIyTDczVnBISlk0Q3BZaDdsdEthZ290NEU0NFp2SHd3YVJsMEExeGFqTlZMWkd4ajItZEl3eHBOdUc3YWJ2c1N5Zl9xaE9UUGRIQ1BydV9rdDczNEFja1FqZ1NUSzIzY29kQ0lzUG1zeDdYWnVmUHZnTnRuUkVjbjJYajB0dTlqaFVWXzc3OUtR?oc=5",
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdTVrUHpzRlpIRmk3di04WXlISW1yOUFFejlTTzlzUTVaMTA0cXhmbFA4Z0xBdkd2WDFfd2sybkV6d1ZKYnprdXBDOGZOT0hJS011N2RoNVp1eTZNNU1wQ1JKbnFkSTNhVUxGOWJWbnZMSVl1X1F3OWxUZEYtVnE4cU1FaGdRY1JnbUtCelBuNDZjX3ozaU9NSllzcGVTNTlyal9jaW95Y0VXdEptdnNlLUV1aUc2TGhxN0JKN0lEcXFSVnhrbk9rQ0U3aFJqcG81SS1YdUFLYzJFdjJ0dW9BRTU4Z1lXbzdhckNIUNIB8gFBVV95cUxNdktiVlFkRWhnYVNCWGpkeExoYm9Mc1VhUE56RmdQb0hmeWNuZWVyMnUzaUhBVFlkVW50eGx4bkp6WGgzTnVnbUh2RlJ0R0ZYN3VRWkJiWUFabzh2RXNrSkxPNFM0bnhTLWNXdGx1cEZ2U3J5VE1WaHFEcmVCWFVFaTFGTElBamZhTkJrSm44NVN4MFRuUjJ2V3ZIWThoRnFKOWEtZmoxeFEzdVI2MXVyUzU5cTlVWkppWVhfeVd2MVZobmRMMHUwdUVWNC1KREZjNW9LTDJqVWY0aXF3a1RlS1VxS3pna1Njd2xRMEs2ajFmZw?oc=5"
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcEI3TzVTWl9acXhlSDVON1VMQm41MjVndzAxYWpZanlYUXhid0ZISFVTNVUxdV9MZV9RWExhQ2NwS1M5TDJoOUJ2NzVnc0tsdHdvd200dmdFTHloOFNsa243alM5Z1NVb21ac3Z3YV9PZ3BYYXFlaEdmTEQyWmdtZDUydVpic2pOYzdTVktpVERFb25jbVplNkhuTWk0T2t0QjFrZk1aZThKMDlxaV9sZW9NUHh0dmJBaThtV2FvbHVlVmEwOU56MGhZSnFHS29YakNKXzhxdVN5My1OU1JQMkYxMUE0YXRoWWNHcnFjUC1BLWszSlY0eEdUS0jSAYICQVVfeXFMT215UkdWd3BzOW9Vd0cwYUJDY3JYU2NfQVNxdlAxclpodndxTGJhV1JWZml5MHlTcUh0eFFYU3ZKMWk4eDRGOXJaLWktSnJvY1dQTXhsTDVHSVZXZEpHMDRoRm5MT2QzeFhWWmdGWXZSZ1p6YVJhWG9UbURjdHo5eGstck1FSFVIbG9XelZ5cndfSGJNdTNRUHFGM2xleTZwZFVuTEtTYkE4UTlJTEVCT25pVVFoWVcybm1RaFZNSlpabnJ2NW5Wb0RNbnIxSExmMFBFbVhkdzk3Z2lYRllyM1d5OENySkJXRldmSEVWVzR2VVk0aGFLY1F6RHFuQWp1cXl3?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOXNsMDhQN2xyM2lSWm9pem9JQzctZHVkVHdmdXdNVlNULTQwWGJVWVJFMFZCS2F0M1JXTVhLcTFEb1JYcVc1ZzJGTy1FQWJMZzBXRE9xTHoxLXpKcWtNN2l0ZlNnY2cxWDZYcnZxVU9zMnp5TkZfajJ2SU8yYzVWSHRubWs4NTFieEZWZV9xdm0tR3QtZDlPcE9WRnZpUHFQWVFXZ0hEVi1zVjhMeENZMWtETE10aXAxc1dZ0gHAAUFVX3lxTE9EVVpsSktnb0pfeWZOSmZNLS1kaGhRcV93d3RkZ05ramNmRjhYWm12RWtwTnlLYlREalJzMjREVFdMdEVjSS0zNV9DOW5LS1Y0R0U2SnZiU3AtTkFJZWxSZ2hDWUpGalVLX2NzMW5iYzRfQUw2QXFscjVqUVBHbnNTeHRVd1NfOG1NNFpNMGVJcWRUbHdhLVM3SFFJRWY2WHlGUk0yUUM5TEFsZ1kwcEc3c1paZWpWTzRNN01oaFFadA?oc=5"
+      ]
+    },
+    {
+      "title": "Meta faces competition scrutiny in India over WhatsApp AI policy",
+      "score": 19.31,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNmRfMzg0MTh2NFIxWG5RUXN1TVdYSWkxV1RwRVhGRFppZmlkNmc0eEtpUWlpdFRsTXNPelhOMUlWM2pQMWtVdEw1LThCalNSVnN4X0lMUGRFMnRrMUlMRXlBbEpSbzd5SWlua0tmUlQtd0VyQXNFVk9QeVBvcUlhaHZ3a1F2TXJiTEpPX1d3eHAxTEFkVktHN2Q4Slk1V2xHSkFIaUpDTTJLZUpnR1Z3UXVQeXVxeTZFT3pFZnVVRE5mUmdPZGc?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHpIZmZocWpSc0gwMEtxS3l1dVA5S2xtS3JrTzJsemRiWDRKR0ZxRXBXU3FqSHN3UDZoOUpOZW1VeXF6TTIzVW5HOHZEVFNoWTFYVjl5SUlYRl9wYnh3VHVwTWRoUEdNektaNnpZczVzUUwyT3ZCNE5jcTVjSXRCZ1lUVG5kSmdpNVBJ?oc=5"
+      ]
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "score": 19.82,
+      "kinds": [
+        "community"
+      ],
+      "primary": true,
+      "links": [
+        "https://mistral.ai/news/mistral-discovery/"
+      ]
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "score": 19.98,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
       ]
     },
     {
       "title": "Arrcus deploys ArcOS for NPCI's data center fabric supporting India's UPI payment system",
-      "score": 21.9,
+      "score": 20.51,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY19haXFuU3YtcGpnMFB6b0IwSi1ZWXMxS292Nlp5QzJoeTdlc1lQckV6V05KSTRLSnE5ZlloNkVZeHNDWjByME10a0NERFBxX2hERk13MjFzRjZrMzBkZEN1Skk0VVZjUmYzdG5oenVDQl9RUTlWdGQxNE5kc3VhZzNzV1ZaajRyQjdUbXNyQ1hheWVEWXhKV215aUdoNW1FNmFyRk9STUU3R19XT3Q2MjQyVVZZTXU3OFFrcm45T2RvN2NicUpMbg?oc=5",
         "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTFBMa1hJRm8tekRhNWJNSVVIc01mQXhBY2dDM3ZQUkZXcFpQMks5RGFwTkVzdDhSaW5MTTZ4a2htQkZKUzdMd2cwOUxZQW5VVFhfUFYxMTdiYnlWeFVCeUZlaXNQQWVEVEdpZWtjREMwMHUzRDhFU3BHRFFmZ1o2a1VDRlNhN0V4a05YWFJuRGtnXy1mSkVpTXVRb2tBMWZTalFpb2R3ODdoZXBsMzFDdk00STVJeEh3UmhTWHhyOHR1eVItaXfSAcsBQVVfeXFMTWJCN0VieEFqQWRGUEV1eGt1VkhacXZxckpSRFJIQnNqOEJxN2d1Z2d1MjNpN3B3MktKOGEyLUNVMmx3MnlCcUFZcjVnd29KUlhxUUlBTXAyUXpUTENOLVdUbzMtYkhTMTVHOHdBU2E3VGRpUjlXNG9CdUVKYTRwUlJXVUJnUjVhZkVlVHdraFhwcWV4NWZSck01VkIxcVBzTUpBRG4yNUt6WEpqaFJaZVZQTzJydEd1aERhX3NPZldIc2NEZ2NKS0I1SXM?oc=5",
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdUtKRURwT1FzXzgxUkY1TE5oS2VIZTg2R3J2T3RpX1BNelJvcG5RdWhCRmg1UHdvVU5INXBRQWZreVluV0RaOGc4WV93U2NWVHdBWkVUUDlpTkVJcEZJdVpkQmpzaGM5LUUyMTlONlZ2NUkzYTdITS1wbWlJNi13TFFBNmk1WTV4ZkN4ZVVuUW1lWW0yXzV4a3h3RDVQamZaanljZmttdUJqclgxcmVSZk16eDU3eWNQUnlfcWg5TUF1SENoNGUyUVVaTG5rREIweFNsbnhn?oc=5"
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY19haXFuU3YtcGpnMFB6b0IwSi1ZWXMxS292Nlp5QzJoeTdlc1lQckV6V05KSTRLSnE5ZlloNkVZeHNDWjByME10a0NERFBxX2hERk13MjFzRjZrMzBkZEN1Skk0VVZjUmYzdG5oenVDQl9RUTlWdGQxNE5kc3VhZzNzV1ZaajRyQjdUbXNyQ1hheWVEWXhKV215aUdoNW1FNmFyRk9STUU3R19XT3Q2MjQyVVZZTXU3OFFrcm45T2RvN2NicUpMbg?oc=5"
       ]
     },
     {
-      "title": "Meta to face antitrust scrutiny in India over blocking of rival AI agents on WhatsApp",
-      "score": 27.84,
+      "title": "UPI overtakes cash on delivery on India's D2C websites for first time",
+      "score": 19.17,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcEI3TzVTWl9acXhlSDVON1VMQm41MjVndzAxYWpZanlYUXhid0ZISFVTNVUxdV9MZV9RWExhQ2NwS1M5TDJoOUJ2NzVnc0tsdHdvd200dmdFTHloOFNsa243alM5Z1NVb21ac3Z3YV9PZ3BYYXFlaEdmTEQyWmdtZDUydVpic2pOYzdTVktpVERFb25jbVplNkhuTWk0T2t0QjFrZk1aZThKMDlxaV9sZW9NUHh0dmJBaThtV2FvbHVlVmEwOU56MGhZSnFHS29YakNKXzhxdVN5My1OU1JQMkYxMUE0YXRoWWNHcnFjUC1BLWszSlY0eEdUS0jSAYICQVVfeXFMT215UkdWd3BzOW9Vd0cwYUJDY3JYU2NfQVNxdlAxclpodndxTGJhV1JWZml5MHlTcUh0eFFYU3ZKMWk4eDRGOXJaLWktSnJvY1dQTXhsTDVHSVZXZEpHMDRoRm5MT2QzeFhWWmdGWXZSZ1p6YVJhWG9UbURjdHo5eGstck1FSFVIbG9XelZ5cndfSGJNdTNRUHFGM2xleTZwZFVuTEtTYkE4UTlJTEVCT25pVVFoWVcybm1RaFZNSlpabnJ2NW5Wb0RNbnIxSExmMFBFbVhkdzk3Z2lYRllyM1d5OENySkJXRldmSEVWVzR2VVk0aGFLY1F6RHFuQWp1cXl3?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNmRfMzg0MTh2NFIxWG5RUXN1TVdYSWkxV1RwRVhGRFppZmlkNmc0eEtpUWlpdFRsTXNPelhOMUlWM2pQMWtVdEw1LThCalNSVnN4X0lMUGRFMnRrMUlMRXlBbEpSbzd5SWlua0tmUlQtd0VyQXNFVk9QeVBvcUlhaHZ3a1F2TXJiTEpPX1d3eHAxTEFkVktHN2Q4Slk1V2xHSkFIaUpDTTJLZUpnR1Z3UXVQeXVxeTZFT3pFZnVVRE5mUmdPZGc?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOXNsMDhQN2xyM2lSWm9pem9JQzctZHVkVHdmdXdNVlNULTQwWGJVWVJFMFZCS2F0M1JXTVhLcTFEb1JYcVc1ZzJGTy1FQWJMZzBXRE9xTHoxLXpKcWtNN2l0ZlNnY2cxWDZYcnZxVU9zMnp5TkZfajJ2SU8yYzVWSHRubWs4NTFieEZWZV9xdm0tR3QtZDlPcE9WRnZpUHFQWVFXZ0hEVi1zVjhMeENZMWtETE10aXAxc1dZ0gHAAUFVX3lxTE9EVVpsSktnb0pfeWZOSmZNLS1kaGhRcV93d3RkZ05ramNmRjhYWm12RWtwTnlLYlREalJzMjREVFdMdEVjSS0zNV9DOW5LS1Y0R0U2SnZiU3AtTkFJZWxSZ2hDWUpGalVLX2NzMW5iYzRfQUw2QXFscjVqUVBHbnNTeHRVd1NfOG1NNFpNMGVJcWRUbHdhLVM3SFFJRWY2WHlGUk0yUUM5TEFsZ1kwcEc3c1paZWpWTzRNN01oaFFadA?oc=5"
-      ]
-    },
-    {
-      "title": "Google rolls out Antigravity mobile app for Android and iOS",
-      "score": 24.99,
-      "kinds": [
-        "community",
-        "launch",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2b2xELVVqeGhaVUtxYmpDaFBxWWNJUEJVYS1EblZ3UzZDNUg1bGVHYmI4S1lMdnM2S2sxX0txdEdJX296LVlhNnFxbU01U21Nd0JTQ3hoT0pLZlFkQTN5b0pBU25ObDdkUEtVcHhuTHNZNEFxcm9PWjg4cw?oc=5",
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY1Vqbmk3NmVCaXpGRTZRT3VWZnQ0cFVIeUJ3VVFLdzNoNGFmTGk1T0V2aDlfV2pFWlpQNTQyUHcySmNySGxaQmxIU0MxVlRUbllZdGtfbnRjUlp6d1hDOG9INmVVUjg0SzFwbmotYTdsZkQxUVhXeEUzRDlvTDZFME9veWtSbG9Xci11T3BWRDJ3V3U0dUdsWjBJWkFrWm9MQnRPZXlrNzZJU0xIZm5IVnZUbHNBX1g4WUF6VFNKakk3MU1sZS1EbzVjU1VOU1pRT0ktSVZTaWpfOElydGRz0gHkAUFVX3lxTE5ZSVN5ZW5kT0lTLUVsOWR1Y2RBNkxwbldTOFVyVUFXRWZBTkt2X29TY0lkMnFTLV9DSGdYaVBabko0WTg5VzBzaGVkVzVySFkyR0pERkpEeE9rdURha0pibTQ5YVVQclo3aXpsTllYWFJyNmIyRFJQN0pGY3ZGcENMb0QwOGpkMmZZdnk0V3N1aWlicWt2c3QyTEduSWV3SGRIMElMRXZuYnRGZWc2ZWhCSDhNMndZUUNwZ243Qkh0RjM5RG9EQ2RrbTd5TUtEaVFiLTBmdjJIVE12NldUdTRBVmVITw?oc=5",
-        "https://antigravity.google/blog/antigravity-mobile/"
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMjVXeDFIajNrbnVMTWw5X0MxYWZZTU40cGs0YjZRdHJZU0hIbTZvbVpfLWlmaGlCS0ZkOFA5NElxWVZFRnk1TDhyX0xDRmloMTl5aXMyeXl0c3VBTzI0c256UG00cW5FVjRRRlRGZWZWNERjUThFMW5ad3NiTVUwSEtFcy1Vb2g3RHhoRnZOWUstb0NDUnVmajdGRG9DbF9temFybjBTdDZHVHlDNVRxem9KWDFCMkJ1b0RSQkd4R3FjelAwY19iSXdjdXpKWFhfTXN6MWRtVTRseW_SAeABQVVfeXFMT19Pc2s1Zy14SzBoZ2NEUi1WSGJoZ0V4dzdPd1E1aGItWEhXUHVvRnZIZjB5Ti1XVFB3X192SjJ1MkRVcVZWY2NNTDJMZWZhTFYtbFJaWHpwc1lGX2RrLUVDUk5jdzk4cXlIb24yUzNEZng0cFluSlpmYnljZVFQSGtYbkdGSGVBaGZyLVNObXZDY29kWEcxT2NXOVh6U1JWdFVRQ0tIV0dNN05kV05qMjVjdWIyNHhMcG5KZDVRcnFfWnlLNFRkd253U3pYejdITDBNUEhPRGkzZy1OX3hJd2Q?oc=5",
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTGFwa0RiRzdWeVVjWE5Yc1lYOV9NRXVjaW5vTXlub2l2UU1hNXAtTzU3VVZmTHBncE44NzM4MkpqcTNrbm9FTVNiUGZia25Hd21FN3FtS0o1VG1tck5CenBkZ2VFLWE5NEVDVFFxeXNpZkJ1eHdTWHA0a2piWlJRelJnMjVmTV9OcDFvNEh1UUstOEV4bHZUNXFBUzJoTlZENmJkUF9lT1EyUG9SR1JTZVhOa196Wk55d3FWOUtQMjJZRU42LTl1MkpiYW9zWUl5REpEb0JQRXhrVDM5U1hxaUhYLVpFN29NVUtEcXdB?oc=5"
       ]
     },
     {
       "title": "Redmi Note 17 Aura Edition India Launch Announced: Curved Display, Vegan Leather Design Confirmed",
-      "score": 23.64,
+      "score": 25.09,
       "kinds": [
         "backlog",
         "news"
@@ -111,60 +88,67 @@
       "links": [
         "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMXZRXzh4UzZCbEdBa2xLS0tRbjc4bl8tcm5HbFdmSFRQMlJrYzZxbzVLNVREOWpXd0YwSTBxY2w0OS1VVWd1eFJQdUIzZkRULUUxaW1yWmFMVFJwSXE5cDRQSzllMG5HT0lPVjBuMWpBd18xaGhZOU54aEVNMjNXXzNTM3V6TDVhd2o4SUNZaUQzUkJ6TEd5Tkk0MnZ0YjU0ZTZRYzRhSFRUeVBkQlluT0VrTnFhNEZWSWJ3eDNTQ2c0dlJ5all4Tmx5aw?oc=5",
         "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3cyRUgtOURuTjNRYzl0WXBvODUzem1WR19WVkx2Um1yMXRpYzB3QXpwZkxvclhLRHBKclY0Ny1zc09qSktKU0g3NlhZcjAyS1RfeXVxRGFPUE52U1k2WEtTdTVUQTk0VlcwUHl4QXkzVVMyZWh1NThEUWdneHJONnpma0hCci1XVzRtYU9OMHhQdzNhM2luSDVoYVEyZw?oc=5",
-        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPXzdXYVlHdEo2OWp2RWV6eE5CSWxHYm5vNDFVdHVaX3c1S3dTZXhlVUNwdDBCeU1mS2pETmZvVnVQMUpYelJXTjlfbXFQSVhyNUpNZW0zMnBnV2VLTkV5Q0NyQ2lPOTZsSWVvLVVMcUZOaDNxSlppMm9xdXhTczZEeGctUjJ6T0NNM1E0Ni14TDN2MlZQalRMZnREVVVGLUFKWmdBMVQ5eTE0T21IQUI5eGhOVWpWVVJSMk5jWlZiSnZEUFA0VnlZa2VRazhULV81QXl6Nk55MU14TWZqVlVqRzd2VG1fVU3SAe4BQVVfeXFMTXZCcUFvM0Z3U3FrdDYyZ01NMEZoajU3Uk9FdnVkbEpiZjVxZDJjU3dobzhyNlcxdkFrR29EX2FTWWE4U0I2dDh1dWZuS0pRWjBzd2llUGdMcXRsUmJyd3NiSkRBNE13UWUxamNUMU04LTJ3ZVN4ZG9VcGUzN0xGbWZUMm1DUGhpajRJclZnV0xYWFV3UHdkX0RDLVJua0c2dXVBdEJ3VlpPaVkwVlBTakxKWlVTRFMwYVRtYVI1dzJ2MTRnTnV0Tm9OR2l1Wk40TkFfVlgtRTQxODk2OHlzS1IwVVBnZFBjX0Q1dS1odw?oc=5"
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUnlCTVFYeUVvOVR4OXFLQTZVNG5SVG84bzgyNC1scVJTaGh2WDBib1BJMGM2RVZtd0o4NnZndlB5Z2pXR095SVdyOXU4Ni02LVprekxFbkpiSi11ZTd0WEVPTC1DclRndVZabEY4Q0xuNXU5M1pfdm5SVkVlVGt2ZEpRXzFNR3FYcE5nT2dCLTgtdEdqeTVsaExzU1F5TEotMlBvRXVvTjAya2JlQ2pyTUgwSmpBZUpWVktYeHVHQm05eG4xWUFjNEV1WWd0M2FHLTg5UXRLTFRUZEFKcGMtQVN5U2tXX0V0T2pCVUFYdjA?oc=5"
       ]
     },
     {
-      "title": "UPI frauds hit Rs 1,701 crore in 8 months of FY27, surpassing previous four full years: Govt",
-      "score": 21.57,
+      "title": "Traya raises ₹500 Cr series C funding from Verlinvest",
+      "score": 21.11,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUDhqYUJxWWg0RVV6SnN3Z3VPMjZwdmFyQ2JkbjRpYUg3elpybFUxdXFhTmZRejRzSzNlX04xQjlqYW1RQldVR3FrWWNKQWRWenJjQ0lkY2pZbVk1eVBGajVNRDlEWG9ldWl3eXFyY1M4aUQySGRQTlVQdHI2VFNkbDhUcFBKZUZLa3gzdmw1enplUXljbVN1RUJuRjhpcUxHbGRuczFhLUJKSkZSQ1E0NXJ2V0FzN2R0b2lfd0V4YVZSVWxfVWFFSWZOUUhSZEREZ0ZKMm5R0gHbAUFVX3lxTE93V3oyUloyMHhFakNPZzJOYVhpUGpETmNSSVByQjV4NVdRTU01MHI1M2FZX19mdmhmeFBKbEJFalVxYmI0MVZjRVVmY21MRzV1bE9JcjlIdVVraG4xcDJfTUFLbWpjNGlGZWFvQmtHQmdVTFBUNlNzcU9YY1JFNXhHVXVzZ2IwX2pBWk1ZazYwZ05QTEwyWjR4emNsVXZmbUV1NTd6aGdCSVdsMXhyQVY1Vy1vT056c0M3X3FwSmtsc2xVU1diWEk1b3F6eUh2RmpXQl8tYTJzNzdMVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaGZyRi1VUFBBZUhjT0NycE1jbHdqNUVzYU1iY0pUYno2MDJiTjRDMFlwb3BKZHZSTlRLck04QXd6YWs1cVVTRmEyaEJSckU3S3I3NF9ibm9zRkJXUlhTQ3hoUTdSbkN0ckNGdnVwZ0RJVkFzbXlhVmh2aDFUMWNpdFN1WHdjVGo0N3dETEp1cHVzazZyRFp6aG1BZkh2QWs?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFdoU29fVW1xaGZBVmNJU19QeERqdFlFU1JSajlaRG5pMGFXT2VrOGx3Mi05bFpKQW1DSEo5QkppLTZNMmI2M1hjUzBXSUVsc2ZtalJta18tT0t5N2k3WmNmcGFNTTNqV0pVV0dFV0NqMTEtbGRtZHRBZG5XX2NCLUMzV1Y5TjdmMkVuTmVGZW5QZm10S0l4T3loV2plZ0U?oc=5"
+        "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUV9FMnJjNExacDVNbVhmeDZaeHpHY3hlSFR6S3ctWXpBbl9rZklIQWFtMEdBVEM2U0tWdnpaLUJ2YzRxeG5pQ053RTQ4ZzJCOEdrclBjOWp0UUFtdjROSk9NbFlQYzdyNkE4cEJjeUF2SHBNVTI0a090YTRUSXlmdUpONXRUa1I0X1RYV2RFWHdyYy04NnhpbWFWYXZ3YmVSU3NLaVBRQzlqUGtLMVUtd3VmN3ZjangtZE1wUzJDOHpQalJtNW9lYjV5dk4yUTljMFp4OHNYakRSb1ZnM0ZhLTRjRUdmS25NZnV4eDJSazVTTjJaQkF0bGFlQUdrdTTSAcgBQVVfeXFMT25CX2V1bmMxMTVPemFJeXVOZDVibExiN3hIb1B2Q180Wm42a01CUmpiTnNUYnYzWklNLUhnNnAtbHZ4LTFkc2Q2bzl6YTlKUVc0RWRnOV8yNDc1OG9BTEdhQ29ETnltRVV6aTZtbUZHZFFtQkVuYnBYOVE4dXV6TG5PUmlKUkxPZGEzbFhmcFZTNS1TdFozTkY4Y2RqZHhrcUo1QXdnb21kQXEtZlM0UUdQaVpKYllkQmxoVk94bktCdEJiTEhtUko?oc=5",
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY0xnQWJ0LU52c25TWm9Ia3ZWaXJ6d0s1eTZsREt5LW9QYy16OG9iSWw2cDhYUjBGS3RkbWZpQlJoLXYzNWxHVDBjaDdXalBKRE94aTVlM3UycW5ZbUNvOUc4S1pYX0NYbXc0a3VPX1FJZkkyU3BUUHRabnZCVzhvMXk4TURkaUlsamVxQUktY1AzQmFUSUNlb1JFMGtTelh3TzUtdE81Y01VUF9TLWo4bVplV3A0WHhMTjFRLVdTSWdaT0p0SG1hZUM1NGV1WXo3R1IyOFhQVVk?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaVJJSnlPbEl0b0NHeWo0TE5CSDJpY0lENjJMalZsNkJNaHRrdzR0OUdOQm5BQWZ6SFoza0xjVTI0Sl9EdkVrV3JhN0tITGtwZkhrZGRjUkNOV1Z5Vk12NjRpQS1MUmdKSEVkOGliR2U4dV9BWXZ1VFNfeXFuVUtLSUZieXNYODRYX3NOSDBSckVoWTBITjNnZFpoS1dFMmd5d0E?oc=5"
       ]
     },
     {
-      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
-      "score": 21.47,
+      "title": "Public monitoring adds alerts for generic patterns",
+      "score": 20.73,
       "kinds": [
-        "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb3ItY0VFMlJCVTE3V1NILWszY2dscU13Z29VZUpsaktvZGpIUW16X3lJZi1ack9GQmRHNkZaTlNveVM0SHFvdHZaTGxzS2xrTFdGZnc3NlRobFV5S0hscGR4SXo1dDU2b3k0bGxKdnFKaXp2V2pjanlJaGt2NjBuNlBRS05RN0NuNnZGejM2SzdfNkhuWXJjRWtvRm16WlUweU1vaGxTN3NDdHhveXljYjdQdTZRWERLRDVnbjM0VmtGQlVIaUFzY3BiRnljMTVjZ19kak1COA?oc=5",
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeUlYejVqZG5YNk52NFgyV2p5SVpLbFU5T3pFckNIQ0RFMjNCbXdyS1NOZXMwem1iTFRKeTM5bkQ3VVUyUjNfb05vUFNNUTBRVnZpRnBBcGJ3RnVNSmRQX29WelJ5RmhQWDZRWlF6M1RfT0lyZzRISXBWUGF1UEZRR0pqVVNWcjNkTlJlckZzcDFQREdYcEg3ZXgydmVMLXVBYTBtdFowMVVZY0g0Y1hLdzFXaXJyRDTSAbwBQVVfeXFMUEJuVDJJeGF2RmYwZzZhN3pSeWoxMHhabnlFYmdJMW42XzM4YnIwWTdTUmRKbWJKZ25meElCUHh2ZTNvSHY3ZVB6WGV5ZldwZHNRV083SFFTdWRwZU41cUk2ZjM5ZWVORmEyVGVmcWFTejJnMTh4TXFIdXZhTW0xcmhVdkN0dFFQRzVrQkxlMkxfMDNZSWpSQ0g3bkJOSGZBdW9GbjdRSkJxY2tfdUZQUTg0QXVtamNZNWk5OWw?oc=5"
+        "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/"
       ]
     },
     {
-      "title": "ISRO tests Crew Module Uprighting System for Gaganyaan mission",
-      "score": 21.37,
+      "title": "Secret scanning adds a detector for Confluent",
+      "score": 20.75,
       "kinds": [
-        "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzFwRGVWd0c0YzlWR1A1UnFmUy1Ud0dsUVFlU1FkeE9ROTVudjRjWl9GbktCU1hPNU9GYW1FUW5XSm1ScVh1eldrODBkSUNpTHdfUUJRSlc4eFlXT0ljNTFqNGl0MGplQmZidXdtZllGZUwtckFhc01YdFluZjRDVXpuWFZuN2w2NzdMeWlkNTlsTFRMakhtTUZjNVJ4WDhWU0thVkZqaUNPSF9GNE1ibWdhSl90YzFZNVBkY0ZQaw?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM3NZMFdkN2ZLWXJFWUFaclBtZXl6VWQ4SG5UQXdYS1hOemJySE9JMExPWW9KUUFxazdIZEUxUlhGZktrTWJYWXJQMVRyVWFfbk82ekVVUVNxNzlDNkdIYW9NYnBGN1p3NW55SU1GNTVzajdWdXhZeFJPZzUxZjZQYUo1YWU5Q3ByX2RvSHdMZUV3TXBkQ2RRNTlkR1kyRTFSMm1WU3dpZ1JLYkJx0gGyAUFVX3lxTE5uWGRqazJSekltem10c0ZNU21BNWtRTF9ienlLY2FKWk9rYUw1VFQwX3dFR3FhS2pQUmFzNm1nd3JlbXN5RkJlU2Y4NkZiSUdROUdoUzVaQXF0YnZEcXBrNEpxZXhTcGNLN2JCRTRVMkZDZ3Atbjkxem5FZkFFeXJkbVhMaFhlNkExWXZpQVkwd3hfZUJCcWNwekpFMVNGMEdJUXNNYlY4VXZvM0U1dVBOVGc?oc=5",
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzFwRGVWd0c0YzlWR1A1UnFmUy1Ud0dsUVFlU1FkeE9ROTVudjRjWl9GbktCU1hPNU9GYW1FUW5XSm1ScVh1eldrODBkSUNpTHdfUUJRSlc4eFlXT0ljNTFqNGl0MGplQmZidXdtZllGZUwtckFhc01YdFluZjRDVXpuWFZuN2w2NzdMeWlkNTlsTFRMakhtTUZjNVJ4WDhWU0thVkZqaUNPSF9GNE1ibWdhSl90YzFZNVBkY0ZQaw?oc=5"
+        "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
       ]
     },
     {
-      "title": "Google Pixel 11 series to get pricier by Rs 15,000, new prices effective from Jan 1",
-      "score": 19.95,
+      "title": "AI, Real Estate & Wellness To Shape India’s Next Decade",
+      "score": 19.22,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFFPd3RrWkVTNkhmTC13cDNlQXE5VEtieXNaNlltdWZVOTBidzloMnFNclVFeXppVkxxOEVMcFhVY0lJWHdzSS1aVER2anU5MFFGYVpNdG5sTHVRZkYyYlBnYmViMU94cDY1R3dGUzc4b1dIRWQ1R3pkd0lUTVg2OVlJajd0LXBuMWVFaFltYU5NdkV5TGhha2ZvanNlRlY0ZWpiME5pUEVodDRrNTQxek9IWmdhakl5cUHSAb8BQVVfeXFMTmE4dnJQam1wSXA5QlhLZEd5VDFySDFrRExwcU0xUEhLTmo2UGlqZ09TSTFFWGtCRjVuVGtyTTJyUzY2aTVPYnVXVmlVUmRVM0N3eDlUb2NjcTk4V01RTmt0TUVERktjQnI2SDdjRFNtNHlWT2JMTGU0blpEbXJ0ZlFnODBYS0Z3em54aXZieno2LXFtY2ZySXBSUnptV1YtTTk4d2YtdWVWZnpmbHdJd1VldWpEUFJQZXVtUFRwMEE?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVjU3VjZBWUFoNmYzUWMyalhGNmowS3g3TkF3WHdzZjU4MDliMXhWZ0YtQTdXZFBXaUtpLXdFUEFvdVRTNEt5UTMzaWdpZHB3VTdFekRCVTgyTDdTaDdiVk03TlhnLUg1RU1OdmVnTjlnYTFzeF9OUFNzemxGOUFxeQ?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1dGcU9wTlpOZ1pIcDZnZGVYRF9ob0M1UU14YTByM1ByVVZJZHc5ckZySkJRRGltUlJMaDZqRUEzUnZ0U3NmeHh0RVJIT3hReTlpcDR1cUpvVlRrNGhaUjB5cFdHNkQxc1haUXduNmFSTnhqa19pZDlNel9ZWnJRT0NIQS1hWjFYRWpadEluYmJ1R0JnbTZONENLbVhKVWx3U3BtRG1CVUd5QXlVdFE?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR0dTMGpyQVBhYjZ1ZEVnWnNGcm5CcDI3TlhVV1Q4anNhbzU0NzVoZ0ROTE44azhmWTRjQVgxdEVETkY0Sy1MZ244RkNIZmZyNDFDZWJjQjFLQm9OcVFvcXB3TnZSUmdyY3lsbllQT3R5aHFPbVh3RXpVNFNDaExWdFBxSFNjLWF6LWcwUkg1ajdVSFpCLUE1cA?oc=5"
+      ]
+    },
+    {
+      "title": "First Look: ArtyA Drops Tiny Purity Pieces in 200-Million-Year-Old Fossilised Cases",
+      "score": 19.72,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjBPRll3dTAwMkZ6bmpEUmdXM1lteF9zb2d5TmJhSWdnQ0liVjExUWZDS0UwMm9Bcm5QTUFUQmJnb2hXOVFscUY4RmNHSXpnMlNtWXpyWE5kQkQtenpkNF9VS3N6SGhIb196Q0ZTVERlQVRjSHpETkR4OXNvNUR6bmpsMjRYX1g3djdkVUdlODREZ1FUcEoxVGJDcXB6Y0FmN0gyV09LNk05emdPQVpsLXB1bXQ1UXNvakVvS2s4TTU3b3dHQmtDdkdFUGV0MXo2RXFVcg?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjBPRll3dTAwMkZ6bmpEUmdXM1lteF9zb2d5TmJhSWdnQ0liVjExUWZDS0UwMm9Bcm5QTUFUQmJnb2hXOVFscUY4RmNHSXpnMlNtWXpyWE5kQkQtenpkNF9VS3N6SGhIb196Q0ZTVERlQVRjSHpETkR4OXNvNUR6bmpsMjRYX1g3djdkVUdlODREZ1FUcEoxVGJDcXB6Y0FmN0gyV09LNk05emdPQVpsLXB1bXQ1UXNvakVvS2s4TTU3b3dHQmtDdkdFUGV0MXo2RXFVcg?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjBPRll3dTAwMkZ6bmpEUmdXM1lteF9zb2d5TmJhSWdnQ0liVjExUWZDS0UwMm9Bcm5QTUFUQmJnb2hXOVFscUY4RmNHSXpnMlNtWXpyWE5kQkQtenpkNF9VS3N6SGhIb196Q0ZTVERlQVRjSHpETkR4OXNvNUR6bmpsMjRYX1g3djdkVUdlODREZ1FUcEoxVGJDcXB6Y0FmN0gyV09LNk05emdPQVpsLXB1bXQ1UXNvakVvS2s4TTU3b3dHQmtDdkdFUGV0MXo2RXFVcg?oc=5"
       ]
     }
   ]
