@@ -1,59 +1,78 @@
 {
-  "job_id": "2026-12-22-evening-2337",
-  "chosen": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-  "reason": "India's antitrust probe into WhatsApp for restricting third-party AI agents directly impacts how millions of Indian users access tools like ChatGPT and Perplexity inside their favorite messaging app.",
+  "job_id": "2026-12-23-morning-0106",
+  "chosen": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "reason": "Mistral AI's official launch of Mistral Discovery showcases how frontier AI models are being tailored to accelerate real-world scientific breakthroughs.",
   "candidates": [
     {
-      "title": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-      "score": 24.73,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "score": 23.5,
+      "kinds": [
+        "backlog",
+        "community"
+      ],
+      "primary": true,
+      "links": [
+        "https://mistral.ai/news/mistral-discovery/",
+        "https://mistral.ai/news/mistral-discovery/"
+      ]
+    },
+    {
+      "title": "UPI overtakes cash on delivery on India's D2C websites for first time",
+      "score": 20.8,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
-        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcEI3TzVTWl9acXhlSDVON1VMQm41MjVndzAxYWpZanlYUXhid0ZISFVTNVUxdV9MZV9RWExhQ2NwS1M5TDJoOUJ2NzVnc0tsdHdvd200dmdFTHloOFNsa243alM5Z1NVb21ac3Z3YV9PZ3BYYXFlaEdmTEQyWmdtZDUydVpic2pOYzdTVktpVERFb25jbVplNkhuTWk0T2t0QjFrZk1aZThKMDlxaV9sZW9NUHh0dmJBaThtV2FvbHVlVmEwOU56MGhZSnFHS29YakNKXzhxdVN5My1OU1JQMkYxMUE0YXRoWWNHcnFjUC1BLWszSlY0eEdUS0jSAYICQVVfeXFMT215UkdWd3BzOW9Vd0cwYUJDY3JYU2NfQVNxdlAxclpodndxTGJhV1JWZml5MHlTcUh0eFFYU3ZKMWk4eDRGOXJaLWktSnJvY1dQTXhsTDVHSVZXZEpHMDRoRm5MT2QzeFhWWmdGWXZSZ1p6YVJhWG9UbURjdHo5eGstck1FSFVIbG9XelZ5cndfSGJNdTNRUHFGM2xleTZwZFVuTEtTYkE4UTlJTEVCT25pVVFoWVcybm1RaFZNSlpabnJ2NW5Wb0RNbnIxSExmMFBFbVhkdzk3Z2lYRllyM1d5OENySkJXRldmSEVWVzR2VVk0aGFLY1F6RHFuQWp1cXl3?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOXNsMDhQN2xyM2lSWm9pem9JQzctZHVkVHdmdXdNVlNULTQwWGJVWVJFMFZCS2F0M1JXTVhLcTFEb1JYcVc1ZzJGTy1FQWJMZzBXRE9xTHoxLXpKcWtNN2l0ZlNnY2cxWDZYcnZxVU9zMnp5TkZfajJ2SU8yYzVWSHRubWs4NTFieEZWZV9xdm0tR3QtZDlPcE9WRnZpUHFQWVFXZ0hEVi1zVjhMeENZMWtETE10aXAxc1dZ0gHAAUFVX3lxTE9EVVpsSktnb0pfeWZOSmZNLS1kaGhRcV93d3RkZ05ramNmRjhYWm12RWtwTnlLYlREalJzMjREVFdMdEVjSS0zNV9DOW5LS1Y0R0U2SnZiU3AtTkFJZWxSZ2hDWUpGalVLX2NzMW5iYzRfQUw2QXFscjVqUVBHbnNTeHRVd1NfOG1NNFpNMGVJcWRUbHdhLVM3SFFJRWY2WHlGUk0yUUM5TEFsZ1kwcEc3c1paZWpWTzRNN01oaFFadA?oc=5"
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMjVXeDFIajNrbnVMTWw5X0MxYWZZTU40cGs0YjZRdHJZU0hIbTZvbVpfLWlmaGlCS0ZkOFA5NElxWVZFRnk1TDhyX0xDRmloMTl5aXMyeXl0c3VBTzI0c256UG00cW5FVjRRRlRGZWZWNERjUThFMW5ad3NiTVUwSEtFcy1Vb2g3RHhoRnZOWUstb0NDUnVmajdGRG9DbF9temFybjBTdDZHVHlDNVRxem9KWDFCMkJ1b0RSQkd4R3FjelAwY19iSXdjdXpKWFhfTXN6MWRtVTRseW_SAeABQVVfeXFMT19Pc2s1Zy14SzBoZ2NEUi1WSGJoZ0V4dzdPd1E1aGItWEhXUHVvRnZIZjB5Ti1XVFB3X192SjJ1MkRVcVZWY2NNTDJMZWZhTFYtbFJaWHpwc1lGX2RrLUVDUk5jdzk4cXlIb24yUzNEZng0cFluSlpmYnljZVFQSGtYbkdGSGVBaGZyLVNObXZDY29kWEcxT2NXOVh6U1JWdFVRQ0tIV0dNN05kV05qMjVjdWIyNHhMcG5KZDVRcnFfWnlLNFRkd253U3pYejdITDBNUEhPRGkzZy1OX3hJd2Q?oc=5",
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTGFwa0RiRzdWeVVjWE5Yc1lYOV9NRXVjaW5vTXlub2l2UU1hNXAtTzU3VVZmTHBncE44NzM4MkpqcTNrbm9FTVNiUGZia25Hd21FN3FtS0o1VG1tck5CenBkZ2VFLWE5NEVDVFFxeXNpZkJ1eHdTWHA0a2piWlJRelJnMjVmTV9OcDFvNEh1UUstOEV4bHZUNXFBUzJoTlZENmJkUF9lT1EyUG9SR1JTZVhOa196Wk55d3FWOUtQMjJZRU42LTl1MkpiYW9zWUl5REpEb0JQRXhrVDM5U1hxaUhYLVpFN29NVUtEcXdB?oc=5",
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMjVXeDFIajNrbnVMTWw5X0MxYWZZTU40cGs0YjZRdHJZU0hIbTZvbVpfLWlmaGlCS0ZkOFA5NElxWVZFRnk1TDhyX0xDRmloMTl5aXMyeXl0c3VBTzI0c256UG00cW5FVjRRRlRGZWZWNERjUThFMW5ad3NiTVUwSEtFcy1Vb2g3RHhoRnZOWUstb0NDUnVmajdGRG9DbF9temFybjBTdDZHVHlDNVRxem9KWDFCMkJ1b0RSQkd4R3FjelAwY19iSXdjdXpKWFhfTXN6MWRtVTRseW_SAeABQVVfeXFMT19Pc2s1Zy14SzBoZ2NEUi1WSGJoZ0V4dzdPd1E1aGItWEhXUHVvRnZIZjB5Ti1XVFB3X192SjJ1MkRVcVZWY2NNTDJMZWZhTFYtbFJaWHpwc1lGX2RrLUVDUk5jdzk4cXlIb24yUzNEZng0cFluSlpmYnljZVFQSGtYbkdGSGVBaGZyLVNObXZDY29kWEcxT2NXOVh6U1JWdFVRQ0tIV0dNN05kV05qMjVjdWIyNHhMcG5KZDVRcnFfWnlLNFRkd253U3pYejdITDBNUEhPRGkzZy1OX3hJd2Q?oc=5"
       ]
     },
     {
-      "title": "Meta faces competition scrutiny in India over WhatsApp AI policy",
-      "score": 19.31,
+      "title": "Bringing real-time security oversight to AI agents",
+      "score": 21.61,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      ]
+    },
+    {
+      "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
+      "score": 19.6,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNmRfMzg0MTh2NFIxWG5RUXN1TVdYSWkxV1RwRVhGRFppZmlkNmc0eEtpUWlpdFRsTXNPelhOMUlWM2pQMWtVdEw1LThCalNSVnN4X0lMUGRFMnRrMUlMRXlBbEpSbzd5SWlua0tmUlQtd0VyQXNFVk9QeVBvcUlhaHZ3a1F2TXJiTEpPX1d3eHAxTEFkVktHN2Q4Slk1V2xHSkFIaUpDTTJLZUpnR1Z3UXVQeXVxeTZFT3pFZnVVRE5mUmdPZGc?oc=5",
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHpIZmZocWpSc0gwMEtxS3l1dVA5S2xtS3JrTzJsemRiWDRKR0ZxRXBXU3FqSHN3UDZoOUpOZW1VeXF6TTIzVW5HOHZEVFNoWTFYVjl5SUlYRl9wYnh3VHVwTWRoUEdNektaNnpZczVzUUwyT3ZCNE5jcTVjSXRCZ1lUVG5kSmdpNVBJ?oc=5"
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5"
       ]
     },
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "score": 19.82,
+      "title": "Aurora Silicon beta brings Linux to every Apple Silicon generation",
+      "score": 24.95,
       "kinds": [
-        "community"
+        "community",
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://mistral.ai/news/mistral-discovery/"
-      ]
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "score": 19.98,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWpqUE83WHgxMHYwcTB5a2FlSTVCWkdWRjhLeUlEUFRYcmJuaEE3VkVMdkhNQnNIb3VUV3Z0LXNlbHNSUlJpT1IzUUJKUU1iY3NsMkVmbC1wbkUtQzc4RjNqTDFSeDhZb2VuNGR3RW5JN1JFNlY4R3hHUjEycC0zUTY5MHdBUXVaWmdJY2lsTEpwdFlMNXZ1M2FXaVRtWEJIX1NtRF85aEU2ZFZfYlE?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWpqUE83WHgxMHYwcTB5a2FlSTVCWkdWRjhLeUlEUFRYcmJuaEE3VkVMdkhNQnNIb3VUV3Z0LXNlbHNSUlJpT1IzUUJKUU1iY3NsMkVmbC1wbkUtQzc4RjNqTDFSeDhZb2VuNGR3RW5JN1JFNlY4R3hHUjEycC0zUTY5MHdBUXVaWmdJY2lsTEpwdFlMNXZ1M2FXaVRtWEJIX1NtRF85aEU2ZFZfYlE?oc=5",
+        "https://aurorasilicon.org/"
       ]
     },
     {
       "title": "Arrcus deploys ArcOS for NPCI's data center fabric supporting India's UPI payment system",
-      "score": 20.51,
+      "score": 20.14,
       "kinds": [
         "backlog",
         "news"
@@ -66,20 +85,8 @@
       ]
     },
     {
-      "title": "UPI overtakes cash on delivery on India's D2C websites for first time",
-      "score": 19.17,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMjVXeDFIajNrbnVMTWw5X0MxYWZZTU40cGs0YjZRdHJZU0hIbTZvbVpfLWlmaGlCS0ZkOFA5NElxWVZFRnk1TDhyX0xDRmloMTl5aXMyeXl0c3VBTzI0c256UG00cW5FVjRRRlRGZWZWNERjUThFMW5ad3NiTVUwSEtFcy1Vb2g3RHhoRnZOWUstb0NDUnVmajdGRG9DbF9temFybjBTdDZHVHlDNVRxem9KWDFCMkJ1b0RSQkd4R3FjelAwY19iSXdjdXpKWFhfTXN6MWRtVTRseW_SAeABQVVfeXFMT19Pc2s1Zy14SzBoZ2NEUi1WSGJoZ0V4dzdPd1E1aGItWEhXUHVvRnZIZjB5Ti1XVFB3X192SjJ1MkRVcVZWY2NNTDJMZWZhTFYtbFJaWHpwc1lGX2RrLUVDUk5jdzk4cXlIb24yUzNEZng0cFluSlpmYnljZVFQSGtYbkdGSGVBaGZyLVNObXZDY29kWEcxT2NXOVh6U1JWdFVRQ0tIV0dNN05kV05qMjVjdWIyNHhMcG5KZDVRcnFfWnlLNFRkd253U3pYejdITDBNUEhPRGkzZy1OX3hJd2Q?oc=5",
-        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTGFwa0RiRzdWeVVjWE5Yc1lYOV9NRXVjaW5vTXlub2l2UU1hNXAtTzU3VVZmTHBncE44NzM4MkpqcTNrbm9FTVNiUGZia25Hd21FN3FtS0o1VG1tck5CenBkZ2VFLWE5NEVDVFFxeXNpZkJ1eHdTWHA0a2piWlJRelJnMjVmTV9OcDFvNEh1UUstOEV4bHZUNXFBUzJoTlZENmJkUF9lT1EyUG9SR1JTZVhOa196Wk55d3FWOUtQMjJZRU42LTl1MkpiYW9zWUl5REpEb0JQRXhrVDM5U1hxaUhYLVpFN29NVUtEcXdB?oc=5"
-      ]
-    },
-    {
       "title": "Redmi Note 17 Aura Edition India Launch Announced: Curved Display, Vegan Leather Design Confirmed",
-      "score": 25.09,
+      "score": 24.72,
       "kinds": [
         "backlog",
         "news"
@@ -93,8 +100,9 @@
     },
     {
       "title": "Traya raises ₹500 Cr series C funding from Verlinvest",
-      "score": 21.11,
+      "score": 22.75,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -106,18 +114,20 @@
     },
     {
       "title": "Public monitoring adds alerts for generic patterns",
-      "score": 20.73,
+      "score": 22.36,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
         "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/"
       ]
     },
     {
       "title": "Secret scanning adds a detector for Confluent",
-      "score": 20.75,
+      "score": 20.38,
       "kinds": [
         "official"
       ],
@@ -127,20 +137,21 @@
       ]
     },
     {
-      "title": "AI, Real Estate & Wellness To Shape India’s Next Decade",
-      "score": 19.22,
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "score": 19.44,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1dGcU9wTlpOZ1pIcDZnZGVYRF9ob0M1UU14YTByM1ByVVZJZHc5ckZySkJRRGltUlJMaDZqRUEzUnZ0U3NmeHh0RVJIT3hReTlpcDR1cUpvVlRrNGhaUjB5cFdHNkQxc1haUXduNmFSTnhqa19pZDlNel9ZWnJRT0NIQS1hWjFYRWpadEluYmJ1R0JnbTZONENLbVhKVWx3U3BtRG1CVUd5QXlVdFE?oc=5",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR0dTMGpyQVBhYjZ1ZEVnWnNGcm5CcDI3TlhVV1Q4anNhbzU0NzVoZ0ROTE44azhmWTRjQVgxdEVETkY0Sy1MZ244RkNIZmZyNDFDZWJjQjFLQm9OcVFvcXB3TnZSUmdyY3lsbllQT3R5aHFPbVh3RXpVNFNDaExWdFBxSFNjLWF6LWcwUkg1ajdVSFpCLUE1cA?oc=5"
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vd0pMNFpCdXRXeE4xd21HV2FsVFQzR2hGSUl1TGxYdEZWRE5SaGtjNGVSX01kSU82TVZIMjh5bmlNMF9CQ0pUcDNEdjYwam1tT2R1emdBanNjYTg?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vd0pMNFpCdXRXeE4xd21HV2FsVFQzR2hGSUl1TGxYdEZWRE5SaGtjNGVSX01kSU82TVZIMjh5bmlNMF9CQ0pUcDNEdjYwam1tT2R1emdBanNjYTg?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vd0pMNFpCdXRXeE4xd21HV2FsVFQzR2hGSUl1TGxYdEZWRE5SaGtjNGVSX01kSU82TVZIMjh5bmlNMF9CQ0pUcDNEdjYwam1tT2R1emdBanNjYTg?oc=5"
       ]
     },
     {
       "title": "First Look: ArtyA Drops Tiny Purity Pieces in 200-Million-Year-Old Fossilised Cases",
-      "score": 19.72,
+      "score": 19.35,
       "kinds": [
         "news"
       ],
