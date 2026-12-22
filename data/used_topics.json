@@ -1,25 +1,5 @@
 [
   {
-    "title": "Google announces USD 5 mn funding for IIT Kharagpur for advanced AI research",
-    "category": "Breaking AI News",
-    "date": "2026-11-21"
-  },
-  {
-    "title": "sybil-solutions/inference-optimisation-skill: Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-    "category": "Build With AI",
-    "date": "2026-11-21"
-  },
-  {
-    "title": "How BHASHINI Is Transforming Healthcare with Multilingual AI: India's Bold Step Toward Inclusive Digital Health",
-    "category": "Trending Technology",
-    "date": "2026-11-21"
-  },
-  {
-    "title": "Combatting adversarial distillation",
-    "category": "Breaking AI News",
-    "date": "2026-11-21"
-  },
-  {
     "title": "Indian-Origin Founder, 23, Sells AI Startup for $4.5 Billion",
     "category": "Breaking AI News",
     "date": "2026-11-22"
@@ -578,5 +558,10 @@
     "title": "Introducing OpenAI Voyager",
     "category": "New AI Models",
     "date": "2026-12-21"
+  },
+  {
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+    "category": "New AI Models",
+    "date": "2026-12-22"
   }
 ]

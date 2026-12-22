@@ -1,162 +1,163 @@
 {
-  "job_id": "2026-12-22-morning-0153",
-  "chosen": "Introducing OpenAI Voyager",
-  "reason": "OpenAI's official release of Voyager introduces powerful new agentic AI capabilities that offer viewers a fascinating look into the future of autonomous systems.",
+  "job_id": "2026-12-22-evening-1702",
+  "chosen": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+  "reason": "Developers in India and Asia can now leverage Anthropic's powerful Claude 5.6 models directly inside GitHub Copilot to significantly upgrade their coding workflow.",
   "candidates": [
     {
-      "title": "Introducing OpenAI Voyager",
-      "score": 30.37,
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "score": 27.62,
       "kinds": [
-        "community",
-        "news",
+        "backlog",
+        "launch",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5",
-        "https://openai.com/index/voyager",
-        "https://openai.com/index/voyager/"
+        "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+        "https://www.producthunt.com/products/claude",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5"
       ]
     },
     {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "score": 29.2,
+      "title": "India ChatGPT's largest market by weekly active users: OpenAI report",
+      "score": 22.98,
       "kinds": [
-        "community",
-        "news",
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82R3N3UFBXemo3UnFfVlNxaGMwcWE5dzhmRkZRdkNhNjB0TC1jdVBmM3czS0llcnBuaHAwNFlQRk5DZUhVcllYS255aWlSRHNfRnM4?oc=5",
-        "https://openai.com/index/gpt-ada-physics",
-        "https://openai.com/index/gpt-ada-physics/"
-      ]
-    },
-    {
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "score": 20.73,
-      "kinds": [
-        "community",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5",
-        "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
-      ]
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "score": 20.19,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-      ]
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "score": 20.45,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdTVrUHpzRlpIRmk3di04WXlISW1yOUFFejlTTzlzUTVaMTA0cXhmbFA4Z0xBdkd2WDFfd2sybkV6d1ZKYnprdXBDOGZOT0hJS011N2RoNVp1eTZNNU1wQ1JKbnFkSTNhVUxGOWJWbnZMSVl1X1F3OWxUZEYtVnE4cU1FaGdRY1JnbUtCelBuNDZjX3ozaU9NSllzcGVTNTlyal9jaW95Y0VXdEptdnNlLUV1aUc2TGhxN0JKN0lEcXFSVnhrbk9rQ0U3aFJqcG81SS1YdUFLYzJFdjJ0dW9BRTU4Z1lXbzdhckNIUNIB8gFBVV95cUxNdktiVlFkRWhnYVNCWGpkeExoYm9Mc1VhUE56RmdQb0hmeWNuZWVyMnUzaUhBVFlkVW50eGx4bkp6WGgzTnVnbUh2RlJ0R0ZYN3VRWkJiWUFabzh2RXNrSkxPNFM0bnhTLWNXdGx1cEZ2U3J5VE1WaHFEcmVCWFVFaTFGTElBamZhTkJrSm44NVN4MFRuUjJ2V3ZIWThoRnFKOWEtZmoxeFEzdVI2MXVyUzU5cTlVWkppWVhfeVd2MVZobmRMMHUwdUVWNC1KREZjNW9LTDJqVWY0aXF3a1RlS1VxS3pna1Njd2xRMEs2ajFmZw?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcy1LdXVVQ2JRX0IybEJYYjVpTWM0b1prWUthTzBVM1IxcGIyTDczVnBISlk0Q3BZaDdsdEthZ290NEU0NFp2SHd3YVJsMEExeGFqTlZMWkd4ajItZEl3eHBOdUc3YWJ2c1N5Zl9xaE9UUGRIQ1BydV9rdDczNEFja1FqZ1NUSzIzY29kQ0lzUG1zeDdYWnVmUHZnTnRuUkVjbjJYajB0dTlqaFVWXzc3OUtR?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa2hGZjZ5ekFFUXEtRDlhcng5SUNTR18wclhYQk9hd3U0bDM2Z3Zua1d5ZXBqMHdjWkFzVC1OdlNnV2piVmZITXlEVVRhSEVuNHR3U05yLVE0enh0ejlfcTMxRlk1Q0sxNXhKNXpKMlpRV1FQUkQ0Q3VnNDdlVklmNzdOeXAtdmZV?oc=5"
       ]
     },
     {
       "title": "The next generation of game development",
-      "score": 23.38,
+      "score": 21.59,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5",
-        "https://openai.com/index/next-generation-game-development"
+        "https://openai.com/index/next-generation-game-development",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5"
       ]
     },
     {
-      "title": "Google releases Antigravity app on Android and iPhone",
-      "score": 22.39,
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "score": 19.59,
       "kinds": [
-        "community",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmlEMWRuNXk0YjFINDRlM2RDb3ZSUTZqdkprVVNoZ09SV1BMbUxReHVoWDVZM1pGNEU3WnNZNkhHUE5SQ2ZRc21fOXRRQ0lILXBSeUd3VFctZzlYdlIzTmN4eHdLcUdHQk1RWWVtcWxKMU9OSmtr?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmlEMWRuNXk0YjFINDRlM2RDb3ZSUTZqdkprVVNoZ09SV1BMbUxReHVoWDVZM1pGNEU3WnNZNkhHUE5SQ2ZRc21fOXRRQ0lILXBSeUd3VFctZzlYdlIzTmN4eHdLcUdHQk1RWWVtcWxKMU9OSmtr?oc=5",
-        "https://antigravity.google/blog/antigravity-mobile/"
-      ]
-    },
-    {
-      "title": "LAVA Shark 3 5G launched in India at ₹13,999",
-      "score": 23.84,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMmJfWlZ0UmVSNzVSY1NIZTB3ZlZDZWJ0Rm9hSzZYbUJBUkh5ZjExbVhGZTQ0Vm1FcWl1akt4YzkzZ3Y4eUNHNWFpYnRsTzhheE5yRlN5SGZYeHc?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdEYzWGpzZVhWWXdjN0NBcDhJT1h0OUo1VkhVSUQ1cnk1S2xkOXlTZjVfcU5TTG5hQ1M5eFQwRjBjYWttbEZMME1VUU1mWG85aExLX3lzNDBjYXJXQVpNOVVRS3VlRzViYmE5VnFUeVBKSWdrVGczSWxGdXBlRUJUQ3ViSXd0VTR0T056c0dVVjg0MUtHVWdrdUszNHdlN1lQRmFLaFpPY3B0RUxY?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcXpaUFFBQXZhQjRWX2M5a0FXLUhTV2NLZmQ1cjVNUmFHRkg0QUhKdUpQaWpyRjR4TW1EWEZkanhEQ0RsM2p6X25NRVI1T19Ba2xCbnA3aGJsZ0NtV1FDUUd4dDVvX0p6UTNGX1M3RkFNM2d2ZG5FTW9NUmxPMkFhUS1oeHltTmE2NTVuaDdWOE5NUWdVQTFn0gGcAUFVX3lxTFB1U3h0ZGhBcGNWcjdYcEV0cEh5Y1FTeGN1YW9oclNXbF9ZWUpqbjVUNkRTams5U2lOeE1uTW1UaVJ0aGJ0M2dKRW1TbUZyX0tiODZvMnhMMDd2bmpDQjFrcm54aUx4cld6NEVXeDRZeWlCN2ZIOEdCbWRaaVUzX2xfejlCLUZjRkd2dWRTWmtyRWNmWHAwd0UtNVFSMQ?oc=5"
-      ]
-    },
-    {
-      "title": "Issue timeline preview on by default and draft issue status",
-      "score": 20.43,
-      "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/"
+        "https://openai.com/index/gpt-ada-physics",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82R3N3UFBXemo3UnFfVlNxaGMwcWE5dzhmRkZRdkNhNjB0TC1jdVBmM3czS0llcnBuaHAwNFlQRk5DZUhVcllYS255aWlSRHNfRnM4?oc=5"
       ]
     },
     {
-      "title": "upGrad invests ₹38 crore in medical AI startup Lymph Labs, its first venture investment",
-      "score": 21.2,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWJ6OHRBMTViQ3ExTnFkVnJvZ1pLeHpLYTdHWTVjenRYU0hnMWVIOFlOdjRxczB2c255RUJsZk03SWFMRUo4aGJaVHhKbHFPajg0dkx1TlZCSURqd2N0bzNEZGJmeUtVdktQVEVicHkyaGdZb3JCSlZfY0tiT2Z0NDF3NV9NQTkybzVIUE80SXZRZFpCd0dSWkM1NVlIZG9xd3R1d2pYUjA0UHBRVEN0Q0FJSTRyVjlVbUprN21Nakp4cDJBLTl0TUNsdHZfSkJIaUlDZTJfYUxrcFppaDVLV25VZmtITHNfTkFZVWhPUdIB9AFBVV95cUxPMThlYTBzME13S01iTGE3Sk8zSjU0T0NYVXFGclRUd1hyNEFGVjJrZjNReEdmVm1ZOVlPbWoxZHNYQ243cGptOEtjeW0zSDhZemNITkFNb1FFNUtCYXZWdVZoVUdncHJlTW5vNTloVTJ1bGh0c0J4cU0zWTlId3BQLUVfLXhuOG9xTjAxTlJ1T3pOTGUtOHJjTE00a0hsUWxhR1dKVEtYR1poaE5DTEhrVTdMdUE5aGFyNTBNTFNyRGtxSXpjRlpfREhGeDVPRDFWbGFCaUhFaWlfeWRGMk9vWUI0bkl2MTdQQWI4cjR6RHhCSDFv?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFJrbHBwUG9BckVFU2RiM29mcUd0TF9YR2J0TlVYcDE3X3VNamtRTVVvZVFETjlLbjhsaVZ2MDVwY0hoM3JEb2RWVWdPTW9ORnlrd2FWdy1IcmR3ZjFhMlpxWXMxeDQzaTlxUGpMWk45ZnBKQWp3djBWX3lJblZKd1lsS1F2eElTNjlRWUF2UUJ2SVpCR3BPTHFiUG16Z3M?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxONHVXci1ERWZYMjhrYWJvMGFRZDdrRGRTdVdqc0lPMzg4dktWX0lFMlgxcWpPcTdjRjhaVFBQRWZhZzB3MGY0Q0EwS2dQelkwVDdzYkVBU0VSNW9VeUJLQzNPdjFablZ6ZnhzZnJkZUZGWWxQS1oyUTlvNURySGJmZE55QVJSTnRRc1FVQTlZNlIyeFRwcG8yNkNqeWJHZmc?oc=5"
-      ]
-    },
-    {
-      "title": "Nootie Raises Rs 11.3 Crore Led by Kairon Capital to Expand Pet Care Business",
-      "score": 22.15,
+      "title": "WhatsApp under antitrust scanner in India over blocking rival AI chatbots",
+      "score": 19.74,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2w0Sk9ROHRBQXE2cjdYbHo4TUhlMTVaSkdwY2hoV0d6SC1RREl3djU5U1J1UTRadm43VHFFSkUzcGRDcGpSbnlXdFQyMUJHNmZBSEFKaHhIVjR4WF9YRHpJV1ZjdEIxaWZ2aXluTjlhY0NfcnpHOVVpZjNHX0lhdjFHQ0gzckV3V2YwQmVCbEJZdTlrdEk1V3M0RVR1Rnh5NXpaSEtn?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWNXUWV0d2FrM3VMTzFEQnhQUS1CX0FLWk9weXpOY2xHc25BLXlBbGJnSzhjdlVQY1I0V3hoUm1GNk55aXJ5LXRLUWlmaG1vcUdSSFp0X1VET2huNjRkb1BpcW0wYVR1WGJ5ZEplZkZmSjdMVFNac0YyLWxOYWQ2cm1BN0U3QmFjU2kxUHM3Szg4RnMxT3JOT0pZOEctc204bEZhQS0yTk5JZTNoUVRxWWJDaw?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM2lBLUowbmxXOGEzZHlzUTkwUHVuRzc0MWZHclk0UXdMYV9nOHBIb2Zya01ZWkptaVk5VFlta1lNMG9BT2Q0aGZDWFdtZTZnQzFMODN3ZUI1dTBfSkRieUFZd1RoaUpfNlNEQWhxQWdMRVg0aUl1R2N4UHkxZ3dSVVNVclRBanVRWkJxYUhtRjMtYS15SXJLSmRzdnhlVFNhM3djODJRTF9RRHlOaVlDMjlIOVdaX01OTEczaXI3UEdWTldqdExQd0xONVdwYVU?oc=5"
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOXNsMDhQN2xyM2lSWm9pem9JQzctZHVkVHdmdXdNVlNULTQwWGJVWVJFMFZCS2F0M1JXTVhLcTFEb1JYcVc1ZzJGTy1FQWJMZzBXRE9xTHoxLXpKcWtNN2l0ZlNnY2cxWDZYcnZxVU9zMnp5TkZfajJ2SU8yYzVWSHRubWs4NTFieEZWZV9xdm0tR3QtZDlPcE9WRnZpUHFQWVFXZ0hEVi1zVjhMeENZMWtETE10aXAxc1dZ0gHAAUFVX3lxTE9EVVpsSktnb0pfeWZOSmZNLS1kaGhRcV93d3RkZ05ramNmRjhYWm12RWtwTnlLYlREalJzMjREVFdMdEVjSS0zNV9DOW5LS1Y0R0U2SnZiU3AtTkFJZWxSZ2hDWUpGalVLX2NzMW5iYzRfQUw2QXFscjVqUVBHbnNTeHRVd1NfOG1NNFpNMGVJcWRUbHdhLVM3SFFJRWY2WHlGUk0yUUM5TEFsZ1kwcEc3c1paZWpWTzRNN01oaFFadA?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOERybHBESTNTU2k2cGhMZ0pINXI2SFU0WEgxQWhnSDR3MEI0RnNGQXRvY2dJWVVKRDlmOG82WU9ha1gxamhueUtGU1RhSFdOWnA4M2d1Uk5RWVpJWmN4ZUl2aVE3UnpLYTdIZlcxTTdtaTFySjVGOFpDZC1qQjk0UDNKTm1hOXRiRHQxNU93bHA1Z2Nyb0ZScWtqYWJjZFkyNk9Nc21EZE9LVHNHamU0VnlhQV9MWHB2M3VyWldmR004Q0VsSnBZY1ZiSWlHY2VSd0ZLQjI2a9IB1wFBVV95cUxNOERybHBESTNTU2k2cGhMZ0pINXI2SFU0WEgxQWhnSDR3MEI0RnNGQXRvY2dJWVVKRDlmOG82WU9ha1gxamhueUtGU1RhSFdOWnA4M2d1Uk5RWVpJWmN4ZUl2aVE3UnpLYTdIZlcxTTdtaTFySjVGOFpDZC1qQjk0UDNKTm1hOXRiRHQxNU93bHA1Z2Nyb0ZScWtqYWJjZFkyNk9Nc21EZE9LVHNHamU0VnlhQV9MWHB2M3VyWldmR004Q0VsSnBZY1ZiSWlHY2VSd0ZLQjI2aw?oc=5"
       ]
     },
     {
-      "title": "UPI frauds touch ₹1,701 crore in first eight months of FY27: Govt data",
-      "score": 21.16,
+      "title": "ISRO tests Crew Module Uprighting System for Gaganyaan mission",
+      "score": 19.62,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOclVoeDFkUWhqQVlYcDZaX2k1dm9nR0EzWGhxWFNGWmpDbzJ6dVY0YnNwNGhmWEQwZkhWRm1VRFN3S2FFQkxwNmltSUt5OE1zSXNkQW1mZkF3Z1Q2V1FkZzlaWXFfLTBLR2dvX3FjbDV5NExzNENta0hBd05nTlMwVG5vcU8tNWxTSWFBY1ZEQ1N6ZkRiaEJscnZRWEdlRTVnNmQzOWZFX2I4VDR2YlByR3V1eXV6X2txNzJ0VWRERWpaTmZzNWotRm5xUFBzNHJ00gHWAUFVX3lxTE4tTDE0cWFFdUVrellTT3I1VlFJcmpFX0FDU1VnZXREY2VKUjhUcGluWW5jWUw0YVU0ZUFUQzhkQjByeHhQNkE0dG05SGVUdUtfNW9KR2I4MmxLODhGZDhMRDM2QXlIUlgzcDYyNjRZMjVUZ2xFT25kX08tRVVZT0xMZVBwTVgySWhBemFYMG5OZUlwR3B5SmU2a3kwaTBxbzQ1d1VfcWJXa010QkwyUUZJdDk2R2tPdEJHbzNuQVh4SzRVUll3aE9la1czNVFfZzY0RUMzYlE?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1NWdUpOOWNzYngtc1U4Wk14a0hObFNUUVVxaTVHUXdtTTdwYm9GclFTWGVLcmNKYXB1bjE4NzVnQVdNd3lwcXRZZmdlZ29aUHZEUTJIVGVKdWpTZDdQcV9adFA1azEtekpqMDdNNzNJcWMyREJpd0ItLWJ2eFc1Zg?oc=5",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT3o3TmkyVHNrNUdrZXhTSXhWdTk4a21hNi1RS0N4VlRIeTVvRUZSZGc5OG1GQmJaZTByUWw4NFNmZkxISGk3SXVCRW5HdVplNDlFWWp1cUxqM0t2ZjVfWUdrOXR6WGpRazVwVlFSbVA0NkoxSlh0N3ZLWjByLVlJZk8zRVdmeFkwUjNRam9QcnlVZkNubmpIU1QzM0lwdjFNY0hwakVNbkpTQnJGaWdLSmNuV0JUOFNJd245Ql93WFBQcGJ6NVhsQVQzT2otYk1TYzdJ0gHgAUFVX3lxTE1jU004S0EwNERPb3NEdjBodnZvYW5SeEVyUEUtcDFKUjZibjB4ay1KczJNaUw1WkdrNl9EOEthX2d4QW5RcGxuc1ZwRWZOa1ZrcUtlMG5YLTZhaFlJcHhaYmNaaWJvVnJnTTBkcDUzdW9CRG40bFliazlfcVVjRWIzOURZRmY5cEdWY01qcGw1Zm9RMUtvNEhiUDJTR2hxWmtBcTJ0T0N4VzlRd0tMUVhrOW5vOGVNT0g3UEVlVkw2LUlZNHJqaTJoalpKVDFUNm9Uc21OWGY2N21PUGx4Z0tr?oc=5"
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzFwRGVWd0c0YzlWR1A1UnFmUy1Ud0dsUVFlU1FkeE9ROTVudjRjWl9GbktCU1hPNU9GYW1FUW5XSm1ScVh1eldrODBkSUNpTHdfUUJRSlc4eFlXT0ljNTFqNGl0MGplQmZidXdtZllGZUwtckFhc01YdFluZjRDVXpuWFZuN2w2NzdMeWlkNTlsTFRMakhtTUZjNVJ4WDhWU0thVkZqaUNPSF9GNE1ibWdhSl90YzFZNVBkY0ZQaw?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM3NZMFdkN2ZLWXJFWUFaclBtZXl6VWQ4SG5UQXdYS1hOemJySE9JMExPWW9KUUFxazdIZEUxUlhGZktrTWJYWXJQMVRyVWFfbk82ekVVUVNxNzlDNkdIYW9NYnBGN1p3NW55SU1GNTVzajdWdXhZeFJPZzUxZjZQYUo1YWU5Q3ByX2RvSHdMZUV3TXBkQ2RRNTlkR1kyRTFSMm1WU3dpZ1JLYkJx0gGyAUFVX3lxTE5uWGRqazJSekltem10c0ZNU21BNWtRTF9ienlLY2FKWk9rYUw1VFQwX3dFR3FhS2pQUmFzNm1nd3JlbXN5RkJlU2Y4NkZiSUdROUdoUzVaQXF0YnZEcXBrNEpxZXhTcGNLN2JCRTRVMkZDZ3Atbjkxem5FZkFFeXJkbVhMaFhlNkExWXZpQVkwd3hfZUJCcWNwekpFMVNGMEdJUXNNYlY4VXZvM0U1dVBOVGc?oc=5"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+      "score": 19.72,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb3ItY0VFMlJCVTE3V1NILWszY2dscU13Z29VZUpsaktvZGpIUW16X3lJZi1ack9GQmRHNkZaTlNveVM0SHFvdHZaTGxzS2xrTFdGZnc3NlRobFV5S0hscGR4SXo1dDU2b3k0bGxKdnFKaXp2V2pjanlJaGt2NjBuNlBRS05RN0NuNnZGejM2SzdfNkhuWXJjRWtvRm16WlUweU1vaGxTN3NDdHhveXljYjdQdTZRWERLRDVnbjM0VmtGQlVIaUFzY3BiRnljMTVjZ19kak1COA?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeUlYejVqZG5YNk52NFgyV2p5SVpLbFU5T3pFckNIQ0RFMjNCbXdyS1NOZXMwem1iTFRKeTM5bkQ3VVUyUjNfb05vUFNNUTBRVnZpRnBBcGJ3RnVNSmRQX29WelJ5RmhQWDZRWlF6M1RfT0lyZzRISXBWUGF1UEZRR0pqVVNWcjNkTlJlckZzcDFQREdYcEg3ZXgydmVMLXVBYTBtdFowMVVZY0g0Y1hLdzFXaXJyRDTSAbwBQVVfeXFMUEJuVDJJeGF2RmYwZzZhN3pSeWoxMHhabnlFYmdJMW42XzM4YnIwWTdTUmRKbWJKZ25meElCUHh2ZTNvSHY3ZVB6WGV5ZldwZHNRV083SFFTdWRwZU41cUk2ZjM5ZWVORmEyVGVmcWFTejJnMTh4TXFIdXZhTW0xcmhVdkN0dFFQRzVrQkxlMkxfMDNZSWpSQ0g3bkJOSGZBdW9GbjdRSkJxY2tfdUZQUTg0QXVtamNZNWk5OWw?oc=5"
+      ]
+    },
+    {
+      "title": "Redmi Note 17 Aura Edition India Launch Announced: Curved Display, Vegan Leather Design Confirmed",
+      "score": 21.89,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMXZRXzh4UzZCbEdBa2xLS0tRbjc4bl8tcm5HbFdmSFRQMlJrYzZxbzVLNVREOWpXd0YwSTBxY2w0OS1VVWd1eFJQdUIzZkRULUUxaW1yWmFMVFJwSXE5cDRQSzllMG5HT0lPVjBuMWpBd18xaGhZOU54aEVNMjNXXzNTM3V6TDVhd2o4SUNZaUQzUkJ6TEd5Tkk0MnZ0YjU0ZTZRYzRhSFRUeVBkQlluT0VrTnFhNEZWSWJ3eDNTQ2c0dlJ5all4Tmx5aw?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3cyRUgtOURuTjNRYzl0WXBvODUzem1WR19WVkx2Um1yMXRpYzB3QXpwZkxvclhLRHBKclY0Ny1zc09qSktKU0g3NlhZcjAyS1RfeXVxRGFPUE52U1k2WEtTdTVUQTk0VlcwUHl4QXkzVVMyZWh1NThEUWdneHJONnpma0hCci1XVzRtYU9OMHhQdzNhM2luSDVoYVEyZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPXzdXYVlHdEo2OWp2RWV6eE5CSWxHYm5vNDFVdHVaX3c1S3dTZXhlVUNwdDBCeU1mS2pETmZvVnVQMUpYelJXTjlfbXFQSVhyNUpNZW0zMnBnV2VLTkV5Q0NyQ2lPOTZsSWVvLVVMcUZOaDNxSlppMm9xdXhTczZEeGctUjJ6T0NNM1E0Ni14TDN2MlZQalRMZnREVVVGLUFKWmdBMVQ5eTE0T21IQUI5eGhOVWpWVVJSMk5jWlZiSnZEUFA0VnlZa2VRazhULV81QXl6Nk55MU14TWZqVlVqRzd2VG1fVU3SAe4BQVVfeXFMTXZCcUFvM0Z3U3FrdDYyZ01NMEZoajU3Uk9FdnVkbEpiZjVxZDJjU3dobzhyNlcxdkFrR29EX2FTWWE4U0I2dDh1dWZuS0pRWjBzd2llUGdMcXRsUmJyd3NiSkRBNE13UWUxamNUMU04LTJ3ZVN4ZG9VcGUzN0xGbWZUMm1DUGhpajRJclZnV0xYWFV3UHdkX0RDLVJua0c2dXVBdEJ3VlpPaVkwVlBTakxKWlVTRFMwYVRtYVI1dzJ2MTRnTnV0Tm9OR2l1Wk40TkFfVlgtRTQxODk2OHlzS1IwVVBnZFBjX0Q1dS1odw?oc=5"
+      ]
+    },
+    {
+      "title": "Xiaomi 18 Pro Launching In India On January 7: Check Expected Price, Specs And Features",
+      "score": 19.65,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnZfYVM3dFNtTTV4cFMzejh4VzNqZ3lCZzhweTJ3dllWaWRJb0E3Y2t3SmFVa0llNjBONEpDbU8xdWtQM0Z4cS1TWFowZ0xySW5UZFpRX29BRlV4QWtpVVkybXU0cjI0bDhaS1RkM0NhdjdOTm1XYUtOb0hrM1RmYk5UcTlZZWJ6MC12REExOXYwdU1TNHJ3cFRya0xkN1ZTdXI1ckt2bllSVWQ0WlN4NFQxYzFQZVNTSlRaZHdB?oc=5",
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdTJRX0ZyRnJxR1IzdXdZWlR0cTZjM0J4SmtlaWpJY0lLeEltWkdTSDE5dlpNVWRCU2tTUkRfd3p5empPTUlrblJVYXQyLWFuSm5rWGIxUzdtRzBSUTk3aFpHWEdxRERNNUNmNzAtZXNJZWdMbGNodzFrYThCaWlCUEtGOWRXR1FNdXNaYTJrWm83blVrMU8tOXFOZ1pxXzhjWEcwZWUzQW1senRWalBXSzZaRU1MUjBGVndsZEliYV9ZSmhORmluZEVJSTBDVXBYSXpoOV9CdHBmYWZwellOUGo4VGVKM1Fvc1HSAe8BQVVfeXFMUDJWS0p0bzg0SGZkQk11dVNSUFB5TTJNcmdVdzlLNzA1d0lKZjVvczFGT0p0UWhRYzBwVFpQSDd5c2xsYzdCU01oZFhUYWNhek15ZFRMdUg3LXZIcUFVR2VyMXhKeU0zRDlNRWNkMXVXV0I4bVZza0NleFdTc0czZ0NFSjBBZ2F6dnQ2aUFpakpvQTJMSHlKbkxKbjdGTUp2b1ltZURVMzI4RnZMZHI0TG5oN294LVVJZmVxazVtTkd4UmlvbGc5dDZ6bk13Z0Z0QUpwVW1zdER5cGItS0Q5T0lUUi1La09FTHBsX1U1aHc?oc=5"
+      ]
+    },
+    {
+      "title": "Samsung Galaxy Watch6, Watch7, and Watch Ultra are receiving stable One UI 9 Watch update - GSMArena.com news",
+      "score": 21.15,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZS1FOEZOM1lRSXVVRHVlZldKMlN3bXdlNG0ybGROU25VVjdLYWdmMTVrRHR6TTlaLVd1YjZ2TTJLRW9TTVNheG1yWlpOeVNxVGM1SUIweVQ2aDZLZjN3OF9HTF8zN2RPRVpVTlMxMllrTW9FN1JZRllScGFtNEJzTExsdXZSR3luSVhtRy1FLVEwYzI4YjVjQUVwSC1WQWc5M2lwZ1llTGRGQThQc3fSAaoBQVVfeXFMUDV3TWc4a2tJM2ZHbXNJUWFKMFhtRmxaTGpodWdGR1hkdjhVTVJ1cFVCWGIzVndCMXRheE8zTzg0Y1VWWE5Cd0xKYlRIaUJnVkpiZHBNWFJwak9ib3pGLWNqV3luRzdCM0NEM0sxSlpsanlLeEc4Q1NNbGk4NlRDSkluNV9tWjFOaXFmbXR3R3JNX3ZWOUFUY0xKWFFIZ3lnNFdFSi1KUFhDV3c?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZS1FOEZOM1lRSXVVRHVlZldKMlN3bXdlNG0ybGROU25VVjdLYWdmMTVrRHR6TTlaLVd1YjZ2TTJLRW9TTVNheG1yWlpOeVNxVGM1SUIweVQ2aDZLZjN3OF9HTF8zN2RPRVpVTlMxMllrTW9FN1JZRllScGFtNEJzTExsdXZSR3luSVhtRy1FLVEwYzI4YjVjQUVwSC1WQWc5M2lwZ1llTGRGQThQc3fSAaoBQVVfeXFMUDV3TWc4a2tJM2ZHbXNJUWFKMFhtRmxaTGpodWdGR1hkdjhVTVJ1cFVCWGIzVndCMXRheE8zTzg0Y1VWWE5Cd0xKYlRIaUJnVkpiZHBNWFJwak9ib3pGLWNqV3luRzdCM0NEM0sxSlpsanlLeEc4Q1NNbGk4NlRDSkluNV9tWjFOaXFmbXR3R3JNX3ZWOUFUY0xKWFFIZ3lnNFdFSi1KUFhDV3c?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZS1FOEZOM1lRSXVVRHVlZldKMlN3bXdlNG0ybGROU25VVjdLYWdmMTVrRHR6TTlaLVd1YjZ2TTJLRW9TTVNheG1yWlpOeVNxVGM1SUIweVQ2aDZLZjN3OF9HTF8zN2RPRVpVTlMxMllrTW9FN1JZRllScGFtNEJzTExsdXZSR3luSVhtRy1FLVEwYzI4YjVjQUVwSC1WQWc5M2lwZ1llTGRGQThQc3fSAaoBQVVfeXFMUDV3TWc4a2tJM2ZHbXNJUWFKMFhtRmxaTGpodWdGR1hkdjhVTVJ1cFVCWGIzVndCMXRheE8zTzg0Y1VWWE5Cd0xKYlRIaUJnVkpiZHBNWFJwak9ib3pGLWNqV3luRzdCM0NEM0sxSlpsanlLeEc4Q1NNbGk4NlRDSkluNV9tWjFOaXFmbXR3R3JNX3ZWOUFUY0xKWFFIZ3lnNFdFSi1KUFhDV3c?oc=5"
+      ]
+    },
+    {
+      "title": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
+      "score": 19.69,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQWtPMVAtNkNWNEoxZWlpVU1ZZU5VZTU4VmVyenRZMHV0NXNEbzdVYW83aVB1WnM1a3hTT3p3NGs0V3lhYzMzWmVYRlQzV242ZzRrZTdXc09QYjF0TUVSNlh4aWozdTV2UFdFTTE1dUpXbVU1YlpZaXJmc1JMblFIdTVJUjJWZTFwMmRPZF9nUnBidkd6MlVZaElMSElRSHc?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQkREcFZPdHhlaGd0NC1fTHN2cTNhSWR5S29kc09lUjBBbFFtdnZFV2k5RXBFZXQ0YnpLWVRKaXNqODctTzdBLTBjQ282Tmt1dFVJM01qXzN0OENZclVHZ0NSa19XaFFuZ0VmOEdCRFRKcjZhUlNnbUlOaEhWdzlBdktxMjBieTVNNVZabWctX2NQUVRvN2x3ekFHMW9kNUFfendyRV82XzgxOVFKLXZkb2ZR0gG3AUFVX3lxTE84a3U4VGV4V0MxSGNCdUQxeVk2VFJ6STBoWks5aW9INlZocm0wbjlXWjBiRzZBQlhyOFIwRTB1SFFJZkNJYjRfSFhNVWJTRWVTRUVDcklMVFNFV20xRm9KMVdtcVZDbmt1M0UySW5tOVE5S08tNXpYMk5qV01jTFVWUXpKMGJYVEJJUEtFYUR4TlFWTjFfVHZ4VFhUdGY0SS1ITURvWVVZa00xRXlsemNYOWxKZnVfbw?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU1JrLVRHZVNYSDg0S09pWHBXMkQ3THh0TTN2NDQ1SVU1RkNsX3Y2YkcyVm94UmJCSjYwODFYZzIyVWJUZ1FJRlBiSEdlcmtpZ0lKQ19fX2xKLUdpU3l3ZHZVZkJqWXhtVXF4RDVGeE5PTWE5UXlnWGpLREhsQjEwaGM3ZlhDc0VtbDNpbGdCVy1RNlBtZU1oM3pURmw4TWdYTU16aVowczFaQXExSlhndzNRSm9OVFk?oc=5"
+      ]
+    },
+    {
+      "title": "UPI frauds hit Rs 1,701 crore in 8 months of FY27, surpassing previous four full years: Govt",
+      "score": 21.82,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUDhqYUJxWWg0RVV6SnN3Z3VPMjZwdmFyQ2JkbjRpYUg3elpybFUxdXFhTmZRejRzSzNlX04xQjlqYW1RQldVR3FrWWNKQWRWenJjQ0lkY2pZbVk1eVBGajVNRDlEWG9ldWl3eXFyY1M4aUQySGRQTlVQdHI2VFNkbDhUcFBKZUZLa3gzdmw1enplUXljbVN1RUJuRjhpcUxHbGRuczFhLUJKSkZSQ1E0NXJ2V0FzN2R0b2lfd0V4YVZSVWxfVWFFSWZOUUhSZEREZ0ZKMm5R0gHbAUFVX3lxTE93V3oyUloyMHhFakNPZzJOYVhpUGpETmNSSVByQjV4NVdRTU01MHI1M2FZX19mdmhmeFBKbEJFalVxYmI0MVZjRVVmY21MRzV1bE9JcjlIdVVraG4xcDJfTUFLbWpjNGlGZWFvQmtHQmdVTFBUNlNzcU9YY1JFNXhHVXVzZ2IwX2pBWk1ZazYwZ05QTEwyWjR4emNsVXZmbUV1NTd6aGdCSVdsMXhyQVY1Vy1vT056c0M3X3FwSmtsc2xVU1diWEk1b3F6eUh2RmpXQl8tYTJzNzdMVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaGZyRi1VUFBBZUhjT0NycE1jbHdqNUVzYU1iY0pUYno2MDJiTjRDMFlwb3BKZHZSTlRLck04QXd6YWs1cVVTRmEyaEJSckU3S3I3NF9ibm9zRkJXUlhTQ3hoUTdSbkN0ckNGdnVwZ0RJVkFzbXlhVmh2aDFUMWNpdFN1WHdjVGo0N3dETEp1cHVzazZyRFp6aG1BZkh2QWs?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFdoU29fVW1xaGZBVmNJU19QeERqdFlFU1JSajlaRG5pMGFXT2VrOGx3Mi05bFpKQW1DSEo5QkppLTZNMmI2M1hjUzBXSUVsc2ZtalJta18tT0t5N2k3WmNmcGFNTTNqV0pVV0dFV0NqMTEtbGRtZHRBZG5XX2NCLUMzV1Y5TjdmMkVuTmVGZW5QZm10S0l4T3loV2plZ0U?oc=5"
       ]
     }
   ]
