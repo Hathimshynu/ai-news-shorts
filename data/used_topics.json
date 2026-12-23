@@ -568,5 +568,10 @@
     "title": "Dangal TV and Google India collaborate to integrate AI mode in Google Search into popular shows",
     "category": "Trending Technology",
     "date": "2026-12-23"
+  },
+  {
+    "title": "AlibabaResearch/SparkDiffusion: Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
+    "category": "New AI Models",
+    "date": "2026-12-23"
   }
 ]

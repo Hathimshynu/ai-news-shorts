@@ -1,166 +1,138 @@
 {
-  "job_id": "2026-12-23-evening-1801",
-  "chosen": "Dangal TV and Google India collaborate to integrate AI mode in Google Search into popular shows",
-  "reason": "Google India’s partnership with Dangal TV to embed AI‑powered Search directly into popular TV shows gives Indian viewers a fresh, interactive way to experience AI in everyday media.",
+  "job_id": "2026-12-23-evening-2334",
+  "chosen": "AlibabaResearch/SparkDiffusion: Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
+  "reason": "Alibaba's open-source SparkDiffusion and SparkStreamer unlock real-time streaming video and stereo audio generation on consumer hardware like the RTX 5090.",
   "candidates": [
     {
-      "title": "Dangal TV and Google India collaborate to integrate AI mode in Google Search into popular shows",
-      "score": 19.57,
+      "title": "AlibabaResearch/SparkDiffusion: Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
+      "score": 15.09,
       "kinds": [
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEhCYllmNnlkY05BRDA4ZkpqTmQ0SjNRbzhzdUw2TjBDU3hGMzdRSzRJRzk0aXR5LUxzWlE1eFVZOGttdm5XSktERWpKZGswQk04ZWtZZDBTZ1ZwWGlvTXNna3B1MmxwOUlleFU4MmJpY0JFZFJBcWlrNWRod1pUeEdTWkd2d1g5Mi0wb0pqYUJnX1gtVDVaVEVfaUh4U3FxeEpJZXJtSDlOcHk2bjFhOU1ybHN5NzRXbTR0NVlrTndVdw?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEhCYllmNnlkY05BRDA4ZkpqTmQ0SjNRbzhzdUw2TjBDU3hGMzdRSzRJRzk0aXR5LUxzWlE1eFVZOGttdm5XSktERWpKZGswQk04ZWtZZDBTZ1ZwWGlvTXNna3B1MmxwOUlleFU4MmJpY0JFZFJBcWlrNWRod1pUeEdTWkd2d1g5Mi0wb0pqYUJnX1gtVDVaVEVfaUh4U3FxeEpJZXJtSDlOcHk2bjFhOU1ybHN5NzRXbTR0NVlrTndVdw?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWVoYUlUTlBoVVFoaXdoX2d6Q2w1Q013X2ViQm5yQThVRzBjLXRjMk9ZVmljaGZoVTRGdHAtUUVETzllQVAtV0RDWkRLeHZmR0pWV1JJTG9MVk54TGZhdEhHcDF5QWNObHRUR04zMVgybVV4LWZ5UVlDa3pHLXpMNVdyWVc2N3pKOV9ndGFsWVJGNFAwbktvZjR1QjY?oc=5"
+        "https://github.com/AlibabaResearch/SparkDiffusion"
       ]
     },
     {
-      "title": "86% of Indian firms are scaling AI but only 13% lead on maturity: PwC",
-      "score": 19.53,
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "score": 15.0,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ2hIdmdqM3F3bXE3cElSZy02cWZiSFJjOUtTLXJMaTlDazR3YVdENkpVa0VvUVdMSGNWYUtsbjdrWnZ1cnBUQzE3ZXZzYk1VWVlWWDNPXzdpVVdsRS1xSlphZjFkN3pudGpjcVk2Q1MxWXh2WlFpRURiNTZMWG5zd3FNenoxOW1Td3JpS3Z4aFlHbXhuSEM2VEY1SkMyaVFlZFlmdmFaTdIBpwFBVV95cUxOQ2hIdmdqM3F3bXE3cElSZy02cWZiSFJjOUtTLXJMaTlDazR3YVdENkpVa0VvUVdMSGNWYUtsbjdrWnZ1cnBUQzE3ZXZzYk1VWVlWWDNPXzdpVVdsRS1xSlphZjFkN3pudGpjcVk2Q1MxWXh2WlFpRURiNTZMWG5zd3FNenoxOW1Td3JpS3Z4aFlHbXhuSEM2VEY1SkMyaVFlZFlmdmFaTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbDlYMnNiWGhnWHFlS0VadzNpNS1PejdpMUd1ZjBzZlFoQmtkdjl2Q1Rvc2ZCUVNwNzNEY0MyU3JYWFNjMmU4bW9qQ3BuTjkzZDdlMkQ4dnR1bHc0RTNUS1U4T19adV9NdWNteFdNNjI3bV9HbUxzQmNaUDdZZGdMVUhJN2tEQ0lDa1UtX2FQSWx5SmtLLV8tbTlVSDlNWVRJVmI0V1ItOGRSSnNIU082Mm45NE95aDFTMkE3empWcU0xYlotYU5QdWN0d2JwZ1R6SS1LLTA5RmpiV1FLQTJWZkdKNA?oc=5"
+        "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
       ]
     },
     {
-      "title": "CATCH 2.0 Offers Up To ₹1 Crore Grant For Cancer AI Solutions",
-      "score": 19.27,
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "score": 17.38,
       "kinds": [
-        "news"
+        "community"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdGkzVGRDaEdoVHBtVXdiZThjMTRjMWpYUUlhT0gwaTNJUjRpemp6ZlRvY244c1JfV1lzaTJIR3pjUm1uWjNJMjVoeWJuam82dG1XV1VSTmZLV2VHYXA0Rm1EcVNxal9rakpLdHNjcWZJUzlrVjd3andnSDFwSnYwRWJvUHVHUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2V1Tk5TeWJrSGxtYkNDSnVieXlNOWhPS1Y1dmhFS0NObjg1WWZ3NXRjN3hnSE9KRXZtN05lMjFlMTRGMlF0M3pTc3VxT3VmcHVfbTlyQzRYOTVGMkw0T29lNXZlUmtINVJxejFoSHdWTEl0eklNVU5FU2xlMVJKMndieXk1WkxIVlUzU25EZlY0V0lmVTFwdEM1QWFrcmctaU5GZTd5cV91akVfZ0FYZXFqQQ?oc=5"
+        "https://github.com/erfanzar/inferrex"
       ]
     },
     {
-      "title": "France's Mistral AI launches scientific research unit to develop open AI tools for researchers",
-      "score": 20.41,
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "score": 15.0,
       "kinds": [
-        "backlog",
-        "launch",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZGNpNHhCMTlVU1FKUGw5cUlndWZRSlpvMUU3U09icWlmTEtDRmFOT1JaNFlaMHdkeHFzU1RxYVpTdlpPVVhSVVFTc0c3eHIxTUdzTVNuZGVCVDlMU1FKQlB0a0ZzRnQ1VzJySkI0Q1c4LUdCYVpod3pMVkVOeFpJb3JhcU5WSGJvYW5teFNzcjJOVEd4OFlEd0MwXzk5eVZQTG1ac2dRc2VXRFdxS0VBSmd4UE8tS0loYWs5SkdnN2N6X29xVDVnLXpPSml6b0RqUkpsME92bl8zbm1CenFpWlNPRzdFZXB3MER2c3V2cjB2cndxU2N2OE05a9IBgAJBVV95cUxQaFUtNEJSNVBuRkUwMHV2bVVZaFZqdDJDNzN0MVA3NGZ6NUpaT2VwVFdSaXNYaGUxYnhNUXFBdDk5dzNmN0FSYVZNMl83Ykc1bmF1ZGxhX01TaGNpVDJSQUNrV3lxRkhLSEg0V25BY3VOamRGbDhmQm43bDYzeXlYZTE1RXE3aXl6aThwN1Z5ZlU2NXN3bVQycm84cGN5Z2VGejVRVTlkZGhmcGROdnNWRDJ6QlVqVjRrcG1JXzcyLVlIWVZBTVFDMnV6R0M3UTVtS09OZmZtbDczU3h3OE5BYUdQaGRlZzlwNW1FYXJ4VEpITXlnbXRhNVBOS0ZKRW5x?oc=5",
-        "https://www.producthunt.com/products/mistral-7b",
-        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZGNpNHhCMTlVU1FKUGw5cUlndWZRSlpvMUU3U09icWlmTEtDRmFOT1JaNFlaMHdkeHFzU1RxYVpTdlpPVVhSVVFTc0c3eHIxTUdzTVNuZGVCVDlMU1FKQlB0a0ZzRnQ1VzJySkI0Q1c4LUdCYVpod3pMVkVOeFpJb3JhcU5WSGJvYW5teFNzcjJOVEd4OFlEd0MwXzk5eVZQTG1ac2dRc2VXRFdxS0VBSmd4UE8tS0loYWs5SkdnN2N6X29xVDVnLXpPSml6b0RqUkpsME92bl8zbm1CenFpWlNPRzdFZXB3MER2c3V2cjB2cndxU2N2OE05a9IBgAJBVV95cUxQaFUtNEJSNVBuRkUwMHV2bVVZaFZqdDJDNzN0MVA3NGZ6NUpaT2VwVFdSaXNYaGUxYnhNUXFBdDk5dzNmN0FSYVZNMl83Ykc1bmF1ZGxhX01TaGNpVDJSQUNrV3lxRkhLSEg0V25BY3VOamRGbDhmQm43bDYzeXlYZTE1RXE3aXl6aThwN1Z5ZlU2NXN3bVQycm84cGN5Z2VGejVRVTlkZGhmcGROdnNWRDJ6QlVqVjRrcG1JXzcyLVlIWVZBTVFDMnV6R0M3UTVtS09OZmZtbDczU3h3OE5BYUdQaGRlZzlwNW1FYXJ4VEpITXlnbXRhNVBOS0ZKRW5x?oc=5"
+        "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
       ]
     },
     {
-      "title": "UPI overtakes cash on delivery in India's D2C market: GoKwik report",
-      "score": 20.37,
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "score": 15.77,
       "kinds": [
-        "backlog",
-        "news"
+        "community"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQam1nWnpNNS0tc0ExekJ2UmNqYUpJX3U5UEgyNzh5V0JDdHV5WmdjMnE1eWFTVTBIQmlxWE9zSU1jX3BDazE5dmNEQURaanZzcHlUYlZYUzhOOVVqYXpQbndjZWRVVFMydFFmdzVPUE0wR0xodURobENVZnI1QnV1bjU1b0x2QjRPS0J6RmVMd0NKNTQxNG9DTXBWQTNoUmVrSWRXcDkwSjB3cG9EckEyUEk0UU9JR3JET0tHRmFQampUOUl6T3pCZnVYb1NEQnBROHBsT3FDS1hHbkNFclpN0gHkAUFVX3lxTE90aE5kcGRUQXk3dzFtd2IyUzg4TlFKRkZsd0hsSnUyaTdWdWdxRm1VLXR1OWYyN01MMWtHQTBrdEpjUkZGcHFLellaeVUzOUNJOVpDMTBXUV9qYi1ZZ00zTGV6Sm1ST3RmeHhYUTl3bzV4MkM0eW9JT1FiNWI4LTFNU1dnc1VSVW1WcUYwUFhiVmhITWloSnFOS0RPTkQtanRHT1d4ZnlpdE9zbnl3czBwUWtZOFZCYlRRdFR6cERwdFJtVW1SczF3WVpVcElCVTh0UmV1eUlWQVB6X2lCY0ZldFdSdw?oc=5",
-        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTGFwa0RiRzdWeVVjWE5Yc1lYOV9NRXVjaW5vTXlub2l2UU1hNXAtTzU3VVZmTHBncE44NzM4MkpqcTNrbm9FTVNiUGZia25Hd21FN3FtS0o1VG1tck5CenBkZ2VFLWE5NEVDVFFxeXNpZkJ1eHdTWHA0a2piWlJRelJnMjVmTV9OcDFvNEh1UUstOEV4bHZUNXFBUzJoTlZENmJkUF9lT1EyUG9SR1JTZVhOa196Wk55d3FWOUtQMjJZRU42LTl1MkpiYW9zWUl5REpEb0JQRXhrVDM5U1hxaUhYLVpFN29NVUtEcXdB?oc=5",
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQam1nWnpNNS0tc0ExekJ2UmNqYUpJX3U5UEgyNzh5V0JDdHV5WmdjMnE1eWFTVTBIQmlxWE9zSU1jX3BDazE5dmNEQURaanZzcHlUYlZYUzhOOVVqYXpQbndjZWRVVFMydFFmdzVPUE0wR0xodURobENVZnI1QnV1bjU1b0x2QjRPS0J6RmVMd0NKNTQxNG9DTXBWQTNoUmVrSWRXcDkwSjB3cG9EckEyUEk0UU9JR3JET0tHRmFQampUOUl6T3pCZnVYb1NEQnBROHBsT3FDS1hHbkNFclpN0gHkAUFVX3lxTE90aE5kcGRUQXk3dzFtd2IyUzg4TlFKRkZsd0hsSnUyaTdWdWdxRm1VLXR1OWYyN01MMWtHQTBrdEpjUkZGcHFLellaeVUzOUNJOVpDMTBXUV9qYi1ZZ00zTGV6Sm1ST3RmeHhYUTl3bzV4MkM0eW9JT1FiNWI4LTFNU1dnc1VSVW1WcUYwUFhiVmhITWloSnFOS0RPTkQtanRHT1d4ZnlpdE9zbnl3czBwUWtZOFZCYlRRdFR6cERwdFJtVW1SczF3WVpVcElCVTh0UmV1eUlWQVB6X2lCY0ZldFdSdw?oc=5"
+        "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
       ]
     },
     {
-      "title": "How did Indians pay in 2026? Report shows UPI's growing share and debit cards' decline",
-      "score": 19.49,
+      "title": "Animating worlds",
+      "score": 16.47,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd3FHTm1BTTYxdHY0aUVLTzVTQlF1cWVnNjI2UGR2VzFPTkZfUXcxNEpzbU5vQnEtOGREY1Q4ZW9mWS1wMEV0elBRWlNmWThtM2pzQWsxN3VVOEgzLTVmaU9tZ3Yta3I0VF9xNGJUbFVyeWxDendwRkVKdURqSXVucE84ZmtNOUZZVmFBMThFTFdySWNNZGRCRF92RmhTa2Fmc0ktYXI0aS1mMlFaLThvNklZUWVMRUZhWVJaUjVDMlRXVjVJTlow?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMHF5bGxZLWtxYnFnTHhqaUJHTlFjenUtdWZzbURBeWgzcmxPX2hEX0pVbDRjSHFrX1JyX00wdlU5YjYyV0Ytb1h6dTF5dmowNzZqdUpnbjVkNlpGVmtPb1FOeUFmdzlHVW1pQ1VaMGNpVkRXUjJWcWtCNGZJNEVtQ0dNYVJTREx2R0tneGdzVkxMcjJpVmR2WW8yVGUweEZUdGozbzFsZmZJTkQ5UWY4aG0yUjZyZw?oc=5"
+        "https://openai.com/index/animating-worlds"
       ]
     },
     {
-      "title": "Redmi Note 17 Aura Edition Arrives In India On January 5, 2026 With The Watch 6 Lite",
-      "score": 31.39,
+      "title": "Bringing real-time security oversight to AI agents",
+      "score": 15.0,
       "kinds": [
-        "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ2FISnhCeEIybnBNRmZpVGplNFBvRk80ZFJrbjk2akRGcFpuc1BXUVVQckpxNWFaOEltajY3UUZwbVdqVUpOWE51N2JEMGlEOVJLcDFJX1l6OUpiVjVwaVp4VnY1MHBYVGJVUW43NFQtM2ZzXzdGb0RsajVwb2liV2U5Q0dUaTRRV0owRzRHemJFMFMyWlN5R3BJMVYwaXNnWDFud0x5OGpVOGJ4TUd1ZXo1Snd0alU?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSVB2SHVvQUZXdkRwaHRtYnp1bEZKb2g1N3k3YUxCMjVTMDZJejV6Y1I1Qzl2OEFtQ3ZPRVdya0p5aXJEeEdhaVphdGpsd0wtcnZHRTE1Q1FIRWhrVkxOazBEb2JFVlhPWlRqQ2Jjc3RLakQ5TnEwanU4M2ZWREdzcEhhNXhZSEZhcWZock5kTTRrSlVMYlpDOXkxMA?oc=5",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGxFZEhHUmJYenZVNVc2VjVJRzY2WDBQZ2N2ODhZQ01NOGxOSVROa1lwcXY3eXBFMmZpODQxOEVrYlVBajBkNVhLbjNnbmFyYjY2NWp1OUljQndfTjloZ3BSMGd4V2t4akZLM3AtaFhkczNReG9pQU53c2x2YU1EcWlqSjE1d0VueTlyTThwSjlLSkxmY1B6d0dDOU8xRUY1UWJwWXhRbVhzWkUwX3fSAbMBQVVfeXFMUHJ2MUFQckZXVW1ncTJCRDZTVlRVbXYwcDRPc203WnBlWkVWQmhZRlBycTA2N2hYeF9ET1VndEZBMG83STJFSktMYUVMblZnUFI3WWhnWHBXU3dYZ3V3ZExHSzVpMWNNSjk4MXpMMUlXZXJmZGktT0o1ZnF1QndMa1IzeVRLZEd3Z0d3UDcyejI2SVNpZE1veVlOdDNjcTBwcnZnQmY1Q19jX1dTUmhPd0E1SGM?oc=5"
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
       ]
     },
     {
-      "title": "Hocco Raises Rs 460 Cr From Sofina To Expand India Operations",
-      "score": 25.91,
+      "title": "The next generation of game development",
+      "score": 15.0,
       "kinds": [
-        "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVWVPZTM5ZFotS3I1cFE1TnVINW1NcHlZTnplcUFwSzhaN1Uwd3hpWFoyN0N3N1ZCWXYxaDd0a2thdTV3c0owSkg1YlAydnV1Vm1vSTlHQW54b0JkSllqWVJCMXZ2Ul9tcWE0YkR3RG9pM0hYZlJMSGJLUWFtaDgwSy1oZmEzdy1waHZCcVBUa05hRlh3enp6NkJkSHQ1NENBbWVQRg?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMkZrVDZ2WTBqUWowQnI4dUtJTXF1cEFyb184b1ZkRWNvQ3ZDRjFzVlkyT21TZnpPRlFNenFPczIzX3BHYVJaczBSTXhwelppSlNqeG9TZ05Ld1Z1bS0wbmFpc1lIUXppbGJkSEFOZGpNZl96a2otT3NKd05pLXozLWVoakRCaC1oR1R4V0hXX2kxTy0zcHVpTkRvN0VtZW5KMzd5T3A4dlY?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFOWjlKMjYwZWd4OUFGQ3FWblhiNHgtbVd6WGRlTlN6c1FuTmdaTkJGSWRsdGo1a3FLbHVRSlg5QzJoVDJOQlZLUlJHRjJpd0NlamIyTnI2Zlp1QnJiZ2xnajFXQk9ndHROX2NHV3dIbXB4ZUM5QmFwOUhVTFg2NTZTZjMxQTg1U1FObUlaaG9ZUzVTSi1udjNZaEQyM0tpa1kyRVJRTG5zVDJGUG1vWWowV2JpaTFGSU5pa1RQTVh0Z3B6MXc?oc=5"
+        "https://openai.com/index/next-generation-game-development"
       ]
     },
     {
-      "title": "Nothing could launch a new smartphone under Rs 25,000 in India soon: here’s what we know",
-      "score": 25.11,
+      "title": "An update on OpenAI’s approach to safety cases",
+      "score": 15.0,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOExxazhjWVJPYnQ4bjNDRkJZN2l1UGVwZkh1SEo2UmZHcVk5OC1IXzlBWERQYVljQUt3UHBGeWFkWkxJaW9INTZxbW9hSVRsQWxKMVNHZG1LNFlQd0swYnJaTzdmVlpRQkVLenhQbXdzSEdfYm5EdUFLZ2NlX3R0MjhTNkFPUdIBiwFBVV95cUxQd25iSTVxOUVsV2ZqdFJOOUtMZGVfOGlzVk5udVJhZEc5c09TUkFqUFVWU214elAwQWd6WHZ3cHdSbnpuQXBOeTR1TGozajQxbF9YUWdRNnBycnA3SG9SN3ZMQTlHcHNLYkRqTG90M016RjNUS25lakVrUE5FX09tYm04Q2puMEY1SlEw?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aY0tFZzk5c1d0endxZjVYbWVGUVQtTC0xQ0dRdDQ5dGdqcU5PN0UycnE0ejdvc2ZZdExMZ1k3T1RkejZFTk0tSmNLZzBQUUlCY3ktUGZrTlRjTHJVLTZ5dDhjNE8zQkxiSEllbkVpTVFjRXI0ekt3UUhfRlI4NEE?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlFJNXdfOXFOOEktOUMyV1BFTlBDZDFRSVV0ejFjQkdvZWJsbmVqZnhnTDRoSnBzZnYtY3NORWRva21NemxiRS04ZDlkbGRxckpDR0tOMlZuNHZvSjBQR25xLXN2VWI2SFhUS3hUVjhxQkVaMzFxUnVIQmVETkppYldDSDFHZVYxdEtGc0pDWTVHdjFxZU4yaFFaNWo?oc=5"
+        "https://openai.com/index/openai-safety-cases-update"
       ]
     },
     {
-      "title": "Over 2.65 lakh startups recognised under Startup India initiative: Government",
-      "score": 23.42,
+      "title": "Opening an OpenAI Office in Canada",
+      "score": 15.0,
       "kinds": [
-        "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGJCQWxhTFQyM0ZzU19tX2hvUVFmX1RwVjZwWmtmY0otQzJtRFBjT19iZDNSaVZlV3pCWWpkbmg5S2NqWEg1N0doUVhXSXBnVE1ZSDZJdG1uRmpRYmN5b2JwZVVSUVdHdlFvSG1MLVJ1bHJVWWx4OWljVjMwbnVsRllfVjZ5TVpYN0JZS09LaFp5OUJ5RmxQNEdMYkU5eThSeF9Ueg?oc=5",
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0ZxeFF3czBZd01CMEVIdVFGX0hqQlBZbEJKcnFoLWgtLVRuSV82aTQ3MkN2Yzh2MnN1YkVJbWowZHRlLWZndDZvSXNwWkFfZ1pLNFRvczhESlQ1QWpRN0NhSEZINDUwRUJrdS1nVkh2LWhMbFZ1Z1lwU3JLTnpDOFlEZnIxNVBDY2tjOWJHdDl1cHBjMVVGdVZfcjhCNk9CRF9TUVhyb0VrQXNXRnlnbERHOFRsdWp0QW5XdVFueHRLMUwtVzNxckFnZ0lLSUhFVndIVFFFT3g1VFVj0gHjAUFVX3lxTE5IcjNzT3dDMnppaGM5cUdzUVpBVFoxdlJnR1pydWdwcWxTUFNqNG8zMmNzZUtVa3c2TlctOTVIeTQwc3JET2NzUkF3OVBRbXdJY2ZhZThad2dqR3lfTTdKQTFFT2VPM3dpSlVVX3BmN0JNWUNFd3dCVV9NNHdha2dFVy1fZzZmOUdwVGNMVzNrc2I1dGNqSU5OWFB0VnVrMjAyWHRIdmw3anhFM2kxUTBydWJaX3VsZnl1WUc0aWRDRHR1azFmYVMwb1FNR0tHbjhlNlA2X1hfTm5obUZkNWctRlhj?oc=5",
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxONVB3aEtrU0RTcVduYUdKbTVYWVRyTUl0b2lUa3ZTeUN0VmZYeGFRTmZjemJzUkstNi05NmRMWl9FaXluN19tVFhrZTF4Z3VXbW1TbDZDV0c5dHpIXzhsdVdpRGdrak1SNUFETWQ1SncwQUc2YkNvMkZPUlBYZzBMWVNDNDItcjZCdTZ5alhFQkpxa29XWEpaR3VUYnVrb191bmJ3UGVaNkhkMzdpeHI1VXd6cUNaTnFsTnh3WlZDZw?oc=5"
+        "https://openai.com/index/opening-an-openai-office-in-canada"
       ]
     },
     {
-      "title": "Banking stocks on edge as Punjab & Sind Bank detects cybersecurity incident attempt; 4th Indian bank this month",
-      "score": 20.28,
+      "title": "Secret scanning adds a detector for Confluent",
+      "score": 15.0,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMigAJBVV95cUxORnl2cFBpdXRILXdpQzBzU2Z2VVdSWUMzcXI0Y1BzWVdjMnBUakREb0pNTUxaSEpHUDRTZk9jamxTYlZlMVE0djZkVkFaRE12Vl9JX2lXNTRVNTdLckZjd0dCSnhYNHliT1lvbzRrdk9FRzlTOVR1NmJERklqZXdaX3Z4bzJoSlBDWnFBUlczLXl3bnFOaGdVRkJraTdWNnJuajB0Z3NudVZRNHRrMEZyaUt4QU94T1YxcVU1dEprMEJ6Y0NHS09zdXBzUmp2dUdlcnNJS3V0NHpNQ001T2FNU3ZKQ20xMzNXNGdqYWJBUHpfUy1xWmVoOFpCNjNQYnN0?oc=5",
-        "https://news.google.com/rss/articles/CBMigwJBVV95cUxOb205bnFGYkdaMzBXY21jSDZCemRzWHg0OEFibkEtNzB3SXpCOXUtb0Z0STBNaXk1NzNOMUJWTXpuVUJKczJKVE1NYlpTbC1lVXN6MWZlZ3l5RkIwdnBES25Vc0Rka3JQZzVEdTRLM3RtMTVaMHNFaENWcFI3UmNRTVoxX3dmdDB0UEFteG9PS3BkQmg1N2M4WWdEN3lvWnZoSms5c25rRC02NE5jWm5HZ0FXZGliNXNQd1RCN2RmRTh3b28wRlhmSGRMZ2NWVDNtSHRzME5sbFkwVmhmRk5IUG8xLU9VbU9FS0stZjRwNXo5X2hXNGJJdDlWQmZNRDFJblA0?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWU4yVUNlNWFJQzF4cW00TFNUeTc3QnJCcjBPbVk3ekdGamdDX2R0VldUbnpvMmd1LTF4ZHB5NkNOYnMySEJ0Z1c0ME9rbW1CMHdnMmJCd1JzZk5GTGZ3ZnMzXzdXSWlCZFBaUWotZnBHaUtKQ05DdTBKdkhvQWhQRnQyakctZkx0OTF1bVNn?oc=5"
+        "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
       ]
     },
     {
-      "title": "Apple Fixes iPhone Security Flaw Exploited in Targeted Cyberattacks",
-      "score": 19.47,
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "score": 17.5,
       "kinds": [
-        "backlog",
-        "news"
+        "community"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEQtODItY3F4a1N5VVlscHhOMjdVMHNMdHlzb1hRZHVWZURqY1J6YTN3NkRWNkgzNUNjcjZ5Q2RTLTI2cGQ5OThCSHFldkYwVmplZncxWFhzelNaQko0NHRCRF9neVpHcFYxRWdMZVI0a0hUT0lRem81X2VIU3BONVpfTkgxQUFwTWZFZXhPOFl0Q285UVdESmpVektiMzBRZGdpOHR4RXE?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0o2Qk0yU0c2M3ZFbFhwenhnWkVRekNCZDN3WXE2eHI1SkVzazlDbzA1NnhFQ0RfWFZMU3MyN0pnck5pV1VfY0hleUpPekNlNzdTZzB5SEFBTkl3Zm5BN0x5UHVzYzNFUGpUN2ZrUHh1Zy0yV0I1anFHX3dDdmtBVFlicEZjdUZIaVZtVlVmZFZwVjdSbHhkdDZNR3NWeFhLQm5mRE1pczVTalAyOE0zTU9BeTBmdU5W?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEQtODItY3F4a1N5VVlscHhOMjdVMHNMdHlzb1hRZHVWZURqY1J6YTN3NkRWNkgzNUNjcjZ5Q2RTLTI2cGQ5OThCSHFldkYwVmplZncxWFhzelNaQko0NHRCRF9neVpHcFYxRWdMZVI0a0hUT0lRem81X2VIU3BONVpfTkgxQUFwTWZFZXhPOFl0Q285UVdESmpVektiMzBRZGdpOHR4RXE?oc=5"
+        "https://news.ycombinator.com/item?id=51019938"
       ]
     }
   ]
