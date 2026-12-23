@@ -1,138 +1,155 @@
 {
-  "job_id": "2026-12-23-evening-2334",
-  "chosen": "AlibabaResearch/SparkDiffusion: Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
-  "reason": "Alibaba's open-source SparkDiffusion and SparkStreamer unlock real-time streaming video and stereo audio generation on consumer hardware like the RTX 5090.",
+  "job_id": "2026-12-24-morning-0046",
+  "chosen": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "reason": "Inferrax showcases a 95 billion‑parameter LLM that runs in just 23 GB, giving Indian developers a concrete example of how massive models can be deployed on modest hardware.",
   "candidates": [
     {
-      "title": "AlibabaResearch/SparkDiffusion: Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio on RTX 5090.",
-      "score": 15.09,
-      "kinds": [
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/AlibabaResearch/SparkDiffusion"
-      ]
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "score": 15.0,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-      ]
-    },
-    {
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "score": 17.38,
+      "score": 19.25,
       "kinds": [
+        "backlog",
         "community"
       ],
       "primary": true,
       "links": [
+        "https://github.com/erfanzar/inferrex",
         "https://github.com/erfanzar/inferrex"
       ]
     },
     {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "score": 15.0,
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "score": 20.83,
       "kinds": [
         "official"
       ],
       "primary": true,
       "links": [
-        "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-      ]
-    },
-    {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "score": 15.77,
-      "kinds": [
-        "community"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
-      ]
-    },
-    {
-      "title": "Animating worlds",
-      "score": 16.47,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/index/animating-worlds"
-      ]
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "score": 15.0,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-      ]
-    },
-    {
-      "title": "The next generation of game development",
-      "score": 15.0,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/index/next-generation-game-development"
-      ]
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "score": 15.0,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/index/openai-safety-cases-update"
-      ]
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "score": 15.0,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
-        "https://openai.com/index/opening-an-openai-office-in-canada"
-      ]
-    },
-    {
-      "title": "Secret scanning adds a detector for Confluent",
-      "score": 15.0,
-      "kinds": [
-        "official"
-      ],
-      "primary": true,
-      "links": [
+        "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
         "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
       ]
     },
     {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "score": 17.5,
+      "title": "Tata to build cybersecurity platform as AI threats increase",
+      "score": 19.33,
       "kinds": [
-        "community"
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://news.ycombinator.com/item?id=51019938"
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNS13X08ybzVvUktfN2U5d0xBUEo0RjAxU0RXTVBWcDl3WWJ4OGcxNlRMQ3o4VmhUcnlybEdtcVBMSEE2WmdMR1NZME9pOHc0X21OMHc2RzNraHhWTHpXYUozMWdTUkV3VUFTNUFneUtEV2tKc0c1OHNJeW1iendfLThxTTg4ZWk3ejhCc295MmM4M0c3TjFDRDV1Sno1YnpGOU95aTJVV0hNd9IBrwFBVV95cUxPS0YyUXdrdzRSX2pEVmY5LWF4V0FrSmtQTXk5WEZqVzRDY2d6S1VOM1B1OWo0MUV6SUdrcU9RV3dvSmlacC1oOVpjQksxdzJ6cTBkeWc0dmF6ekRkdXNVVTREMElWUG9YN2tzWExiTWtTMUV6SFRncGlkbUZjRnY5Mi1kV21CVXNreWp0WXpveXBUMlVZZEk3ai1qNDcwcExkeVFPOVFvazBpODFsY2g0?oc=5",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQmExR0VJRGFsY2VNZ3ZwcXVYdmlSWi1LaHRkcS1UaTFINHVVUjdELW5YeXBoUnVPaUJSdlc1Vy05dmlaM01zb1ZYSU04R1NsTzB4a3dUMGhub0xTblF4WHl3VWZJZXVJUGFOSV9qRXI1dFlyN2F0SmRZdnROVWx4TExnQmtTWnE5Mk0tUlpxV3h6WlZMTV9UdDdoZnkwS091R2NFaFM5WE40Y2ZvWHg3Tlp1NVN0cjU0NWJJSHRYUjlpcW1US21OSjVYalVXaXlLQ3RlX1lB0gHbAUFVX3lxTFBRZG5qaWtEWDgtZnNjSW9JemZMQ191TzBDVllpN1BzcVF6VzV2dWg2eW9KT3g3RllpeDh2WWJTYzB5WEFLd3BKUUhqMnBWUEI2bDNYeFlxMTFES2szWjJWUlVreXZZTzJWdENHaHZRTXQtQlQtXzJsekdxbXhndnQ1NVNSV1owbWV0NTZKcmdvamlsTXhoTUROMjc0cGVYMkVxQl91Ul93VUMxdnZVYWZyYU5Zb1BkTDZFWHg4b2lQY3FIdDBsT3JNYlZWT3RhZ3Znb19pQVFXWlVDVQ?oc=5"
+      ]
+    },
+    {
+      "title": "Animating worlds",
+      "score": 18.18,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://openai.com/index/animating-worlds",
+        "https://openai.com/index/animating-worlds"
+      ]
+    },
+    {
+      "title": "Hocco Raises Rs 460 Cr From Sofina to Expand Manufacturing and Cold Chain Network",
+      "score": 22.23,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMkZrVDZ2WTBqUWowQnI4dUtJTXF1cEFyb184b1ZkRWNvQ3ZDRjFzVlkyT21TZnpPRlFNenFPczIzX3BHYVJaczBSTXhwelppSlNqeG9TZ05Ld1Z1bS0wbmFpc1lIUXppbGJkSEFOZGpNZl96a2otT3NKd05pLXozLWVoakRCaC1oR1R4V0hXX2kxTy0zcHVpTkRvN0VtZW5KMzd5T3A4dlY?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVWVPZTM5ZFotS3I1cFE1TnVINW1NcHlZTnplcUFwSzhaN1Uwd3hpWFoyN0N3N1ZCWXYxaDd0a2thdTV3c0owSkg1YlAydnV1Vm1vSTlHQW54b0JkSllqWVJCMXZ2Ul9tcWE0YkR3RG9pM0hYZlJMSGJLUWFtaDgwSy1oZmEzdy1waHZCcVBUa05hRlh3enp6NkJkSHQ1NENBbWVQRg?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFOWjlKMjYwZWd4OUFGQ3FWblhiNHgtbVd6WGRlTlN6c1FuTmdaTkJGSWRsdGo1a3FLbHVRSlg5QzJoVDJOQlZLUlJHRjJpd0NlamIyTnI2Zlp1QnJiZ2xnajFXQk9ndHROX2NHV3dIbXB4ZUM5QmFwOUhVTFg2NTZTZjMxQTg1U1FObUlaaG9ZUzVTSi1udjNZaEQyM0tpa1kyRVJRTG5zVDJGUG1vWWowV2JpaTFGSU5pa1RQTVh0Z3B6MXc?oc=5"
+      ]
+    },
+    {
+      "title": "Nothing could launch a new smartphone under Rs 25,000 in India soon: here’s what we know",
+      "score": 21.43,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOExxazhjWVJPYnQ4bjNDRkJZN2l1UGVwZkh1SEo2UmZHcVk5OC1IXzlBWERQYVljQUt3UHBGeWFkWkxJaW9INTZxbW9hSVRsQWxKMVNHZG1LNFlQd0swYnJaTzdmVlpRQkVLenhQbXdzSEdfYm5EdUFLZ2NlX3R0MjhTNkFPUdIBiwFBVV95cUxQd25iSTVxOUVsV2ZqdFJOOUtMZGVfOGlzVk5udVJhZEc5c09TUkFqUFVWU214elAwQWd6WHZ3cHdSbnpuQXBOeTR1TGozajQxbF9YUWdRNnBycnA3SG9SN3ZMQTlHcHNLYkRqTG90M016RjNUS25lakVrUE5FX09tYm04Q2puMEY1SlEw?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aY0tFZzk5c1d0endxZjVYbWVGUVQtTC0xQ0dRdDQ5dGdqcU5PN0UycnE0ejdvc2ZZdExMZ1k3T1RkejZFTk0tSmNLZzBQUUlCY3ktUGZrTlRjTHJVLTZ5dDhjNE8zQkxiSEllbkVpTVFjRXI0ekt3UUhfRlI4NEE?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSUFmbmtVRk84ajlLdkp2WWdkS1JMVnhDRld3LWQwYldRODEzZWt3VlluWnkyNk1EdVNZRHNibnM1ZEN4aFlzbkxfZWczeHpERXg0UENob0p0Y2J6ZElsakJERllmNTUtQXZZYjluVUprbTJneFh0c1VIM1FnSm93cXNsb0VhUHFfQnFPNFhmcUFNcXllOTBvTkdIYzQzNkVpUXg2VTBPS01VNFk1ZV9kbFp6TGQ3UVljMnRwWjRqWmNJeEtWZzBuaTdndDB4emhNQkx2QXh6UQ?oc=5"
+      ]
+    },
+    {
+      "title": "REDMI Note 17 5G Aura Edition and REDMI Watch 6 Lite India launch set for January 5",
+      "score": 21.16,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSVB2SHVvQUZXdkRwaHRtYnp1bEZKb2g1N3k3YUxCMjVTMDZJejV6Y1I1Qzl2OEFtQ3ZPRVdya0p5aXJEeEdhaVphdGpsd0wtcnZHRTE1Q1FIRWhrVkxOazBEb2JFVlhPWlRqQ2Jjc3RLakQ5TnEwanU4M2ZWREdzcEhhNXhZSEZhcWZock5kTTRrSlVMYlpDOXkxMA?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ2FISnhCeEIybnBNRmZpVGplNFBvRk80ZFJrbjk2akRGcFpuc1BXUVVQckpxNWFaOEltajY3UUZwbVdqVUpOWE51N2JEMGlEOVJLcDFJX1l6OUpiVjVwaVp4VnY1MHBYVGJVUW43NFQtM2ZzXzdGb0RsajVwb2liV2U5Q0dUaTRRV0owRzRHemJFMFMyWlN5R3BJMVYwaXNnWDFud0x5OGpVOGJ4TUd1ZXo1Snd0alU?oc=5",
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxORklzOVJVSko3eW9MNk5ZaVpTSVk5bzF0UzhrUl8xcTYtemdNaHd0Y3FGYS12R1RnSFhyNnBNUHVIYUs5R2k1czRmcEtLeURKbkdrbVFxdUpGaUJ5X01PME9jQzJLSm84anNFdFJNcWRZeGFnME9sVkk1Yngxd2hXdnZaRHBQRmdGcmRoSDRGd183Nk5nZ2djeG1NLWRvY3V3bXJaMkFUS3NIVmRYOWJnNUs3cnFVSWFzOHZ4T01RNE1tX1EyU3diYjdQNzh4RjJrV3JpSjRUUnVfX3hiTE9BSGlvUnFMTzY3OGFTaGhaNFAyaU9PdmFLcVUyR204ZDlS?oc=5"
+      ]
+    },
+    {
+      "title": "Nothing Phone (4c) Leaks in First Image, Could Launch in India Around New Year",
+      "score": 17.93,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTBibGwtcEl1RE5GNWtoMnpEaENwQW5paG40QmVRYml2dEpLZVFVbzlLcVJaN1ltdHQzWURfeTZVR2R5SDJNejV0OWtIMkZLVE9hTFhlVVd4T3Fod1FLQ19TU1A2UW4xREdLaEZSU3FIaTNmdFZkeVdmUVdhX2dVRTJGb0hXTVpRSExUVE1INE1IZnM0dWxNdzdLTWEzLVNzTndscnhEX2lTZlAz?oc=5"
+      ]
+    },
+    {
+      "title": "UPI MDR rollout remains on hold; no fresh implementation date yet",
+      "score": 21.56,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYVlYY1JEWHhWcVNBRjV6ZmthS1RyQ1JXeFdFYUNiaERUa1djd2tabUVHT1huV0plRHZkSDdFekw0VzRNa3U4WGhFTDdsM2Z1c3lkamJIcFdBZEdNa081WkY2enpxZVNmTHl0aEZPM0xJa1R6OWgtMGlVWjFUMGR0NlpsNUhVei1DR21JTTJ1RHVZTUNiajh0Q2tQdGZydjgtUndFUDdhS2c1NzFFS1RXNzdkaU5UdTdMQkZ4RkRtTmM1dkI3M3pWaHBaamVNWFc3MVNCSGJ6M250ZGvSAeABQVVfeXFMT19qY0llNEtuelhJZEV2dkVHLU1tbnloUTdRRkQ1cnZhZ1k4dGgydFBvdThHVFhEV0lTMzNMaUtnazVkSS1rQ3FJaGRhTVgtR0lnOGtnM25nNXJwNlczWk1HOFBBbTgtenpUeEl3aThwLUNodHpyZFJ5b3JNd2hXU3lFSEVvb2xRc09WUllhZmEyLU1NMFNuZmRGcGdKV0RpUWxOOFdpMVBfOW9jQkdIQlFkSFk5QjhQbU93STkyUG5qQzZhWWdEelUyYlFUWjNiU3VLSnN1T2hQbHl6d2xoZHo?oc=5",
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV014Qkt0b1daYXkyQXRySUkwelhqZWl1UWV5OURyclF4cERnTnZZcXk5M0h3ck1JcjUyZU15R2t1Nm1NeFAtYXNmaGpqMGpuWmk1N2YzYkdTcm9xenpVaXhMYjNnNUdUN2JHcmNxQjdPNEdjdGROWTI4V04wZmkzZ0x3TkI1TzFWbzZSRXlIR0N4M3dHOFpxcWJNQ1BPMEJqS25wUFR0OGlZTmVQR3hsOW4zYS1TUk9FcXRVVWVRTTFFQUpqRWlTbUxybXJkdnAzOUdiNGhpWnVzcUhJb3dyMVVPdGMxTnlYM1FR0gHwAUFVX3lxTE01ejNVZUw1SVVhZmVGY0U4SzhPUGJpSXZyTXZIUWI3SjBkUkZLRkJ2YTRiT0Q2dUdCcTNoNkEyVkdVMUVFcy1oYVRKeXVPZnJXOW5QY1pLT29Eek1GVWNaTkJlRWktSHFmOTVlS0tLUG44eDgzcDZxVGFzVXZzYU1kLWtLUnZGWmgwRUxQWmpBMmdQa0FRQ3Q1ampPU21YbTMwN2lsZUU5eENWQVg1SUlLNFdKcXUwcElReWJkNVE0UU9vSmo1WERBY1ZHdm5hTkNwTUpmNmt0b0R3cktlSWtIeVc5NklJeTlKMFNnX2xuUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQanRUZnFvdWZxRlhBNzJWUjNZaVk1MlZxdTloTkdfZXd3U1QtNzFOMTlRYjRObVNNcmxrZHJKUzNIcHJRb3VVemJmdVEyQ1dOcTZwTlFYZEpaSXFudV9NdklBck12REhsTTVpcW4taGp6bjBuRnRvRklIZjdaRHowd1JrU2xqejlBSTEwTnRBRUZqQ0ExdHlLNUM4SlhQNlFTcTlYV3BGNi1Ic0ZXbndGYzd5Y2cwSFJXZG5FNV9weW1YcmpTaEtId2ZYQU1KV3lQNHJUUUtYZElDSlduU0JDRkxqMHlNX0FRSEtTaHFadUo?oc=5"
+      ]
+    },
+    {
+      "title": "UPI overtakes cash on delivery in India's D2C market: GoKwik report",
+      "score": 18.7,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQam1nWnpNNS0tc0ExekJ2UmNqYUpJX3U5UEgyNzh5V0JDdHV5WmdjMnE1eWFTVTBIQmlxWE9zSU1jX3BDazE5dmNEQURaanZzcHlUYlZYUzhOOVVqYXpQbndjZWRVVFMydFFmdzVPUE0wR0xodURobENVZnI1QnV1bjU1b0x2QjRPS0J6RmVMd0NKNTQxNG9DTXBWQTNoUmVrSWRXcDkwSjB3cG9EckEyUEk0UU9JR3JET0tHRmFQampUOUl6T3pCZnVYb1NEQnBROHBsT3FDS1hHbkNFclpN0gHkAUFVX3lxTE90aE5kcGRUQXk3dzFtd2IyUzg4TlFKRkZsd0hsSnUyaTdWdWdxRm1VLXR1OWYyN01MMWtHQTBrdEpjUkZGcHFLellaeVUzOUNJOVpDMTBXUV9qYi1ZZ00zTGV6Sm1ST3RmeHhYUTl3bzV4MkM0eW9JT1FiNWI4LTFNU1dnc1VSVW1WcUYwUFhiVmhITWloSnFOS0RPTkQtanRHT1d4ZnlpdE9zbnl3czBwUWtZOFZCYlRRdFR6cERwdFJtVW1SczF3WVpVcElCVTh0UmV1eUlWQVB6X2lCY0ZldFdSdw?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxON1FIbDB4MzVPdXR6YldQSkFyM1FTTURNaFJxRGVBYUk5UnlXQ2plSnE0a2E2dE1UajNpd2ljVnRSalgweUhwNXNxU25pYVJrVjJRelV3Sm1iNS1xeWRBODE2cjBpQ2staDU1SEJJSDVnVmx4RmRpbndORnJYNkVxM2xpdDNYWXAzQU9QTkhoMU5KbmkxUFlsUDFrLTYwckg1TlAwakNGMA?oc=5"
+      ]
+    },
+    {
+      "title": "Tech3 | EV funding revs up; Indian VC fundraising nearly halves in 2026; and more",
+      "score": 18.93,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUEpHdTYwQWV0RzV2RFhzaklNc2RNNzRVNG5QYnItNFVjUnRETFNGUDRiM19lUTFxeHJKZFluQVRfSlJDbHdRQ0dldXNWeXJMaGU2bVNqYlVTb1BURzY4S2l6MTdiRmQxZUVwbUNadFBvR2otbVFDVkFHZ0o2ZVQwRklvcWQtM3JOdlc4OGp0N19RY2gtWEQ5VXV3enM2aTdvYUdEcXBJTkZJeE9LLXpGaXZ6bGtOdlVqOGp3T2d0V2xrN25COWhrNkhra3NxWkxOc0g3WlBOWnRqSjQwYkVxQ1dxeFNEUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMG9XTy11RnYxclZEbndZZHpUMXdYVEhkTm9BZXd2aXFCc1czX0ptc3hCUTg3dlJoNVBJc0o0WkRiaEhDMUZSYXktR1FGblptZXFiTWVVZ3VSZDdRT2RNNTRoQ1A4RjN2czg0MXVUQnk4Mmkwd3I3Qm5RUFljbzM0Q1BKZ0NpMEhjYjI3OXdFNFJrc19RakNEVkJUUEFndDFL?oc=5"
+      ]
+    },
+    {
+      "title": "Govt confirms Gaganyaan delay; ISRO space mission pushed to 2027",
+      "score": 18.97,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTFBWZ1F4RHdCSUpSbXFucmN5b3hwNG9VY2Jvei1aNVd6X0toNDI0SjZKSWtLZWRoTk9ySXBaVU80bEZDYTFmdDljUzdWaThVdlYtU0JpQkpBVFljeWh1LURBOUdwVDRTUTdEeW9yMzZDWTN1Zw?oc=5",
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQkxZdkNSUG11bGVEYWJ5dWxjZVJ2bldWRnFRdWtYNi1MSnJxd0luNWQyNkNDUThkX3pxM0ppMzZDMEtXWkNScC1pQldYMUg0S2hPSzdNSmRIdkV3cHptZE9JOG5PLW51ZVRzbVBCLUdKajIyemoxaTFScUIyaXctQ1VnOG1XVl9ZUXZaOWhHSlNHcTRYRk1fRzUyOTlZUjBQQUxXTi1kTmx5RTd1S1BFTmx3NEw3X0ViUl8yTV93RFFSaUJEcjBwY0Q2S3BTWmpySlRhSU9VLUR4azZxa1F6OF9JRQ?oc=5"
       ]
     }
   ]

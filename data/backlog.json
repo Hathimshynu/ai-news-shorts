@@ -1,47 +1,25 @@
 [
   {
-    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "source": "Hugging Face",
+    "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+    "link": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+    "source": "GitHub Changelog",
     "kind": "official",
-    "summary": "",
+    "summary": " This update expands secret scanning's detection coverage: \n The post  Secret scanning adds CrowdStrike and GoDaddy detectors  appeared first on  The GitHub Blog . ",
     "country": "GLOBAL",
-    "published": "2026-12-21T18:12:39+00:00",
+    "published": "2026-12-23T18:35:45+00:00",
     "engagement": 0,
-    "saved": "2026-12-23T18:12:02.250107+00:00"
+    "saved": "2026-12-23T19:24:19.369959+00:00"
   },
   {
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "link": "https://github.com/erfanzar/inferrex",
-    "source": "Hacker News",
-    "kind": "community",
-    "summary": "",
-    "country": "GLOBAL",
-    "published": "2026-12-23T13:43:24+00:00",
-    "engagement": 222,
-    "saved": "2026-12-23T18:12:02.250107+00:00"
-  },
-  {
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "source": "Hugging Face",
-    "kind": "official",
-    "summary": "",
-    "country": "GLOBAL",
-    "published": "2026-12-21T17:08:49+00:00",
+    "title": "Tata to build cybersecurity platform as AI threats increase",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNS13X08ybzVvUktfN2U5d0xBUEo0RjAxU0RXTVBWcDl3WWJ4OGcxNlRMQ3o4VmhUcnlybEdtcVBMSEE2WmdMR1NZME9pOHc0X21OMHc2RzNraHhWTHpXYUozMWdTUkV3VUFTNUFneUtEV2tKc0c1OHNJeW1iendfLThxTTg4ZWk3ejhCc295MmM4M0c3TjFDRDV1Sno1YnpGOU95aTJVV0hNd9IBrwFBVV95cUxPS0YyUXdrdzRSX2pEVmY5LWF4V0FrSmtQTXk5WEZqVzRDY2d6S1VOM1B1OWo0MUV6SUdrcU9RV3dvSmlacC1oOVpjQksxdzJ6cTBkeWc0dmF6ekRkdXNVVTREMElWUG9YN2tzWExiTWtTMUV6SFRncGlkbUZjRnY5Mi1kV21CVXNreWp0WXpveXBUMlVZZEk3ai1qNDcwcExkeVFPOVFvazBpODFsY2g0?oc=5",
+    "source": "Livemint",
+    "kind": "news",
+    "summary": " Tata to build cybersecurity platform as AI threats increase &nbsp;&nbsp; Livemint ",
+    "country": "IN",
+    "published": "2026-12-23T16:34:56+00:00",
     "engagement": 0,
-    "saved": "2026-12-23T18:12:02.250107+00:00"
-  },
-  {
-    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-    "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-    "source": "Hacker News",
-    "kind": "community",
-    "summary": "",
-    "country": "GLOBAL",
-    "published": "2026-12-23T04:44:21+00:00",
-    "engagement": 316,
-    "saved": "2026-12-23T18:12:02.250107+00:00"
+    "saved": "2026-12-23T19:24:19.369959+00:00"
   },
   {
     "title": "Animating worlds",
@@ -52,28 +30,50 @@
     "country": "GLOBAL",
     "published": "2026-12-23T00:00:00+00:00",
     "engagement": 0,
-    "saved": "2026-12-23T18:12:02.250107+00:00"
+    "saved": "2026-12-23T19:24:19.369959+00:00"
   },
   {
-    "title": "Bringing real-time security oversight to AI agents",
-    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "source": "Google DeepMind",
-    "kind": "official",
-    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-    "country": "GLOBAL",
-    "published": "2026-12-22T14:02:46+00:00",
+    "title": "Hocco Raises Rs 460 Cr From Sofina to Expand Manufacturing and Cold Chain Network",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMkZrVDZ2WTBqUWowQnI4dUtJTXF1cEFyb184b1ZkRWNvQ3ZDRjFzVlkyT21TZnpPRlFNenFPczIzX3BHYVJaczBSTXhwelppSlNqeG9TZ05Ld1Z1bS0wbmFpc1lIUXppbGJkSEFOZGpNZl96a2otT3NKd05pLXozLWVoakRCaC1oR1R4V0hXX2kxTy0zcHVpTkRvN0VtZW5KMzd5T3A4dlY?oc=5",
+    "source": "https://ascendants.in/",
+    "kind": "news",
+    "summary": " Hocco Raises Rs 460 Cr From Sofina to Expand Manufacturing and Cold Chain Network &nbsp;&nbsp; https://ascendants.in/ ",
+    "country": "IN",
+    "published": "2026-12-23T12:06:20+00:00",
     "engagement": 0,
-    "saved": "2026-12-23T18:12:02.250107+00:00"
+    "saved": "2026-12-23T19:24:19.369959+00:00"
   },
   {
-    "title": "The next generation of game development",
-    "link": "https://openai.com/index/next-generation-game-development",
-    "source": "OpenAI",
-    "kind": "official",
-    "summary": " OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch. ",
-    "country": "GLOBAL",
-    "published": "2026-12-21T05:44:00+00:00",
+    "title": "Nothing could launch a new smartphone under Rs 25,000 in India soon: here’s what we know",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOExxazhjWVJPYnQ4bjNDRkJZN2l1UGVwZkh1SEo2UmZHcVk5OC1IXzlBWERQYVljQUt3UHBGeWFkWkxJaW9INTZxbW9hSVRsQWxKMVNHZG1LNFlQd0swYnJaTzdmVlpRQkVLenhQbXdzSEdfYm5EdUFLZ2NlX3R0MjhTNkFPUdIBiwFBVV95cUxQd25iSTVxOUVsV2ZqdFJOOUtMZGVfOGlzVk5udVJhZEc5c09TUkFqUFVWU214elAwQWd6WHZ3cHdSbnpuQXBOeTR1TGozajQxbF9YUWdRNnBycnA3SG9SN3ZMQTlHcHNLYkRqTG90M016RjNUS25lakVrUE5FX09tYm04Q2puMEY1SlEw?oc=5",
+    "source": "91Mobiles",
+    "kind": "news",
+    "summary": " Nothing could launch a new smartphone under Rs 25,000 in India soon: here’s what we know &nbsp;&nbsp; 91Mobiles ",
+    "country": "IN",
+    "published": "2026-12-23T05:54:20+00:00",
     "engagement": 0,
-    "saved": "2026-12-23T18:12:02.250107+00:00"
+    "saved": "2026-12-23T19:24:19.369959+00:00"
+  },
+  {
+    "title": "REDMI Note 17 5G Aura Edition and REDMI Watch 6 Lite India launch set for January 5",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSVB2SHVvQUZXdkRwaHRtYnp1bEZKb2g1N3k3YUxCMjVTMDZJejV6Y1I1Qzl2OEFtQ3ZPRVdya0p5aXJEeEdhaVphdGpsd0wtcnZHRTE1Q1FIRWhrVkxOazBEb2JFVlhPWlRqQ2Jjc3RLakQ5TnEwanU4M2ZWREdzcEhhNXhZSEZhcWZock5kTTRrSlVMYlpDOXkxMA?oc=5",
+    "source": "MobiGyaan",
+    "kind": "news",
+    "summary": " REDMI Note 17 5G Aura Edition and REDMI Watch 6 Lite India launch set for January 5 &nbsp;&nbsp; MobiGyaan ",
+    "country": "IN",
+    "published": "2026-12-23T04:03:12+00:00",
+    "engagement": 0,
+    "saved": "2026-12-23T19:24:19.369959+00:00"
+  },
+  {
+    "title": "Nothing Phone (4c) Leaks in First Image, Could Launch in India Around New Year",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTBibGwtcEl1RE5GNWtoMnpEaENwQW5paG40QmVRYml2dEpLZVFVbzlLcVJaN1ltdHQzWURfeTZVR2R5SDJNejV0OWtIMkZLVE9hTFhlVVd4T3Fod1FLQ19TU1A2UW4xREdLaEZSU3FIaTNmdFZkeVdmUVdhX2dVRTJGb0hXTVpRSExUVE1INE1IZnM0dWxNdzdLTWEzLVNzTndscnhEX2lTZlAz?oc=5",
+    "source": "Smartprix",
+    "kind": "news",
+    "summary": " Nothing Phone (4c) Leaks in First Image, Could Launch in India Around New Year &nbsp;&nbsp; Smartprix ",
+    "country": "IN",
+    "published": "2026-12-23T19:00:31+00:00",
+    "engagement": 0,
+    "saved": "2026-12-23T19:24:19.369959+00:00"
   }
 ]
