@@ -1,26 +1,38 @@
 {
-  "job_id": "2026-12-24-evening-2323",
-  "chosen": "A Sonnet for Another Machine",
-  "reason": "Anthropic's latest deep dive explores model-to-model collaboration and interaction, offering an intriguing look at how AI agents communicate with each other.",
+  "job_id": "2026-12-25-morning-0040",
+  "chosen": "Animating worlds",
+  "reason": "It showcases groundbreaking generative AI research for creating interactive, animated 3D worlds, offering creators and tech enthusiasts an exciting look at the next frontier of AI video generation.",
   "candidates": [
     {
-      "title": "A Sonnet for Another Machine",
-      "score": 24.6,
+      "title": "Animating worlds",
+      "score": 26.91,
       "kinds": [
-        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-        "https://openai.com/index/surprising-agent-behavior-in-eim1",
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5"
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTFBucDBwMUQtNzRwVnAxWGduM0szd0hZdFR5Y0UxcjNfamJobnN1MEQ2STVsamV6RHBoT3JSOExKNlE2bzMyZmNxd0lhWTFRN3pnaW1UZGNQcG5GdkQyU2Vjalp2al9kMW1BT2x3SQ?oc=5",
+        "https://openai.com/index/animating-worlds"
+      ]
+    },
+    {
+      "title": "86% of Indian enterprises scaling AI, but only 13% achieve advanced maturity: PwC",
+      "score": 24.87,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUXRBRGp2WERIUnJFbnVqQ0lWZldKYnZqUElVZXhMbUlBamNnVFFXQTBkR3lsSVZlTjA0TkJ3RlYyYkIwbVkydXdGeWwtMnB6Qy1mdkFOYndZZ25Fc0JDdWdRWFRSN3BZUS11Y2t5TEVvZUtoaGpya24xLXpjRG9vWDBWS3BIMXJaTjctQ01OeW16SG8ybndqMUYweHJFUUV1cEFRNmw5aThXUmI3UHVYRFJkSlN4dVNyU01vTjZTUUV1bFRjOWlVTE9LZ3Q2MkR3eWJISHlGRlpQaS1uWV93VXRYX2hsaWc4aWw0Wmxn0gHzAUFVX3lxTFBlMm1SR0loQ2N1NFczQVZzcTBYdFBxRGVDVkRvbUZTdGhwVUF6Mm9wZEc1aXpjNUlnaEtKbmNsN2h6bjZwRndpRm02LUk0UXgtQ2VFWlR4WWk0TFl6ZWlxOWxFMzhfNDlVN1c3YTN1dHNzYzlyM0M0b3cxVUtBeTNOTmJUeUhqVERrRExRbDA3cVR6RWNiUm9jY0tFeDh6V19UY2F2VVEyNDZKUC1Jc1JldjY5NUFrNkoxS0VDV2N4S3hKTFd2RmhFQmlKZkdSbnhmclRJbXJWajA0YzRBZjhOV0I1UG5CaHE0Sk55MlpwTklqVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVFxR1RKTTBoa2ZIS0pGbGtOd1M5Y0pKcHJYN19sQW1wcHgxWkZwSWxvLVhWTXFCaktJNjRLRWdGUUctMzI3Q1p4OVp2VDBRZkkzbEEzTkxXZ04tRWVJY2VkT1R1d3RhUTVDdGk0M0szWHNVTDlJOERwSGlSeVVEaVlINWtLbjRac0JtXzFNMEZ2M3I3SnFlR2MyeHhqWlk5cE9HcGk3N1RpMlRhbGs2QWEybHh3TVdsZGNwWGtfOUlOX09oZndsd0xXRVpFbHFsd044ZU16YVM4d21JNHc?oc=5",
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaUdZcEMwOHZtWno1MlF1cVpjTTU5eE9peFNjSklHMmlOeTVudkNaWEZaYXlCQldNeEpEem9zd1A4QzJtbHZhbmVXVmJ4WG4tdWxQUG12aG9XQnJUYjA4dGRaSC04d1RhRDZ6Mkt3RWVPVFB5NkFKbC1ycTNYQUpVRHJwMm4zMlVYNlhQV0Q4cENfaXFoR3F3NzRPa3pmbWJFUlRXNG55aG82aHZJcnJpZ3RTeUIzbUZWeUFlV1JybzJPQVVzQUMzaWthaUpocTZMZGNDTWhBdXU5UlJ5OGEzUzZMM3ZBcy1xeXfSAe8BQVVfeXFMT0ozbFlOWFFlVHVKemdqZTB6V09PcDNxa29qR2dLVVR3enRDWkhQQ3JWRzFPUWxQZ2dud3Z1c05tcHlUcFpRSUpiMVlpTGNOWEFvelVVSlgwblRiaF94NGhwbFA5NjF2ZUZMSW5FaU9aZF83VzN0aWhoV0JkWWZMd2s0MWJKcVZQTk54Yk1pOXVmS0hMQmI3WXA2TDdZODdOd195RmxQZGxzWGFDQjkxbUdoV3FDZzhzTVhhSDlWLTcwQVdwSWdjSS1DX2ZkaldvdjQzNnJFaTZ5S09EUHJtMDEta195OVFuNVhmNTMyR1U?oc=5"
       ]
     },
     {
       "title": "Nothing Phone (4c) India launch set for December 28, official teaser reveals new design",
-      "score": 32.49,
+      "score": 33.96,
       "kinds": [
         "backlog",
         "news"
@@ -33,22 +45,24 @@
       ]
     },
     {
-      "title": "86% of Indian firms are scaling AI, but only 13% have achieved advanced maturity: PwC",
-      "score": 20.98,
+      "title": "IIT Guwahati, NABARD launch ~$296K fund for Northeast India startups",
+      "score": 27.83,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVFxR1RKTTBoa2ZIS0pGbGtOd1M5Y0pKcHJYN19sQW1wcHgxWkZwSWxvLVhWTXFCaktJNjRLRWdGUUctMzI3Q1p4OVp2VDBRZkkzbEEzTkxXZ04tRWVJY2VkT1R1d3RhUTVDdGk0M0szWHNVTDlJOERwSGlSeVVEaVlINWtLbjRac0JtXzFNMEZ2M3I3SnFlR2MyeHhqWlk5cE9HcGk3N1RpMlRhbGs2QWEybHh3TVdsZGNwWGtfOUlOX09oZndsd0xXRVpFbHFsd044ZU16YVM4d21JNHc?oc=5",
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaUdZcEMwOHZtWno1MlF1cVpjTTU5eE9peFNjSklHMmlOeTVudkNaWEZaYXlCQldNeEpEem9zd1A4QzJtbHZhbmVXVmJ4WG4tdWxQUG12aG9XQnJUYjA4dGRaSC04d1RhRDZ6Mkt3RWVPVFB5NkFKbC1ycTNYQUpVRHJwMm4zMlVYNlhQV0Q4cENfaXFoR3F3NzRPa3pmbWJFUlRXNG55aG82aHZJcnJpZ3RTeUIzbUZWeUFlV1JybzJPQVVzQUMzaWthaUpocTZMZGNDTWhBdXU5UlJ5OGEzUzZMM3ZBcy1xeXfSAe8BQVVfeXFMT0ozbFlOWFFlVHVKemdqZTB6V09PcDNxa29qR2dLVVR3enRDWkhQQ3JWRzFPUWxQZ2dud3Z1c05tcHlUcFpRSUpiMVlpTGNOWEFvelVVSlgwblRiaF94NGhwbFA5NjF2ZUZMSW5FaU9aZF83VzN0aWhoV0JkWWZMd2s0MWJKcVZQTk54Yk1pOXVmS0hMQmI3WXA2TDdZODdOd195RmxQZGxzWGFDQjkxbUdoV3FDZzhzTVhhSDlWLTcwQVdwSWdjSS1DX2ZkaldvdjQzNnJFaTZ5S09EUHJtMDEta195OVFuNVhmNTMyR1U?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE54YVpEZ290WGl1R0JYNTJUSmQ3QWJhQzQ4YlNnNVA1cHdkTjRFZEV6akJxeldQbHhLeFUyVmpCaV82YXl4MlBJVlpkLVd5LWVOSkJHMUU4MnNwSXdRX0VBSFIyaUNiNmZsMGt6ZGdBVFN6NERMOWVna3ByNA?oc=5"
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1VTd3lFM0tvUzhKbTd4eFJFQzJKZ3lucHlPSFljbm9tM1gwcG1IeDl1MFI1RVMwQ0JrdDBpQ3lBN2FKZ3ZYVnhCUkJadEhMSFV1aWJ4UFkwUlU3dlBYV1hWM1JzdFdxaDRWYmFBb1hiY09EMExEZXhicWgxUW12Q1BtRVRvV08xb1pJcXJ2OWc4WFlwcVhuSDlKQ3p2SnF2?oc=5",
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZHRhME1UaFlPR1BLWFd1dEQ3VzRIZTUxZ2pmcmFlU0c1R3VwZ28wTUZCdGxXcy16b09HX00zM0psVkpKOHRsQTJzVGJocGdKOTdOVXcwVGRKXzk1eXJMN3ZLdFRHbTBkNm5xM0Z0dGdQOUxkNklBTmxVcTlwcjBoaWItMmYyOWlYeURlX0dhbUtfMXlseVQ5NURmM2o0VXJ4TnVXbFhTalRhMDBZLXpQckg1VGpCVGZ3ck5xR1FmVWJJZHh2ZGQ2TERtc1FsdGJsZzFGMk9rc1c1M1lpRmxjLUZMM0JWNGPSAewBQVVfeXFMUENvUjJqMnZYdk9MZUk1d09Sem8zRm5TS1g4Tm1uazdOOHJFWk1OekVEcWFlaWxSd2k3RnJIQmpHUVFuV2pQRGcydnQ4RC1qYi1qOXkxU1RHQXRWSUJlakkzQ3B6eGw4ckhHak9BZkRheWszN0p6ODUtVUZsdTQzT0F3TjhXRUdLRDFtNXZwYU02NV93T29hczZtQU93ajlNeWEwM1hHN2w5cVNjdy1qWWczSUJGUDhXbkxRY0JfZVY2ajdDOVVmUlhiMnRhbHpScEVBVmdWYWFILVZwUF9XRHNMRnAybzQyTm94MzY?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTHVnbDZHM2d4X0JpMFRCeHRmOXNJU1hudHNFWVJFNXh1cWhTYi1ZMGYzUlhIQm1wZDBpcV9WdTZGb0RoRkgtcTJwV0NyRlpBX002NlJNNVkwbW9YNEhDbXNxMTRVakt3RGtJbFRyTnQ1RnFZZHkybk9PaVpmRTJRbVlFWXd4OWpxRXVNcGU2RmhTVGZ6QlNoeTZGYVNTazhUc29iMUVHY0FHd3owdWRV0gG8AUFVX3lxTE9adVVMRVB6eXVGdjh5QTlRSEtyNWxkUldRT2V3UDdUX3dNOUhzVTBzUTJyVVJWQnVSYUNYOTlVc09yZHVZOUllZ1RCQk5sb0hTQWJXYy1lZjAtaDUtRFotcnlMU0psSHVzWVdQT21KRFlHVWZEckJlYWtrZGFEcEJYbVVoc0pKYW1zYUlMVmZZRkVDRUdiSTJsaXNMU2VFM0dSWGl1SExSX0gyR1l1OWtmOTNZX2VQZG5WYUVN?oc=5"
       ]
     },
     {
       "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "score": 19.68,
+      "score": 21.36,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -59,9 +73,23 @@
       ]
     },
     {
-      "title": "Gaganyaan Mission Delayed: ISRO Pushes First Uncrewed Flight To 2027",
-      "score": 24.03,
+      "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+      "score": 19.95,
       "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRDctSmxHNVJfQ2dwQlVqRHNBU1NKVVluMGE0YzhGbFhJb3JQX2hXSFd3SnM5VHRnR0xVYmE2R2JrOC1zYTB5VmtZVlNlRUZCYkgwVGhwTFBkVnRxOHBqTjAxQTIxQVU0WkdZOXRsY1U2MkQ3c3ltVG9DNGEyRmM?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRDctSmxHNVJfQ2dwQlVqRHNBU1NKVVluMGE0YzhGbFhJb3JQX2hXSFd3SnM5VHRnR0xVYmE2R2JrOC1zYTB5VmtZVlNlRUZCYkgwVGhwTFBkVnRxOHBqTjAxQTIxQVU0WkdZOXRsY1U2MkQ3c3ltVG9DNGEyRmM?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRDctSmxHNVJfQ2dwQlVqRHNBU1NKVVluMGE0YzhGbFhJb3JQX2hXSFd3SnM5VHRnR0xVYmE2R2JrOC1zYTB5VmtZVlNlRUZCYkgwVGhwTFBkVnRxOHBqTjAxQTIxQVU0WkdZOXRsY1U2MkQ3c3ltVG9DNGEyRmM?oc=5"
+      ]
+    },
+    {
+      "title": "Gaganyaan Mission Delayed: ISRO Pushes First Uncrewed Flight To 2027",
+      "score": 25.71,
+      "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -72,35 +100,21 @@
       ]
     },
     {
-      "title": "IIT Guwahati, NABARD set up ₹2.75 crore fund to support startups in Northeast India",
-      "score": 23.23,
+      "title": "Quantum States Spread Through A Star Network And Return Intact In Theory",
+      "score": 19.89,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZHRhME1UaFlPR1BLWFd1dEQ3VzRIZTUxZ2pmcmFlU0c1R3VwZ28wTUZCdGxXcy16b09HX00zM0psVkpKOHRsQTJzVGJocGdKOTdOVXcwVGRKXzk1eXJMN3ZLdFRHbTBkNm5xM0Z0dGdQOUxkNklBTmxVcTlwcjBoaWItMmYyOWlYeURlX0dhbUtfMXlseVQ5NURmM2o0VXJ4TnVXbFhTalRhMDBZLXpQckg1VGpCVGZ3ck5xR1FmVWJJZHh2ZGQ2TERtc1FsdGJsZzFGMk9rc1c1M1lpRmxjLUZMM0JWNGPSAewBQVVfeXFMUENvUjJqMnZYdk9MZUk1d09Sem8zRm5TS1g4Tm1uazdOOHJFWk1OekVEcWFlaWxSd2k3RnJIQmpHUVFuV2pQRGcydnQ4RC1qYi1qOXkxU1RHQXRWSUJlakkzQ3B6eGw4ckhHak9BZkRheWszN0p6ODUtVUZsdTQzT0F3TjhXRUdLRDFtNXZwYU02NV93T29hczZtQU93ajlNeWEwM1hHN2w5cVNjdy1qWWczSUJGUDhXbkxRY0JfZVY2ajdDOVVmUlhiMnRhbHpScEVBVmdWYWFILVZwUF9XRHNMRnAybzQyTm94MzY?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTHVnbDZHM2d4X0JpMFRCeHRmOXNJU1hudHNFWVJFNXh1cWhTYi1ZMGYzUlhIQm1wZDBpcV9WdTZGb0RoRkgtcTJwV0NyRlpBX002NlJNNVkwbW9YNEhDbXNxMTRVakt3RGtJbFRyTnQ1RnFZZHkybk9PaVpmRTJRbVlFWXd4OWpxRXVNcGU2RmhTVGZ6QlNoeTZGYVNTazhUc29iMUVHY0FHd3owdWRV0gG8AUFVX3lxTE9adVVMRVB6eXVGdjh5QTlRSEtyNWxkUldRT2V3UDdUX3dNOUhzVTBzUTJyVVJWQnVSYUNYOTlVc09yZHVZOUllZ1RCQk5sb0hTQWJXYy1lZjAtaDUtRFotcnlMU0psSHVzWVdQT21KRFlHVWZEckJlYWtrZGFEcEJYbVVoc0pKYW1zYUlMVmZZRkVDRUdiSTJsaXNMU2VFM0dSWGl1SExSX0gyR1l1OWtmOTNZX2VQZG5WYUVN?oc=5",
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlhXeUtseEtsRnZMNHVRekVzQlFCM1JXVWFuVElrX2lZcG9TWHpsVEFRRGl3cGtxVy1MWm8xOUVUMXN6aEt4S2VwQTFKaGRyX3ItV3ZmX3lWVENjX1c3Y3djNUUydG1NUU1LWDZlenRaWXhJLVRyYzNsU1VEWjE3a2JjY1JNUVBFTHFFd3dORWNfbkd4ZGZJX2hINnNZSHhuZXJpTGlDcndpWlc0ajQwV2x3?oc=5"
-      ]
-    },
-    {
-      "title": "MobiKwik, Pine Labs, Paytm Fall Up To 6.5% After UPI MDR Update",
-      "score": 23.29,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNU04bmZFWXBwMGNLY1pTZHdnYWxETkRtMWVNbTYta0lMVGYzcndZZDAwdlhrR1pZTk85RnYwMVJHaEFkS3V0ZWgwQnJHU3ZQV0ZDTzBQQnBueDNTbkRYdWx5VER6dXJJT05tRENlSTFXdVkxZ2NJVlJyUmR4bkh3ZmlXMWlfTVZodjVXZQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2xlMjFObEdMWUhYMkVrbHh6WUVhS0dMWjk3NG12b1JmbU9PRk9DQmRvZXVhUFd6ZTJEZUNIZERkQTgtenJwZlpNNGFKQ2UyM252eGZKcEF3eFpIOWhjOGNxVkxOanJUM1FFTlRzVEY4bW0yQ0k3TURoRnZEQmQ3Yi1pV0twcDJXdXhGaEtNX2hrUTRwdzJtMl96aXFnMnU5OGlEaDRLUmxIMGtnUS1zVkRsNFBBSDNCcWVN?oc=5",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjRiM2xxWldqVHNFTkNVSjJ2ZXN1TXc4d3NCMDlrbzhTVDJ2d3FtVGpfTGh6OEZsQW9GSUotSEVrZk1VdWRrTzZ1RDhWak5LQkZpVEdGX1ZTdktZRjVQR1RWMWtLUEFnLU5XMnlKdC1NSlhrdFFKa0pmckxJT2VXc1RtdFJlQTViMmdFVi1zLW1zRGhPdU1Mc09JcVpsa00yY0pxUGNRZ3dxU0FVQnc1WkUzMDBIZzl4eDF4WUZ3YmUzUFZ0d0tPcFgta1NyX3Fx?oc=5"
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSU5kbXZvQWJNOTNPQW5xRUNRQkFReFRKMkp4ZnBIVXJuR1BpTXNISW9jQ1lzT3FvQVc5UXVLcmJXLUNwX1BCRUs3cXhaTHY2a1pfSTJEXzlORTJVYnBFb1NrTThPa1JTMU9vR2dsWlFJN0hUZEU0SnI1T3EyRkRhT3RSUkxCWGtYYVdPREtnTXlRRURG?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSU5kbXZvQWJNOTNPQW5xRUNRQkFReFRKMkp4ZnBIVXJuR1BpTXNISW9jQ1lzT3FvQVc5UXVLcmJXLUNwX1BCRUs3cXhaTHY2a1pfSTJEXzlORTJVYnBFb1NrTThPa1JTMU9vR2dsWlFJN0hUZEU0SnI1T3EyRkRhT3RSUkxCWGtYYVdPREtnTXlRRURG?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSU5kbXZvQWJNOTNPQW5xRUNRQkFReFRKMkp4ZnBIVXJuR1BpTXNISW9jQ1lzT3FvQVc5UXVLcmJXLUNwX1BCRUs3cXhaTHY2a1pfSTJEXzlORTJVYnBFb1NrTThPa1JTMU9vR2dsWlFJN0hUZEU0SnI1T3EyRkRhT3RSUkxCWGtYYVdPREtnTXlRRURG?oc=5"
       ]
     },
     {
       "title": "Paytm, Pine Labs and MobiKwik Shares Fall Up to 6% as Government Defers MDR Rollout on UPI Transactions",
-      "score": 21.83,
+      "score": 21.51,
       "kinds": [
         "backlog",
         "news"
@@ -113,53 +127,43 @@
       ]
     },
     {
-      "title": "Fintech stocks decline as govt says proposed UPI MDR rollout remains deferred",
-      "score": 19.74,
+      "title": "MobiKwik, Pine Labs, Paytm Shares Fall Up To 6.5% As UPI MDR Delay Hits Sentiment",
+      "score": 22.97,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSlBvUTBUNnpwYmVQcGxJTVJwOEEtVnB4S1AwOGhZTXNhaS1SZW1RTFItdnE1STF2MW55MWkxajZYTGxIQUNpaTg1QjU0QTg0RDVVUkZRZ2ZiRm5jczdHVXhQakVXRWdVMmtzU1J1MUktTmozVjJqYk02aVd2RkZzeW9IRlBaMmZXMUdCOXZuM1NSQUhJZHJDZmpPWjl2Y0R5aVBoSHU4UmRfdzEycEVDTDQ1d1Q3bndBckE4QllIeDNsTHpueHlCR3BLSkpLMW5HUDRkRk1Rc9IB3AFBVV95cUxOR0ExMzZtQmZBMzJzRC1rekF4NmFkc1JmMmpydm9iYmJkM2JSWjUydXlzd0VvV2ZQY3I0ZEZfV3pKeUlZaGxhVG10cHNqbjk1dk1rUVB6WUF1ODBMZnpsb1ZlX3hWVWNVWHpHc3ZZSmxVbEI3ZUNvMzRLSWRJWEJxZlgxcGdTVno3a2xYWk1KdDUzd3RmYThOVzROYTNBY0NnSGQ2SkxpNVV3dTNVSF9VSmlMYzJZLUdIS29GcTFxZHdIUEp3SHpYU0hNdFk1QzUtR3JTWEtybGwtRDRu?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ0c0NmZKcmkwTUF4WFgxVkFLcklGcTEwZnowY2ZicDhNQzJmNXllY3J5emRrTWpGUW5wVGdoNnFtbjRVekt2RnRjMmlDcHQ4TlNCUFA3c2FXVzdUcEx4ZG4xWXh2aUR4RGFuYXlFTDA0VHdzcHdxc2pTbmE0cUZyV25KWdIBiAFBVV95cUxPbWtJSjdhc2FxMElHS2Y4c0pCRHF3ZHpUMDJOSGxGcTctZjA0b0VrTXlIdEdISnlPamdock5TTEpQcVZyb0pCckJXZzYxTG13RDNNbFZVbUJ0T1FwV2hhaEcyLTFZNFpfYkVKM3NXUTAweV8taUJHRHM4UF9nRHdHd0VneFFvOVpu?oc=5"
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2xlMjFObEdMWUhYMkVrbHh6WUVhS0dMWjk3NG12b1JmbU9PRk9DQmRvZXVhUFd6ZTJEZUNIZERkQTgtenJwZlpNNGFKQ2UyM252eGZKcEF3eFpIOWhjOGNxVkxOanJUM1FFTlRzVEY4bW0yQ0k3TURoRnZEQmQ3Yi1pV0twcDJXdXhGaEtNX2hrUTRwdzJtMl96aXFnMnU5OGlEaDRLUmxIMGtnUS1zVkRsNFBBSDNCcWVN?oc=5",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjRiM2xxWldqVHNFTkNVSjJ2ZXN1TXc4d3NCMDlrbzhTVDJ2d3FtVGpfTGh6OEZsQW9GSUotSEVrZk1VdWRrTzZ1RDhWak5LQkZpVEdGX1ZTdktZRjVQR1RWMWtLUEFnLU5XMnlKdC1NSlhrdFFKa0pmckxJT2VXc1RtdFJlQTViMmdFVi1zLW1zRGhPdU1Mc09JcVpsa00yY0pxUGNRZ3dxU0FVQnc1WkUzMDBIZzl4eDF4WUZ3YmUzUFZ0d0tPcFgta1NyX3Fx?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNU04bmZFWXBwMGNLY1pTZHdnYWxETkRtMWVNbTYta0lMVGYzcndZZDAwdlhrR1pZTk85RnYwMVJHaEFkS3V0ZWgwQnJHU3ZQV0ZDTzBQQnBueDNTbkRYdWx5VER6dXJJT05tRENlSTFXdVkxZ2NJVlJyUmR4bkh3ZmlXMWlfTVZodjVXZQ?oc=5"
       ]
     },
     {
-      "title": "Samsung Galaxy S23 FE finally gets One UI 9 beta - GSMArena.com news",
-      "score": 19.79,
+      "title": "Watch part 2 of Astartes II right now",
+      "score": 19.94,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNckMwellyX0V0UXFwLWRuQms4UWdQR3BEU3FxV1hqV2dVSVdPZWdJdmx0YWt4OWg2dHBDT0JrQUlfYkZxaGVpek0tMW1ySTdHUDI0QmJzaEs2OEs1V2s0VzV5cXctT0k1THJkOENTZ2JRREt6YlBib1BsbjcxZ3B4ZmhtN3FiR3VGeTc4QUsyd9IBiwFBVV95cUxNYzBqejdzbGVkV0ZDWDN1Y2ZHOHYxajBMNERUR1JLR2U3UUZyUHZ5eF9YcUVwc3BCVkNLbzBXT0RvVzgxVkNIb1F1MHMyUklIR2EzVzR2ZThnbmZXTlhxV1Ewdlh0SEVydzNzNnkwRnlWTTk4bTNvOHozanBFVjQ3azBEX0ljRTl3c1E4?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnBnRGlLUExhQXB1WmVtUlRrMnJHUkRzelhLNFNTZlhxQk1heWxqcFNMR3pCaHRwSEhTbTA2WUFoYVVVcXpHT0xCWXdaY0xlTnhDcm00M2NzYmRTZy11dWJaa2o0UTUyaFNMUGlGV0FGWmpYb05QS2RVQkxJQ3p5UVBrcmVnRElwTUxySENiUndfaUttWUstaEVn?oc=5"
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFtYm56ZEZaLXhUT3UwWmNDVXBWVHVpRTZZMnFtNHA5RDFyM3NuN3gtVk5uSWlhNFBQaEJUeTZLTGJGQlV5WXM5Zl9ZTzdGWk54Nk43ZXVDajZVeU0xV0lub1JhbzRFdGg3RldtOVhueDdkWThIcXp0R0lKaG9fZmZLclZqNFJmZTBuV19BR1pLZ292cnB0MlBpelM5ekk?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFtYm56ZEZaLXhUT3UwWmNDVXBWVHVpRTZZMnFtNHA5RDFyM3NuN3gtVk5uSWlhNFBQaEJUeTZLTGJGQlV5WXM5Zl9ZTzdGWk54Nk43ZXVDajZVeU0xV0lub1JhbzRFdGg3RldtOVhueDdkWThIcXp0R0lKaG9fZmZLclZqNFJmZTBuV19BR1pLZ292cnB0MlBpelM5ekk?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFtYm56ZEZaLXhUT3UwWmNDVXBWVHVpRTZZMnFtNHA5RDFyM3NuN3gtVk5uSWlhNFBQaEJUeTZLTGJGQlV5WXM5Zl9ZTzdGWk54Nk43ZXVDajZVeU0xV0lub1JhbzRFdGg3RldtOVhueDdkWThIcXp0R0lKaG9fZmZLclZqNFJmZTBuV19BR1pLZ292cnB0MlBpelM5ekk?oc=5"
       ]
     },
     {
-      "title": "Radio astronomy observatory disconnects systems from the internet, citing cybersecurity concerns",
-      "score": 19.76,
+      "title": "Nvidia chip smuggling to China: Singapore to charge Megaspeed over criminal proceeds",
+      "score": 25.77,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmJDejhfSURMV3NUTmQ2dUt5YnlPUlhRSUxhOFBlRG0xUFJXdGdYQ0NCSXB4WUdmUFhmTUFvdDBPRVNsWEN5YVlsb2wxMmJlUmhCaU1mT2pTdzk0MnNnSnlZNzVablhlUjFCbHo2SHU2dkk3cThDVHNNM1RXWHlORmNTNXVNZ2dpTEFGb1lnWlRYSHNLNzEyXzMyWURJWE1nZW54bjJCT08yQWxOYmtOd2ZJRmJtS3lVb3c?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmJDejhfSURMV3NUTmQ2dUt5YnlPUlhRSUxhOFBlRG0xUFJXdGdYQ0NCSXB4WUdmUFhmTUFvdDBPRVNsWEN5YVlsb2wxMmJlUmhCaU1mT2pTdzk0MnNnSnlZNzVablhlUjFCbHo2SHU2dkk3cThDVHNNM1RXWHlORmNTNXVNZ2dpTEFGb1lnWlRYSHNLNzEyXzMyWURJWE1nZW54bjJCT08yQWxOYmtOd2ZJRmJtS3lVb3c?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUmJDejhfSURMV3NUTmQ2dUt5YnlPUlhRSUxhOFBlRG0xUFJXdGdYQ0NCSXB4WUdmUFhmTUFvdDBPRVNsWEN5YVlsb2wxMmJlUmhCaU1mT2pTdzk0MnNnSnlZNzVablhlUjFCbHo2SHU2dkk3cThDVHNNM1RXWHlORmNTNXVNZ2dpTEFGb1lnWlRYSHNLNzEyXzMyWURJWE1nZW54bjJCT08yQWxOYmtOd2ZJRmJtS3lVb3c?oc=5"
-      ]
-    },
-    {
-      "title": "Italian Consumer Association Files Antitrust Complaint Over Gucci Bag Pricing",
-      "score": 19.26,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMWJwU0tmM0VoM0FhTW5sWFE3SkhnZ2M3ZUlGRjZJb0xpeFFFSEdYNHpuRDlEN2E1WGhjQjNIYmd4a3FVR1Z4TFRoQXc5cEEtSVpVdVUxS1dRQktfb0cxZWVVRUNxS3lLZ1o5MXhuYXBBZkVyZ283SGVnN0FYRHVSdkM5ckVQNmY3Z0ZsZmRRcS1DN05Wa00w?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMWJwU0tmM0VoM0FhTW5sWFE3SkhnZ2M3ZUlGRjZJb0xpeFFFSEdYNHpuRDlEN2E1WGhjQjNIYmd4a3FVR1Z4TFRoQXc5cEEtSVpVdVUxS1dRQktfb0cxZWVVRUNxS3lLZ1o5MXhuYXBBZkVyZ283SGVnN0FYRHVSdkM5ckVQNmY3Z0ZsZmRRcS1DN05Wa00w?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMWJwU0tmM0VoM0FhTW5sWFE3SkhnZ2M3ZUlGRjZJb0xpeFFFSEdYNHpuRDlEN2E1WGhjQjNIYmd4a3FVR1Z4TFRoQXc5cEEtSVpVdVUxS1dRQktfb0cxZWVVRUNxS3lLZ1o5MXhuYXBBZkVyZ283SGVnN0FYRHVSdkM5ckVQNmY3Z0ZsZmRRcS1DN05Wa00w?oc=5"
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeGtxbU1EbFVabzN6SEtPMVUtVHIyazU2cFBjaDdvODdDTWxfakNwWVdmWW16djJuYlJlcmpENFgxeXRhY2xmcHFGUjhwSzJ1QUxwTkZSMWJFTk5xOGxrLTlUZ1ozdVpKa0dYQS10dEZlbFNYT2RsOVFKYlNNZmhwTTIxZnlGRm5GY3lfc3dSMG9nY2VmTGJvamhaUDh2eS0zQnFUMHRSaE1NbXFXOF9ldVFDX0RxSmtGdnhxM3pXT3FhSi1nZ1NxSnF6OWs4ZUpTYVdRR1lMWkFNdUHSAeABQVVfeXFMT01qTWxJTURlS0hjZGUwSVdZcTFkN09Db2tuTmxZX1M0bTdzX3dYU045ZVdwYm45ZHY0LWNHeG5mY2hMdlJqU0dKTzJ2RmlNWGE5enNLX3RMbGx1Q1dCYm5YT0t6NFdEQl9PVE9PMmFhQncyYWlNUXpMcmJtSHY5bDA4SDFaYlhSTTdzSkRlSTZKZDkwa3ZtSFFLU3phbUdEa29DV3JmbUhVTDFNTVM2OFBtbEtMdGdVODhqdFZzQ21nMGwtcy1pNkM1MWwwS3pPemNjRDJ4OVVNRFpUSTdyazg?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRHp6b1dLQjF3R2VMRTBPUm5KaEtMd0pIeWhrQnhVb0VnUmFKVmxKTmFqZExNbE1zNTZUNDJSbENFc1RIaTlsQ29Oem5nNDVDQ1lQbU9vYjhESXpkbzRHWTR0MHpWWkRwMWpBT0ZnMW9uZ3EtZXFpUFdiWUp6TjdJaDdCMXEzc1NEZGRBSUtwWlFPWFpFR2owcU1SRjhvT3pKaWlDbUI4RlNWMkliRnFlcy04ZndqZE9WNkNDWU56QlpZZUNod2N2MVJPak04OFI3RGVTOUNJYlNrakhNMFVjatIB5wFBVV95cUxOUXd2UnJLOF9DN2N0OWVnaEI4Y0Y0azhyRlk2M0EtRktEYWdSTlFDcks5MEpoREowdnFJSnFUeWtPb0FGQXl3OHFWcHpSVUsxT21McW1Xb1UxQkI4cDhBdTBWaFo1d25jZUc0Z3VSVGNYWWlrUC02ODRBUzRRcTZ6MzFPMzRyZ242cENSWHJyREkxeUszY1dZd1hEYWFlZFUwZnVITEppMVdDVVlQMGY5Z0lXZFR4ZWxsUDZmLW82VHN3NVhGRkFDd1ZnT0piUzY5ZXVVMVlrZHgzZU9IeHlDTFphWUZwbjg?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSzc3cDh1SmdvN0c5QVlLUzF0OHJ3Q3U0RldkTzZhNl9ZdkNSTnk3NnB3c3hIQ2NvODR1TUxNTTBFLU1pYlBIX2I1U3RKQndxTEViaEszRG9EdlJPdzN3OEplakJncjZnY2lTUVBKYktlNE5ZYXdBdXlqSGRBbU4wRE5oVFVqdmZmYUFObXJsTHNnaFNBd1E3ZGIzdzlzaDdObjJja0lDazVGaEtxMjRjSi1PUlNyYk95emNsYjdXY21aZnY5QkQzdtIBzgFBVV95cUxQZlFtNktyUlVtU3RUVjhqcTdhWUJ4aWdvWG5qZ3RNU25KLXFQOUlJRFR0ZjQ5MlZPd0FpdWpMSjdUU0JkZW41SjNob2huVDZxWnJPVW5TVVh5MTBaUDdHMlpLNFhpVUNoWTA2ekNyQWJkRjI1VzN6RGlhMV9NSzIza2ZVeUFySF9BbG5FcTlEMjFvTkd6bURnUU0zUEJqd3VXVjJ0VzhxRS03Xzd0SEtHd29rcVVxd0FVQjRvejJwWUZuX0l0VW9zU3VqQ2RoQQ?oc=5"
       ]
     }
   ]
