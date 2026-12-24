@@ -1,20 +1,5 @@
 [
   {
-    "title": "EL4CTEO/fast-anything: Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
-    "category": "AI Tools You Should Know",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "PwC India opens the Future AI Experience Lab, giving business leaders a sandbox to validate bold AI ideas",
-    "category": "Future of Technology",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "category": "New AI Features",
-    "date": "2026-11-23"
-  },
-  {
     "title": "OpenAI and Cisco introduce Shirudo",
     "category": "Future of Technology",
     "date": "2026-11-24"
@@ -578,5 +563,10 @@
     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "category": "AI Tools You Should Know",
     "date": "2026-12-23"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "category": "Breaking AI News",
+    "date": "2026-12-24"
   }
 ]
