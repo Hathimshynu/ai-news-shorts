@@ -1,169 +1,139 @@
 {
-  "job_id": "2026-12-25-morning-0040",
-  "chosen": "Animating worlds",
-  "reason": "It showcases groundbreaking generative AI research for creating interactive, animated 3D worlds, offering creators and tech enthusiasts an exciting look at the next frontier of AI video generation.",
+  "job_id": "2026-12-25-evening-1701",
+  "chosen": "Automations cron trigger and more in Copilot for JetBrains",
+  "reason": "Developers can now automate scheduled background workflows and recurring tasks directly inside JetBrains IDEs using GitHub Copilot's new cron trigger features.",
   "candidates": [
     {
-      "title": "Animating worlds",
-      "score": 26.91,
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "score": 17.01,
       "kinds": [
-        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTFBucDBwMUQtNzRwVnAxWGduM0szd0hZdFR5Y0UxcjNfamJobnN1MEQ2STVsamV6RHBoT3JSOExKNlE2bzMyZmNxd0lhWTFRN3pnaW1UZGNQcG5GdkQyU2Vjalp2al9kMW1BT2x3SQ?oc=5",
-        "https://openai.com/index/animating-worlds"
+        "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
       ]
     },
     {
-      "title": "86% of Indian enterprises scaling AI, but only 13% achieve advanced maturity: PwC",
-      "score": 24.87,
+      "title": "Hajimi0721owo/HachiMic: 哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
+      "score": 13.89,
       "kinds": [
-        "backlog",
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUXRBRGp2WERIUnJFbnVqQ0lWZldKYnZqUElVZXhMbUlBamNnVFFXQTBkR3lsSVZlTjA0TkJ3RlYyYkIwbVkydXdGeWwtMnB6Qy1mdkFOYndZZ25Fc0JDdWdRWFRSN3BZUS11Y2t5TEVvZUtoaGpya24xLXpjRG9vWDBWS3BIMXJaTjctQ01OeW16SG8ybndqMUYweHJFUUV1cEFRNmw5aThXUmI3UHVYRFJkSlN4dVNyU01vTjZTUUV1bFRjOWlVTE9LZ3Q2MkR3eWJISHlGRlpQaS1uWV93VXRYX2hsaWc4aWw0Wmxn0gHzAUFVX3lxTFBlMm1SR0loQ2N1NFczQVZzcTBYdFBxRGVDVkRvbUZTdGhwVUF6Mm9wZEc1aXpjNUlnaEtKbmNsN2h6bjZwRndpRm02LUk0UXgtQ2VFWlR4WWk0TFl6ZWlxOWxFMzhfNDlVN1c3YTN1dHNzYzlyM0M0b3cxVUtBeTNOTmJUeUhqVERrRExRbDA3cVR6RWNiUm9jY0tFeDh6V19UY2F2VVEyNDZKUC1Jc1JldjY5NUFrNkoxS0VDV2N4S3hKTFd2RmhFQmlKZkdSbnhmclRJbXJWajA0YzRBZjhOV0I1UG5CaHE0Sk55MlpwTklqVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVFxR1RKTTBoa2ZIS0pGbGtOd1M5Y0pKcHJYN19sQW1wcHgxWkZwSWxvLVhWTXFCaktJNjRLRWdGUUctMzI3Q1p4OVp2VDBRZkkzbEEzTkxXZ04tRWVJY2VkT1R1d3RhUTVDdGk0M0szWHNVTDlJOERwSGlSeVVEaVlINWtLbjRac0JtXzFNMEZ2M3I3SnFlR2MyeHhqWlk5cE9HcGk3N1RpMlRhbGs2QWEybHh3TVdsZGNwWGtfOUlOX09oZndsd0xXRVpFbHFsd044ZU16YVM4d21JNHc?oc=5",
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaUdZcEMwOHZtWno1MlF1cVpjTTU5eE9peFNjSklHMmlOeTVudkNaWEZaYXlCQldNeEpEem9zd1A4QzJtbHZhbmVXVmJ4WG4tdWxQUG12aG9XQnJUYjA4dGRaSC04d1RhRDZ6Mkt3RWVPVFB5NkFKbC1ycTNYQUpVRHJwMm4zMlVYNlhQV0Q4cENfaXFoR3F3NzRPa3pmbWJFUlRXNG55aG82aHZJcnJpZ3RTeUIzbUZWeUFlV1JybzJPQVVzQUMzaWthaUpocTZMZGNDTWhBdXU5UlJ5OGEzUzZMM3ZBcy1xeXfSAe8BQVVfeXFMT0ozbFlOWFFlVHVKemdqZTB6V09PcDNxa29qR2dLVVR3enRDWkhQQ3JWRzFPUWxQZ2dud3Z1c05tcHlUcFpRSUpiMVlpTGNOWEFvelVVSlgwblRiaF94NGhwbFA5NjF2ZUZMSW5FaU9aZF83VzN0aWhoV0JkWWZMd2s0MWJKcVZQTk54Yk1pOXVmS0hMQmI3WXA2TDdZODdOd195RmxQZGxzWGFDQjkxbUdoV3FDZzhzTVhhSDlWLTcwQVdwSWdjSS1DX2ZkaldvdjQzNnJFaTZ5S09EUHJtMDEta195OVFuNVhmNTMyR1U?oc=5"
+        "https://github.com/Hajimi0721owo/HachiMic"
       ]
     },
     {
-      "title": "Nothing Phone (4c) India launch set for December 28, official teaser reveals new design",
-      "score": 33.96,
+      "title": "danielwh2/native-kit: Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
+      "score": 14.13,
       "kinds": [
-        "backlog",
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSelFFNzBPRXhseXg1aEZGTldUakRXU0JiQU9MSF9jclpOZkZ4R3VqQkZQdjhQaG9FZHlZMjhtTVhzejZfWE9DNkFNU1hWRnN1bENiSG1za1N3LTNYanA2UHl3N2V2TWRoM3FrTkdqZkZVclNFQk1GNk1LcmXSAYIBQVVfeXFMT3RxZExpTk9vc0FqSlNVa2N4WjBQUzFiOFEyMjRVbTZnR1B2LVp6aWdRVUFaMWxBd0hCUVl1MDluRmhybVRxVlBEN1YwODhMeG40VlJCWFVCeEpuTlMzZEhROF9kdnhTUkdaWVFod0F6VTVQQllYcmJROGR0ekpjeHRWQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcXgtaVZjZVZPY00zWENCS1RveTZXX2pKUmFRcDRpNDB1aHlNUC1hZ1pVYnJxbGVrSUNrWjBKek9ob2pIVTdUUlZsdDlqTXJhbE9jUlFtUmtqRTA1bUZOSENTVXhqd1ZSZWpUSmk0Nnc5anVwUExnMnNGMWp6MGZ4aFZtY2xZam5oOXpPUE1ZaFZEdXBGLWg1bF81VHl3N01GTkxZ?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjZOLXRIamVkNWlPd3RiaGs2d0liWFY2VzdPSEhhTUFteEZVUURrNEZ1LVFpQUJ4UWNjallnM2RiT1R3TkFDbHVEQkJGbVU2ZlNOYXQ0b2ZTS0RNVnZaTkJQY1BWMVhzdmNQdXVZRVR0TUI2ZFlUbi13R2l2Q1FaNFViVdIBiAFBVV95cUxQY0RTOUpHVVJWenprQkhLZHJyLW81VFlLYkZ1X1FpN0VxaGR5WGZ5ajNhd0ZzZjlGb1hJQTR3V0liX0taVkxMbjFXXzZ4RVUtOVJBQzNXYnhOYmpXbXZoME5CR1d6T01qYnpMdDhJZEZnZWdQeGxUTW1zQU85NUtpTGxWdlV0aDNl?oc=5"
+        "https://github.com/danielwh2/native-kit"
       ]
     },
     {
-      "title": "IIT Guwahati, NABARD launch ~$296K fund for Northeast India startups",
-      "score": 27.83,
+      "title": "Bringing real-time security oversight to AI agents",
+      "score": 15.0,
       "kinds": [
-        "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1VTd3lFM0tvUzhKbTd4eFJFQzJKZ3lucHlPSFljbm9tM1gwcG1IeDl1MFI1RVMwQ0JrdDBpQ3lBN2FKZ3ZYVnhCUkJadEhMSFV1aWJ4UFkwUlU3dlBYV1hWM1JzdFdxaDRWYmFBb1hiY09EMExEZXhicWgxUW12Q1BtRVRvV08xb1pJcXJ2OWc4WFlwcVhuSDlKQ3p2SnF2?oc=5",
-        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZHRhME1UaFlPR1BLWFd1dEQ3VzRIZTUxZ2pmcmFlU0c1R3VwZ28wTUZCdGxXcy16b09HX00zM0psVkpKOHRsQTJzVGJocGdKOTdOVXcwVGRKXzk1eXJMN3ZLdFRHbTBkNm5xM0Z0dGdQOUxkNklBTmxVcTlwcjBoaWItMmYyOWlYeURlX0dhbUtfMXlseVQ5NURmM2o0VXJ4TnVXbFhTalRhMDBZLXpQckg1VGpCVGZ3ck5xR1FmVWJJZHh2ZGQ2TERtc1FsdGJsZzFGMk9rc1c1M1lpRmxjLUZMM0JWNGPSAewBQVVfeXFMUENvUjJqMnZYdk9MZUk1d09Sem8zRm5TS1g4Tm1uazdOOHJFWk1OekVEcWFlaWxSd2k3RnJIQmpHUVFuV2pQRGcydnQ4RC1qYi1qOXkxU1RHQXRWSUJlakkzQ3B6eGw4ckhHak9BZkRheWszN0p6ODUtVUZsdTQzT0F3TjhXRUdLRDFtNXZwYU02NV93T29hczZtQU93ajlNeWEwM1hHN2w5cVNjdy1qWWczSUJGUDhXbkxRY0JfZVY2ajdDOVVmUlhiMnRhbHpScEVBVmdWYWFILVZwUF9XRHNMRnAybzQyTm94MzY?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTHVnbDZHM2d4X0JpMFRCeHRmOXNJU1hudHNFWVJFNXh1cWhTYi1ZMGYzUlhIQm1wZDBpcV9WdTZGb0RoRkgtcTJwV0NyRlpBX002NlJNNVkwbW9YNEhDbXNxMTRVakt3RGtJbFRyTnQ1RnFZZHkybk9PaVpmRTJRbVlFWXd4OWpxRXVNcGU2RmhTVGZ6QlNoeTZGYVNTazhUc29iMUVHY0FHd3owdWRV0gG8AUFVX3lxTE9adVVMRVB6eXVGdjh5QTlRSEtyNWxkUldRT2V3UDdUX3dNOUhzVTBzUTJyVVJWQnVSYUNYOTlVc09yZHVZOUllZ1RCQk5sb0hTQWJXYy1lZjAtaDUtRFotcnlMU0psSHVzWVdQT21KRFlHVWZEckJlYWtrZGFEcEJYbVVoc0pKYW1zYUlMVmZZRkVDRUdiSTJsaXNMU2VFM0dSWGl1SExSX0gyR1l1OWtmOTNZX2VQZG5WYUVN?oc=5"
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
       ]
     },
     {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "score": 21.36,
+      "title": "An update on OpenAI’s approach to safety cases",
+      "score": 15.0,
       "kinds": [
-        "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUxNengwSUNERWRZZmJrVHpXcXFla2VsMGNNSXdQb2h2Vm5wZmQyOURvYTNGb0lmQTZqbUlIdXhxd2Z1RnpwbjRfc3RYcG9ucXFpWFlSdkFMLVBBWEw4b1U0MU5Zbkhxa1kzaGx6cTZxUE11OTc4NXRqLWNtTElWTlVCX3M4dUlqZVFjMGJkNEFUS3FwbDBDWHJiZHE3LVFKd2tfYQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUxNengwSUNERWRZZmJrVHpXcXFla2VsMGNNSXdQb2h2Vm5wZmQyOURvYTNGb0lmQTZqbUlIdXhxd2Z1RnpwbjRfc3RYcG9ucXFpWFlSdkFMLVBBWEw4b1U0MU5Zbkhxa1kzaGx6cTZxUE11OTc4NXRqLWNtTElWTlVCX3M4dUlqZVFjMGJkNEFUS3FwbDBDWHJiZHE3LVFKd2tfYQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUxNengwSUNERWRZZmJrVHpXcXFla2VsMGNNSXdQb2h2Vm5wZmQyOURvYTNGb0lmQTZqbUlIdXhxd2Z1RnpwbjRfc3RYcG9ucXFpWFlSdkFMLVBBWEw4b1U0MU5Zbkhxa1kzaGx6cTZxUE11OTc4NXRqLWNtTElWTlVCX3M4dUlqZVFjMGJkNEFUS3FwbDBDWHJiZHE3LVFKd2tfYQ?oc=5"
+        "https://openai.com/index/openai-safety-cases-update"
       ]
     },
     {
-      "title": "Custom protein scaffolds guide crystal growth with atomic precision",
-      "score": 19.95,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "score": 14.0,
       "kinds": [
-        "news"
+        "community"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRDctSmxHNVJfQ2dwQlVqRHNBU1NKVVluMGE0YzhGbFhJb3JQX2hXSFd3SnM5VHRnR0xVYmE2R2JrOC1zYTB5VmtZVlNlRUZCYkgwVGhwTFBkVnRxOHBqTjAxQTIxQVU0WkdZOXRsY1U2MkQ3c3ltVG9DNGEyRmM?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRDctSmxHNVJfQ2dwQlVqRHNBU1NKVVluMGE0YzhGbFhJb3JQX2hXSFd3SnM5VHRnR0xVYmE2R2JrOC1zYTB5VmtZVlNlRUZCYkgwVGhwTFBkVnRxOHBqTjAxQTIxQVU0WkdZOXRsY1U2MkQ3c3ltVG9DNGEyRmM?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRDctSmxHNVJfQ2dwQlVqRHNBU1NKVVluMGE0YzhGbFhJb3JQX2hXSFd3SnM5VHRnR0xVYmE2R2JrOC1zYTB5VmtZVlNlRUZCYkgwVGhwTFBkVnRxOHBqTjAxQTIxQVU0WkdZOXRsY1U2MkQ3c3ltVG9DNGEyRmM?oc=5"
+        "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
       ]
     },
     {
-      "title": "Gaganyaan Mission Delayed: ISRO Pushes First Uncrewed Flight To 2027",
-      "score": 25.71,
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "score": 15.0,
       "kinds": [
-        "backlog",
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMHJHOHZpcnp3eVdjUnRxcS1kc3I4UmgydC1fdUluWG55dmptOXhsLTJ1dlFXclZMci1uMExZZXZhNHo3NFVEMDRVNnJxaTUySHBzNUdQSjRSWnRnd2NTc2ZwZlpqRlF3Mnp6ZHZ4dXJRallZUHlvVmZXbXhMcVNtYVpmVXdtSzhmRUprb0ZTS25fOTRwZlVMNUhhclBVT0N1RUdXNjQ5QjPSAagBQVVfeXFMUDByRzh2aXJ6d3lXY1J0cXEtZHNyOFJoMnQtX3VJblhueXZqbTl4bC0ydXZRV3JWTHItbjBMWWV2YTR6NzRVRDA0VTZycWk1MkhwczVHUEo0Ulp0Z3djU3NmcGZaakZRdzJ6emR2eHVyUWpZWVB5b1ZmV214THFTbWFaZlV3bUs4ZkVKa29GU0tuXzk0cGZVTDVIYXJQVU9DdUVHVzY0OUIz?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1ZBalJvaWNzOGdwS3JsRk84WXlsVTF4LTg0Umx3Nk1PaFJES0VVYTdBZjJNUUlpNWFNeE1hX05WYUlySU13ZUJMWThHZTZaWjNKZmMxSHFlcG9PSkdWMEE1cEJxQzFhUVhOczB0eFNrc2lBanpiRlZ1bERrYTNhWWkxMkkzRGp4VlF3MWNtajZRcndzczFLM0Z6WnZNaHV4M2VzRFZZS2ZjR0ZRZ1JGd1dPd1ljMDZYRUHSAcABQVVfeXFMUHRNUFRmSWQyUnZSYnF6WjVIel9ZeTc2bkN3OWxpdWlqU0g3VHktYlhTNVlDRnFCSHBiby0wdHJWM2toNW1vVDlBUDdlTGNaWXk4Z3c5UEdyWW9iYV9makxibDYwRnc3MjVkcVM5ZzdRSmhjS2tUbUNWVC1WaTJKU3JiUzRERHJUaHBNRU81RVo4N0Q3YnZZZUVnUjA4UTIyY3VCM3BSbHJjUXNEZ3FTSWowZmxfdXFWSUtURmIyanE5?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT09JV1ZfN19wemVrSEpzdEhKclJ2SjQ3aGlvN3FlYUpkS2Y0cmwyeWl4YVVkdUZlMk5YT3hHb0xkN1FWbWkyWlpMQUNrV2RYMmkyZndFX1hoWm9mQTNNR2pqZGJfN0ZsbUdwdXNuWUlWMlptVWZiM1RoVWJONkRCQWpkZUdyVDBZNkZwVW5weDh5UjdwM3BfZTJkaEFEbjNPYWZOcHRXWTZ4eWo2Uklv?oc=5"
+        "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+        "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
       ]
     },
     {
-      "title": "Quantum States Spread Through A Star Network And Return Intact In Theory",
-      "score": 19.89,
+      "title": "Public monitoring adds alerts for generic patterns",
+      "score": 15.0,
       "kinds": [
-        "news"
+        "official"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSU5kbXZvQWJNOTNPQW5xRUNRQkFReFRKMkp4ZnBIVXJuR1BpTXNISW9jQ1lzT3FvQVc5UXVLcmJXLUNwX1BCRUs3cXhaTHY2a1pfSTJEXzlORTJVYnBFb1NrTThPa1JTMU9vR2dsWlFJN0hUZEU0SnI1T3EyRkRhT3RSUkxCWGtYYVdPREtnTXlRRURG?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSU5kbXZvQWJNOTNPQW5xRUNRQkFReFRKMkp4ZnBIVXJuR1BpTXNISW9jQ1lzT3FvQVc5UXVLcmJXLUNwX1BCRUs3cXhaTHY2a1pfSTJEXzlORTJVYnBFb1NrTThPa1JTMU9vR2dsWlFJN0hUZEU0SnI1T3EyRkRhT3RSUkxCWGtYYVdPREtnTXlRRURG?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSU5kbXZvQWJNOTNPQW5xRUNRQkFReFRKMkp4ZnBIVXJuR1BpTXNISW9jQ1lzT3FvQVc5UXVLcmJXLUNwX1BCRUs3cXhaTHY2a1pfSTJEXzlORTJVYnBFb1NrTThPa1JTMU9vR2dsWlFJN0hUZEU0SnI1T3EyRkRhT3RSUkxCWGtYYVdPREtnTXlRRURG?oc=5"
+        "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/"
       ]
     },
     {
-      "title": "Paytm, Pine Labs and MobiKwik Shares Fall Up to 6% as Government Defers MDR Rollout on UPI Transactions",
-      "score": 21.51,
+      "title": "RNA4219/NemoSand: Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+      "score": 13.72,
       "kinds": [
-        "backlog",
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcFBRQ1dZMGZ4S2J1NTRMbUFsY2Q4UElEVHp3Mm5qa0k4eEpOc1o0RmVBdmlISC1pOTdkNDc0eTkzcVlnWXM5Y3VHdS1QclpwMmxWYmVEVEJXUzU2VlBJVHdDTTRvdjRqWDQwckwzVDlvcmRJMkx0Z0tmOVE0V2tFVlg5RWtpSXdjS3IyQm04SDJzUzRZM0tmblNXWVRGaklTWHNfOGZUd2Q1WU5nMjRONGFkX010UzhqczR5elh3WS1falBBWGdla3VmZ0ZKZ1o1RkliQldQdTVWenNY?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFJhMUQzaDltdk9YVjIzLTlTMUJwbTM2Qk5ZVURKZ0plX1JyWUlSZEpETTRNMWJqSEZZbExFNmotRm94LUFtaW5KUWRzZnpKckNJTE1CSmNucU5UQm1JbEQ2cE1RRXVHaTh5LUxSR2NMaDBCZ2JzZjFpQUU5OExDS2F4SS1HcHpDUEhWWV9IdkxEYXNQRm1ET1pVWXJ6TXZOTTlpWEk0QkVoU2pqVzRyY3g4V2ZkQjJoMkhyRdIBygFBVV95cUxQYXFiZDRQYXFhX3ZBYk92Rno5aHEtTjJCVWhERUZPaGl2ejd4TUU0YU9XSVJ5dXJpcW5FOHFDU2F0UDVReFJMdVBQUlpyTHhJbDN6Ti1HX2toS2c4alhuZWJfcjI4aWpFNVNVS0hXblllT2R4enJNb3ZIUTQ1TUc3dDFMVFB0YXVfbUhvS0o2Z0RPRWt1M1FqUjF3QzQyOEJmX1RmMzJMaU5ZbWNqQ0VPYTVqU2c5ZDRkM3I3eUJXZkxQcXJLYWVaZnVR?oc=5",
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOelpYc3hYb25veEJPNmZGYnpSalBlcDFrSTVTUDBoSHU0ejJwR3BPNE5taHpsZVNYcnNiUG1WWkc5M0lLNE42STJzLU1lR2dYRXloQkJCUVJUbHlVZmh4aVE5bFlGUjdKWlIyZHdhakVob0tQUnF5TDVoRExkUU50QWVVMlpXNnp6X042SFVDb1kxMXlRWjdPb3U3V1UybXJkUFRRc3RwVkpScEdrVFRVUVJULXd2dW1kajdWTWw0T0ZRRlF5NW00dzJ3NE54OXVFc3hWUTlBSdIB3AFBVV95cUxNNzNSQWRLM2dTRjh2aXI5cldvN3loSFZwN2dGNmJDck9PV0lJME5ackM0V3VGRFJtNG5IT3NfczdwOUg1R0laVWswOS1BTE55STZzakMxWXRoMTVFLXFuX0lka0pSWmlfVkZXS3lNYzUyeGo4dTlSTWdoZm1wVWZ1V2xSSnpXcEhYby03NFQ1NVFmNVJyUXUtRFVpNDFlMzRxOVdKeHNqdlpIT3lyZ1U4b29WY1FMQVE1SE8zX29jTC04UVZla3lYVWtIWU5PeEc2azd4bXczZzRhX0NZ?oc=5"
+        "https://github.com/RNA4219/NemoSand"
       ]
     },
     {
-      "title": "MobiKwik, Pine Labs, Paytm Shares Fall Up To 6.5% As UPI MDR Delay Hits Sentiment",
-      "score": 22.97,
+      "title": "zeeekh35k/deepseek-pojia: deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "score": 15.7,
       "kinds": [
-        "backlog",
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2xlMjFObEdMWUhYMkVrbHh6WUVhS0dMWjk3NG12b1JmbU9PRk9DQmRvZXVhUFd6ZTJEZUNIZERkQTgtenJwZlpNNGFKQ2UyM252eGZKcEF3eFpIOWhjOGNxVkxOanJUM1FFTlRzVEY4bW0yQ0k3TURoRnZEQmQ3Yi1pV0twcDJXdXhGaEtNX2hrUTRwdzJtMl96aXFnMnU5OGlEaDRLUmxIMGtnUS1zVkRsNFBBSDNCcWVN?oc=5",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjRiM2xxWldqVHNFTkNVSjJ2ZXN1TXc4d3NCMDlrbzhTVDJ2d3FtVGpfTGh6OEZsQW9GSUotSEVrZk1VdWRrTzZ1RDhWak5LQkZpVEdGX1ZTdktZRjVQR1RWMWtLUEFnLU5XMnlKdC1NSlhrdFFKa0pmckxJT2VXc1RtdFJlQTViMmdFVi1zLW1zRGhPdU1Mc09JcVpsa00yY0pxUGNRZ3dxU0FVQnc1WkUzMDBIZzl4eDF4WUZ3YmUzUFZ0d0tPcFgta1NyX3Fx?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNU04bmZFWXBwMGNLY1pTZHdnYWxETkRtMWVNbTYta0lMVGYzcndZZDAwdlhrR1pZTk85RnYwMVJHaEFkS3V0ZWgwQnJHU3ZQV0ZDTzBQQnBueDNTbkRYdWx5VER6dXJJT05tRENlSTFXdVkxZ2NJVlJyUmR4bkh3ZmlXMWlfTVZodjVXZQ?oc=5"
+        "https://github.com/zeeekh35k/deepseek-pojia"
       ]
     },
     {
-      "title": "Watch part 2 of Astartes II right now",
-      "score": 19.94,
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "score": 13.82,
       "kinds": [
-        "news"
+        "community"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFtYm56ZEZaLXhUT3UwWmNDVXBWVHVpRTZZMnFtNHA5RDFyM3NuN3gtVk5uSWlhNFBQaEJUeTZLTGJGQlV5WXM5Zl9ZTzdGWk54Nk43ZXVDajZVeU0xV0lub1JhbzRFdGg3RldtOVhueDdkWThIcXp0R0lKaG9fZmZLclZqNFJmZTBuV19BR1pLZ292cnB0MlBpelM5ekk?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFtYm56ZEZaLXhUT3UwWmNDVXBWVHVpRTZZMnFtNHA5RDFyM3NuN3gtVk5uSWlhNFBQaEJUeTZLTGJGQlV5WXM5Zl9ZTzdGWk54Nk43ZXVDajZVeU0xV0lub1JhbzRFdGg3RldtOVhueDdkWThIcXp0R0lKaG9fZmZLclZqNFJmZTBuV19BR1pLZ292cnB0MlBpelM5ekk?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFtYm56ZEZaLXhUT3UwWmNDVXBWVHVpRTZZMnFtNHA5RDFyM3NuN3gtVk5uSWlhNFBQaEJUeTZLTGJGQlV5WXM5Zl9ZTzdGWk54Nk43ZXVDajZVeU0xV0lub1JhbzRFdGg3RldtOVhueDdkWThIcXp0R0lKaG9fZmZLclZqNFJmZTBuV19BR1pLZ292cnB0MlBpelM5ekk?oc=5"
+        "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
       ]
     },
     {
-      "title": "Nvidia chip smuggling to China: Singapore to charge Megaspeed over criminal proceeds",
-      "score": 25.77,
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "score": 17.46,
       "kinds": [
-        "news"
+        "community"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeGtxbU1EbFVabzN6SEtPMVUtVHIyazU2cFBjaDdvODdDTWxfakNwWVdmWW16djJuYlJlcmpENFgxeXRhY2xmcHFGUjhwSzJ1QUxwTkZSMWJFTk5xOGxrLTlUZ1ozdVpKa0dYQS10dEZlbFNYT2RsOVFKYlNNZmhwTTIxZnlGRm5GY3lfc3dSMG9nY2VmTGJvamhaUDh2eS0zQnFUMHRSaE1NbXFXOF9ldVFDX0RxSmtGdnhxM3pXT3FhSi1nZ1NxSnF6OWs4ZUpTYVdRR1lMWkFNdUHSAeABQVVfeXFMT01qTWxJTURlS0hjZGUwSVdZcTFkN09Db2tuTmxZX1M0bTdzX3dYU045ZVdwYm45ZHY0LWNHeG5mY2hMdlJqU0dKTzJ2RmlNWGE5enNLX3RMbGx1Q1dCYm5YT0t6NFdEQl9PVE9PMmFhQncyYWlNUXpMcmJtSHY5bDA4SDFaYlhSTTdzSkRlSTZKZDkwa3ZtSFFLU3phbUdEa29DV3JmbUhVTDFNTVM2OFBtbEtMdGdVODhqdFZzQ21nMGwtcy1pNkM1MWwwS3pPemNjRDJ4OVVNRFpUSTdyazg?oc=5",
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRHp6b1dLQjF3R2VMRTBPUm5KaEtMd0pIeWhrQnhVb0VnUmFKVmxKTmFqZExNbE1zNTZUNDJSbENFc1RIaTlsQ29Oem5nNDVDQ1lQbU9vYjhESXpkbzRHWTR0MHpWWkRwMWpBT0ZnMW9uZ3EtZXFpUFdiWUp6TjdJaDdCMXEzc1NEZGRBSUtwWlFPWFpFR2owcU1SRjhvT3pKaWlDbUI4RlNWMkliRnFlcy04ZndqZE9WNkNDWU56QlpZZUNod2N2MVJPak04OFI3RGVTOUNJYlNrakhNMFVjatIB5wFBVV95cUxOUXd2UnJLOF9DN2N0OWVnaEI4Y0Y0azhyRlk2M0EtRktEYWdSTlFDcks5MEpoREowdnFJSnFUeWtPb0FGQXl3OHFWcHpSVUsxT21McW1Xb1UxQkI4cDhBdTBWaFo1d25jZUc0Z3VSVGNYWWlrUC02ODRBUzRRcTZ6MzFPMzRyZ242cENSWHJyREkxeUszY1dZd1hEYWFlZFUwZnVITEppMVdDVVlQMGY5Z0lXZFR4ZWxsUDZmLW82VHN3NVhGRkFDd1ZnT0piUzY5ZXVVMVlrZHgzZU9IeHlDTFphWUZwbjg?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSzc3cDh1SmdvN0c5QVlLUzF0OHJ3Q3U0RldkTzZhNl9ZdkNSTnk3NnB3c3hIQ2NvODR1TUxNTTBFLU1pYlBIX2I1U3RKQndxTEViaEszRG9EdlJPdzN3OEplakJncjZnY2lTUVBKYktlNE5ZYXdBdXlqSGRBbU4wRE5oVFVqdmZmYUFObXJsTHNnaFNBd1E3ZGIzdzlzaDdObjJja0lDazVGaEtxMjRjSi1PUlNyYk95emNsYjdXY21aZnY5QkQzdtIBzgFBVV95cUxQZlFtNktyUlVtU3RUVjhqcTdhWUJ4aWdvWG5qZ3RNU25KLXFQOUlJRFR0ZjQ5MlZPd0FpdWpMSjdUU0JkZW41SjNob2huVDZxWnJPVW5TVVh5MTBaUDdHMlpLNFhpVUNoWTA2ekNyQWJkRjI1VzN6RGlhMV9NSzIza2ZVeUFySF9BbG5FcTlEMjFvTkd6bURnUU0zUEJqd3VXVjJ0VzhxRS03Xzd0SEtHd29rcVVxd0FVQjRvejJwWUZuX0l0VW9zU3VqQ2RoQQ?oc=5"
+        "https://twitter.com/wufang40615703/status/2136311263143874671"
       ]
     }
   ]
