@@ -1,20 +1,8 @@
 {
-  "job_id": "2026-12-26-evening-1701",
-  "chosen": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-  "reason": "This lightweight open-source protocol lets AI agents trigger actions and connect to tools using simple HTTP links without complex SDKs or platform approvals.",
+  "job_id": "2026-12-26-evening-1801",
+  "chosen": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+  "reason": "T3OS introduces an open-source operating system specifically designed for building and managing autonomous AI agents, offering developers a practical tool for the growing agentic automation space.",
   "candidates": [
-    {
-      "title": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "score": 18.0,
-      "kinds": [
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/thom-heinrich/piratecontextprotocol",
-        "https://github.com/thom-heinrich/piratecontextprotocol"
-      ]
-    },
     {
       "title": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
       "score": 18.0,
@@ -27,21 +15,10 @@
       ]
     },
     {
-      "title": "India's Economic Survey 2026-27 to Add AI Safety Chapter",
-      "score": 19.09,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZMWFodmVQUC1tOWFuWDVNZUQ3STNRRVpxYklIM193QjlXb292SjNPNXV3WnF4YW9va0x6ajFSX2dwd0dxRkxVZU9HekRmZmszZ3FqUkJ1cE9iWnNHNUhrQThsbDY2VnhNT1RlQi02Ynd4alFWRWNaQTZnbUE?oc=5",
-        "https://news.google.com/rss/articles/CBMikAJBVV95cUxQa1ZiMHhRbVpBYWtvajFoRFUxSmVMOExFX3Y4eTN5UWgxNWdmZmdOYnViM29iTVBISFhIanRoaGxUWUZ3MjFmakw4ZnQ5WWllbi1zbWctcTlZLWRmcmZ4MlZLY0RaR19RRnRKdFkxRVhVMjdlRENzemowNFI5eFktZldvTUMydnI0djYyZDRSWUlTVzcwZEVWcldycU4zQXY3UWhtZ1hZWnI0QmlyTm5BLUFxc0tsQkRzMXFqZERMVlZoTXVHaGNNOVJkYVZaeWtKRjRSazVqQUd4NnJpYWF2WDV6RUdZd3RleVptTWIwX2pDcVlJM292cmh3SEVrS1FSaHA5UFF1TTczWGl0SUcyOdIBlgJBVV95cUxPa2JRUzhDVTZ5UGxJQ185Z1d3MW5HcVBnWHZsOXJMNEhIemFGaTQzUENGRTA5aEt2LWxYMHU5dVlnWjZkLW1QWGtBRE5naWc4eUR6QS0zd25LeC11STVKX25lbnBDLTlReXVhMzJxbEVvMFE4SDBUZ3pwNTRzZ05DOWhtSnRsOVpDUHlORHE5d1M1TUY2QW1FMEpqUXFYVEItVDh5bHNtUHZTemtFZlJraVg2NWhqVktxanFmTGNCbWg1ZEM2ZzEwaXNwSmR3OVhyRHJ2akFva1dFUGNMZEcxUkFvZG9OZ2s0SER1bUNPZnFWOXh3a2ZNME5mV01iWnd3bkRKeUl1M2ktUXdlVzlBRzZTMEdCUQ?oc=5"
-      ]
-    },
-    {
       "title": "Oil and gas GCCs in India moving beyond back-office work to high-value engineering and AI: Report",
-      "score": 17.88,
+      "score": 19.63,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -51,35 +28,33 @@
       ]
     },
     {
-      "title": "Meine Electric Secures ₹25 Crore Under Govt’s RDI Scheme For Iron-Air Battery Technology",
-      "score": 21.28,
+      "title": "Why Anand Mahindra believes AI is the smartphone of the new era",
+      "score": 19.46,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORnJiams5NzZ5dkE5RlpSX1c0Tk9EbllTMkhYNVJlN2xmU2JxQktlUkZRTGhMMThyZ05INzZ4bzI5ZDliSEpqTVJDY1lwZzk3QXl4TlFvYnZYam5pVWZfc1ZrQmpvakIzVFdZR1hteVpiXzl1d3dGYXh2NjM1LVQzVWRiZ3FwWkUtSU44RGpVbDRlMGthWEdZeGwxeUkxdTl6ZkJMY0dJQ1dNTC1RWHd5TGh6dHkyc0NDa1RtTUlRdmtka014Q3Y1ZzBlNzFSamQ2dUlSUVA2SQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONmRuaWU5aVFXQ1VMaUI2ekNvRlVUaV9hVlBNcVpYRUl1ZV90TG9BdWt5a1NaVHR1T2pMN3lOTmdyYzk4MmtRdW95TnlKQmE1UjI5ejNtWUZuNm5hbkwxcW5MNm9JWk1kTGxFXzNCYzZWQjcyU1BMQTVzaVAxUzYwc3lDUmxqM05tQmNNQV9qeXZJY04xS1lHVzJmbUVkVlp3UGxJRi1hbmJGME3SAasBQVVfeXFMTjZkbmllOWlRV0NVTGlCNnpDb0ZVVGlfYVZQTXFaWEVJdWVfdExvQXVreWtTWlR0dU9qTDd5Tk5ncmM5ODJrUXVveU55SkJhNVIyOXozbVlGbjZuYW5MMXFuTDZvSVpNZExsRV8zQmM2VkI3MlNQTEE1c2lQMVM2MHN5Q1JsajNObUJjTUFfanl2SWNOMUtZR1cyZm1FZFZad1BsSUYtYW5iRjBN?oc=5"
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ01PQ3ZjR2RyT0luUEJWSEFxWm85VHR1bmd3ZUdBbFdZUm10MFRlaHU4QWNiMGNOM3VmWjVWZ2VobF92dHpIdENjNlh4Zl9PZjZoVGtwZzVJUjd0ek9mTmZaUnNtOTJ3YmhFaU1vdkJhRi16QS1PanBtUm81aTF1WEJhZFZ6VzUxSVZ0WWJWSUJ3bmJ1X1ZhMHZ1LTZpUFRkRmZxOTVRWmZlUllIbXFvbkhJYkZhblJEZFd30gG-AUFVX3lxTE9XcTJjMzVaY1N3RjBaVGpvVDFwM181cGlLeEl6T2FhVVFvLXZxMkJnQWhEWnBINEw1RHNzX01kSGROQVpOVUNxZEFvWVhXSlp3QklOT1VHcGFhSDFnNTdBaFZTWGhfeThJY1F4YjdnMERmWWhhWTJpY2JUSWtMeEU1TWlrRGFQanRWTHNpclJpMEgtWXZGQlZOQ29tLWl4eHNLZk45X0owczB3NjNQdTc1b1BDTnZaSGwxZGRzUHc?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTg5TFd1Q3NfSEhQalpRR09UUW1hUjd3S3c2M0pFRkNZenloZjdEVjJlSkI5alpXZ0J4Q3dTUGRmTWR3b3pnemJ6VnlNOFNMZXJjclo4THBhSGtqZ1NSbjF0M3lOVXNRajF1TjlRRFdTSWVKT2xpRWJEb3ItXzBSUXVKcHNHYkxTcHRYbE9XSDRFRldFZHNOeWJtYU9lMXY4em04MDlvdVc1eEJZT0s1TjhmbVFFcTd6TkxDYdIBygFBVV95cUxOYWNKVHFwLU9sVWJsaTlfMUFZN0x2TFpvWlNrYy1zaWUwNFJnNWtILUJJcElEV0pnNmJwWV9jTlJWUGQtSXFvbGFUVHNLRkdSYVh5RlZpZU9WVVNUX1U0cDQ4cE92T2FFeExKTF9VYkFRM3M5ci1mQUpFOHpoMzR6dHU5cGNNeHhhTElGcEJieUFyVTdQYjhZY0ZlTTR3VVkyX2dXS2l5WnZVWm85V3NhTGhnSUpjOTA2dHBJQWE0SjlEWDE0OWtodTV3?oc=5"
       ]
     },
     {
-      "title": "IIT Guwahati, NABARD Introduce Rs 2.75 Cr Fund For Northeast Startups",
-      "score": 19.13,
+      "title": "Failed UPI Payment? Banks Must Pay Rs 100 Per Day for Delayed Refunds Under New RBI Rules",
+      "score": 17.87,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeExhdGlMajB4WktnVzlKRmJnUVlUUHpjNk1uTGlfMUxZVjlIVTNjYXFwcGt4UjlJeXAyeGwtcGI4OEUxOWE0TFhYTjNBQWlab2tfdXdQRG0tNFFuSzhFX1dRclRhVXZmRTBMNDZhNlVYOW13UkVnX3Z3aXVSX25DMGNIVm96akhvV2NrdzFfYThIcXliR1Jna0oyNFVGWGgyVFgyYzI0V1ctdTFkUXc?oc=5",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1VTd3lFM0tvUzhKbTd4eFJFQzJKZ3lucHlPSFljbm9tM1gwcG1IeDl1MFI1RVMwQ0JrdDBpQ3lBN2FKZ3ZYVnhCUkJadEhMSFV1aWJ4UFkwUlU3dlBYV1hWM1JzdFdxaDRWYmFBb1hiY09EMExEZXhicWgxUW12Q1BtRVRvV08xb1pJcXJ2OWc4WFlwcVhuSDlKQ3p2SnF2?oc=5"
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU1hUNFRVeDhiTW9oS2k4c3pqaVBxaklYYlBZZW4xTER3NGsybnpUMFctZnJkQkdtdmlfN1Zma012Y2hzWk90aVltTW9EY3QwVTFDeVpvV09WOGJ2a2tjZmtpSjVhcjlNQm9ZMXRwT01LTEg0ai0wOER0dGZpWWxDRG9qRDBsVk1wRVZacDN4V3NhdHFIZ19Cd0JzRHpvUy1ra1c3RzFzcV9OdVl2YnRsYU5yOFZ4d0JjeHJaWWp5bF9rNTBYQi1n0gHMAUFVX3lxTE43QjlVTEY1dEU5eVFmb1lVNTJPVE4wSnB6aFBZRFBMV1FPd2VMNmFPMDNGZ296OFdVaERILW9mSGlVY1hwWGNxT2dpa3hEVzg0STFFc1VqR1BTQkFHYkU2T1R0OHhfVlpLNTVjNmNISlVTaWJUYklQbGI5bW04ZWtHRnU3bkxadk9PeENjazRPaE1nQm5UQTg3bXZxd3RZYTNBcnV4YU1tNG9nRkZQa0RHWHJSc0R3Rk5yNDdTRXpwSkxXNk15RXlRa2ltWA?oc=5"
       ]
     },
     {
       "title": "QpiAI Method Cancels An Unwanted Part Of A Quantum State By Interference",
-      "score": 19.83,
+      "score": 19.58,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -90,66 +65,88 @@
       ]
     },
     {
+      "title": "India's Economic Survey 2026-27 to Add AI Safety Chapter",
+      "score": 18.84,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZMWFodmVQUC1tOWFuWDVNZUQ3STNRRVpxYklIM193QjlXb292SjNPNXV3WnF4YW9va0x6ajFSX2dwd0dxRkxVZU9HekRmZmszZ3FqUkJ1cE9iWnNHNUhrQThsbDY2VnhNT1RlQi02Ynd4alFWRWNaQTZnbUE?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZMWFodmVQUC1tOWFuWDVNZUQ3STNRRVpxYklIM193QjlXb292SjNPNXV3WnF4YW9va0x6ajFSX2dwd0dxRkxVZU9HekRmZmszZ3FqUkJ1cE9iWnNHNUhrQThsbDY2VnhNT1RlQi02Ynd4alFWRWNaQTZnbUE?oc=5"
+      ]
+    },
+    {
+      "title": "Meine Electric Secures ₹25 Crore Under Govt’s RDI Scheme For Iron-Air Battery Technology",
+      "score": 19.03,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORnJiams5NzZ5dkE5RlpSX1c0Tk9EbllTMkhYNVJlN2xmU2JxQktlUkZRTGhMMThyZ05INzZ4bzI5ZDliSEpqTVJDY1lwZzk3QXl4TlFvYnZYam5pVWZfc1ZrQmpvakIzVFdZR1hteVpiXzl1d3dGYXh2NjM1LVQzVWRiZ3FwWkUtSU44RGpVbDRlMGthWEdZeGwxeUkxdTl6ZkJMY0dJQ1dNTC1RWHd5TGh6dHkyc0NDa1RtTUlRdmtka014Q3Y1ZzBlNzFSamQ2dUlSUVA2SQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORnJiams5NzZ5dkE5RlpSX1c0Tk9EbllTMkhYNVJlN2xmU2JxQktlUkZRTGhMMThyZ05INzZ4bzI5ZDliSEpqTVJDY1lwZzk3QXl4TlFvYnZYam5pVWZfc1ZrQmpvakIzVFdZR1hteVpiXzl1d3dGYXh2NjM1LVQzVWRiZ3FwWkUtSU44RGpVbDRlMGthWEdZeGwxeUkxdTl6ZkJMY0dJQ1dNTC1RWHd5TGh6dHkyc0NDa1RtTUlRdmtka014Q3Y1ZzBlNzFSamQ2dUlSUVA2SQ?oc=5"
+      ]
+    },
+    {
       "title": "Banking, UPI, Credit Cards to change from January 1, 2027",
-      "score": 17.9,
+      "score": 19.65,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFkRkExS3hhZzRBLTM3T0ROOU1CUWtvWk1mZXZJQ0tQQUFmVHJmWkU5MkNlNGZ3TmVtWG5TVWQ0Y2VVZ2JMUWNfSHBuc0JUOHdMSzYwZ0V0SjF0Z1RsOUwxZC1oeUFpaHlQbUNoU01wbmdZU1gycUR4MW1nSjFsdnVBa0EwdUR6OWM2Qk14MA?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1JoRjA5MGg4OVdGZ1c2a0FrNWVLVEstOHlRNTFZOE5jUG5XYUk3NkNjOUx2Q1ZHQW96bHR4LWhmMm5ndUtxMzBfcEIyaVAtRmptSWZpUm0tTkd4MlF4M19reHo5T0tHbkFtekl6XzZVLTZENDd1Vl9PVmxkdnBCY1RzdUpIenczYnRYdFBTMmJrV0hR?oc=5"
+      ]
+    },
+    {
+      "title": "Bengaluru's fintech startup Tradomate raises $2.5 million after winning SEBI broker licence",
+      "score": 17.97,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1JoRjA5MGg4OVdGZ1c2a0FrNWVLVEstOHlRNTFZOE5jUG5XYUk3NkNjOUx2Q1ZHQW96bHR4LWhmMm5ndUtxMzBfcEIyaVAtRmptSWZpUm0tTkd4MlF4M19reHo5T0tHbkFtekl6XzZVLTZENDd1Vl9PVmxkdnBCY1RzdUpIenczYnRYdFBTMmJrV0hR?oc=5"
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWllYZjhwSVB2TEdnd29YNzJiV25aVjhXUjZWYVI2RWpReXpLTzMzNHI0elhLck1LZEhlVUNmbzNyQ21McVdOaWhhdm1WZHBkY1RtaFAwQmxGSHJBR3ljOTRmWERTRUVxcmRJcnNsT2FIZFNHaThQQXRKRFM5V1EtdEowTkhkb0U4N0h3NHVnVUJNeENtYTBSX3FEVFIzaXU2MGlPam82SWltWThxcTl1YXFpQXIyMWJLQ3BhTXk3YjRfWmExVFEyVkg0ZnBvc1px0gHQAUFVX3lxTE9aWVhmOHBJUHZMR2d3b1g3MmJXblpWOFdSNlZhUjZFalF5ektPMzM0cjR6WEtyTUtkSGVVQ2ZvM3JDbUxxV05paGF2bVZkcGRjVG1oUDBCbEZIckFHeWM5NGZYRFNFRXFyZElyc2xPYUhkU0dpOFBBdEpEUzlXUS10SjBOSGRvRTg3SHc0dWdVQk14Q21hMFJfcURUUjNpdTYwaU9qbzZJaW1ZOHFxOXVhcWlBcjIxYktDcGFNeTdiNF9aYTFUUTJWSDRmcG9zWnE?oc=5"
       ]
     },
     {
-      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "title": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
       "score": 17.87,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNHlNOUlTTjl3bEJjeGU3RmFONTZSZkxiSU1qVTM3aUVkSFFWQmtCYkt6cnhKZTBJbEVYZktQX3JVTUx0b0kybWFGWDU5eGxkU3EydUlQTXk2TENuZmdVaTZDU0JiMDc3bGhHN1RXMmpETHlBY1FXYjZuU0dkUWpUZmE5MDFjRUJYWWZ0SjRNTVQ5SzdsWFZ1MHV3WHlNcThHUVVqYmd5UjkxMjdrRTIw?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNHlNOUlTTjl3bEJjeGU3RmFONTZSZkxiSU1qVTM3aUVkSFFWQmtCYkt6cnhKZTBJbEVYZktQX3JVTUx0b0kybWFGWDU5eGxkU3EydUlQTXk2TENuZmdVaTZDU0JiMDc3bGhHN1RXMmpETHlBY1FXYjZuU0dkUWpUZmE5MDFjRUJYWWZ0SjRNTVQ5SzdsWFZ1MHV3WHlNcThHUVVqYmd5UjkxMjdrRTIw?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNHlNOUlTTjl3bEJjeGU3RmFONTZSZkxiSU1qVTM3aUVkSFFWQmtCYkt6cnhKZTBJbEVYZktQX3JVTUx0b0kybWFGWDU5eGxkU3EydUlQTXk2TENuZmdVaTZDU0JiMDc3bGhHN1RXMmpETHlBY1FXYjZuU0dkUWpUZmE5MDFjRUJYWWZ0SjRNTVQ5SzdsWFZ1MHV3WHlNcThHUVVqYmd5UjkxMjdrRTIw?oc=5"
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGFXaEdJVWtDaXYyVFYtT3JybWZhblNtUnVEaWFwVVdlSi1rMVVoanJ1ZWoxLWFRQ3dNOHJTTDZSVmZNTmh1a2pmQ3lJWV9Ld196ZnMtcjFGVlpGRlZpQlVTYjBWZDRjb3FkR25VWFZEUjhkV19zS2I0VGdobVIxOU1ORQ?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGFXaEdJVWtDaXYyVFYtT3JybWZhblNtUnVEaWFwVVdlSi1rMVVoanJ1ZWoxLWFRQ3dNOHJTTDZSVmZNTmh1a2pmQ3lJWV9Ld196ZnMtcjFGVlpGRlZpQlVTYjBWZDRjb3FkR25VWFZEUjhkV19zS2I0VGdobVIxOU1ORQ?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGFXaEdJVWtDaXYyVFYtT3JybWZhblNtUnVEaWFwVVdlSi1rMVVoanJ1ZWoxLWFRQ3dNOHJTTDZSVmZNTmh1a2pmQ3lJWV9Ld196ZnMtcjFGVlpGRlZpQlVTYjBWZDRjb3FkR25VWFZEUjhkV19zS2I0VGdobVIxOU1ORQ?oc=5"
       ]
     },
     {
-      "title": "Association Between Point-of-Care Ultrasound Training Courses and Clinical Use Among Critical Care Practitioners: A Secondary Analysis of an International Survey",
-      "score": 18.88,
+      "title": "Centre defers implementation of proposed MDR framework for UPI transactions",
+      "score": 17.96,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMipgJBVV95cUxOeDR5MUQ1VHN1bEtkM2ZSYWZTTjMtbU43YXJ2cXpRRjhqdnBnVXcteTdoQm8yRmF1TFVodklPUHdSaEN0ZHVOSURqV3FqZ3EyTHJzVkFzOGYwSkZ2aC05ZVFTWVU0TG5vOWdMZmFmMEdYSUtMY0t6RHc5dUJuVjRaN1lZb1ZGb0NFbkdWbEotZzktdjI2WTBDNl94ajJrcHJJTEZiSzZZckVBcjNtMVEwbS00aklJUkszSWl5RE9ISmEwTG5lN284MkRwdFZCN3ZvUEhZZUYtQmRUWXIyb0ZtZEw2Y0dGaEJwUVliLVhIbkpoUndybEZ5NlBKamZia0RhQUprQzd6X1pQdHkzczB4UV9OcHltNWowVXZDS05XTTk5M0h6cXc?oc=5",
-        "https://news.google.com/rss/articles/CBMipgJBVV95cUxOeDR5MUQ1VHN1bEtkM2ZSYWZTTjMtbU43YXJ2cXpRRjhqdnBnVXcteTdoQm8yRmF1TFVodklPUHdSaEN0ZHVOSURqV3FqZ3EyTHJzVkFzOGYwSkZ2aC05ZVFTWVU0TG5vOWdMZmFmMEdYSUtMY0t6RHc5dUJuVjRaN1lZb1ZGb0NFbkdWbEotZzktdjI2WTBDNl94ajJrcHJJTEZiSzZZckVBcjNtMVEwbS00aklJUkszSWl5RE9ISmEwTG5lN284MkRwdFZCN3ZvUEhZZUYtQmRUWXIyb0ZtZEw2Y0dGaEJwUVliLVhIbkpoUndybEZ5NlBKamZia0RhQUprQzd6X1pQdHkzczB4UV9OcHltNWowVXZDS05XTTk5M0h6cXc?oc=5",
-        "https://news.google.com/rss/articles/CBMipgJBVV95cUxOeDR5MUQ1VHN1bEtkM2ZSYWZTTjMtbU43YXJ2cXpRRjhqdnBnVXcteTdoQm8yRmF1TFVodklPUHdSaEN0ZHVOSURqV3FqZ3EyTHJzVkFzOGYwSkZ2aC05ZVFTWVU0TG5vOWdMZmFmMEdYSUtMY0t6RHc5dUJuVjRaN1lZb1ZGb0NFbkdWbEotZzktdjI2WTBDNl94ajJrcHJJTEZiSzZZckVBcjNtMVEwbS00aklJUkszSWl5RE9ISmEwTG5lN284MkRwdFZCN3ZvUEhZZUYtQmRUWXIyb0ZtZEw2Y0dGaEJwUVliLVhIbkpoUndybEZ5NlBKamZia0RhQUprQzd6X1pQdHkzczB4UV9OcHltNWowVXZDS05XTTk5M0h6cXc?oc=5"
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLWVDdjBBVjA5ZTh2N2VFa0MxYlBvVmtSbXlnUmJMU043Rl85a1h0azdPT3F0MF9fVFNNaHlMYkFRM3NHRnlYOTJVdThFZ1VHbTItR1VPLVkyb0FmV3h6b05hY29sRmpLbzZsWnFFandGN3M5MzNqWnVMQ1cyUUZNWGMtWFNOcmlHa1ZLdVFwRTFwdm52amVEa2JGaVRLR0ZDRTdB?oc=5"
       ]
     },
     {
-      "title": "PlayStation offers huge 50% discount on GOTY nominee 007 First Light amongst hundreds of other AAA games",
-      "score": 19.12,
+      "title": "Chennai deeptech startup Meine Electric secures Rs 25 crore under Rs 1 lakh crore RDI scheme",
+      "score": 17.96,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnc2OTU2M2RDWkpoSHE5OXFWREdvazZXbnNEd3dHTXJZWHhRUkxpLUhFTkJVUnlzaFV5cTNjbWdqYU02Mm8tZGowaG9zMGIyNHBRM1FPNkxqNFpRWmg0RFN4S01ZMTU3NWhFRnp2bTdmZGhNSGZ2TzJPSTZfa1ZNVGdJMGhtX3o4eHVuUDhaR2RfdnNESG93cUJaeFNaU0laem9sYllQZVg?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnc2OTU2M2RDWkpoSHE5OXFWREdvazZXbnNEd3dHTXJZWHhRUkxpLUhFTkJVUnlzaFV5cTNjbWdqYU02Mm8tZGowaG9zMGIyNHBRM1FPNkxqNFpRWmg0RFN4S01ZMTU3NWhFRnp2bTdmZGhNSGZ2TzJPSTZfa1ZNVGdJMGhtX3o4eHVuUDhaR2RfdnNESG93cUJaeFNaU0laem9sYllQZVg?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnc2OTU2M2RDWkpoSHE5OXFWREdvazZXbnNEd3dHTXJZWHhRUkxpLUhFTkJVUnlzaFV5cTNjbWdqYU02Mm8tZGowaG9zMGIyNHBRM1FPNkxqNFpRWmg0RFN4S01ZMTU3NWhFRnp2bTdmZGhNSGZ2TzJPSTZfa1ZNVGdJMGhtX3o4eHVuUDhaR2RfdnNESG93cUJaeFNaU0laem9sYllQZVg?oc=5"
-      ]
-    },
-    {
-      "title": "Today's Hurdle hints and answers for December 26, 2026",
-      "score": 19.74,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1cmR2eFdpMDNYUlh5end2YmFuTk1CaDNuQWtCV3A0Tnp4WlB1N0xwNXI1SDkzYld1WmVYS3Q4X3d1cmpTanhfVWlKc0NDZjVOQ3o4UU1XQWpDRWc2YU5Md0dTMmJ3eXpIdXpTbFE1elc0SXIwRHkxR25aTTc?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1cmR2eFdpMDNYUlh5end2YmFuTk1CaDNuQWtCV3A0Tnp4WlB1N0xwNXI1SDkzYld1WmVYS3Q4X3d1cmpTanhfVWlKc0NDZjVOQ3o4UU1XQWpDRWc2YU5Md0dTMmJ3eXpIdXpTbFE1elc0SXIwRHkxR25aTTc?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1cmR2eFdpMDNYUlh5end2YmFuTk1CaDNuQWtCV3A0Tnp4WlB1N0xwNXI1SDkzYld1WmVYS3Q4X3d1cmpTanhfVWlKc0NDZjVOQ3o4UU1XQWpDRWc2YU5Md0dTMmJ3eXpIdXpTbFE1elc0SXIwRHkxR25aTTc?oc=5"
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1dBRjVKamxiSjVJYmg4YlF2WGFkcGtXa1U2OHNRTlBMMVdMekMzVi1iYkVqU19OLTNGSHhYZTRTYzNNQzlTV3paNDVtTFZaVDllb24wdFRCQlBCX1Q0b3N0WGUtMjNzZ1g5cHotU0U5U21LTnhjTndyVzZBeG1aYTRJdkJzMmNaRWFESDBUWjMyN0d0YjJsLU1BMlZxYWZOR2t3ZmdOY0JfN2EwV0NMMXU3XzlqUkd4UGVTVTAybENRaXMybER2MnJYcXUzSlNIUW9uZzNB0gHWAUFVX3lxTE53V0FGNUpqbGJKNUliaDhiUXZYYWRwa1drVTY4c1FOUEwxV0x6QzNWLWJiRWpTX04tM0ZIeFhlNFNjM01DOVNXelo0NW1MVlpUOWVvbjB0VEJCUEJfVDRvc3RYZS0yM3NnWDlwei1TRTlTbUtOeGNOd3JXNkF4bVphNEl2QnMyY1pFYURIMFRaMzI3R3RiMmwtTUEyVnFhZk5Ha3dmZ05jQl83YTBXQ0wxdTdfOWpSR3hQZVNVMDJsQ1FpczJsRHYyclhxdTNKU0hRb25nM0E?oc=5"
       ]
     }
   ]

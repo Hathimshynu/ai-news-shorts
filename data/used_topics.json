@@ -558,5 +558,10 @@
     "title": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
     "category": "AI Tools You Should Know",
     "date": "2026-12-26"
+  },
+  {
+    "title": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "category": "AI Tools You Should Know",
+    "date": "2026-12-26"
   }
 ]
