@@ -1,98 +1,74 @@
 {
-  "job_id": "2026-12-26-evening-1801",
-  "chosen": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-  "reason": "T3OS introduces an open-source operating system specifically designed for building and managing autonomous AI agents, offering developers a practical tool for the growing agentic automation space.",
+  "job_id": "2026-12-26-evening-2227",
+  "chosen": "Epic’s CEO Warns the Game Industry: Adopt AI or Face Layoffs in 2027",
+  "reason": "Epic Games CEO's warning on mandatory AI adoption creates strong engagement and debate around the future of tech jobs.",
   "candidates": [
     {
-      "title": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-      "score": 18.0,
-      "kinds": [
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/pingdotgg/t3os"
-      ]
-    },
-    {
-      "title": "Oil and gas GCCs in India moving beyond back-office work to high-value engineering and AI: Report",
-      "score": 19.63,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObzh3VkNpakZxUDdaYy00bFk1TERmOGd1UXhieG1wM2RVYXcwY0FHRVRaT1l3WXhBMUE5cC1hUkxoRFF4dnFlNjh4ZW1vM0RGeDNldVRDcmZSaVRnbjRsblhQSXNESXJpcXVnSEdtTVhWS3ptRTBtN04yUC1VVVJPMmZ5UmRMSW1ZNGtmWkFucnlRTzFnUS1ZSUtQRGQ2QWMyMlNVY1pzWTJ5aHV5ZDRvNUVrcTJiS1FjRjl4RHhoSXlIb1JfdGE4Uk42eTlhOVpQTHg2QzBZbmJ5NWxhcV9QSmxn?oc=5",
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObzh3VkNpakZxUDdaYy00bFk1TERmOGd1UXhieG1wM2RVYXcwY0FHRVRaT1l3WXhBMUE5cC1hUkxoRFF4dnFlNjh4ZW1vM0RGeDNldVRDcmZSaVRnbjRsblhQSXNESXJpcXVnSEdtTVhWS3ptRTBtN04yUC1VVVJPMmZ5UmRMSW1ZNGtmWkFucnlRTzFnUS1ZSUtQRGQ2QWMyMlNVY1pzWTJ5aHV5ZDRvNUVrcTJiS1FjRjl4RHhoSXlIb1JfdGE4Uk42eTlhOVpQTHg2QzBZbmJ5NWxhcV9QSmxn?oc=5"
-      ]
-    },
-    {
-      "title": "Why Anand Mahindra believes AI is the smartphone of the new era",
-      "score": 19.46,
+      "title": "Epic’s CEO Warns the Game Industry: Adopt AI or Face Layoffs in 2027",
+      "score": 19.7,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ01PQ3ZjR2RyT0luUEJWSEFxWm85VHR1bmd3ZUdBbFdZUm10MFRlaHU4QWNiMGNOM3VmWjVWZ2VobF92dHpIdENjNlh4Zl9PZjZoVGtwZzVJUjd0ek9mTmZaUnNtOTJ3YmhFaU1vdkJhRi16QS1PanBtUm81aTF1WEJhZFZ6VzUxSVZ0WWJWSUJ3bmJ1X1ZhMHZ1LTZpUFRkRmZxOTVRWmZlUllIbXFvbkhJYkZhblJEZFd30gG-AUFVX3lxTE9XcTJjMzVaY1N3RjBaVGpvVDFwM181cGlLeEl6T2FhVVFvLXZxMkJnQWhEWnBINEw1RHNzX01kSGROQVpOVUNxZEFvWVhXSlp3QklOT1VHcGFhSDFnNTdBaFZTWGhfeThJY1F4YjdnMERmWWhhWTJpY2JUSWtMeEU1TWlrRGFQanRWTHNpclJpMEgtWXZGQlZOQ29tLWl4eHNLZk45X0owczB3NjNQdTc1b1BDTnZaSGwxZGRzUHc?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTg5TFd1Q3NfSEhQalpRR09UUW1hUjd3S3c2M0pFRkNZenloZjdEVjJlSkI5alpXZ0J4Q3dTUGRmTWR3b3pnemJ6VnlNOFNMZXJjclo4THBhSGtqZ1NSbjF0M3lOVXNRajF1TjlRRFdTSWVKT2xpRWJEb3ItXzBSUXVKcHNHYkxTcHRYbE9XSDRFRldFZHNOeWJtYU9lMXY4em04MDlvdVc1eEJZT0s1TjhmbVFFcTd6TkxDYdIBygFBVV95cUxOYWNKVHFwLU9sVWJsaTlfMUFZN0x2TFpvWlNrYy1zaWUwNFJnNWtILUJJcElEV0pnNmJwWV9jTlJWUGQtSXFvbGFUVHNLRkdSYVh5RlZpZU9WVVNUX1U0cDQ4cE92T2FFeExKTF9VYkFRM3M5ci1mQUpFOHpoMzR6dHU5cGNNeHhhTElGcEJieUFyVTdQYjhZY0ZlTTR3VVkyX2dXS2l5WnZVWm85V3NhTGhnSUpjOTA2dHBJQWE0SjlEWDE0OWtodTV3?oc=5"
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmUzYWo3NG8wUS1oZHZhb1p3RFRHU1FMdG5PaHJPQkFYUXhpUnFONV9STjVIVElQQ0dEYUJ3MHdWUFl0WHQweVlUaU9mLTQzbjA4WEo5VDJsVUFCSS10a0RaOGdmU01zR2dZcjIwNnh1RzdlbmhTSGdwRFR5WmFWREtQSW9XMEgzOG1weVM5SnZZS0VsYnYw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmUzYWo3NG8wUS1oZHZhb1p3RFRHU1FMdG5PaHJPQkFYUXhpUnFONV9STjVIVElQQ0dEYUJ3MHdWUFl0WHQweVlUaU9mLTQzbjA4WEo5VDJsVUFCSS10a0RaOGdmU01zR2dZcjIwNnh1RzdlbmhTSGdwRFR5WmFWREtQSW9XMEgzOG1weVM5SnZZS0VsYnYw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmUzYWo3NG8wUS1oZHZhb1p3RFRHU1FMdG5PaHJPQkFYUXhpUnFONV9STjVIVElQQ0dEYUJ3MHdWUFl0WHQweVlUaU9mLTQzbjA4WEo5VDJsVUFCSS10a0RaOGdmU01zR2dZcjIwNnh1RzdlbmhTSGdwRFR5WmFWREtQSW9XMEgzOG1weVM5SnZZS0VsYnYw?oc=5"
       ]
     },
     {
       "title": "Failed UPI Payment? Banks Must Pay Rs 100 Per Day for Delayed Refunds Under New RBI Rules",
-      "score": 17.87,
+      "score": 18.76,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU1hUNFRVeDhiTW9oS2k4c3pqaVBxaklYYlBZZW4xTER3NGsybnpUMFctZnJkQkdtdmlfN1Zma012Y2hzWk90aVltTW9EY3QwVTFDeVpvV09WOGJ2a2tjZmtpSjVhcjlNQm9ZMXRwT01LTEg0ai0wOER0dGZpWWxDRG9qRDBsVk1wRVZacDN4V3NhdHFIZ19Cd0JzRHpvUy1ra1c3RzFzcV9OdVl2YnRsYU5yOFZ4d0JjeHJaWWp5bF9rNTBYQi1n0gHMAUFVX3lxTE43QjlVTEY1dEU5eVFmb1lVNTJPVE4wSnB6aFBZRFBMV1FPd2VMNmFPMDNGZ296OFdVaERILW9mSGlVY1hwWGNxT2dpa3hEVzg0STFFc1VqR1BTQkFHYkU2T1R0OHhfVlpLNTVjNmNISlVTaWJUYklQbGI5bW04ZWtHRnU3bkxadk9PeENjazRPaE1nQm5UQTg3bXZxd3RZYTNBcnV4YU1tNG9nRkZQa0RHWHJSc0R3Rk5yNDdTRXpwSkxXNk15RXlRa2ltWA?oc=5",
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU1hUNFRVeDhiTW9oS2k4c3pqaVBxaklYYlBZZW4xTER3NGsybnpUMFctZnJkQkdtdmlfN1Zma012Y2hzWk90aVltTW9EY3QwVTFDeVpvV09WOGJ2a2tjZmtpSjVhcjlNQm9ZMXRwT01LTEg0ai0wOER0dGZpWWxDRG9qRDBsVk1wRVZacDN4V3NhdHFIZ19Cd0JzRHpvUy1ra1c3RzFzcV9OdVl2YnRsYU5yOFZ4d0JjeHJaWWp5bF9rNTBYQi1n0gHMAUFVX3lxTE43QjlVTEY1dEU5eVFmb1lVNTJPVE4wSnB6aFBZRFBMV1FPd2VMNmFPMDNGZ296OFdVaERILW9mSGlVY1hwWGNxT2dpa3hEVzg0STFFc1VqR1BTQkFHYkU2T1R0OHhfVlpLNTVjNmNISlVTaWJUYklQbGI5bW04ZWtHRnU3bkxadk9PeENjazRPaE1nQm5UQTg3bXZxd3RZYTNBcnV4YU1tNG9nRkZQa0RHWHJSc0R3Rk5yNDdTRXpwSkxXNk15RXlRa2ltWA?oc=5"
       ]
     },
     {
-      "title": "QpiAI Method Cancels An Unwanted Part Of A Quantum State By Interference",
-      "score": 19.58,
+      "title": "‼️ Kali Linux 2026.4 Released With 148 Package Updates, Five New Security Tools and GNOME 51",
+      "score": 21.87,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVJyb0JYUkZnUGZ0NkYyT0xtWl9ERlNSd3VIT0FoMlBUYnRlQTVJX2pOVGFYeTFwSG1EMXhSQmlrLXVMaHZHRHR1RjRTUjdCdU5UUHZPUUU0dzlURU0wd1FqMTNiaWs5WTVVM2NUOFlHbklXS2RqLTd6NEYyaWhLR2d6MUctLUpGR2d6bmNvOERTVlQ3?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVJyb0JYUkZnUGZ0NkYyT0xtWl9ERlNSd3VIT0FoMlBUYnRlQTVJX2pOVGFYeTFwSG1EMXhSQmlrLXVMaHZHRHR1RjRTUjdCdU5UUHZPUUU0dzlURU0wd1FqMTNiaWs5WTVVM2NUOFlHbklXS2RqLTd6NEYyaWhLR2d6MUctLUpGR2d6bmNvOERTVlQ3?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVJyb0JYUkZnUGZ0NkYyT0xtWl9ERlNSd3VIT0FoMlBUYnRlQTVJX2pOVGFYeTFwSG1EMXhSQmlrLXVMaHZHRHR1RjRTUjdCdU5UUHZPUUU0dzlURU0wd1FqMTNiaWs5WTVVM2NUOFlHbklXS2RqLTd6NEYyaWhLR2d6MUctLUpGR2d6bmNvOERTVlQ3?oc=5"
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGNHcjdXX2RadXotaHVkZXpnUlZGR0UxNmdLaEk5MEY3SHJ4OXl4STdIemlVNDlHcldmazRQeGx2OHFGQXVsT0tIZHNfTGVRLS1XUHRvdTc2S2pGejhqSl9WM1NlOVJ2TlVlMkdhSm1zdUNwZW1sM3llVGJrOEdUaG5FS3p2SjN6b0FZRXlFazc?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGNHcjdXX2RadXotaHVkZXpnUlZGR0UxNmdLaEk5MEY3SHJ4OXl4STdIemlVNDlHcldmazRQeGx2OHFGQXVsT0tIZHNfTGVRLS1XUHRvdTc2S2pGejhqSl9WM1NlOVJ2TlVlMkdhSm1zdUNwZW1sM3llVGJrOEdUaG5FS3p2SjN6b0FZRXlFazc?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGNHcjdXX2RadXotaHVkZXpnUlZGR0UxNmdLaEk5MEY3SHJ4OXl4STdIemlVNDlHcldmazRQeGx2OHFGQXVsT0tIZHNfTGVRLS1XUHRvdTc2S2pGejhqSl9WM1NlOVJ2TlVlMkdhSm1zdUNwZW1sM3llVGJrOEdUaG5FS3p2SjN6b0FZRXlFazc?oc=5"
       ]
     },
     {
-      "title": "India's Economic Survey 2026-27 to Add AI Safety Chapter",
-      "score": 18.84,
+      "title": "CyberPeace pushes for human oversight of AI-driven decisions, flags risks of over-reliance on technology",
+      "score": 19.33,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZMWFodmVQUC1tOWFuWDVNZUQ3STNRRVpxYklIM193QjlXb292SjNPNXV3WnF4YW9va0x6ajFSX2dwd0dxRkxVZU9HekRmZmszZ3FqUkJ1cE9iWnNHNUhrQThsbDY2VnhNT1RlQi02Ynd4alFWRWNaQTZnbUE?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZMWFodmVQUC1tOWFuWDVNZUQ3STNRRVpxYklIM193QjlXb292SjNPNXV3WnF4YW9va0x6ajFSX2dwd0dxRkxVZU9HekRmZmszZ3FqUkJ1cE9iWnNHNUhrQThsbDY2VnhNT1RlQi02Ynd4alFWRWNaQTZnbUE?oc=5"
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTUxJbVBYQnp4TjZXN29fRHltbk5aQmVqOUJPSUpBa2R3YVpoNE9lRmRCLXNZamg2RmFXd3g5MDFiTzhwZ1V1WTlOeW9GMHVETGNxejdvd0wtaW9RY01aM1MxRWs4WWZWMU9kaF81RkVXU2Y2eVJBcjB1YzNOSGNRMkdkRUEyYVJQUUtXSWItTC05Zk1xVTNIcDJZZE1mamlPTnBtZmlkMmR3RjYtQTdfclZacE16RW9uSEJnWlg2MXlQQkhTWjZOc01tMjNUNS1RMTRGTTRQRHpSNndXYm1tNHUyZVE4Uk9pSzdj?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZmSGZubTJTX3hCRnNFZkVKUmpNWFhTUUN5VEpVRmtoRWpheUpxNWEzbkZqYU1sSm5jbFFQeWVOZEh6WFE2ZXRCYzl0cHdmSHQ1OF9meS1ZUktKaUg5eGE3TkloRWZFb3g2ak90WU9NazlVQUFVZjZaQ2ZCWWtoVzF1bXk3TG12TEJwMmhNUzZSRE94SlFYVldvaGtKaGZGcWZ0RDFqVUpSamNTVjRIMHMyUDVCQklwMnpZSFgtR1FkNXctSktrSk1tSTVXbFBWbFhnUTA3RjhjbFVUY0xjWNIB5AFBVV95cUxNTG5tQXNzazBiWWNvajlScndVT2FObmpkb09yNUhVTzJiY1g2cTg3OFBWNVRXNFpzcDJfa1JzVlNVTGVUd0tfV1RKVTVoMng3bE1MZVRVYVFydkh2MGtySDQwTWZlR1VLcGNzcHZHZmZtbkVfRzNieGJFVlNOb1hJR2JaVllQeEUwVGFUa0hKRVRpUUQwdzFQSE14NS1UdUVWYmdjMWl1ajdGWDdzdUhPUk5PLV9Udmkta1RSaVEzdjlRSFRzd2stYkZ4b3FUQkdObURzRkthX08wVGdLbWR2TFMySEg?oc=5"
       ]
     },
     {
-      "title": "Meine Electric Secures ₹25 Crore Under Govt’s RDI Scheme For Iron-Air Battery Technology",
-      "score": 19.03,
+      "title": "Where Did India’s $11.9 Billion Startup Funding Go in 2026?",
+      "score": 19.36,
       "kinds": [
-        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORnJiams5NzZ5dkE5RlpSX1c0Tk9EbllTMkhYNVJlN2xmU2JxQktlUkZRTGhMMThyZ05INzZ4bzI5ZDliSEpqTVJDY1lwZzk3QXl4TlFvYnZYam5pVWZfc1ZrQmpvakIzVFdZR1hteVpiXzl1d3dGYXh2NjM1LVQzVWRiZ3FwWkUtSU44RGpVbDRlMGthWEdZeGwxeUkxdTl6ZkJMY0dJQ1dNTC1RWHd5TGh6dHkyc0NDa1RtTUlRdmtka014Q3Y1ZzBlNzFSamQ2dUlSUVA2SQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORnJiams5NzZ5dkE5RlpSX1c0Tk9EbllTMkhYNVJlN2xmU2JxQktlUkZRTGhMMThyZ05INzZ4bzI5ZDliSEpqTVJDY1lwZzk3QXl4TlFvYnZYam5pVWZfc1ZrQmpvakIzVFdZR1hteVpiXzl1d3dGYXh2NjM1LVQzVWRiZ3FwWkUtSU44RGpVbDRlMGthWEdZeGwxeUkxdTl6ZkJMY0dJQ1dNTC1RWHd5TGh6dHkyc0NDa1RtTUlRdmtka014Q3Y1ZzBlNzFSamQ2dUlSUVA2SQ?oc=5"
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNODFIN041Ylk4akNsZlZycUhyTlpObXFuQlFBdlBZVmJXMEdtQnN6a0F4TlBWU2dzcUxhbTdmMjhpM1BpTzIwQlFyVDV4N3JuSlBuRGZmeVpxQTQ1ZENHNTYyREpmV3FnY3FDcjNYSmR1bUpUQ2IwU3ZYNndBZmZscld6aTJadE5UeWlZSGVB?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbU5WVG5zLVdSbklIdE10bWpMWDJTWV9ya19pNGk0QWJfalBLMHlCSDI5N2lLSzZWNXZmTktkSWdSSmx4SnAtQlhyLU9ZZXdvTUxCNmk5MHIzcThFb09YZHk0R3g0Ym4yRGpiZTg5dmh1SE92Mnd5RHIySjI0bWRTZmlrRlFBYnA3bWRPT0ppRFBUTVZDZkNvUFdvREREalczcjlqQ0szRFJfZGhyZk1EVnZ1VjBiX0hvUXlZQmlOWklfUlk3dmpObmJSNNIB0AFBVV95cUxQYWotS2dmNXFfS0xSSGt4d2cycjNDbHJ1emdHTEwwVWh4RUQ0bGZtSWZDV1FLOVdraHlnSHNOdFJhVGg1REEzb2Z4UmRvWUkxeDNGTUg1alZrVUxqWVZvaHJZTEFwOEVCel9WWTNWN3oxU0ZqZEVaS3plZjNGVzRMSURzWkkyTTdoM0ltTG5xWDU4VFc3Z2FQOE5MYi1WZGk1T3RZWEZ2VjRpdUpXZzl4bElWamtVSzBwVTA5bWxPdUltTzNmUERfNXdiZGNJUUxD?oc=5"
       ]
     },
     {
       "title": "Banking, UPI, Credit Cards to change from January 1, 2027",
-      "score": 19.65,
+      "score": 18.54,
       "kinds": [
         "backlog",
         "news"
@@ -100,53 +76,84 @@
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFkRkExS3hhZzRBLTM3T0ROOU1CUWtvWk1mZXZJQ0tQQUFmVHJmWkU5MkNlNGZ3TmVtWG5TVWQ0Y2VVZ2JMUWNfSHBuc0JUOHdMSzYwZ0V0SjF0Z1RsOUwxZC1oeUFpaHlQbUNoU01wbmdZU1gycUR4MW1nSjFsdnVBa0EwdUR6OWM2Qk14MA?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1JoRjA5MGg4OVdGZ1c2a0FrNWVLVEstOHlRNTFZOE5jUG5XYUk3NkNjOUx2Q1ZHQW96bHR4LWhmMm5ndUtxMzBfcEIyaVAtRmptSWZpUm0tTkd4MlF4M19reHo5T0tHbkFtekl6XzZVLTZENDd1Vl9PVmxkdnBCY1RzdUpIenczYnRYdFBTMmJrV0hR?oc=5"
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUFkRkExS3hhZzRBLTM3T0ROOU1CUWtvWk1mZXZJQ0tQQUFmVHJmWkU5MkNlNGZ3TmVtWG5TVWQ0Y2VVZ2JMUWNfSHBuc0JUOHdMSzYwZ0V0SjF0Z1RsOUwxZC1oeUFpaHlQbUNoU01wbmdZU1gycUR4MW1nSjFsdnVBa0EwdUR6OWM2Qk14MA?oc=5"
       ]
     },
     {
-      "title": "Bengaluru's fintech startup Tradomate raises $2.5 million after winning SEBI broker licence",
-      "score": 17.97,
+      "title": "Week 52 Asia Startup Funding",
+      "score": 19.85,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWllYZjhwSVB2TEdnd29YNzJiV25aVjhXUjZWYVI2RWpReXpLTzMzNHI0elhLck1LZEhlVUNmbzNyQ21McVdOaWhhdm1WZHBkY1RtaFAwQmxGSHJBR3ljOTRmWERTRUVxcmRJcnNsT2FIZFNHaThQQXRKRFM5V1EtdEowTkhkb0U4N0h3NHVnVUJNeENtYTBSX3FEVFIzaXU2MGlPam82SWltWThxcTl1YXFpQXIyMWJLQ3BhTXk3YjRfWmExVFEyVkg0ZnBvc1px0gHQAUFVX3lxTE9aWVhmOHBJUHZMR2d3b1g3MmJXblpWOFdSNlZhUjZFalF5ektPMzM0cjR6WEtyTUtkSGVVQ2ZvM3JDbUxxV05paGF2bVZkcGRjVG1oUDBCbEZIckFHeWM5NGZYRFNFRXFyZElyc2xPYUhkU0dpOFBBdEpEUzlXUS10SjBOSGRvRTg3SHc0dWdVQk14Q21hMFJfcURUUjNpdTYwaU9qbzZJaW1ZOHFxOXVhcWlBcjIxYktDcGFNeTdiNF9aYTFUUTJWSDRmcG9zWnE?oc=5"
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zSGZMLXBSSV9NYmgxMDUxOWxLVGNRaW9zZ2lHY0F2N2pjc2ViTDBCSm5fUnMwdDFRbWZDeWlRV1FJX1NjQWc3bHdrZUIxZTVjMEY2aEVxajhOSkhBOVRSbHFLdw?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbEJqS2dPVDFIaGpxMkRfMGlJZnhXSHJQVnZhVEk0T2VUZmVURndjZzI0RU5UOWwxbE9mZzBRNDUtRWY3QkwzQ2pkejhJOXpPT3ktcFFNUW4zTnl1UHJvNXpxNGRfTHlKaXp5V2hJWTdsd0FuVGtMQ2lxN2dxNVNDYkpaQnBNNzZkdUx4enlndjJJSWcta0FB?oc=5"
       ]
     },
     {
-      "title": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
-      "score": 17.87,
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "score": 19.51,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGFXaEdJVWtDaXYyVFYtT3JybWZhblNtUnVEaWFwVVdlSi1rMVVoanJ1ZWoxLWFRQ3dNOHJTTDZSVmZNTmh1a2pmQ3lJWV9Ld196ZnMtcjFGVlpGRlZpQlVTYjBWZDRjb3FkR25VWFZEUjhkV19zS2I0VGdobVIxOU1ORQ?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGFXaEdJVWtDaXYyVFYtT3JybWZhblNtUnVEaWFwVVdlSi1rMVVoanJ1ZWoxLWFRQ3dNOHJTTDZSVmZNTmh1a2pmQ3lJWV9Ld196ZnMtcjFGVlpGRlZpQlVTYjBWZDRjb3FkR25VWFZEUjhkV19zS2I0VGdobVIxOU1ORQ?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGFXaEdJVWtDaXYyVFYtT3JybWZhblNtUnVEaWFwVVdlSi1rMVVoanJ1ZWoxLWFRQ3dNOHJTTDZSVmZNTmh1a2pmQ3lJWV9Ld196ZnMtcjFGVlpGRlZpQlVTYjBWZDRjb3FkR25VWFZEUjhkV19zS2I0VGdobVIxOU1ORQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWJGYjVjQmZxMnR0dzFLLVBNVGtyNDg1MTE0SG5HS09HLUxLUTZlMjgwYkxUUFI1LXoyaVE1SWlPX3BFSFNsbks2Wm12aEdtQlFTcndleDdqenFfX0lPclI3UFVYU2tHZFdJMEpwckVwbXAzTF9OdDdhOXAzNDZMN2I3R3dCTGNFTkFIaEtQaWNZaDVESWhLWjdXcDhXNVhvTThZOE8za2tvOGtDVVFuVWU0eDlUTmty?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWJGYjVjQmZxMnR0dzFLLVBNVGtyNDg1MTE0SG5HS09HLUxLUTZlMjgwYkxUUFI1LXoyaVE1SWlPX3BFSFNsbks2Wm12aEdtQlFTcndleDdqenFfX0lPclI3UFVYU2tHZFdJMEpwckVwbXAzTF9OdDdhOXAzNDZMN2I3R3dCTGNFTkFIaEtQaWNZaDVESWhLWjdXcDhXNVhvTThZOE8za2tvOGtDVVFuVWU0eDlUTmty?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWJGYjVjQmZxMnR0dzFLLVBNVGtyNDg1MTE0SG5HS09HLUxLUTZlMjgwYkxUUFI1LXoyaVE1SWlPX3BFSFNsbks2Wm12aEdtQlFTcndleDdqenFfX0lPclI3UFVYU2tHZFdJMEpwckVwbXAzTF9OdDdhOXAzNDZMN2I3R3dCTGNFTkFIaEtQaWNZaDVESWhLWjdXcDhXNVhvTThZOE8za2tvOGtDVVFuVWU0eDlUTmty?oc=5"
       ]
     },
     {
-      "title": "Centre defers implementation of proposed MDR framework for UPI transactions",
-      "score": 17.96,
+      "title": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+      "score": 19.52,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLWVDdjBBVjA5ZTh2N2VFa0MxYlBvVmtSbXlnUmJMU043Rl85a1h0azdPT3F0MF9fVFNNaHlMYkFRM3NHRnlYOTJVdThFZ1VHbTItR1VPLVkyb0FmV3h6b05hY29sRmpLbzZsWnFFandGN3M5MzNqWnVMQ1cyUUZNWGMtWFNOcmlHa1ZLdVFwRTFwdm52amVEa2JGaVRLR0ZDRTdB?oc=5"
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXhXd1F5bGxNLWkzbHo0Wl9nUFB5WGl3RzNnbXYtRW5NQ0dwck1WUTFMLUZ3Q2l1TWlodE9lOXZhV25qV3o0cTNyMGY2QktYblR2YnQtYXpNNU5vUTZ1V0k0NjRYQmxvOUhwcVVUbEhta2dLaEF5NUdjcEdYZlE1ZnI5NUMwUl9jVzkwRjBjVDYzbG5iZlVjV05DQ01OYTR4Q1g1MXZNTWRfZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXhXd1F5bGxNLWkzbHo0Wl9nUFB5WGl3RzNnbXYtRW5NQ0dwck1WUTFMLUZ3Q2l1TWlodE9lOXZhV25qV3o0cTNyMGY2QktYblR2YnQtYXpNNU5vUTZ1V0k0NjRYQmxvOUhwcVVUbEhta2dLaEF5NUdjcEdYZlE1ZnI5NUMwUl9jVzkwRjBjVDYzbG5iZlVjV05DQ01OYTR4Q1g1MXZNTWRfZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXhXd1F5bGxNLWkzbHo0Wl9nUFB5WGl3RzNnbXYtRW5NQ0dwck1WUTFMLUZ3Q2l1TWlodE9lOXZhV25qV3o0cTNyMGY2QktYblR2YnQtYXpNNU5vUTZ1V0k0NjRYQmxvOUhwcVVUbEhta2dLaEF5NUdjcEdYZlE1ZnI5NUMwUl9jVzkwRjBjVDYzbG5iZlVjV05DQ01OYTR4Q1g1MXZNTWRfZw?oc=5"
       ]
     },
     {
-      "title": "Chennai deeptech startup Meine Electric secures Rs 25 crore under Rs 1 lakh crore RDI scheme",
-      "score": 17.96,
+      "title": "Pokémon Winds & Waves Starter Evolution Clues Leaked",
+      "score": 19.1,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1dBRjVKamxiSjVJYmg4YlF2WGFkcGtXa1U2OHNRTlBMMVdMekMzVi1iYkVqU19OLTNGSHhYZTRTYzNNQzlTV3paNDVtTFZaVDllb24wdFRCQlBCX1Q0b3N0WGUtMjNzZ1g5cHotU0U5U21LTnhjTndyVzZBeG1aYTRJdkJzMmNaRWFESDBUWjMyN0d0YjJsLU1BMlZxYWZOR2t3ZmdOY0JfN2EwV0NMMXU3XzlqUkd4UGVTVTAybENRaXMybER2MnJYcXUzSlNIUW9uZzNB0gHWAUFVX3lxTE53V0FGNUpqbGJKNUliaDhiUXZYYWRwa1drVTY4c1FOUEwxV0x6QzNWLWJiRWpTX04tM0ZIeFhlNFNjM01DOVNXelo0NW1MVlpUOWVvbjB0VEJCUEJfVDRvc3RYZS0yM3NnWDlwei1TRTlTbUtOeGNOd3JXNkF4bVphNEl2QnMyY1pFYURIMFRaMzI3R3RiMmwtTUEyVnFhZk5Ha3dmZ05jQl83YTBXQ0wxdTdfOWpSR3hQZVNVMDJsQ1FpczJsRHYyclhxdTNKU0hRb25nM0E?oc=5"
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UODdMb2I1dVpJYVpibzV0RW8zbnNyRlFSTmh5VkdJekhDRUE4eWVFMFZha2tnc18tRG1kNFFlQnREeklBTFM4OV94VGE4ckpjdjRFOGFxTzBTRXI4WFMwT00zWXgteFk?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UODdMb2I1dVpJYVpibzV0RW8zbnNyRlFSTmh5VkdJekhDRUE4eWVFMFZha2tnc18tRG1kNFFlQnREeklBTFM4OV94VGE4ckpjdjRFOGFxTzBTRXI4WFMwT00zWXgteFk?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UODdMb2I1dVpJYVpibzV0RW8zbnNyRlFSTmh5VkdJekhDRUE4eWVFMFZha2tnc18tRG1kNFFlQnREeklBTFM4OV94VGE4ckpjdjRFOGFxTzBTRXI4WFMwT00zWXgteFk?oc=5"
+      ]
+    },
+    {
+      "title": "What Actually Sold at Five Japanese Sneaker Shops in 2026",
+      "score": 18.71,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRERpbFFDel9OX1d4LWdhQld6T1lVZTBIMEhleXVFcXFPR2tlVksyR1UtVDhIMkluQXc1RUgtSlhUZ0hOSi1TT2ZBeXJVN1o0VzJOY0otSWdWczBkaXM0UzZacUVlY0tMRzBkNGIxZ1dIOVU0VU1sNDZtNXhzSWQzajBnbGgxTURTVW9tZi1KQVpuNmo0SXc?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRERpbFFDel9OX1d4LWdhQld6T1lVZTBIMEhleXVFcXFPR2tlVksyR1UtVDhIMkluQXc1RUgtSlhUZ0hOSi1TT2ZBeXJVN1o0VzJOY0otSWdWczBkaXM0UzZacUVlY0tMRzBkNGIxZ1dIOVU0VU1sNDZtNXhzSWQzajBnbGgxTURTVW9tZi1KQVpuNmo0SXc?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRERpbFFDel9OX1d4LWdhQld6T1lVZTBIMEhleXVFcXFPR2tlVksyR1UtVDhIMkluQXc1RUgtSlhUZ0hOSi1TT2ZBeXJVN1o0VzJOY0otSWdWczBkaXM0UzZacUVlY0tMRzBkNGIxZ1dIOVU0VU1sNDZtNXhzSWQzajBnbGgxTURTVW9tZi1KQVpuNmo0SXc?oc=5"
+      ]
+    },
+    {
+      "title": "New releases from Seiko, Pragma, Laurent Ferrier and more",
+      "score": 19.4,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkhrMDBpVm1sa0QwUmVvemljdUxUMkJwNkZ0TVIxeTdxQW13alluZTNXdDYwM1FPYjZsSXhwVjF0Vkx0WllEaktMNTlWM1dOLTgtUW82MmRDUWNyOUtKSjlVek5zRzdXeHd2Q1BSNEhMVjYyOGl0R2V6US1fWWxmWGJ6anpaajA5?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkhrMDBpVm1sa0QwUmVvemljdUxUMkJwNkZ0TVIxeTdxQW13alluZTNXdDYwM1FPYjZsSXhwVjF0Vkx0WllEaktMNTlWM1dOLTgtUW82MmRDUWNyOUtKSjlVek5zRzdXeHd2Q1BSNEhMVjYyOGl0R2V6US1fWWxmWGJ6anpaajA5?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkhrMDBpVm1sa0QwUmVvemljdUxUMkJwNkZ0TVIxeTdxQW13alluZTNXdDYwM1FPYjZsSXhwVjF0Vkx0WllEaktMNTlWM1dOLTgtUW82MmRDUWNyOUtKSjlVek5zRzdXeHd2Q1BSNEhMVjYyOGl0R2V6US1fWWxmWGJ6anpaajA5?oc=5"
       ]
     }
   ]
