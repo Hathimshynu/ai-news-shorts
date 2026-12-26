@@ -1,25 +1,5 @@
 [
   {
-    "title": "An Indic Voice Agent with CUGA",
-    "category": "Build With AI",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Anthropic Brings Claude Duet AI Agent to India",
-    "category": "Breaking AI News",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "category": "Breaking AI News",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Where scientists draw the line on AI agents",
-    "category": "Future of Technology",
-    "date": "2026-11-25"
-  },
-  {
     "title": "India AI Mission-supported Chariot-1 Foundation Models Launched, Strengthening India's Indigenous AI Capabilities",
     "category": "New AI Models",
     "date": "2026-11-26"
@@ -573,5 +553,10 @@
     "title": "AI to change IT services' business models, create bigger opportunities for India: Anand Mahindra",
     "category": "Future of Technology",
     "date": "2026-12-25"
+  },
+  {
+    "title": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+    "category": "AI Tools You Should Know",
+    "date": "2026-12-26"
   }
 ]
