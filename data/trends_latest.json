@@ -1,162 +1,138 @@
 {
-  "job_id": "2026-12-27-evening-1702",
-  "chosen": "Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97",
-  "reason": "Affordable lifetime access to over 20 AI models lets viewers experiment with ChatGPT, Gemini and more without recurring costs.",
+  "job_id": "2026-12-27-evening-1802",
+  "chosen": "abdelrahmanwesamgad/agentaudit: Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
+  "reason": "AgentAudit gives developers a fast, lightweight tool to inspect AI agent repos and MCP servers for hidden security risks and exposed keys before running them.",
   "candidates": [
     {
-      "title": "Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97",
-      "score": 21.37,
+      "title": "abdelrahmanwesamgad/agentaudit: Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
+      "score": 13.74,
       "kinds": [
-        "news"
+        "github"
+      ],
+      "primary": true,
+      "links": [
+        "https://github.com/abdelrahmanwesamgad/agentaudit"
+      ]
+    },
+    {
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "score": 17.04,
+      "kinds": [
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+      ]
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "score": 14.94,
+      "kinds": [
+        "community"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOENSUHdqODlUTnBmekluajV0VEw0V3pxMy1SclNpdWZocEh5UG9weFYxMUNiZGdLVERhQ2NoUmNkN3JyaG0yWEQyV1VUZzBnTHNzVk5UbEZVZ1hMOF9oSlM4UFAwS3hRck9oUVhCVzE5dmJCX3dQSVkxYmFQMUpTcjJ1SjQyVFZxZTJVdTJ5ZVItdw?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOENSUHdqODlUTnBmekluajV0VEw0V3pxMy1SclNpdWZocEh5UG9weFYxMUNiZGdLVERhQ2NoUmNkN3JyaG0yWEQyV1VUZzBnTHNzVk5UbEZVZ1hMOF9oSlM4UFAwS3hRck9oUVhCVzE5dmJCX3dQSVkxYmFQMUpTcjJ1SjQyVFZxZTJVdTJ5ZVItdw?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOENSUHdqODlUTnBmekluajV0VEw0V3pxMy1SclNpdWZocEh5UG9weFYxMUNiZGdLVERhQ2NoUmNkN3JyaG0yWEQyV1VUZzBnTHNzVk5UbEZVZ1hMOF9oSlM4UFAwS3hRck9oUVhCVzE5dmJCX3dQSVkxYmFQMUpTcjJ1SjQyVFZxZTJVdTJ5ZVItdw?oc=5"
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
       ]
     },
     {
       "title": "India’s Startup Funding Holds Steady at $11.9 Billion Despite Sharp Fall in Deal Activity",
-      "score": 20.55,
+      "score": 14.3,
       "kinds": [
-        "backlog",
-        "news"
+        "backlog"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFFpUVVPQmltMFJoWW5EVk1BdnVXb3ZKVnZGclhSSm9ycXF5UkJLXzdlSTFVQWljaEpHd3VON3ctQWJGVllyT0FYOXZGcXZjZFF1Yl9RSzY5VU5PQTM4UmtZZi03YjBRMjVnNmtlbngzWTlPajlYWGR3bTlkMVJ6bzJ4VjZLZGxvZWtXUEdmLWZrbkg1b2llbGpQSlk5b3JWdWhFaGhBRFJWM3RsWUJ6REVNT05oUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNODFIN041Ylk4akNsZlZycUhyTlpObXFuQlFBdlBZVmJXMEdtQnN6a0F4TlBWU2dzcUxhbTdmMjhpM1BpTzIwQlFyVDV4N3JuSlBuRGZmeVpxQTQ1ZENHNTYyREpmV3FnY3FDcjNYSmR1bUpUQ2IwU3ZYNndBZmZscld6aTJadE5UeWlZSGVB?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNODFIN041Ylk4akNsZlZycUhyTlpObXFuQlFBdlBZVmJXMEdtQnN6a0F4TlBWU2dzcUxhbTdmMjhpM1BpTzIwQlFyVDV4N3JuSlBuRGZmeVpxQTQ1ZENHNTYyREpmV3FnY3FDcjNYSmR1bUpUQ2IwU3ZYNndBZmZscld6aTJadE5UeWlZSGVB?oc=5"
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFFpUVVPQmltMFJoWW5EVk1BdnVXb3ZKVnZGclhSSm9ycXF5UkJLXzdlSTFVQWljaEpHd3VON3ctQWJGVllyT0FYOXZGcXZjZFF1Yl9RSzY5VU5PQTM4UmtZZi03YjBRMjVnNmtlbngzWTlPajlYWGR3bTlkMVJ6bzJ4VjZLZGxvZWtXUEdmLWZrbkg1b2llbGpQSlk5b3JWdWhFaGhBRFJWM3RsWUJ6REVNT05oUQ?oc=5"
       ]
     },
     {
-      "title": "Quantum Feature Maps Could Worsen As Imaging Data Changes, Shows Dallas Team",
-      "score": 19.38,
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "score": 14.18,
       "kinds": [
-        "news"
+        "community"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHRQdmNlSm4yclBHUGFnNEpadllsNDlRMFFSVFFBTXJQSjRFLXA4T002ejNONVUtdEpzQzRiaTRwRl9OUURkN0R2eDBIaFp5TEVFbWZFellKTzJwVEY5eFcxLW1LeVBEZnJTb2RhSVpwSElkSmctM2FTVjFCTHgwU1FRVTlYSHJXcUlNSlBnd3k?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHRQdmNlSm4yclBHUGFnNEpadllsNDlRMFFSVFFBTXJQSjRFLXA4T002ejNONVUtdEpzQzRiaTRwRl9OUURkN0R2eDBIaFp5TEVFbWZFellKTzJwVEY5eFcxLW1LeVBEZnJTb2RhSVpwSElkSmctM2FTVjFCTHgwU1FRVTlYSHJXcUlNSlBnd3k?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHRQdmNlSm4yclBHUGFnNEpadllsNDlRMFFSVFFBTXJQSjRFLXA4T002ejNONVUtdEpzQzRiaTRwRl9OUURkN0R2eDBIaFp5TEVFbWZFellKTzJwVEY5eFcxLW1LeVBEZnJTb2RhSVpwSElkSmctM2FTVjFCTHgwU1FRVTlYSHJXcUlNSlBnd3k?oc=5"
+        "https://www.nippon.com/en/articles/-/58275"
       ]
     },
     {
-      "title": "Quantum Gates Can Be Realized During Qubit Transport",
-      "score": 19.38,
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "score": 12.49,
       "kinds": [
-        "news"
+        "community"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDhmMVFLQndQclkzRUthM2I5WTRBbDFNM0ppR09oaFRfWmdhTWI3U1EwMkhNME0yWVRKLXFrcjBiNVY5YmpDd2ppdWVJdHU0OUhXVjBGOV9pcEVxZnZfaU0ycVpnZnNrVTdqNW82bzlxZ0o5ZkVpdE1xTV83ODdtOENuRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDhmMVFLQndQclkzRUthM2I5WTRBbDFNM0ppR09oaFRfWmdhTWI3U1EwMkhNME0yWVRKLXFrcjBiNVY5YmpDd2ppdWVJdHU0OUhXVjBGOV9pcEVxZnZfaU0ycVpnZnNrVTdqNW82bzlxZ0o5ZkVpdE1xTV83ODdtOENuRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDhmMVFLQndQclkzRUthM2I5WTRBbDFNM0ppR09oaFRfWmdhTWI3U1EwMkhNME0yWVRKLXFrcjBiNVY5YmpDd2ppdWVJdHU0OUhXVjBGOV9pcEVxZnZfaU0ycVpnZnNrVTdqNW82bzlxZ0o5ZkVpdE1xTV83ODdtOENuRQ?oc=5"
+        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
       ]
     },
     {
-      "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
-      "score": 21.04,
+      "title": "zeeekh35k/deepseek-pojia: deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "score": 16.6,
       "kinds": [
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LX1ZXYWhkckVqeGQyMVN6UVNjcTRVMUw1blg5UnlZUS1ZWUphamtObjBHTFNVOUR5YnZSRWdZQmZvZzFlR0dzby1oWkhQb01yLTFoc2ZQTzgyTmhFUDExR2UyWHRRX21PVmtPWnEtMUdLWWtyQWt3SktJRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LX1ZXYWhkckVqeGQyMVN6UVNjcTRVMUw1blg5UnlZUS1ZWUphamtObjBHTFNVOUR5YnZSRWdZQmZvZzFlR0dzby1oWkhQb01yLTFoc2ZQTzgyTmhFUDExR2UyWHRRX21PVmtPWnEtMUdLWWtyQWt3SktJRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LX1ZXYWhkckVqeGQyMVN6UVNjcTRVMUw1blg5UnlZUS1ZWUphamtObjBHTFNVOUR5YnZSRWdZQmZvZzFlR0dzby1oWkhQb01yLTFoc2ZQTzgyTmhFUDExR2UyWHRRX21PVmtPWnEtMUdLWWtyQWt3SktJRQ?oc=5"
+        "https://github.com/zeeekh35k/deepseek-pojia"
       ]
     },
     {
-      "title": "Quordle hints and answers for Sunday, December 27 (game #1798)",
-      "score": 23.34,
+      "title": "bharinosha/deepseek-harness-pojia: DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+      "score": 14.35,
       "kinds": [
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0JmdnVhdko2c29sQkt4WE9rQmlhUWdJbnNpU0x6eWE2a3I2UV9lWUllcFkxLUxGclJCNWtkRjJ3Vm01c09fTHEtZE9IWlhNQXhVeHk4SXNGcXFaNUZGcHRjcm5QbnREUmFFZi1ZU1hnOUc1T01nbHpLbjdkbGVIdGVfU1ozNTJKUmxKdkVFZEF3SWhsM1loYUZn?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3ZjhxUktlRXZPaGNqR1c3eE9KOUNpbUNNejh2NjFzQ2FqS3d0T2dXNEJCM3BGS2lkbWpDdFNOR2lHN1hiNTVoaVV6ZG94NVBqQVVodjZoS1FRYlRCTzFFQXBGb3g4UmVfbnF6MG91Y3hwdnduZkdKR1AtYVc?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3ZjhxUktlRXZPaGNqR1c3eE9KOUNpbUNNejh2NjFzQ2FqS3d0T2dXNEJCM3BGS2lkbWpDdFNOR2lHN1hiNTVoaVV6ZG94NVBqQVVodjZoS1FRYlRCTzFFQXBGb3g4UmVfbnF6MG91Y3hwdnduZkdKR1AtYVc?oc=5"
+        "https://github.com/bharinosha/deepseek-harness-pojia"
+      ]
+    },
+    {
+      "title": "hawerjamon/gpt-pojia: GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "score": 13.93,
+      "kinds": [
+        "github"
+      ],
+      "primary": true,
+      "links": [
+        "https://github.com/hawerjamon/gpt-pojia"
       ]
     },
     {
       "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News",
-      "score": 21.66,
+      "score": 11.4,
       "kinds": [
-        "news"
+        "backlog"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5"
       ]
     },
     {
       "title": "Get a lifetime Windows 11 Home license at its sub-$10 Black Friday price",
-      "score": 19.87,
+      "score": 11.61,
       "kinds": [
-        "news"
+        "backlog"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNFRzbFgxc3d6aUdrdFh5YldiM2h3X1pHYUdCNWs3RS0zVzdfMG9tNzNIVldYWnpEeEtWaGRKTUJoM3owZUNRUGZ1eldIQ3hZc3lYRVU5YXZFWTRaaDJiMzNXTUUzSFU2Y09Ic1VuZFZUMk5Pa3FqSjBFMVNzS1lpUTVnSFRRTTVVTjhEQWw0Y2M3V2hQMEhNbWV2dndJUUNEbFpSdkxlOHFEaG5HUVNUR0VpMHNtbnkya3N4UEdB?oc=5",
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNFRzbFgxc3d6aUdrdFh5YldiM2h3X1pHYUdCNWs3RS0zVzdfMG9tNzNIVldYWnpEeEtWaGRKTUJoM3owZUNRUGZ1eldIQ3hZc3lYRVU5YXZFWTRaaDJiMzNXTUUzSFU2Y09Ic1VuZFZUMk5Pa3FqSjBFMVNzS1lpUTVnSFRRTTVVTjhEQWw0Y2M3V2hQMEhNbWV2dndJUUNEbFpSdkxlOHFEaG5HUVNUR0VpMHNtbnkya3N4UEdB?oc=5",
         "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNFRzbFgxc3d6aUdrdFh5YldiM2h3X1pHYUdCNWs3RS0zVzdfMG9tNzNIVldYWnpEeEtWaGRKTUJoM3owZUNRUGZ1eldIQ3hZc3lYRVU5YXZFWTRaaDJiMzNXTUUzSFU2Y09Ic1VuZFZUMk5Pa3FqSjBFMVNzS1lpUTVnSFRRTTVVTjhEQWw0Y2M3V2hQMEhNbWV2dndJUUNEbFpSdkxlOHFEaG5HUVNUR0VpMHNtbnkya3N4UEdB?oc=5"
       ]
     },
     {
-      "title": "Vivo X500 Pro vs Vivo X300 Pro: Price in India, Specifications and Features Compared",
-      "score": 19.74,
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "score": 12.59,
       "kinds": [
-        "news"
+        "community"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMVVtdlllMUFVRGg5dHc5by16RnhRaUpyU2M1Q2dKcHVKT1FOMno1UUgtaHVsbHZ1V1Y5N3V4VG5GcWY5NDJQeHJQcElPSlN2RTN3amdxVU5PZFBTakd2SEVQMjAzYVRXTDc5R1pXcmFkbEI3cWQtN0pjY3hHNFVBWmxRczdtaHhySVRfckZJYUHSAZYBQVVfeXFMT3phNWo4dTNvWEFDbDl1cjV4eVZPVVdKalQwQmZwWmxCaHNkNVdiMkRGNTNYOTgxUWVaeUhxN2tGOVJjdmd2MlZOQVM4VnVEdDJtUUpYMWhBSU5TVTdqN2FiU0h6Uk9scUZYb2NSYk1yTy14OWJROXVoQ0lvVW1JMTNKekxHSXZPTTBENzExR2RVMzdVS3ln?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uY1VjRjlwVkgwb2kwbm9wZkJEaXZUOTlxUEVGTGdKaEVKUlVsbGtBZWpqdHRKbXl5YTh2M0phWHJ3Z1V3Wk9pWmFYa0J0ZHJiRjFyejE5cEF2dmdIRWpHWGNtUEFiVE9zemdYMVA4dDJKZUlUSTNZ?oc=5"
-      ]
-    },
-    {
-      "title": "Vibrotactile Devices in Dental Local Anaesthesia: Mechanisms, Clinical Applications, Efficacy, and Future Perspectives",
-      "score": 19.67,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNekw4WDBKOHBLV2l0LUdBR1Nud3dZZmx1bi1Rc0ZSd3Q2anNpX1Z6UGhCZFNmTHNJWUxEellsRlFLUXJMNE1TTVhzYkRSeDJ2UnpoR3c1R3g0eGNMT1M4SGtoWnAyUUJJRU9PYllQRy0zVXVxN3dDWjA3Zk5RMFJrR0NGWG9nSXYxN056NXlfUGhwRVBENlFURHktN2ZvQnN2dzhoVXVMbVhKY01rZUtJSWNTcm5CbzNNM2NyYUJpSkVoc0dXX2pRalEwS2lVYi1YZ1ZLbDVLTHNMZmVMZzRTNGp5WFpCNXdL?oc=5",
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNekw4WDBKOHBLV2l0LUdBR1Nud3dZZmx1bi1Rc0ZSd3Q2anNpX1Z6UGhCZFNmTHNJWUxEellsRlFLUXJMNE1TTVhzYkRSeDJ2UnpoR3c1R3g0eGNMT1M4SGtoWnAyUUJJRU9PYllQRy0zVXVxN3dDWjA3Zk5RMFJrR0NGWG9nSXYxN056NXlfUGhwRVBENlFURHktN2ZvQnN2dzhoVXVMbVhKY01rZUtJSWNTcm5CbzNNM2NyYUJpSkVoc0dXX2pRalEwS2lVYi1YZ1ZLbDVLTHNMZmVMZzRTNGp5WFpCNXdL?oc=5",
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNekw4WDBKOHBLV2l0LUdBR1Nud3dZZmx1bi1Rc0ZSd3Q2anNpX1Z6UGhCZFNmTHNJWUxEellsRlFLUXJMNE1TTVhzYkRSeDJ2UnpoR3c1R3g0eGNMT1M4SGtoWnAyUUJJRU9PYllQRy0zVXVxN3dDWjA3Zk5RMFJrR0NGWG9nSXYxN056NXlfUGhwRVBENlFURHktN2ZvQnN2dzhoVXVMbVhKY01rZUtJSWNTcm5CbzNNM2NyYUJpSkVoc0dXX2pRalEwS2lVYi1YZ1ZLbDVLTHNMZmVMZzRTNGp5WFpCNXdL?oc=5"
-      ]
-    },
-    {
-      "title": "Head into 2027 with 20TB of lifetime cloud storage and no more monthly fees",
-      "score": 19.62,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEE3ZTNOTFZld0VHYXVTSHFkdzlIbHlibE1TYV9rUktyZVE3TjBldTVoUXFBcGFCT0FjX2UtUjFjU1VlU3pxS0liQnUybTdlZ2F6ZmkyeTRyWWlYbjFLRlE0R3dFU1JnMzgtd0g2N1JCdjc2SjVQY2QxdUVianVFZ1VmZUJaLUZkMzI5YlVCaXhBdw?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEE3ZTNOTFZld0VHYXVTSHFkdzlIbHlibE1TYV9rUktyZVE3TjBldTVoUXFBcGFCT0FjX2UtUjFjU1VlU3pxS0liQnUybTdlZ2F6ZmkyeTRyWWlYbjFLRlE0R3dFU1JnMzgtd0g2N1JCdjc2SjVQY2QxdUVianVFZ1VmZUJaLUZkMzI5YlVCaXhBdw?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEE3ZTNOTFZld0VHYXVTSHFkdzlIbHlibE1TYV9rUktyZVE3TjBldTVoUXFBcGFCT0FjX2UtUjFjU1VlU3pxS0liQnUybTdlZ2F6ZmkyeTRyWWlYbjFLRlE0R3dFU1JnMzgtd0g2N1JCdjc2SjVQY2QxdUVianVFZ1VmZUJaLUZkMzI5YlVCaXhBdw?oc=5"
-      ]
-    },
-    {
-      "title": "Explorer extraordinaire Jill Heinerth talks polar expeditions and cave mapping",
-      "score": 19.6,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ1ozWmg1S2ljZ3luSzVJcWlzS1dWejB2WUpCRW1DTzRTSDZJR2lOV0hHWTBRV1dIVkIwR2NUZEJ5WTVaQ0xZM0JfYk1ZV1B0M3lLc0R6YTlDWVNUUTE3VEJQbTBfNHBiSk1nUXNJb2traVBzMUlVaEdXUnRCLVc0NjdwVHk4ZW5INENST01pS0FBZE1CeUxQRVdNd1BtV3JRVnBmYXNmd1ZMQjFQNi1JRWdwZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ1ozWmg1S2ljZ3luSzVJcWlzS1dWejB2WUpCRW1DTzRTSDZJR2lOV0hHWTBRV1dIVkIwR2NUZEJ5WTVaQ0xZM0JfYk1ZV1B0M3lLc0R6YTlDWVNUUTE3VEJQbTBfNHBiSk1nUXNJb2traVBzMUlVaEdXUnRCLVc0NjdwVHk4ZW5INENST01pS0FBZE1CeUxQRVdNd1BtV3JRVnBmYXNmd1ZMQjFQNi1JRWdwZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ1ozWmg1S2ljZ3luSzVJcWlzS1dWejB2WUpCRW1DTzRTSDZJR2lOV0hHWTBRV1dIVkIwR2NUZEJ5WTVaQ0xZM0JfYk1ZV1B0M3lLc0R6YTlDWVNUUTE3VEJQbTBfNHBiSk1nUXNJb2traVBzMUlVaEdXUnRCLVc0NjdwVHk4ZW5INENST01pS0FBZE1CeUxQRVdNd1BtV3JRVnBmYXNmd1ZMQjFQNi1JRWdwZw?oc=5"
+        "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
       ]
     }
   ]

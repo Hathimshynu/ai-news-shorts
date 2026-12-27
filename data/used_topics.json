@@ -553,5 +553,10 @@
     "title": "Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97",
     "category": "AI Tools You Should Know",
     "date": "2026-12-27"
+  },
+  {
+    "title": "abdelrahmanwesamgad/agentaudit: Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
+    "category": "AI Tools You Should Know",
+    "date": "2026-12-27"
   }
 ]
