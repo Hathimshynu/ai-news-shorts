@@ -1,14 +1,4 @@
 {
-  "2026-12-02-evening-1448": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
-  "2026-12-02-evening-1644": {
-    "status": "expired",
-    "platforms": {},
-    "late_offer": true
-  },
   "2026-12-02-evening-1704": {
     "status": "expired",
     "platforms": {},
@@ -489,5 +479,15 @@
     "status": "expired",
     "platforms": {},
     "late_offer": false
+  },
+  "2026-12-27-evening-1702": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
+  },
+  "2026-12-27-evening-1802": {
+    "status": "expired",
+    "platforms": {},
+    "late_offer": true
   }
 }
