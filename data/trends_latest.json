@@ -1,138 +1,159 @@
 {
-  "job_id": "2026-12-27-evening-1802",
-  "chosen": "abdelrahmanwesamgad/agentaudit: Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
-  "reason": "AgentAudit gives developers a fast, lightweight tool to inspect AI agent repos and MCP servers for hidden security risks and exposed keys before running them.",
+  "job_id": "2026-12-27-evening-2259",
+  "chosen": "Lovable, valued at $13.3 billion, lets non-coders build iPhone apps. Apple still has to approve them",
+  "reason": "It highlights how AI tools like Lovable allow non-coders to build full iPhone apps, making app development accessible to everyone.",
   "candidates": [
     {
-      "title": "abdelrahmanwesamgad/agentaudit: Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
-      "score": 13.74,
+      "title": "Lovable, valued at $13.3 billion, lets non-coders build iPhone apps. Apple still has to approve them",
+      "score": 19.05,
       "kinds": [
-        "github"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://github.com/abdelrahmanwesamgad/agentaudit"
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGVNLVNNTEtnOS1xeU16MlVvV0s4T0xOb2FaR0xOMTJfRGFIbjVpc2x4SHZLSmU0YW14MWQ3cDQ3Z3ZVTmJoaXNsSXcwSllHVC1NTlRqX0l4cHVBeW9WZkozTzgtWG5CZTl4Y1ZfY0dUT1FiakROUFg4S21HdTk1TWM0MXhkbEhxNDF1bGktWUU?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGVNLVNNTEtnOS1xeU16MlVvV0s4T0xOb2FaR0xOMTJfRGFIbjVpc2x4SHZLSmU0YW14MWQ3cDQ3Z3ZVTmJoaXNsSXcwSllHVC1NTlRqX0l4cHVBeW9WZkozTzgtWG5CZTl4Y1ZfY0dUT1FiakROUFg4S21HdTk1TWM0MXhkbEhxNDF1bGktWUU?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGVNLVNNTEtnOS1xeU16MlVvV0s4T0xOb2FaR0xOMTJfRGFIbjVpc2x4SHZLSmU0YW14MWQ3cDQ3Z3ZVTmJoaXNsSXcwSllHVC1NTlRqX0l4cHVBeW9WZkozTzgtWG5CZTl4Y1ZfY0dUT1FiakROUFg4S21HdTk1TWM0MXhkbEhxNDF1bGktWUU?oc=5"
       ]
     },
     {
       "title": "Secret scanning adds Anthropic and Baseten detectors",
-      "score": 17.04,
+      "score": 17.81,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
         "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
       ]
     },
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "score": 14.94,
+      "title": "India’s USD 315-bn IT industry faces AI-led disruption in 2027",
+      "score": 17.88,
       "kinds": [
-        "community"
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ01RbmJVNXdJNzBvbkl5QUJrYW1FWDFJZXEyTlR4TGtPb1lOTVlaYm1ESDZGcjlCc05XTjRxVDIyakJObnplSUFoV3NiYkJfYjN5aXJBOElWYU92UVl2NEVCbl9MaGV0S0xMbmdUMUNYZVBlVmZIaHRmbC1hT1pkT0l2WGtpRDRvSTd6U3pVVUJKdFRrSFdSVtIBngFBVV95cUxOSEN6R2JuOGlFN0pyd2ZMdkY1Ry1EQ09SaERMU00xci05RWxsRzkyeVo5U2Zld2hIWTVzYnZVVUFocU9GYk5IZm5IbkxXQkZTekc0NlVUSDJGLXhxa3VYbnVmV3NoaDBtZVNRdThZNGxja3hvc1ZrZDFlVUhISUtXM3BDNktEV2VueFhZZU14b3FUbmlGWVVWMEZSaDdxdw?oc=5",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdWw3WnMwQS1uUWNpTk5UTlNSaHFjemFaVUlKNlJrcExHUFdVd21JaDdDaTFCM1JxZ3czWU5oTmh3Q3EzQURpNzhlQm9RdmdPQ2QzUWU5NG5xbnJ4aFNueXFwb3p0ejBZX2pHdm9pRTluQnhrZUpZZm12LU9QT0tXNWJKSXpXTHNVeHpvcFQ2YlNNWEJmVEZsbEozNFJxSzZiTDltTGNBM3JTdUVoQkY3T1RaZE1lX1BRSmpZaGNLMVFac2VNSkpr0gHMAUFVX3lxTE5XVWg1U1lzeW1TdW5UVUQyRTVDM1JXLUhXMTkzdHl4X25ZaXlNMEpOUEY1SWZQdWQta3NkN29MQkZoSnZLM1NLUXpZVFlmbFFVNlVDc2M5SEg2WndPZ1BGM1BxaloxRTNVOUtoR1ZXaEZmdkJGUEg5RFNPSGFGTlZlb1BzLWVxa3Ewc1I3NnJkSS1uZVZBYi1GZnRsRi1DQ093OHJKU1JrVHJ0emhYRWNfbEpzNk9qZUxtMEdoQllTXzEydHpQa1J0OUNGWQ?oc=5"
       ]
     },
     {
-      "title": "India’s Startup Funding Holds Steady at $11.9 Billion Despite Sharp Fall in Deal Activity",
-      "score": 14.3,
+      "title": "IANS Year Ender: India battles rising cyber threats as AI reshapes digital security landscape",
+      "score": 19.43,
       "kinds": [
-        "backlog"
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFFpUVVPQmltMFJoWW5EVk1BdnVXb3ZKVnZGclhSSm9ycXF5UkJLXzdlSTFVQWljaEpHd3VON3ctQWJGVllyT0FYOXZGcXZjZFF1Yl9RSzY5VU5PQTM4UmtZZi03YjBRMjVnNmtlbngzWTlPajlYWGR3bTlkMVJ6bzJ4VjZLZGxvZWtXUEdmLWZrbkg1b2llbGpQSlk5b3JWdWhFaGhBRFJWM3RsWUJ6REVNT05oUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUV0d3J5c2J0T0ZXeVpYUWdMVTgyUFh4ZGNPaDNFLU1BUzBQR1ctM1pGelhDRThyTUNYemRVNjk2cEZYNVdoTVJZVXUyandBZk05cV9hU1RyanRVVTd6ZmpyM0ludDRNUHFlcWRLM0lWUWZiQzBCdi1WRWJvY2ZYOEp6dXB4RzR2bUxfVnRuNTNfMzFDR2RzbndxZF8zSThmbjVlNmFSRWQxQmlPTmxnZnZR?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejNraWNINWVDRWVFbGdzRllCNjl3M1RVTWlrUWtWaXRvOGU1M09nM296Mlo2VTVMYnRXUWtIZjZHT2hBaWJlV1RLZTF4Tm0xQklPWHJUaVc3MFpkSHBJckM2eVpyeFE0aEw2TExScUVhZGFLdkJac0RvNkEtTzNwdU1KcWFJX254dlF1b3FHUExoMUVibVZyR3Z2UzUyd2dGTlA1WWppUlhLZDBleFJDYmxR0gG0AUFVX3lxTE5QOWhRM0JjVVR3ZTNmaWlnSDNSVE5HNEFFLXZmXzVLUHlPWjlYWkZDMGVleWxJVEFXM3ZKSEZwQ0pMQ2xBYzBlTzlwRzQ2QU1zYmVMUm5VSGY4MEtXcGduMXNTakVsM2U0NnpwRTlfSmFEY2xwVTlNemRSVm13ZHZmVzlIMlg0bWdTNjd4S3k2dW1vRUpQODR4X3hRcUVZNE9OTy02QmROYTNhMWlmNjZHS1dBWg?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUV0d3J5c2J0T0ZXeVpYUWdMVTgyUFh4ZGNPaDNFLU1BUzBQR1ctM1pGelhDRThyTUNYemRVNjk2cEZYNVdoTVJZVXUyandBZk05cV9hU1RyanRVVTd6ZmpyM0ludDRNUHFlcWRLM0lWUWZiQzBCdi1WRWJvY2ZYOEp6dXB4RzR2bUxfVnRuNTNfMzFDR2RzbndxZF8zSThmbjVlNmFSRWQxQmlPTmxnZnZR?oc=5"
       ]
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "score": 14.18,
+      "title": "AI-driven Cyber Attacks Cut Across Sectors in 2026",
+      "score": 21.53,
       "kinds": [
-        "community"
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://www.nippon.com/en/articles/-/58275"
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGZLakgwM1F2NmhxbnFOT1N0R3d2c0F2R2d2VEJlcnVac1NXdGhFVU1FT3VXZTk1ajZaN1JXZzhiSXR2OENIenpHSjRzT0g0S1RwWnpWYVVSMVVISVI4TFJwZlliRWlCV2U2TUtqd0hyTDZIRmN2azR1WXV2N29ablZ5X3RMRmZwX0lUSVExbHByOUlvOHg0ZEdsZVpkdkVYSHBxNFdIWV8xaXZvUi1DLV9zeGjSAboBQVVfeXFMTThmcHE1aFA5TWxraG9zcWNpa2hGTEJHZDJXWTc0VnlqVTQtdUxZNkp4N3c4VHpGTGVsM0tyend1Y01rRF8wbXJ2VVlLRkQwQUZ1ZmJYNDBFaG9MLWNrb1BVbmRfV2NDc20yVDZJTFhuSnI3Rnpad2xxV1lwaGhoYVc0WGUyNHFfLXZhVXVHRTFfZHdZZ0lVUGRZS210UFNKcmJTSnRtSGZZYVk3d0pEVVQtbmtfSF92Y3NB?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVFRPNEljVHhNaUNqR1hlRERZU08wckZ5bFVfaHZ0ZEtXQUpWMXRNaXFTZTk5N0RaWXJWZHZFcDRsWXFUYXRGYWlCY2QxTmVIN3ljaC1HS0N0NzJtUFFhYmV0M2tYNFZLNnlSZnRyaXlUMmRIVGlvcFF0dVRuNzlGUlpmcERGUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0Y5YzRqbmx4UFRkcmF2dGVPeV9ueFZpZmxYQkhiUl8xOXVTRWpYLTg1ODZsWW5JWENEU3AwNEV5Z3FtZ2tZcDYtSTlKWUIzanZqZXItWTZrc211YnZjQjdxYVM4Y093LUpWTHdJeURHQloyaHZnRWhsMlpQOVNVcHRLQ2ZkNldBTnVPOFdVeFJreUdPZVdSNW1td2RjdFBFbEgyRlJYMERiUkYwSDNhRHlQZUFkZ3JKcFlIUDRBRjFmdkXSAcoBQVVfeXFMUEVVLXBJTGRQQmpDU3Y5ZlpaUE5BYW1tSERkaFJNRWt2UEhycTN4a0o5Z0JadkVpUmlZSWkwem8tZkFydFdmZlBoN0NPc2psTXVNWFlKclp5ZEZObGJxOFB0UHZ2UDRZR3B2bENremt5OGRtMWtDaVhtQ0pqM1lqaUdzTkZmVkltTTBnZnlTNkYyUk84TFpkSUE0aExUSlF1WnJFVmN1bnl0clFxT2RtWDlBanZYQ3psWmk5VVFuek9sLWxDUXpob2owQQ?oc=5"
       ]
     },
     {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "score": 12.49,
+      "title": "Samsung display to unveil world’s fastest OLED monitor panel at CES 2027",
+      "score": 18.69,
       "kinds": [
-        "community"
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcjFwUHJYWDNuamw4UWFiN0lES1RLVlBseHhORU43QVJHUU15VFpja3hSZ0lYUV93eVgxVmMzVWpteW9uNFZLQ2ktV2RJNHF1UmRhaEE4QnRWWmRZM00xVTNPYkV6ZWJOak9GY21rMzJLTG1fNGxITHA2NlQ4Y2pUSUIxeUh1MEIxeGc0QkRScExYVmstWmFYUk1MbjFlRUpsNElSbk1YQXBuSWJZd0Q0WUJQS2dXQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaHpLTXJCVF9YQnliWFp1ckJTS196YkF2blNCd05DcThCeTFLaW9fOXYtcmRiT0VXSGp5azlsaS1DV0VIR0RaTWY3MG9sMjdtQVR1S2lDNUVHZHQtaEVhTXBkNXJkbDZLUGhfV0djVUk2dG9rbEViTHlSc3JRV1AzdGFGNzFua19mV0R0bWV5MTVjQTVxRlNNUHlVZ1hvMnZ2UmhWX1QyaVU?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaHpLTXJCVF9YQnliWFp1ckJTS196YkF2blNCd05DcThCeTFLaW9fOXYtcmRiT0VXSGp5azlsaS1DV0VIR0RaTWY3MG9sMjdtQVR1S2lDNUVHZHQtaEVhTXBkNXJkbDZLUGhfV0djVUk2dG9rbEViTHlSc3JRV1AzdGFGNzFua19mV0R0bWV5MTVjQTVxRlNNUHlVZ1hvMnZ2UmhWX1QyaVU?oc=5"
       ]
     },
     {
-      "title": "zeeekh35k/deepseek-pojia: deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "score": 16.6,
+      "title": "Foreign investments, NBFC consolidation and AI to reshape India's financial sector in 2027: Equirus",
+      "score": 18.74,
       "kinds": [
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/zeeekh35k/deepseek-pojia"
-      ]
-    },
-    {
-      "title": "bharinosha/deepseek-harness-pojia: DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
-      "score": 14.35,
-      "kinds": [
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/bharinosha/deepseek-harness-pojia"
-      ]
-    },
-    {
-      "title": "hawerjamon/gpt-pojia: GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
-      "score": 13.93,
-      "kinds": [
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/hawerjamon/gpt-pojia"
-      ]
-    },
-    {
-      "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News",
-      "score": 11.4,
-      "kinds": [
-        "backlog"
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5"
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxOM3lIelFDcmFwVmgwU3YtYmdMeHdqZUJUUUE5ME1xM3d1NVlMb21fZG1oa09IZzlQQzJ3ZVVockktXzc4V1d5SDZ2RXl4UFhpSlR2ZnBDMlJjRFVzbjFVWjJObHBxNGFsRVNVdDVLMy1TbTdmTlZoWmRSNGZWRDRxcGZBUEVkWjNaTGdOREV4bkMyNDM1TmVweDRJaEUzRmpjTnlGUS1nb1RXN05YQUs1ZGdSbDNiRVVyMlNPRVNnZVV1Z2pNNF83dWlHOHFsX3N3MDIyWGdwMjFKU0xDV1U5ZXNPcDZaREhwdEdtX0ZZcTFZSnJEUnpBWDdhUHRJamkx0gGGAkFVX3lxTE5XRlQwc01JNXVBZW90ZmpVTW1uX3FNUkVHcjhFeDhsNWVCS1FsVmpxcWtKMlhMUGFxM1lLazBteHRWN0REdTdMWVozSlA4NmtldUo2Ync3RWJqVHNqaGs5YUlDcEtmYXgyZ1dOa2Z2aHZlTUlJZnd0TXozc3A0aEViMVlMZ2pOX040YTNZSUFuUzk5cG1mX1RqR2JLdlNYM0FPdEMzLWRKS3ZIZmFIR3ZVMWdLMjBaU2FGc3NWR3dFUnV3SkNWUmNPTk9tbGczVjJIM0lqdk1qdXUyUHo1STlDTUtLVC1lcWJIVFcxZGoxcWhwWFJKalFGclVldDd4MW1yMmJTYnc?oc=5",
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxOM3lIelFDcmFwVmgwU3YtYmdMeHdqZUJUUUE5ME1xM3d1NVlMb21fZG1oa09IZzlQQzJ3ZVVockktXzc4V1d5SDZ2RXl4UFhpSlR2ZnBDMlJjRFVzbjFVWjJObHBxNGFsRVNVdDVLMy1TbTdmTlZoWmRSNGZWRDRxcGZBUEVkWjNaTGdOREV4bkMyNDM1TmVweDRJaEUzRmpjTnlGUS1nb1RXN05YQUs1ZGdSbDNiRVVyMlNPRVNnZVV1Z2pNNF83dWlHOHFsX3N3MDIyWGdwMjFKU0xDV1U5ZXNPcDZaREhwdEdtX0ZZcTFZSnJEUnpBWDdhUHRJamkx0gGGAkFVX3lxTE5XRlQwc01JNXVBZW90ZmpVTW1uX3FNUkVHcjhFeDhsNWVCS1FsVmpxcWtKMlhMUGFxM1lLazBteHRWN0REdTdMWVozSlA4NmtldUo2Ync3RWJqVHNqaGs5YUlDcEtmYXgyZ1dOa2Z2aHZlTUlJZnd0TXozc3A0aEViMVlMZ2pOX040YTNZSUFuUzk5cG1mX1RqR2JLdlNYM0FPdEMzLWRKS3ZIZmFIR3ZVMWdLMjBaU2FGc3NWR3dFUnV3SkNWUmNPTk9tbGczVjJIM0lqdk1qdXUyUHo1STlDTUtLVC1lcWJIVFcxZGoxcWhwWFJKalFGclVldDd4MW1yMmJTYnc?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWhPYnpvTE1tRmNrR280bTlsUjlDUjFINV9MMEhCOWx6ZlpudnNaV0F3MFE4NjQxNm9uU1R3ZnFEM0U0UEFXNm44SXQwZzhWSkFLV3I4cFFmbGtnZENoSlNNbFIwQmZ4Z3VQREVVbkJaZThDMVZzNjNlM0RNS2hadjhqUml3aW56blN4bGViQmhwV3lXZUswRDM5UEE3TE1XTGtTMjAtRkFGMHFoUDkwZF9QZGVZZ9IBuwFBVV95cUxNangxRTE5RVBOWU9rWFNOcTRNRFlybkNWUlViWEU1eWlqWTJXVm0zc0R2dWZ2VVh2R2FOdFh3bGx5a2l6SnRfOXZ4Wm55bmNweFdDZE10Y01DNjlBbjR6S3ZwOEk0eFA2SHJ3UEpMR3lxYldUbnIxVkVZZkhNcmdZZlU3QzI5dEJjMzhCdE0zdmQxcS1kZjBfWmZmcE5BRTJrRzc0X004R0pfN2NaWEhrT1JzdU92RlRnYWpj?oc=5"
       ]
     },
     {
-      "title": "Get a lifetime Windows 11 Home license at its sub-$10 Black Friday price",
-      "score": 11.61,
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "score": 19.38,
       "kinds": [
-        "backlog"
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNFRzbFgxc3d6aUdrdFh5YldiM2h3X1pHYUdCNWs3RS0zVzdfMG9tNzNIVldYWnpEeEtWaGRKTUJoM3owZUNRUGZ1eldIQ3hZc3lYRVU5YXZFWTRaaDJiMzNXTUUzSFU2Y09Ic1VuZFZUMk5Pa3FqSjBFMVNzS1lpUTVnSFRRTTVVTjhEQWw0Y2M3V2hQMEhNbWV2dndJUUNEbFpSdkxlOHFEaG5HUVNUR0VpMHNtbnkya3N4UEdB?oc=5"
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQUhuQ19MOWFjUTNQb1pDTUZiU2NKR0JJV1BrNGFBanhfYWMyTEljMVdMeEt5X2pOaHB6azd2UHI4WGdyNFZJSC1lNUxvYURKS2RNcnZZQXJkNExYeTdYUGFJOG5qV3VlM0MySEJ5S1FfbmR6ZzFVQjBUalJXWC1XT3VuR1FRbHl6N2NFVWpFSVI4LTFRZHRxRFoyX0RHU2g5OUEtTjNmUmt2RkxkZmlTNERsc0t3TWJKdUdENktZOA?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQUhuQ19MOWFjUTNQb1pDTUZiU2NKR0JJV1BrNGFBanhfYWMyTEljMVdMeEt5X2pOaHB6azd2UHI4WGdyNFZJSC1lNUxvYURKS2RNcnZZQXJkNExYeTdYUGFJOG5qV3VlM0MySEJ5S1FfbmR6ZzFVQjBUalJXWC1XT3VuR1FRbHl6N2NFVWpFSVI4LTFRZHRxRFoyX0RHU2g5OUEtTjNmUmt2RkxkZmlTNERsc0t3TWJKdUdENktZOA?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQUhuQ19MOWFjUTNQb1pDTUZiU2NKR0JJV1BrNGFBanhfYWMyTEljMVdMeEt5X2pOaHB6azd2UHI4WGdyNFZJSC1lNUxvYURKS2RNcnZZQXJkNExYeTdYUGFJOG5qV3VlM0MySEJ5S1FfbmR6ZzFVQjBUalJXWC1XT3VuR1FRbHl6N2NFVWpFSVI4LTFRZHRxRFoyX0RHU2g5OUEtTjNmUmt2RkxkZmlTNERsc0t3TWJKdUdENktZOA?oc=5"
       ]
     },
     {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "score": 12.59,
+      "title": "Pani Puri Startup Puchkaman Raises ₹1.85 Crore Seed Funding to Expand Across Eight States",
+      "score": 17.84,
       "kinds": [
-        "community"
+        "news"
       ],
       "primary": false,
       "links": [
-        "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLV9BTmxUZHFtc0J4RWFCU2lDQVptRm9CMTFlQVVIajhvOTdmTmltbk5vYzgwWUJySGtTS0xGX0lQTEEyQjJ0QTFabVRaQnp2YUZxdlV4X0hiQTRxV3R1WTNTZHhPWXVLS0ZZYzQ1R0V5V2FueG1Zb1VZczBwaEJiWkRtTnBIc2Y1TE03VWpmOGtBMW1TU2R4OGc1Z3U2cHlCamRCRUMzMGtVOWdDTXJkWDFHR29qYmROUTNYRmJLQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2N5ZG9EVllwU2VKWjJBY2xqRlhnanJoR3NBakx0R0NtZnNqc0kxVW1wUmlob3U1X0EyQmdkUGlJNTJUWnZMY3JaeV9aaXN4NS1OUDJTMmppUE1JeTBmdTFoWUxPalM1V2xkajY0bVpNazBfbnl3TzZkTUcyNXpOQ3VFTm4zZzlCYmQ4Nk9xZng?oc=5"
+      ]
+    },
+    {
+      "title": "Sauce-backed home care startup KleeNest is in talks to raise ₹28 crore from Sharrp Ventures, the family office investment arm of Marico’s founding Mariwala family, sources told Indian Startup News (ISN). Founded by Sumit Batra and Jatin Mahendru, KleeNes",
+      "score": 18.67,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KX2RLeEJtVm9NN2wwX1pLZVFyRjI3dHc4aHJ6cUJ1cEFJdENCSm1lUkp4YnI4ZUFHY2k5R21uVlM3c1lfQVdmb0MzZkpqRHY1U0E?oc=5",
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVUY4TVBLRldwNUlKNFlhSXZzZlpjb2xCVHBERTJhMXNOVHQ1V014dndlN3JodG1iWGhnRHdtMDk0YkFkaWJicGdTTzJnMU5XQU1RbDJWTlRiYlNmRXZxUkhhUk9Ga1BmZTdFemFyWHlDTUE2MkF6aHNnYk83Zy10NjgwWEhPY21wSDJxSlVhdDUwWlBaNG5uUl95dUpEQ2R1bmZFLWtFRUhqSGFlcmFtVElBTldCSjdFOXdrTm5FZFdqVVZMTnMxekV5RHg0WDN0SldHZFkxZVlxWTZzNER6aUJR0gHiAUFVX3lxTFBVRjhNUEtGV3A1SUo0WWFJdnNmWmNvbEJUcERFMmExc05UdDVXTXh2d2U3cmh0bWJYaGdEd20wOTRiQWRpYmJwZ1NPMmcxTldBTVFsMlZOVGJiU2ZFdnFSSGFST0ZrUGZlN0V6YXJYeUNNQTYyQXpoc2diTzdnLXQ2ODBYSE9jbXBIMnFKVWF0NTBaUFo0bm5SX3l1SkRDZHVuZkUta0VFSGpIYWVyYW1USUFOV0JKN0U5d2tObkVkV2pVVkxOczF6RXlEeDRYM3RKV0dkWTFlWXFZNnM0RHppQlE?oc=5"
+      ]
+    },
+    {
+      "title": "Where To Find The Christmas House And Boat In GTA 6",
+      "score": 19.37,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95b0t1VVpfaFJiUVJWWnJ2Vml2VC04aDU4WE1GdHBuQmJnRmZ5UzRrZUF1cV9oX2RoSEh0TUhTTWhkODRXdGE2SG8xMGxDOHo1ekptbzAzeGs0aWhuZjMzdFotUkFmaDQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95b0t1VVpfaFJiUVJWWnJ2Vml2VC04aDU4WE1GdHBuQmJnRmZ5UzRrZUF1cV9oX2RoSEh0TUhTTWhkODRXdGE2SG8xMGxDOHo1ekptbzAzeGs0aWhuZjMzdFotUkFmaDQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95b0t1VVpfaFJiUVJWWnJ2Vml2VC04aDU4WE1GdHBuQmJnRmZ5UzRrZUF1cV9oX2RoSEh0TUhTTWhkODRXdGE2SG8xMGxDOHo1ekptbzAzeGs0aWhuZjMzdFotUkFmaDQ?oc=5"
+      ]
+    },
+    {
+      "title": "Cricket Photos - ST vs MR, 14th Match Pictures",
+      "score": 18.08,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSlBRWGkyRDZCU2JQSDBBbDdtMlVCaHFjVW0tb1lPMGh1WThzSl9HRHZIZjBwZFlTaFQwZGRUVV9vOWF6YkZjeEtGVWJ5MkhtMEowMmdXSmFFOGt0LS1yVmUwdjBOcGZDSnc1WllpZk1veHlSZWNuT1BDN1N4SkU4cVBiZVNVUnp5dVJtakdfZ0MwSGtTUlNxS19nRmxVUkdfWjgzUkhQR0hTSlZYa3gtQ0pSSUtWQXlaWHVUZDMzbkRHOHFUa0ctZlIyMmU?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSlBRWGkyRDZCU2JQSDBBbDdtMlVCaHFjVW0tb1lPMGh1WThzSl9HRHZIZjBwZFlTaFQwZGRUVV9vOWF6YkZjeEtGVWJ5MkhtMEowMmdXSmFFOGt0LS1yVmUwdjBOcGZDSnc1WllpZk1veHlSZWNuT1BDN1N4SkU4cVBiZVNVUnp5dVJtakdfZ0MwSGtTUlNxS19nRmxVUkdfWjgzUkhQR0hTSlZYa3gtQ0pSSUtWQXlaWHVUZDMzbkRHOHFUa0ctZlIyMmU?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSlBRWGkyRDZCU2JQSDBBbDdtMlVCaHFjVW0tb1lPMGh1WThzSl9HRHZIZjBwZFlTaFQwZGRUVV9vOWF6YkZjeEtGVWJ5MkhtMEowMmdXSmFFOGt0LS1yVmUwdjBOcGZDSnc1WllpZk1veHlSZWNuT1BDN1N4SkU4cVBiZVNVUnp5dVJtakdfZ0MwSGtTUlNxS19nRmxVUkdfWjgzUkhQR0hTSlZYa3gtQ0pSSUtWQXlaWHVUZDMzbkRHOHFUa0ctZlIyMmU?oc=5"
       ]
     }
   ]
