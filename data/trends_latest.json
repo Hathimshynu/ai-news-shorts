@@ -1,63 +1,38 @@
 {
-  "job_id": "2026-12-29-morning-0309",
-  "chosen": "Orbital Module for G1 has Successfully completed its Environment Tests",
-  "reason": "ISRO's Gaganyaan G1 orbital module has completed crucial space simulation tests, marking a major milestone for India's human spaceflight program.",
+  "job_id": "2026-12-29-morning-0424",
+  "chosen": "OpenAI puts live iPhone and iPad previews in Codex Cloud",
+  "reason": "OpenAI's addition of live iPhone and iPad previews gives developers and creators a powerful way to test and interact with AI-generated apps instantly in the cloud.",
   "candidates": [
     {
-      "title": "Orbital Module for G1 has Successfully completed its Environment Tests",
-      "score": 25.87,
+      "title": "OpenAI puts live iPhone and iPad previews in Codex Cloud",
+      "score": 19.79,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YkdVb0JXV3MtUHpYUlM3dHlCMVJUWlVmSTVpNDNxRkpLS0Fxb0FMOElEQnQ0TElfZHVqTnh1RkFrNVdLZXFOelEtV0ZUZllTcHVNbno1UG81MFU?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGpqNHZGbVpRTkhNSUI4WFl2Z01YSkpzT282UG01LWZNcm5VU2E0VWJ2REpZX01IeEJubng0NDhUYTl0NUIzM0pBdkhUbmJmMEdkb3FaS0tCV1RuT3JuX2Q3ZHh0ei1QSUtfRHlXRjZETEtLNU9ZMzMyQ0ZseUFXQlM3dVBVQXJZUHNwMVl1YkJNTHZsaTV6dEJ6V2RyMzBiMmVxSnYtMlZmbW1SNHllS2RQTEFpbVQ5MDFnemJ0ZXJUZ9IBxwFBVV95cUxNcFYzbHBvUHU4eE5NclVRd0xqUXNLeWM2eVA4aWFpSmlJSWtZSVJPWk50dGwtSXI2T19EVTdRVnFmd2hQTVBvWFhBM0hUTzlTOXR1NmFiWEEwS0xxb09kTl9XcjNha3pwM2wtdjFtZGRHTlplSmJ0WW51eVlHWUhxb2NJRjV5dlM4TmFBSEZVSFJBZ2Zvb2VIemFseldOLUVUeS10bUNpM1hHTlFIcFo1eFRENnVvWDAzS1pvS1cwNDZOSko3dGFR?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNmlhSzNHaVgzMFJ4dmpVWFo2ZEVqbFgtQXFJRTJlZzNWOGFUVVgxUm5OaVFpVG5tWXpCS1J2cVR0ZTZsRGFNdVNfcG9SRmgyZUVYNGtHeXRMckNOTmpDTTRGN0psd3FHQS1NRU04VGo4XzV1aXJ6eDdCMmdRdUhTaHc1aEI2LVBqdm5FNzB1Sk1tczdNRG5zVF9aZURjVXBpT2J3Q0JscnZZeFRpUGZKNjNqZ0E3NGlMMURGQVhreEdNMzg?oc=5"
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWNJVWJoMEV5b1VFNzJwLUhQc2xSUEhuRkZNa3k1ejduS3Z0aDVGcVJMbkxBbTA4OUIwQldVc09yVFVpZGxyMl9tdDZjNzBwZXRTN05LWnpuZTVlMnc3bVBad01yZU5qMjNpX2phVmJBdWd6MUZlb2xHZVNMOEN3MlRNTjBJd05Gcm5J?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWUjJ0YkZObnlOSUFfekU4SnQxcThGMWN1bHFIM1BuWW1waUd4RkNONG41VllFUk55akNPcHlQcGdhUkdWelpIRVpmRHVMMk1fWVd6cW9tb041cm1pcTV2Uk4xdmsydG5uZWtiWm14UU9tYTI4bHAw?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEdFenpHc0N5Y3BCTHh6Q1RjU3JsWkpXQXByZXk3WWtoQ3doY2hqMzhka21zeUJJeDU5NkFVSERfVGk4LTdlS2J4XzRZd1VrcHUyVzFTSHRBd2huMmxHcTVUdjNaYXZtdEVjMVdQZ1ZiVjFYNGgxYXNBVnhDcmpqdm5TanN3N0FsY0M4QXgtNzc?oc=5"
       ]
     },
     {
       "title": "Nothing Phone (4c) launched in India at Rs 23,999: Price, specifications and availability",
-      "score": 20.58,
+      "score": 24.27,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVWw5RFhKWW04bGJaaFA2ZEFOaTBlN1o2SG5XY2l1YWREb2RVRXJ2WjY2WFNENWlvMG9DVjdINVBaR2Q4aUVMVURqTEljeTNsNzl6eUxSakdxN0kxWUhIdTNzVFlpRS1xc1YyYzZfdHU1U2c3UTVWU2taSjBFT1J1TFJDc1dFVUtJMlpLMnJZcDV4dDJjZEZ0V0NpVExBel9mM2Z5UnZFTkU2b2ZQMWFYS1p1eHhVc0l1cmVOSDF0cjZhdVRQWEpLdW1JdmlsNjNiRjczS3JmMVl4RjBFUkZEcHU2X1RBbVVKNlBHSdIB8gFBVV95cUxQTDEwR2VIR2FrX0Q3cklzWkt6N1pJVFY3N3BEVkszY3JhdnprMjViblMxQ1VCWkdnNll6N1NUNlpCYjFNMjItOEV1SEN2V3FEZkhLV0NtbDdkNWlCYVdNeXE3ZHlSUS1hN3hjeF9TYVBIRkVtTlVlUmRzUFlZSjNOMFphWTRTemhTRkotbTdMWm1VNzhjODdsQ2VLOTNSRl9yVGFtbGVONWJ4Wi1acWxBWXVWbEx5emxHRS04TUpuUm4wSVNMendpQUxtYl9zVmNFZjg2Q0JSTmpYaGM3MWN5THI0WUlUQlZ1UkRiWXRraU9IZw?oc=5",
         "https://news.google.com/rss/articles/CBMixAFBVV95cUxPalZnZE5vLXdhdjBIaG9JUFpneHNZRE10Y2NJM3B1VE9NZjFtcHYyTTg3LUk4OEZLTGZUTzhXSU1FaHhFb0UxbGtGR0xoQUNQcmFxRkw4UnNyVXljMm9YdWJhemhQSlhCZ0FpR2p0b0xCYnNvVDlLQ0pVTWhhaTZDY3k4T3JlUUhxeGtOTzZSbS0xVVlCZlF1dGN0NmR0QTlhNGd4TnZkVFVzVTNJYTc1aHpnVmJtOVVPY0l4RllXTUl0aGho?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MVW00ZkpDUGdPWHp0U3ZJNi1PSHlCb3MwNXQ0UElkMlV5UkhoMWFDbl92VFV6dkZRRE1QamVqNTVhYmFfcnBFMWJMdndMRXl3eXQxQ3A4YmNEWXU0eHg0UzRXZloyYno1V0R1cTZJOFE5V3JxVkpJ?oc=5"
-      ]
-    },
-    {
-      "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-      "score": 31.75,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9RRmU5cTFFVHhzVDU5RkxFdmFWbEtCdHJZUkgzZUhXVldudHJaOVZHb3BWRjVHb2FWaHBEUVZHQnoxcGtOdmZ4Z21yY2FuT2xLQUpUekNlcEd0NkxITWEteVNJNWI4U250azlEX0tnM1NiX2g0cVZ2N05LRkM0M2VR?oc=5",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxY3ZyNURDQkdTbE9ZYU1aRWVvdXZRYkg1UjJ6ejJkSGxDYklzX3JYTmxib0FnV3JCc1VvakpOY2ROWnZ1dTZZMk9iZktTNFBSaGtpY19Sbk02OGM?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkVPdEdoQzhHOW1BaFFSNXZvMnh0UFNZcVZ4SGF4cXJQNWFCN0ZwazVVX05ra3ozSGcweWJCS0YxSnoycjI5NEVPcDFSMVNjWGJSQ1FuT1FDSDNSNHJJam1CSnJkeElTRFctdVdleW5jTG91US1tdGJiNjEyZUVPS0d6eC1JMk4tRXh4WmZwZVFHUlUxejFyX3A1UHpabmtSUU90TGhaekRLMnVUWk4yX1FHZ9IBuAFBVV95cUxNa2RDOUFBVWRfVllpMi1ITXBFeVFOQkVBeHdIcUJrSjNsYXVLS0hBUVAyLTVsaHZESUlpS1hJNDhXU0h2ZVhPNkk1ZmNVN2hsbURFZlZITVhab1YycXdvWk9ja3J1VVpWWU9NR3JwSVdUVmFWMnVGRkRwdnNncFhJMzZSMW5YQVAyYlc4QklSZWtKN0RFeHc1bHVqRkk1LU4tS0FJcHExSlNkQTMxRlNvZ3p4SWRyWUtG?oc=5"
-      ]
-    },
-    {
-      "title": "Defence-Tech Startup UNMANND Raises $5 Million in Seed Round Led by Accel, Speciale Invest",
-      "score": 21.58,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGxkSEtnMzlNN2U1ZlI3Mnk4dTZHQmFRU3F3ck1tYnlzUEFBLTJkNkNtQkhXN2RrQ2VGZjNhLVE5TE1DNW1MT3hSVXp4ejZhbkhGa2JGNWxWNld6Q1phWXFjVUZjSGFoOFZ6a2dzNURCYlpSZXZBWVBXZ3k1WVBMejNTT1R1UjdlbnFsMU9KR0R3aVYtN1UwZjZLTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQak9vM2plVklBSzJJWjN1d3RQSi1fdmNTRjczcDdSWnJkYS1KWkVmOVFZS2cza1NZY0VmT2FOTDVyMkt5cE9xdHZpZzJJSHExbUxNcUNKenU2TWx3UEkyLTR1akVuaHpTX1Rvd1BpaUs3Vm4zMTc0MHdLcHB0VXgzODYyX0xsWlc3eE1uSE9Fdmc4RzdBXzJfVERVM1UxLUN4WHlnbkhsY2lqZmg1T3lGM2tPSFpCejhFYzltUDh4Ylk5V1dNUUcyQUx6NHkzU3hTU3c?oc=5",
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZkRVNnhHenNNTXB4eEgyMlhMZE9KZzJqQU1lV1JHa1ctQ0FlMW1IaGtrU2FyMlVvMzZMOGg3RkJHOWV4UVc3Umx5QmI4aU12bEZsVlNIRXh2Qm1BZ1Z1ZThOSGdlTk4yakkwWkVlWklKZVBMUUtjb0tJblFKWmRiOG9hU19nQ0VNMWZfU0pZTEpzRGR5VGJrZXF6cHd5TzJtLTFRN0NsQTUwaFRGbDVoeTJzQTVkV0h6ZVVzT0ZrM3ZRZjB4c253R2luX0k?oc=5"
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tR2QtY002MTMyX1BWY3FHQlJHZ3BoT0lVUnB6bEc0elYtV2RycXhya0JIOXJ0NVE0bHlOanNidEhkcnllN2JvNHktYmk1cC1PQXRHa3lWaEgxdF9w?oc=5"
       ]
     },
     {
       "title": "Vivo Y32 5G With 8,000mAh Battery, 120Hz Display Launched In India: Check Price And Specs",
-      "score": 28.06,
+      "score": 27.75,
       "kinds": [
         "backlog",
         "news"
@@ -71,7 +46,7 @@
     },
     {
       "title": "UPI New Rules for Small Transactions From 1st January 2027",
-      "score": 21.28,
+      "score": 21.86,
       "kinds": [
         "backlog",
         "news"
@@ -84,9 +59,24 @@
       ]
     },
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "score": 19.72,
+      "title": "Defence-Tech Startup UNMANND Raises $5 Million in Seed Round Led by Accel, Speciale Invest",
+      "score": 23.26,
       "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGxkSEtnMzlNN2U1ZlI3Mnk4dTZHQmFRU3F3ck1tYnlzUEFBLTJkNkNtQkhXN2RrQ2VGZjNhLVE5TE1DNW1MT3hSVXp4ejZhbkhGa2JGNWxWNld6Q1phWXFjVUZjSGFoOFZ6a2dzNURCYlpSZXZBWVBXZ3k1WVBMejNTT1R1UjdlbnFsMU9KR0R3aVYtN1UwZjZLTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQak9vM2plVklBSzJJWjN1d3RQSi1fdmNTRjczcDdSWnJkYS1KWkVmOVFZS2cza1NZY0VmT2FOTDVyMkt5cE9xdHZpZzJJSHExbUxNcUNKenU2TWx3UEkyLTR1akVuaHpTX1Rvd1BpaUs3Vm4zMTc0MHdLcHB0VXgzODYyX0xsWlc3eE1uSE9Fdmc4RzdBXzJfVERVM1UxLUN4WHlnbkhsY2lqZmg1T3lGM2tPSFpCejhFYzltUDh4Ylk5V1dNUUcyQUx6NHkzU3hTU3c?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZkRVNnhHenNNTXB4eEgyMlhMZE9KZzJqQU1lV1JHa1ctQ0FlMW1IaGtrU2FyMlVvMzZMOGg3RkJHOWV4UVc3Umx5QmI4aU12bEZsVlNIRXh2Qm1BZ1Z1ZThOSGdlTk4yakkwWkVlWklKZVBMUUtjb0tJblFKWmRiOG9hU19nQ0VNMWZfU0pZTEpzRGR5VGJrZXF6cHd5TzJtLTFRN0NsQTUwaFRGbDVoeTJzQTVkV0h6ZVVzT0ZrM3ZRZjB4c253R2luX0k?oc=5"
+      ]
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "score": 21.41,
+      "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -97,19 +87,21 @@
       ]
     },
     {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "score": 19.58,
+      "title": "REDMI A8 Pro 5G to launch in India on January 11",
+      "score": 21.42,
       "kinds": [
-        "official"
+        "news"
       ],
-      "primary": true,
+      "primary": false,
       "links": [
-        "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYWQyN1MyUFhaTW1EX21ZcW4tZkdHbHQyUWZ1T1NWN04zb1g0Wk1LRGpZWlh4SWdMYm9kSFZMSl9iTVlMY1U5em51di00QVFSbWp1cmk2bXl3S283YTc3Y3hfeHhac0VaMFhEQTBMMFpsQVBMUzczSUU5SXdSY2o1aTh30gGHAUFVX3lxTE5iWkNtX2VpWlhaUkdqNUF4QjYzMVRzUkdBZ0xRbXJKYUxpMXNydGZkd2RxaUlPUmNhRkJnUEI5eWtjWDdKT1U0YmQtbjFrbzRtOFdoRUd5Z292SVRZYmtHWDQwS3l2TU9UQWRMb1hvZmE0NDZkeml5SHhsMlRGaHpTWjZjamZKOA?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSk1FRGx0WmttbTM3dXZLYTVHV3EySXMtTk9BMXgtMjZhX1NRTXVEVV9acGhxY1o1QWpzdUJDMHJzcXc3RTA4a2htRzlTcUNkdExCTzhVTUxRRVRkSEF2QldiTTlLRFRlN3J1QkFNdmlqUktaeVRIdXFSRF9yM2w0TFAxU3RGUzE1X01R0gGLAUFVX3lxTE1KTUVEbHRaa21tMzd1dkthNUdXcTJJcy1OT0ExeC0yNmFfU1FNdURVX1pwaHFjWjVBanN1QkMwcnNxdzdFMDhraG1HOVNxQ2R0TEJPOFVNTFFFVGRIQXZCV2JNOUtEVGU3cnVCQU12aWpSS1p5VEh1cVJEX3IzbDRMUDFTdEZTMTVfTVE?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaVlQNlA4UmNzZ053b09peE9HblJBaUg3MDY2MnVuNXVFNmdkSS1fM0NMNHZFakluNDFYX3ZYQWNsb0xpRDdOVDZ0OTRMQjA4eGFzUWlrTG8tZnpXLUVXTDNYU2EyTXlZeENZVTZWandNVFdDSDRCLXNoZTdSbGpISWZDakFlOGxZMzdWWURVYVE0VFZVMzBXMFEyVUx5OVZ5UHJlWndlb21KaXpOMDVqeGluVWI2UFBMYlJrWHhSaXFRMXJrWVE?oc=5"
       ]
     },
     {
       "title": "IIT Guwahati and NABARD Institute ₹2.75 Crore Startup Fund for Northeast India",
-      "score": 19.83,
+      "score": 19.51,
       "kinds": [
         "news"
       ],
@@ -121,35 +113,48 @@
       ]
     },
     {
-      "title": "REDMI A8 Pro 5G to launch in India on January 11",
-      "score": 23.73,
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "score": 23.43,
       "kinds": [
         "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYWQyN1MyUFhaTW1EX21ZcW4tZkdHbHQyUWZ1T1NWN04zb1g0Wk1LRGpZWlh4SWdMYm9kSFZMSl9iTVlMY1U5em51di00QVFSbWp1cmk2bXl3S283YTc3Y3hfeHhac0VaMFhEQTBMMFpsQVBMUzczSUU5SXdSY2o1aTh30gGHAUFVX3lxTE5iWkNtX2VpWlhaUkdqNUF4QjYzMVRzUkdBZ0xRbXJKYUxpMXNydGZkd2RxaUlPUmNhRkJnUEI5eWtjWDdKT1U0YmQtbjFrbzRtOFdoRUd5Z292SVRZYmtHWDQwS3l2TU9UQWRMb1hvZmE0NDZkeml5SHhsMlRGaHpTWjZjamZKOA?oc=5",
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSk1FRGx0WmttbTM3dXZLYTVHV3EySXMtTk9BMXgtMjZhX1NRTXVEVV9acGhxY1o1QWpzdUJDMHJzcXc3RTA4a2htRzlTcUNkdExCTzhVTUxRRVRkSEF2QldiTTlLRFRlN3J1QkFNdmlqUktaeVRIdXFSRF9yM2w0TFAxU3RGUzE1X01R0gGLAUFVX3lxTE1KTUVEbHRaa21tMzd1dkthNUdXcTJJcy1OT0ExeC0yNmFfU1FNdURVX1pwaHFjWjVBanN1QkMwcnNxdzdFMDhraG1HOVNxQ2R0TEJPOFVNTFFFVGRIQXZCV2JNOUtEVGU3cnVCQU12aWpSS1p5VEh1cVJEX3IzbDRMUDFTdEZTMTVfTVE?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaVlQNlA4UmNzZ053b09peE9HblJBaUg3MDY2MnVuNXVFNmdkSS1fM0NMNHZFakluNDFYX3ZYQWNsb0xpRDdOVDZ0OTRMQjA4eGFzUWlrTG8tZnpXLUVXTDNYU2EyTXlZeENZVTZWandNVFdDSDRCLXNoZTdSbGpISWZDakFlOGxZMzdWWURVYVE0VFZVMzBXMFEyVUx5OVZ5UHJlWndlb21KaXpOMDVqeGluVWI2UFBMYlJrWHhSaXFRMXJrWVE?oc=5"
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxY3ZyNURDQkdTbE9ZYU1aRWVvdXZRYkg1UjJ6ejJkSGxDYklzX3JYTmxib0FnV3JCc1VvakpOY2ROWnZ1dTZZMk9iZktTNFBSaGtpY19Sbk02OGM?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0lJMUZ2OFZWcEhxV09tNXpUamhmUl9MU21pT2dFa2R3cURqY0Q1U256bFRPV0V4cEdsOTBXTVpRd25HSXVuQ19telY1NnNaaUwxZjV5dkRjTlpGZXpYUWZ0a0tjYWg3VjQySC1sNHpvV1VOV1pnemJneXBFenFvSFdZQlU3TUxGZ0EyMnBxWm5DWGxKX3A4MzRCRDN4OTQ3WTZsSjF1ZFBzMEllQ2c?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5"
+      ]
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "score": 21.27,
+      "kinds": [
+        "backlog",
+        "official"
+      ],
+      "primary": true,
+      "links": [
+        "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
       ]
     },
     {
       "title": "Bandhan Bank reports cybersecurity incident, says operations remain unaffected",
-      "score": 19.54,
+      "score": 21.23,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd0RucXlieHg2Z0VpdGNXV2VzcUZUVW5OdTZwanlUamljWFhlMmNlZWpFVzRDZzQ0MXd0aXlFNnU4aUxxUE9sYTdZcHVnamVaZUZqUW5fVnZHZDlfZFY5Rm9EMHpwZnZibUJFNzVwVXZMa05ETmFhRTVNN3pqT3d3VFF6WG5UTzZCWWFoQ05lTDNoQlJtakE2cXU5SXJic3dNUlFlQlpKdzVNRlplUnhEMlQxRnJJRkhqR0VwV0JFMkluQjVteGhNTHpSR095SUp0OFMyUtIB2gFBVV95cUxOeVNaRUhRSWFJc3JNZXhzQVM4VHpRalpLTnNsWjJ4MzA1OTZCb2hmVFN1NldNN3FsaUpzNEduY0NzRTNwUVN3OFRKeFVoRFY1d1pEb1VJeWlLQVJCNFFDdUFHWGUyUFRNWG10RzlrRkFOTWFQbmJESjlKeUl4bEE0Mm5NZzFEeFlWYjNvdXVsbkEtSC1NMmhxc1dMeFJuTGxKcUcxR0JaU2ZNb1AyLVh6Q3BXd2J5LWJueXVXYVV3al9YcEJTM3dPcnBycU1FVy1RXzRKY0NLNWZRdw?oc=5",
-        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeU1HdzU0Mi1uLTZiTU14Q0w2WVRGck9yZWZ0LVlYX2g2MjVnQ0hnZV9BanNrRVk2aHFKUThvbnVraEFOeE1iQi1ZUGM5U2VVSElmZ2xPeW5xMkt3QmxRMWNzRHgwRVNNNkFfQVpQRzY4b20yQWVfSUdxQWFvUGtVanBlZ3hKbWhfR21ldUJZcHdmSVpvR0hYX0RNYS1YSFlJRmlQTnVNWnV5MlVHMTZBV2JhaXBrUlJlZ24yY3pKVV9HMUtCS29QV0VQMVJYNGp4cENLa1kxaHhJeFBwdWhKcUQ3QU9kRzJkTFo2YW9R0gHzAUFVX3lxTFBTa1hLV0FRX2JJeFZHakFQWUtORVVUYnR5UXhEaXFYQ2duWUlUUElSVmg2N0FZOFZOMWs5ZUlNbU1scGhkbUljODQ5dDBrcjZuQ2M0cGdNai1Ed3hweVp5cWl4cER4VnVoMnRuaWFXcHY4T0RObEttd29TQ0o3QllDZzdPRXlkdzFoOVBSblRzdGFTQXZIVHFZVmVMb01HeXloSU5VSWJCV0tyZXhiOElJbWdEQzhudXctc3hKMlNreG9lRjg0ZUdLdmhpNUhyNjd6NWIxbjl5b25ZblZFcm5zNFJpWi10aEstZlI2bF9HVHNJSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTVFTMzJYbW02cE5uUFFOQ2kzZ25tbGNBRzFxa3dHREltOHVHVlhia3VRQV9wcHlCTi1IdWxNT3ZTdnd1Mkx2V3Y4TGFCTER2M1NoY2NvWXl1amU3Yi0yRGkxOGQxSmpDMDVFclg1bjlxMXdUV05vMUdzQU1tZ1hDSU5jWGtpY3RpQWpqdk41VUcySlpZeDNlQWpqaGZyeFh0WmVOaVNPdFhkZURNeXFWcUI2cFhMa2tqOHZHSTdvMkNvRDlROURvazRmeUZHTXFnRTluQkQxT0VtU2c00gHcAUFVX3lxTE9NUVMzMlhtbTZwTm5QUU5DaTNnbm1sY0FHMXFrd0dESW04dUdWWGJrdVFBX3BweUJOLUh1bE1PdlN2d3UyTHZXdjhMYUJMRHYzU2hjY29ZeXVqZTdiLTJEaTE4ZDFKakMwNUVyWDVuOXExd1RXTm8xR3NBTW1nWENJTmNYa2ljdGlBamp2TjVVRzJKWll4M2VBampoZnJ4WHRaZU5pU090WGRlRE15cVZxQjZwWExra2o4dkdJN28yQ29EOVE5RG9rNGZ5RkdNcWdFOW5CRDFPRW1TZzQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbFNMQmpRbWFmOFZBWEhXS1FtaHdHM2MtUUR0VUNCbXVRZURTREg3TDRPaF8zWDlWLXBsVkFSSDN5cG1MZ0txNlhlUkJ5d094Y2ptZFlqNEY4ZkxHcHJhLVY5SG1UUVctMVR0Rlc0MW5Ea09KR2tkRTZ2U0FiUWI5RTMxS3QtYzN6S0ViQTJ6VGp2aW1PcXhYTk1XRWc1RHk2ZnhXNEkzUE05TzRDaERxdHl3MkFpMk5PVkE?oc=5",
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeU1HdzU0Mi1uLTZiTU14Q0w2WVRGck9yZWZ0LVlYX2g2MjVnQ0hnZV9BanNrRVk2aHFKUThvbnVraEFOeE1iQi1ZUGM5U2VVSElmZ2xPeW5xMkt3QmxRMWNzRHgwRVNNNkFfQVpQRzY4b20yQWVfSUdxQWFvUGtVanBlZ3hKbWhfR21ldUJZcHdmSVpvR0hYX0RNYS1YSFlJRmlQTnVNWnV5MlVHMTZBV2JhaXBrUlJlZ24yY3pKVV9HMUtCS29QV0VQMVJYNGp4cENLa1kxaHhJeFBwdWhKcUQ3QU9kRzJkTFo2YW9R0gHzAUFVX3lxTFBTa1hLV0FRX2JJeFZHakFQWUtORVVUYnR5UXhEaXFYQ2duWUlUUElSVmg2N0FZOFZOMWs5ZUlNbU1scGhkbUljODQ5dDBrcjZuQ2M0cGdNai1Ed3hweVp5cWl4cER4VnVoMnRuaWFXcHY4T0RObEttd29TQ0o3QllDZzdPRXlkdzFoOVBSblRzdGFTQXZIVHFZVmVMb01HeXloSU5VSWJCV0tyZXhiOElJbWdEQzhudXctc3hKMlNreG9lRjg0ZUdLdmhpNUhyNjd6NWIxbjl5b25ZblZFcm5zNFJpWi10aEstZlI2bF9HVHNJSQ?oc=5"
       ]
     },
     {
       "title": "ISRO URSC Admit Card 2026 Out, Download Hall Ticket For 61 Technician-B & Driver Posts",
-      "score": 22.15,
+      "score": 21.84,
       "kinds": [
         "news"
       ],
