@@ -1,38 +1,27 @@
 {
-  "job_id": "2026-12-28-evening-1701",
-  "chosen": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
-  "reason": "L&T's launch of an Nvidia-backed AI computing platform in India highlights a major boost to local AI infrastructure that tech enthusiasts and developers will want to discuss.",
+  "job_id": "2026-12-28-evening-1802",
+  "chosen": "Google tightens Gemini safeguards to prevent AI from weakening encryption",
+  "reason": "Google's updated security safeguards for Gemini highlight how AI models are evolving to protect against cybersecurity vulnerabilities, making it essential news for tech-savvy viewers.",
   "candidates": [
     {
-      "title": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
-      "score": 23.37,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQkl3SERPaFlFRTdleDE3NjBud2F3dWhrel9WQWFYVnNJclpKVE5DdWZqNnBUOWZtbENzanBvcndEbXllZFB6c2VzYU5PVldFOS1vQTdJanFsdkdSaW5FblB6TUhPZXp1NGtxaGFMbFZqTzNSMEZfeE1QVEFpQTVQX3g5dmZOTVRZaHJHbVJUMEx1Y2ZSeExKYThMeTZUQWVDcnFwb3hPRGhEMFpiYWlwTWFTekhzRzhqV18tTWNpUzNwTWc5NjF5SlBVONIB0AFBVV95cUxORmV2OHpOb01yNmRic1dQbGw2TnlQWUxfQUlIQjg2MXVXbVktYWVrZngzSjIxMnVjSWZVMTlYVmdTdTVOZjlOSUN1d2cyZFJLQ3hzZk5NNF9nM2JTekRBOHVTa193dU9SOF85M2x6NnA3S3JsdFdzU0dRbEdNNTl1VEs5X1NFVTNzZVBOWDFCUVFlWGwyX1ctOTdvTjNvcGc4T3NDRVU5eTBSejNuS0dpb090SmZMVUxlVy1lYUtfVmItdG5tdzlKZlJUS2xmWlZw?oc=5",
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ1paMDNuNTNVc3ZkeGw1eEFLYWlPYldaUTBVOUFmVjJSdGQ5eW5fMHc5eDJvSE5zZkRkTTgxNDJ2YmlyWWVlckowZUV2b2ROQ3ptd3lncGliTDVVOGhoRnV0anFrQ0NrbGhuUnd0NGpWYmJoSVI1dzExOGd6Z0RXckRJRG9fM0E5Zko5WHRxdHVCTTlqb19WVW90Z18tUzBNWG9sZlVqZ2lLb3pNcVlJVWFUakxadmxmWmFKZ05tSjdrS2JIVzJNRkMyUFFZMnU2SnM0ZnBWeWdnV0xzWS14UWFYQjREWDF3MGJDNXBVOTHSAfYBQVVfeXFMTTJWb3c3S2tkYndJYlpZdHZJLVJjWjM4YUlSamxpZ0VoOW9KZjFRR1owdkJVSjdVSGE3TmpSV1RiRlJ2Q3U0TTNIOWxiWUZYV0N5Y0FVak1XcmVBRHgxQ3BIU2dSbHpnUEY0V3dFb1doZlhtbjdLaUJobXF3R2JhZlZBMl9VSnJmQ3JFb1VDT0JBVTZoRTlUNUpIR2Y5ZHRsejJ6TWRJcEttakZfV1ZWV2phRDRyQnBhTjBXbFdsZ1A5U29jMHpva05oMk1fUDR6Wnk3MmU4ckVneEpoQTcwa3FUMVpNVzRwMW9seGVodFAtSFh1ai1n?oc=5",
-        "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQThnT2xVaDRVQWM5enVOZnhEd20xdWNKb1gySmEtZmZ6NGY0eTltNTZxVkduRkxwTzVSUmlHbV85WEVTSDFWODJ5SXI0NUVMYmxLY0FzdThxTjZNNUc3MDFQTnRsNUNTdzNLOE1tcENSNTQ3dmFIZHFJVEtZTmlXNENWeFh6X2s5a3NHd01MSlZwSURXSUJoUWRMX0dBblZNZHY2TnVuWnZvZUFmY0lVZHZPakpRM2o1YnptTWZ3aUhLcXotLTNvZWNMSnV1SGtzSXJTSy1CSjdlb0lVcXJtSndITC1tVjc3TTRuUFJiQVNpMFFYQzVOdFVXRXJBNF9JUTVvRnlXbTl2bjdFc1JtN2xvM01vT2JSSlI4akNGVnVBaHpidFNYM2E1ZGHSAfYBQVVfeXFMTTJWb3c3S2tkYndJYlpZdHZJLVJjWjM4YUlSamxpZ0VoOW9KZjFRR1owdkJVSjdVSGE3TmpSV1RiRlJ2Q3U0TTNIOWxiWUZYV0N5Y0FVak1XcmVBRHgxQ3BIU2dSbHpnUEY0V3dFb1doZlhtbjdLaUJobXF3R2JhZlZBMl9VSnJmQ3JFb1VDT0JBVTZoRTlUNUpIR2Y5ZHRsejJ6TWRJcEttakZfV1ZWV2phRDRyQnBhTjBXbFdsZ1A5U29jMHpva05oMk1fUDR6Wnk3MmU4ckVneEpoQTcwa3FUMVpNVzRwMW9seGVodFAtSFh1ai1n?oc=5"
-      ]
-    },
-    {
       "title": "Google tightens Gemini safeguards to prevent AI from weakening encryption",
-      "score": 21.75,
+      "score": 21.5,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMinAJBVV95cUxQT2tYUW00Zjh3b3RWclJlZEdoRVN1dUVoa3U2ay03dUdZX19weE9WS2VHRnB2M3lkc3ZhYjh4NDUzYXRWTnp6b3pPcm9YbDNKeGdmV2RTYjI2RzZvV2gzc19XTzNLOTRIeHFaZkxkdzBtenB4RjRrVldNYWtsQU5hRFBrRTN2WHlCUzlXbzNlMVpHYl9KR05TaHh6SkZ1MlJXcUNkbHQxc3R5T3hycDg3YzFtRVR4QS1IaS1oZHdMMzBNXzY2ZFBhdFVHeU84YjY1MzNfeG9XVExhSkhUazFwZEVBdThjUF9wWVE1QWI2Y05jaGtxZVNRaUZFZ3g2OWM1ZlVzYTZ0SDdjSTRXWVpVUXRZNFl5eWJIV0FlctIB5gFBVV95cUxORnZjQTlkR01objdHZnVSdnc3ZEtuSnpBMDZDTnFvS1NxU1dieWRDaGNKeThwVjVIUnVxSXFUYS1JMnYzNENSS2ttRG1oWDdxMGhPcFNubG5CWUQtcmpNTHRMQmhkM2xrU2p2LXB5YWpTM2RQRzVoSDFkbG1OOGV6SThSZUg2MUdVNm5UQzBReXV4NFdJX1dNd3JILUtER25SWXdGcmh4RmFxNzBLdlRJSlZ5RnpoNTBSQmdyTEdNN1ZJa2NDRm9qYUxaMzFoc2Nnc20xNENwTWxCaXExV2t0MlVfaTFIdw?oc=5",
         "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSV9TWnl6anVMa3lKOUZaWjlfUV9rSlg0eThEMWExUWNsN1JpdnBXYVRtUGhiZy1jM3FBb3RBZ2Q4cTlMeDNUcnVMWGl4MTJjNHllVVk2Sm5RVkpKQ3N2RDJzMlBOLU5KZkhQaG8yMllxbUV0dzdZXzZ1WWNWeDlFOGtPa0M4cTE2WjJ2S0NSSFhmWGRTQlhwYk94TWt1dWlqSGVUd2lQVTZfOEEwZDZ5RQ?oc=5",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2s2dVNiU2J5RC1nRmNQcGVzNTBOMWxnTU84eXdRMl9BWGN4dG9aVkItQ0c1WVJ4WVZGTjhXeDdRZGVaSVZEaWZSd1ZWM042dnhMU2dxMGJ3S3FDdFloNkUtUmdMeFV3Ynh5MDIyT3BnNDhnSW5BNUdPQ29tTHhTQ2JIblNQR1hLRkcyandjUkp6ZnFxaXNtVnp3R2I4bE1na0RVOS02eUJjeXpIVGpLdTJVSjA?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZkt4SEZmTFhfTjE1WXdFQWRxakZONmJrWTMxYzJrdXhXNVFTaEpVV25UeEtULWl1ekl2QmNsWm1hN1d0RTRMTmU2RXFUZHJDTm1sMjJ1WU5hMHhxeldYWWJuTXhqUGpQSEQzN0MzbWJhMXFoZFV3VU5HR0tCUTljMW9tOGlkX2dCdEkxODUwdHBVU0dBako4U0t4bUZOZEJMVkZqRWxWQWRmU19remc?oc=5"
       ]
     },
     {
       "title": "Nothing Phone (4C) with 50MP camera, 5,200mAh battery launched in India: Price, specs and more",
-      "score": 31.69,
+      "score": 31.44,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -44,8 +33,9 @@
     },
     {
       "title": "IIRF AI Ranking 2026 Released; Check Top 10 Colleges for B.Tech in Artificial Intelligence",
-      "score": 19.8,
+      "score": 21.55,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -56,58 +46,77 @@
       ]
     },
     {
-      "title": "Vivo Y32 5G launched in India with 8,000mAh battery, Snapdragon 4 Gen 2 chip",
-      "score": 23.88,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMFBjQTdiaENnemJZVWdJdE9Hei1oMlFNSzAwNnZwSUNGa293TzgyUVJhMEI5ZUFDNHNpcndzMV9LLVVkN1FGZWlEOHFiMUxNNHpCTFhWWkRhU1otRUdxN1NWUDRNM0llMlhmaXFuTzZDaHE1el9SQS1QalNFdWZmTzFIcHA0U1JsUmRiTlVTcGF1TnBIVmJHVE5XNWxRTjFoSmF4MldnYVNBd3FVUy0wbjJUN0d0aWtlcHBZZno2TkgtbU5zTE44bDhDbWJzdl82S2oyai04OWdJZ19vemfSAd4BQVVfeXFMUDBQY0E3YmhDZ3piWVVnSXRPR3otaDJRTUswMDZ2cElDRmtvd084MlFSYTBCOWVBQzRzaXJ3czFfSy1VZDdRRmVpRDhxYjFMTTR6QkxYVlpEYVNaLUVHcTdTVlA0TTNJZTJYZmlxbk82Q2hxNXpfUkEtUGpTRXVmZk8xSHBwNFNSbFJkYk5VU3BhdU5wSFZiR1ROVzVsUU4xaEpheDJXZ2FTQXdxVVMtMG4yVDdHdGlrZXBwWWZ6Nk5ILW1Oc0xOOGw4Q21ic3ZfNktqMmotODlnSWdfb3pn?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU054dVliRWhma0RlWWRaQy1JYkx4NmJ4bDRzSHV4T3lSR2ZFaDBQanpUZUVyZHNCSDZtZ2VTak5iYm5BdXBzQk54cWVIMS1HeUthLXFQalJYSHV3ZTZGRHhZcnRHLUpDV1E0Z2dYU0RKRU0xS1MzSkRUT1JLcU1JOW8wMmt6ejBF0gGOAUFVX3lxTE5LWC0ybWRZVFVibFVhZGdBY0pvMm1ZMVVzYTVyWGdubE5FczVKYjVXaFlvTHYzMVd2SzJOaTdKN1hOdXlVVTRGTHVSZTFpT1l3cXpwTXNNTlZSV25nOWZpRkg4NVBDYktLS2ltNEstTUl6VlZ2dWh1RmZuaFZSeXZWLU14VVZyVEEyV1dLS0E?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWVaQnE2OHFCRXBnRGZHbFc0WXNzR2RXTER6ZHhVN2lTRGV4ZEFjZ2NFWVFsSnVuOUtTZ09lVFkzWUpYcUZDM3dUU09vaGFaLTNYZTU0cGl3ZWFFd1Bucmg3LTBxc3ZydjNPYlowMDhyUmFHZ0RPOXRXaHVTRkxfSFJieTNlRzdmeWNqY1lRdHpJakVXaG1HU3NKZi1BenlxV2xCOUY4RUZETlVxQ2NCRDN3ejVBUE9HYnc?oc=5"
-      ]
-    },
-    {
-      "title": "Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest",
-      "score": 29.49,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZkVpeGltU3l3UTFkX2ZiNUlYaWc2STM1cFE1NWdmbUx4TFU2TFRSSmdLNkdZeUZzUGJMZHZlbmxrWmFLUlVsNzJKN3dwMURIbWlmcEVxT2NxcnFCVnZ2TXhxY2VHczZETjFWQ3o1aWJ3LVlhTVVlaDg0RWJkUkl1Y0plcEVNamFvOE9kVEI4TnRJM01fTHV4VnpGaXN6QVFhbV8wTmpmQVVFX1dDRHRRSg?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUFwbzRENzBQa3c5Z2tmRXZZOG5zOGlvRlFPNlhmYVpOT1JkMFVnMmFRUHR5ZUtCQVFJUHJLdlc2NndSQlAwNU1zQjdIZmhFTVFvMFJnVlpSanZIRDM4WHRPYWJYY1ZZQ2Nxdmkwb1hCT3pWUHhmZGI2ZVVSUUlVMWxCZ0ZfUFhwTnlQQmdKMUptXzd2Ykwzc3lRZUt6MTVlTXJtY1JB?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGxkSEtnMzlNN2U1ZlI3Mnk4dTZHQmFRU3F3ck1tYnlzUEFBLTJkNkNtQkhXN2RrQ2VGZjNhLVE5TE1DNW1MT3hSVXp4ejZhbkhGa2JGNWxWNld6Q1phWXFjVUZjSGFoOFZ6a2dzNURCYlpSZXZBWVBXZ3k1WVBMejNTT1R1UjdlbnFsMU9KR0R3aVYtN1UwZjZLTQ?oc=5"
-      ]
-    },
-    {
       "title": "UPI New Rules for Small Transactions From 1st January 2027",
-      "score": 19.64,
+      "score": 21.39,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTd5aWszUElwcUNKODVTNUx0dnJKd0NtVUgtWGsyaEFpMU5sQ1U5Yy1uMldoUnN4Y1dIdXFiYjhMdFhLcEQ4MFhXZjd3SVN3SFlVd2RZdVdJcTVjSTRwRjlubXh5eThreGNiZ0M1RWJPZFAxQlNuRExOMGZ6YzM3ZktPbzhkWjZweHg5R3h4UkxVel9hVGVhVURUclFBSGtKbElidGpBSkk?oc=5",
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR05va1NYcHVTaXNyRWRia3ZUbXZvdlZDYjV5bnlJNktqRnhQalA2dFNKbE9iTWJUd1FJSTRsZkh6RDhxTGJ6eWl6YXJIRWhHaUd6SEV6S0xIT1RpYVVPdktZU3I2MW9HWW5lMDhENmxka3RiODd6VF9EbGJtcTJwLWItZmN5bFQ5S24za2FtMnVUYmVDdjRncWVnSmxVMUpJZlVCTW9rc0Y2emNYYUFqdGZiZlUwbS1rRzlGUzNfMXp3bTdHbGhyNFZwaGMzeXk0cVBwbVhKbTFQb01mLWJ3OdIB7gFBVV95cUxPR0JwdUJMTW1qVHZLaGJ0YUlYNy1qcE5UNDdfZ2dELXZUN2h5Y2E4OUIxOHlBQXFsR2NvRkdXOFpmTlhrMTRGMXQ3TzlFSDdLMVlpMVNNajZ6SWVVVWxhZW5RemVuVXBEcDhLb3UtUVplQUdnUEl2Q0NocDdOYl9ZdmdoaXRlSHpFdmMwRjgwTVdHOG9LU1FnbE5HSXR0aUdUTTJRdHJ6UHJ5em9pV2RvbnA5cWtCMDR4R3R3WGpIWnNzVFdQOVBrYjQ0QTNOUnBVd0NlRjhHVGF1RzBrdW5jakwxa2NxWkxaUlBKWFF3?oc=5"
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR05va1NYcHVTaXNyRWRia3ZUbXZvdlZDYjV5bnlJNktqRnhQalA2dFNKbE9iTWJUd1FJSTRsZkh6RDhxTGJ6eWl6YXJIRWhHaUd6SEV6S0xIT1RpYVVPdktZU3I2MW9HWW5lMDhENmxka3RiODd6VF9EbGJtcTJwLWItZmN5bFQ5S24za2FtMnVUYmVDdjRncWVnSmxVMUpJZlVCTW9rc0Y2emNYYUFqdGZiZlUwbS1rRzlGUzNfMXp3bTdHbGhyNFZwaGMzeXk0cVBwbVhKbTFQb01mLWJ3OdIB7gFBVV95cUxPR0JwdUJMTW1qVHZLaGJ0YUlYNy1qcE5UNDdfZ2dELXZUN2h5Y2E4OUIxOHlBQXFsR2NvRkdXOFpmTlhrMTRGMXQ3TzlFSDdLMVlpMVNNajZ6SWVVVWxhZW5RemVuVXBEcDhLb3UtUVplQUdnUEl2Q0NocDdOYl9ZdmdoaXRlSHpFdmMwRjgwTVdHOG9LU1FnbE5HSXR0aUdUTTJRdHJ6UHJ5em9pV2RvbnA5cWtCMDR4R3R3WGpIWnNzVFdQOVBrYjQ0QTNOUnBVd0NlRjhHVGF1RzBrdW5jakwxa2NxWkxaUlBKWFF3?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTd5aWszUElwcUNKODVTNUx0dnJKd0NtVUgtWGsyaEFpMU5sQ1U5Yy1uMldoUnN4Y1dIdXFiYjhMdFhLcEQ4MFhXZjd3SVN3SFlVd2RZdVdJcTVjSTRwRjlubXh5eThreGNiZ0M1RWJPZFAxQlNuRExOMGZ6YzM3ZktPbzhkWjZweHg5R3h4UkxVel9hVGVhVURUclFBSGtKbElidGpBSkk?oc=5"
       ]
     },
     {
       "title": "Nothing Phone (4c) launches in India with MediaTek Dimensity 6300, 50MP rear camera, dual stereo speakers",
-      "score": 19.82,
+      "score": 23.81,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUp5dkI4UXlyMkctUHJfLXladFk4UUZqNTFNcHlKU3ZtaU4yc283cjNlbmZjalI1QnpWLVplcjg5SmxoazFQb01MWVZ0TXo2SXRQVFJnMDNzZFZUNm9vbjA1M3Q2QVp1RHU3ck9iaDZHR3ZObTR0dWY3MDJtdnZ5cWdXcTJBdHcyeVRLNzJuRGdDUdIBlwFBVV95cUxPRVY1OEpRRkYxNUx1SXAya19aTF8xdE92aUI5Y0VRQlBqVVBBa09kMGp1WFZPUFpOcF96MFlRa01ubXJqUXRrMncyWmhRSy04ZkRXWVNfSDIxaGVYWU5DaVpKLXhuUEtfX1FlcTVxV3ozQ1Ewd2F0eW5mckxIbm10V25MSnFfbl9lS3VvUlM2bjdvaFVwY0lr?oc=5",
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tR2QtY002MTMyX1BWY3FHQlJHZ3BoT0lVUnB6bEc0elYtV2RycXhya0JIOXJ0NVE0bHlOanNidEhkcnllN2JvNHktYmk1cC1PQXRHa3lWaEgxdF9w?oc=5",
         "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcWV5SUtKR3RnN0J4aVlVTThjZWJPZVlranpjcnQyZXFLUTVCVDlIc2gwTDlNWmplRGRwVXBvcGtxdzZPZURIVUh6QjlWNllJczBsS3pac1QtbHFHay1kMDYtQ3BUamZmUWNBWkhWczJvOG9iMkhKWHRnaWNOT1lLYUh2NVVpUE8wUExYNU12WHY2azlqSWMtWm1qUWJHNTlQeERSVF90UzdXNi1jaElJX2xXLU5XYmk1N3B1dUhwb1I?oc=5"
       ]
     },
     {
+      "title": "Nvidia AI Chips Use 6-9% of Global EUV Capacity in 2026",
+      "score": 24.71,
+      "kinds": [
+        "community",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXdzM2dHU0pUVW5iX2M0Mml2UVN5T2ZBajR4aWk5OE45MnhIclZ4SmtVR0VwWUt5YlpWT1hxMThJNmE4S3ZxLXo2alZBUU1MenBJdFlER1dRWmJwQ2tOZzNGaE9oTlJacEVma2RNRHY3bWNUTktVMnNNWkJEV2t6bUtQTHVRY0N4?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE41ODhvQjhMdWhMNVByUkFhQ2hUWlVlZWR5enlkWmZ0T0RkcG9VREhhSF9WUHdoRnRCcEo1dlVuZHFBZDgyLVk1YzU4aTFmb0pqOFEzVlRJYTZ3bFotVXVwZzBJYTB4MEREbEZUZlU2MFM4Z2ZEaUxrOV9Md3Y?oc=5",
+        "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      ]
+    },
+    {
+      "title": "Vivo Y32 5G launched in India with 8,000mAh battery, Snapdragon 4 Gen 2 chip",
+      "score": 25.83,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUltZGRndXVmYnVob2wtYW9jOUJzYy12bERjUnFOMDMwaFBCanlpSUd1MTNIa0JiMWpXR0ZZZHNHcHNGdU1XS0MzaXgtR19uQUg5QWdzdmVTX3ZMSFZ3X1RPTHNPOHNuN2FVLUZ4Wk91RTN3RFJ6ZWhwNlhKN01ZZWxWZkRrMkJscmQzUHJhOGczbWJER2pYNmQxeXQ4M1NpTmlVcGRwdkNqQXUxQ2JCTWpHclc1VDV1NDZZT0pUdEMxdzRseVlDRk41NGp3dll4dTMwS3BfZmbSAd4BQVVfeXFMUDBQY0E3YmhDZ3piWVVnSXRPR3otaDJRTUswMDZ2cElDRmtvd084MlFSYTBCOWVBQzRzaXJ3czFfSy1VZDdRRmVpRDhxYjFMTTR6QkxYVlpEYVNaLUVHcTdTVlA0TTNJZTJYZmlxbk82Q2hxNXpfUkEtUGpTRXVmZk8xSHBwNFNSbFJkYk5VU3BhdU5wSFZiR1ROVzVsUU4xaEpheDJXZ2FTQXdxVVMtMG4yVDdHdGlrZXBwWWZ6Nk5ILW1Oc0xOOGw4Q21ic3ZfNktqMmotODlnSWdfb3pn?oc=5",
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbHc3NTkxVzQ1RVhyYU82YTBjTGJKNXUzWHpTTkJPOUpZOHV6dkx5MFdUM3cwS0IyQUJsQXY5YUQzRFZUd2VjRTNpbndBRkpXczFLdW9JNnBsQUZrN2ZiMDNJaTBpb3lLOGRQYXozb3ZhTTd2YXB1RHdsaVZLNTZhTWZQYkRodE1EVXJld1hBZXJ4czhuS1BPa3A2TTY1SGduS243Zlp3VnFYT1h3UGFSTjlwbW5aYlZfU2lFR29hZWhVWEhNMVp5VVM0cnNaRVR3eTNpV21WbWJNQ05SYkg1OWROSFNUU2hWT1hUbGRLbE4xd9IB9wFBVV95cUxOLWpsdkFEb09CaXpqNE5RYmNnRkh1LUx3NmhHVmpqcnpBYUJUeHVqRGh0SV9RQkxDeXA4ck12UDRBLXJJTVJuN1pRUFBxbUVBRGN4NmJ6T09DLWthVUVRYTFpZU9tYmN0QUpSSTBuaFowSVNyMUZTRnA3QmtmY01yODJLVFNIMHRGTk9VZHlfbDB0ODFtbjJBb2VWN1p5RDhqOFFxWDJJQURZSVl4VnhmbHNqMWZQSEY1LWMzcFlDZUJvenZaVWtFQ0ZyampUWDRZNTVjbWU0SkM2OUdBaFBMZDd0cXhWS3pBREI0QmUxWDNmNFNDWXVB?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWVaQnE2OHFCRXBnRGZHbFc0WXNzR2RXTER6ZHhVN2lTRGV4ZEFjZ2NFWVFsSnVuOUtTZ09lVFkzWUpYcUZDM3dUU09vaGFaLTNYZTU0cGl3ZWFFd1Bucmg3LTBxc3ZydjNPYlowMDhyUmFHZ0RPOXRXaHVTRkxfSFJieTNlRzdmeWNqY1lRdHpJakVXaG1HU3NKZi1BenlxV2xCOUY4RUZETlVxQ2NCRDN3ejVBUE9HYnc?oc=5"
+      ]
+    },
+    {
+      "title": "REDMI A8 Pro 5G to launch in India on January 11",
+      "score": 23.8,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYWQyN1MyUFhaTW1EX21ZcW4tZkdHbHQyUWZ1T1NWN04zb1g0Wk1LRGpZWlh4SWdMYm9kSFZMSl9iTVlMY1U5em51di00QVFSbWp1cmk2bXl3S283YTc3Y3hfeHhac0VaMFhEQTBMMFpsQVBMUzczSUU5SXdSY2o1aTh30gGHAUFVX3lxTE5iWkNtX2VpWlhaUkdqNUF4QjYzMVRzUkdBZ0xRbXJKYUxpMXNydGZkd2RxaUlPUmNhRkJnUEI5eWtjWDdKT1U0YmQtbjFrbzRtOFdoRUd5Z292SVRZYmtHWDQwS3l2TU9UQWRMb1hvZmE0NDZkeml5SHhsMlRGaHpTWjZjamZKOA?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSk1FRGx0WmttbTM3dXZLYTVHV3EySXMtTk9BMXgtMjZhX1NRTXVEVV9acGhxY1o1QWpzdUJDMHJzcXc3RTA4a2htRzlTcUNkdExCTzhVTUxRRVRkSEF2QldiTTlLRFRlN3J1QkFNdmlqUktaeVRIdXFSRF9yM2w0TFAxU3RGUzE1X01R0gGLAUFVX3lxTE1KTUVEbHRaa21tMzd1dkthNUdXcTJJcy1OT0ExeC0yNmFfU1FNdURVX1pwaHFjWjVBanN1QkMwcnNxdzdFMDhraG1HOVNxQ2R0TEJPOFVNTFFFVGRIQXZCV2JNOUtEVGU3cnVCQU12aWpSS1p5VEh1cVJEX3IzbDRMUDFTdEZTMTVfTVE?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KMGkzd1hIVFJwQmd1Z3dSVkVqLXFPMmJJTEtEU3VhZXU2STBlYnE5bmFzNzl0RkNRUU9xVGhVQTZjdHI4bjJCTjVWUHkteE5yMzd4SWNMSTRiRzFDTzUzUktmSi1HWnlLdjJ3UW0yZkJfdnBoVC1feVRR?oc=5"
+      ]
+    },
+    {
       "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected",
-      "score": 25.63,
+      "score": 23.38,
       "kinds": [
         "news"
       ],
@@ -119,40 +128,43 @@
       ]
     },
     {
-      "title": "MobiKwik CMO and UPI Head Jaskaran Singh Kapany steps down",
-      "score": 19.66,
+      "title": "Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest",
+      "score": 25.86,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNFZKNkVpSTNWYWdOZ3JsaklvVTNZeVRJb0JCT1JDT3ctQUxFRkxsUGlNYll2cWtPQm1GbEdLRm44R245MlhyVEpySXZoT3Jhd1J2ZXRLNnYxT1RkXzh4bzNZSWZiU21nVll4YnIzcFlsUXVzVWVEalI5SWVzTnhuQnJuZ29GTF9kaXh3b19zSVZpc3h3cDhvTEVOeURRVTJnUS1RV0ZDTmgxVXl6cDVVbWxucHhpeFBqeWpKNkdDTVTSAcABQVVfeXFMTTRWSjZFaUkzVmFnTmdybGpJb1UzWXlUSW9CQk9SQ093LUFMRUZMbFBpTWJZdnFrT0JtRmxHS0ZuOEduOTJYclRKckl2aE9yYXdSdmV0SzZ2MU9UZF84eG8zWUlmYlNtZ1ZZeGJyM3BZbFF1c1VlRGpSOUllc054bkJybmdvRkxfZGl4d29fc0lWaXN4d3A4b0xFTnlEUVUyZ1EtUVdGQ05oMVV5enA1VW1sbnB4aXhQanlqSjZHQ01U?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzVWWU9ZN2RDWllXNWtORVV5TUxWTXF0UUZSMEQ5VHlhRG5KajV5OHNOZjNYQmZSVHBrUDRNWENUQTVWWHI3dXF4bkEzenVXLW9tWm1NT2tPNnk4VjREUTl2c1hhOVVZY1dFN3VBTzNPMHNwTTNTaVRwajZRcVJMN0t5VEtRUmhkOG9VZjdzOHZoeVdScWxaT3Iwc00xemJDMlYxb3h2czFldG1RZEhwbmdLeGpMSkdlcVdoUXgybTNidjRwS2Z2SdIByAFBVV95cUxOMzVWWU9ZN2RDWllXNWtORVV5TUxWTXF0UUZSMEQ5VHlhRG5KajV5OHNOZjNYQmZSVHBrUDRNWENUQTVWWHI3dXF4bkEzenVXLW9tWm1NT2tPNnk4VjREUTl2c1hhOVVZY1dFN3VBTzNPMHNwTTNTaVRwajZRcVJMN0t5VEtRUmhkOG9VZjdzOHZoeVdScWxaT3Iwc00xemJDMlYxb3h2czFldG1RZEhwbmdLeGpMSkdlcVdoUXgybTNidjRwS2Z2SQ?oc=5"
-      ]
-    },
-    {
-      "title": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
-      "score": 19.89,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdzZja0ZLeGpMQ1hoRFVSNlJJdTd2YkVsOVladi1EM0VCSzRyOVJ6LTVWR3VaUXdJbHBJeS1LTWtJd3JjR3gwV1pLaFRvM3RqYzZvNTNKSVloV2d2dmpPQ1YtWklRa0l1M2hyZk1jcmFZZ09rUjVLTGI5SlVjdFQzWVIyQkZlMWl5NVFVYlllWXRNTjQ1MUV6cWhxdGd2bGV0UHhvcWtTTDAxaTRlRG9KZTZpN2twZ24yN2xvTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRExyLWJyanVteFlaVXpBMHZXREdKa0lsajdTNlZsVjJGNS1MYWZObFVkMVhXb0tuR3BqNkxfS2FvVnJ0VjVaSW5nVGk2cDJqamNFcmdSaDkxcmlvbVRnMm9QX3VUc2g1bTJ3YXJzQjVGc3B3UlltZE5vQ1g5RWJQbQ?oc=5"
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZkVpeGltU3l3UTFkX2ZiNUlYaWc2STM1cFE1NWdmbUx4TFU2TFRSSmdLNkdZeUZzUGJMZHZlbmxrWmFLUlVsNzJKN3dwMURIbWlmcEVxT2NxcnFCVnZ2TXhxY2VHczZETjFWQ3o1aWJ3LVlhTVVlaDg0RWJkUkl1Y0plcEVNamFvOE9kVEI4TnRJM01fTHV4VnpGaXN6QVFhbV8wTmpmQVVFX1dDRHRRSg?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUFwbzRENzBQa3c5Z2tmRXZZOG5zOGlvRlFPNlhmYVpOT1JkMFVnMmFRUHR5ZUtCQVFJUHJLdlc2NndSQlAwNU1zQjdIZmhFTVFvMFJnVlpSanZIRDM4WHRPYWJYY1ZZQ2Nxdmkwb1hCT3pWUHhmZGI2ZVVSUUlVMWxCZ0ZfUFhwTnlQQmdKMUptXzd2Ykwzc3lRZUt6MTVlTXJtY1JB?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGxkSEtnMzlNN2U1ZlI3Mnk4dTZHQmFRU3F3ck1tYnlzUEFBLTJkNkNtQkhXN2RrQ2VGZjNhLVE5TE1DNW1MT3hSVXp4ejZhbkhGa2JGNWxWNld6Q1phWXFjVUZjSGFoOFZ6a2dzNURCYlpSZXZBWVBXZ3k1WVBMejNTT1R1UjdlbnFsMU9KR0R3aVYtN1UwZjZLTQ?oc=5"
       ]
     },
     {
       "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-      "score": 35.67,
+      "score": 37.82,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkVPdEdoQzhHOW1BaFFSNXZvMnh0UFNZcVZ4SGF4cXJQNWFCN0ZwazVVX05ra3ozSGcweWJCS0YxSnoycjI5NEVPcDFSMVNjWGJSQ1FuT1FDSDNSNHJJam1CSnJkeElTRFctdVdleW5jTG91US1tdGJiNjEyZUVPS0d6eC1JMk4tRXh4WmZwZVFHUlUxejFyX3A1UHpabmtSUU90TGhaekRLMnVUWk4yX1FHZ9IBuAFBVV95cUxNa2RDOUFBVWRfVllpMi1ITXBFeVFOQkVBeHdIcUJrSjNsYXVLS0hBUVAyLTVsaHZESUlpS1hJNDhXU0h2ZVhPNkk1ZmNVN2hsbURFZlZITVhab1YycXdvWk9ja3J1VVpWWU9NR3JwSVdUVmFWMnVGRkRwdnNncFhJMzZSMW5YQVAyYlc4QklSZWtKN0RFeHc1bHVqRkk1LU4tS0FJcHExSlNkQTMxRlNvZ3p4SWRyWUtG?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX005V1RxeVlYNlQyT25JNkNzWlkxYm1MS0VydG52M01xekl4dnRXaDc2Q1VxcUFsSWdzMFRXNVRIYnN3UmlnbXhyc084ZTBRMFBPczcxSzdUcWNXT0xCT3dPSFVLSVJ2OVpQWXBKTFdSUjB4NDY3QjBfd2M2QUQtNWgwbw?oc=5",
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRDQwRWx1YjQyNjA0MmN4Y2JBbmtiWl9aam9PZzlCOUg1Rjc1NzNpS3M0U1VYTEVWV2s4cDdjUXRHclUtOG96N1NGVjAwNFJTRmcwYkVXNmREb0t2Y1A2cFF5SFB4eHI1d0VDa2hxR3Q0RFFLdERNNUJVVzN1WVVmWXVQcHc?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0lJMUZ2OFZWcEhxV09tNXpUamhmUl9MU21pT2dFa2R3cURqY0Q1U256bFRPV0V4cEdsOTBXTVpRd25HSXVuQ19telY1NnNaaUwxZjV5dkRjTlpGZXpYUWZ0a0tjYWg3VjQySC1sNHpvV1VOV1pnemJneXBFenFvSFdZQlU3TUxGZ0EyMnBxWm5DWGxKX3A4MzRCRDN4OTQ3WTZsSjF1ZFBzMEllQ2c?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5"
+      ]
+    },
+    {
+      "title": "Integrated TMT Center Regulatory Briefing: KMCC Adopts the “Ethical Principles for the Use of Artificial Intelligence (AI) in Broadcasting”",
+      "score": 19.9,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHlYbkgzTWxMeks0bWZEb0lkdEZJZW9qRndMa1I5c0oyVjZxWW1TVENHVndIdTNvNlhvQjJWYzRPbnRDMGxPU1llLWd1M05rd1pZeHhFMmJkd1FReUY2Q0p5VF90VTZQeE9WY2pVc0F2YW43X3ZSNmpqb0RxNl9DNWdMVGNoelVCT1V3?oc=5",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalpOZEZKdHZhTmlJNFJPMWhZbWdmem16UC1CUWNMY1ctR1ZzRXJGOUg1ZHh0Z3lVeHJuYXZyd1F6eDlzRDNLVzJELUVyVERtX1pKaEdoWFBVTlJGZWpyX2plMmpraVlfVDRBcWFtSEFJXzRla3dSYkxfU09GUUQyTUk3dFc?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHlYbkgzTWxMeks0bWZEb0lkdEZJZW9qRndMa1I5c0oyVjZxWW1TVENHVndIdTNvNlhvQjJWYzRPbnRDMGxPU1llLWd1M05rd1pZeHhFMmJkd1FReUY2Q0p5VF90VTZQeE9WY2pVc0F2YW43X3ZSNmpqb0RxNl9DNWdMVGNoelVCT1V3?oc=5"
       ]
     }
   ]
