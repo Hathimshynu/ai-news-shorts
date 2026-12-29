@@ -1,146 +1,164 @@
 {
-  "job_id": "2026-12-30-morning-0031",
-  "chosen": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-  "reason": "Marlin-4B offers impressive performance beating much larger models like Mistral 24B while running locally at ultra-fast speeds of 115 tokens per second.",
+  "job_id": "2026-12-30-morning-0152",
+  "chosen": "The latest AI news we announced in December 2026",
+  "reason": "It provides an official roundup of the latest AI announcements and feature releases that tech enthusiasts can learn about and start using immediately.",
   "candidates": [
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "score": 17.9,
-      "kinds": [
-        "community"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/simeronAI/marlin"
-      ]
-    },
-    {
       "title": "The latest AI news we announced in December 2026",
-      "score": 19.99,
+      "score": 28.4,
       "kinds": [
+        "backlog",
+        "news",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWEFsNE9KY0ppOVZ0QnZEdnJCOE1rWG1jWU5lU0VPMFN2aE50bURjYk5jamJVYUd4Ml8wQ2ltRktoU2xLYXVfQVphRzFRU1d6NVIyR3BWdDM0bFFqbkNJYnF1eUFxRm5vLWhuajFOWFlXb09WVjIwdS1UbDVIbVZvSDY4UUltc1N1WmYySQ?oc=5",
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
         "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
       ]
     },
     {
       "title": "60 of our biggest announcements in 2026",
-      "score": 19.99,
+      "score": 21.65,
       "kinds": [
+        "backlog",
         "official"
       ],
       "primary": true,
       "links": [
+        "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
         "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
       ]
     },
     {
-      "title": "UPI New Rules for Small Transactions From 1st January 2027",
-      "score": 17.96,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTd5aWszUElwcUNKODVTNUx0dnJKd0NtVUgtWGsyaEFpMU5sQ1U5Yy1uMldoUnN4Y1dIdXFiYjhMdFhLcEQ4MFhXZjd3SVN3SFlVd2RZdVdJcTVjSTRwRjlubXh5eThreGNiZ0M1RWJPZFAxQlNuRExOMGZ6YzM3ZktPbzhkWjZweHg5R3h4UkxVel9hVGVhVURUclFBSGtKbElidGpBSkk?oc=5"
-      ]
-    },
-    {
-      "title": "NPCI may push 3rd-party UPI app cap to 2027",
-      "score": 17.49,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdUozcE9VMjAzTDNnTXZCQ1psdGwyNk84dzE4TXNGWDBObVJRZ0hPY3l2T092VV91eVh2aGhQd3ZVZkVpaml4ckJWbG00YThpR3dJMHp0ekxjWWlWbEt0VlB4LUpNZkxPcGlodmdnUzVLWkY0bkwzSHJXNTlTOUtlbXZseDR5NmlrRmhjTkdnblFpc1Mxcnc?oc=5"
-      ]
-    },
-    {
-      "title": "NPCI set to extend UPI market cap deadline for the third time",
-      "score": 17.43,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcnFmdWh1b0JTTVdZejlUODlPZ2V1VkR5WnRqaUpnRnNCR2lTcms1Y2pRNEJkbmpVUTVCNlBhc1RKQkwxMTdiUnNMb2VQQXZWR0FmeDZqRXFrYUl5UksyNWJyT3FwWUVGUE0xVjlIMGVObVRxQUNoU2RocFBMMUFIREVhQ3lEOFdMR3RzN1hmYlcxbGpFQ1EyMG90bXY5VDlLSDNRX0xfV0RveGN6SWxsWFkzb2tLUTR0c0RqNkJycHFGMWNaSkpj0gHOAUFVX3lxTE94SDJhQ1Q0UUd6ZXozM2Q5d2RlaTltMDk2N2R0YnF0OHdNVzhiRnFSamxGZ2t6dUxPUzhfWUdvMDBaVy0zRmFuSGRHOWhLR1lvVmJWV2VvZFlfVm1VQlhKNHVNQXJRVlVvY1FlVk5weGlyQWFOM3dDQUVob1JOU19Ibm1TeUxneXBaSExFd0RTQlIzY3BoWU5YQ3RvLWxFV0pNZHdKaVlIMGNNbU9RUlZqMUpqNEhMeVZQallRS0hWMWhNT1FCd0xETnRLZU93?oc=5"
-      ]
-    },
-    {
-      "title": "zeeekh35k/deepseek-pojia: deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "score": 18.0,
-      "kinds": [
-        "github"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/zeeekh35k/deepseek-pojia"
-      ]
-    },
-    {
-      "title": "SBI restores its digital banking services after hours-long outage,Bandhan Bank detects cybersecurity incident",
-      "score": 18.87,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11OUlSeDlaUk80WXNYUmV6VDFZZElpcnhIYVNfNTRoMnNCU2JpdW0yLS1XYmZmMGU5SWRlTDBGUXhLeWNld2UyT3Y2NUJpUTBmYUl4S3Nfdw?oc=5",
-        "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcnNfMnpON2ZjSXRYbGVucWljeWJjRVh0b1BEUzJNNXVRcVl5cVVRSlYwZmhMcFFxQm45SUpmUEx4TUNYVGFwaVJnR1pPY1QyMGc5UnI2bDZIMzZwZGYwMGxHXzBLTXdyekM4WUhSUmtUdjdGUFdBMkd0MTdRbUhwQzl3Nm9DdFlGRW5YUElUSzhUeHUwUmNWUk10cFlKeHA0MGFvX3pVcU16c255dXAxck1jdjRJNVI4d0FCeHpWbGU1NzRwTktzLWgzNkZPX095TndtbkRRUF9VN3pUTjUtd1RyS1FWUDhMVzcxcUtoZVdqRTRkNHNscDJiMjhXcVFiYV9MRm9FaWvSAY4CQVVfeXFMTWFUNFR1M2tWQ1pTQS04RTN6bVRacnhrWUpqd2E4VmN0YU95Ni1sZGx4RFNCb0thbm01UFVxTUdtd0xKQmdVeXFENDktSHFFNzRCZmlfNTk4eGZsSUNNb25oV0kxeEl5YVZ5WkVGVE5kWW1BazRPUDhBOWpJRDdTTVZXR21uLWkxSGk2dzFScUJvTklXSC1mSlVEZGVCRkRNR2x6TXdRejhfNnpRSTQ5VDR0MVhPajFyNHBDdnNrR0h1bzc0NGF5MjRRdDlhM2NPMm95Q0dpWHVYNEtOcGFXMkI5YXEyaFBWWmZJc3F5NVRuNmR1UXMxZk5KWlZZS3J5aHNtOHMtZFAwRmItUTlB?oc=5"
-      ]
-    },
-    {
-      "title": "Jeevansathi and Zwayam hit by cybersecurity incidents; Info Edge says services remain online",
+      "title": "ISRO Approves SpaDeX-2 and SpaDeX-3 Docking Test Missions",
       "score": 18.88,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHAxd1l4YVM2eHpBWFh1a2YwdmRYeVJSdHY3V3lrRFFkZ1g5N3Q4SEFUb0FSNGl5YWdOOTVLTWk3QUkyZDlWNE1yVUwxVDlBUzFTZE51MDJBQkZqa25mRS1hNk9QQmNNak8tZHV4WlUxRXRNamVYSng5eWh6NUVKLTVzblFnX2dWbl85bWJCRkxCR1dtV1RFaFNtVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOTRjYWxiMlVXbVRVX0Rway1tUVpGNllSUkxLUWROTmhIZ1RkYWFiV2lsclNmWjFiV3IyVUs1clpvLXpKbmppcUJpcWpEeWI1MzljdGZUOGVFVzZlOGlNZG52eU10N1ozSVlFMEpDTHNBaE1nVG1Vc21LNXFPaWlyRlhOeE1mSEtjQ25Hc2RLSnBCWXJCakRfcjFhbEdlQzMxeDRsZnU1SW1wX0dyS1AxdmdtNXFEcjg0eTY2NGN6NzRYVUFmQko5aWxJd1RJTVdMY3JqcXZZamNySVZCb0tQMVZfX2_SAeoBQVVfeXFMT3pQelBoMHg5dUs2SFJYdHMxRW9FWk9LZzREY2NYV0tEWHNzbV9lNUFLc243V1Z2RlJ3U3JsdFZZTnM3eGRYdDRWSzdJZXE0TF9mWnZNdDFBWDhKbWtOVl9hYjFOQXdOajlGM0lhSUtLUnpXRThHWlEwVXFzVDVJaXdWeVM5WHh6REp3ejRVTktOcnJPaHFqUE83QWdIYXRFYkpTbjhGTFh2Nkdobk9wNFVNVXMyMFdheTlfemk1d3htTDZHdVl2SWVXRWFrSC02NXg4VmRHSW9oandBbngxUDBjQnY1eWNpNXVR?oc=5"
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWHFxV0UtdW5xTF9ENkpfZjB2LXI4RlBwREdtZy1JT3RrOXBVUUY0QnR0M1Nka1oyS3kxc29MLTlwVlR2dnRLQXdxNzhpSEZLRWpCcnoza0tlRGx6Si11RlN2OWc0cWVPeWhXbGhJc2pkeGRUcVZGelFreXVsUERXSXZOaTdPNEUzZHRWVkQxbWJJZGc?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTmplOVZtc05McTdhVVYxN2FnUEdBQXFUb2ZCekVhNk90Q3lZNWxWTGFXSW15czR3M2VfVjRtMlpmWWJNVU5KVkU3c211aDhaeTdxbUZwcTA5RnB2dmhfWFdzZnU0a2tmQ0c4cmRzZG02bHYyWkVMVjhDaTdvaUdUWGZ3T0o2QW5CTWpzSVRCa2U5aFc3WTRidHEwcDFhOUlRVFZ5dVZwaC1fanR3?oc=5"
       ]
     },
     {
-      "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected",
-      "score": 17.42,
+      "title": "Uascent to Showcase End-to-End AI and IoT Solutions for Consumer Electronics at CES 2027",
+      "score": 18.65,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYXNHN2dGbWRvVXVPX1RaUF9zWTFJY0RpLTdyOUxjY0wtTl9HU29hYUNRQXJyT3RoNjgyRmVRUm1RdWhva2J3ZWNuRmxhalZSblR1bWVMLVotclhYOUM0cVVGMW9ncFZkZ2YtNFJKUGl1c19ZLW0xaVJubW9UUzM0WVg2RTBXRU93ZjZaS2tBUzZJUzJWaHZJbGlBNGxLUjcwWGdlbldoS3FoUHdqMFJyMHYyd0wteG15RUJYZF96SERkTTFwOEE4TFYyYU5ubU5IR3Nv?oc=5",
-        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU3dqclBDQ09zS0YwWGxUUGhUNjlpZWkyaXJIbzFwb3lka1JiOVI0aWRfVFRwY2xmR1NRYTZNYnh2cHZqN0RNMGt2ZjBnbklPSkMwTmNkcGdmTlRaTF9NZGFVNjVSS0NGRmlyMjAySUdhdUQ2TUdXZmF5alNIdmlac3RxUVE3dXpaT2oxUGNnY0ZqdWxDd19PMVI4RzFlOU05d3B3MnpIOVlvMjV5dFhEeFRscVpzMFRScTQ0d0VKaTJsNk9hYXFMQzFNY0Z4VXd5SFM5cExxWUxEdDI0cGt2SEJmVDJDVmZvV0Y3UmItUXNWUdIB-AFBVV95cUxQYnZBV2NuUEVnQmJ4YV9JRWVVU25fU1g1MjN4Ui1yLUoybHY5ZGJidnM1NU5QWW5McFpLWnlHZmhIQ2cxU3FlSkFRZnB4U0Rmb2tYeWtpNVBvaHh0S0hhQTY3QUxsOGIyYlpFbEVKN0t4WUZSSS1zLWR2MnZFa0Z6QTlIM0dCVkh4a0NBSWQ4cHAtRXNNM0d5bEc5VE9GVDlHQ3Exa0ZHa3RXd2Q3V3NYcXpabUViMWlvSjBsWld3MkRxWmlJUUV6b2hRcF92UEI1QWdKYlluREoweDVXLUVVTzNGaWNrUXMxMkNPUUR1XzVwaG0wZ2NRSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaUoyR3lVeVR2X2cxUDl6a3BLTjViUkZnUVQtNkpMckZ3ZDBITE94M3RXV3NSR21aNG5lTmg4M0psZThpNE44WnRrNFNaSmRINDlnaHN1WXkxWlhDYklUUlN6Wm5GQnFuZG1GejhGRklPUE4xeGh2OU5rZWJCbW9MZWtTdDk1Q1l5RnhSNUw5T2FIYWROTWtWMnVVS1AtSEFtSlBsSFd0VWRfc2EzVVUtREhwSU5GY1Q1ajZZYW1MTEpxWEVuUktCU3RoYUNTWDBHb2pDeVNteElQSVJ6RjBNdGJ0QkxIc3Rj0gHuAUFVX3lxTE9yd2Rob291d2VGYkFZQ21WZTAyOVVFdEZ5WGQyVzRwb01hbktSNndGUm9JZVg0M3pPTWNMVzUyRnB6YWJGdks2X3ljMkVBdWxMd2FReTA5dzFUWTNOblJVQnJDN1gyTEY0S3lPTEZYdXJfR3BvUFdINzZvY2pkaTRFanBKLVNDTWoxb0ZzMzdTRUUxUTM3Z1ZDNm50Z2xydkNjSHRCUmFJQ2FBcGNSMlEySDl6dkZTU2pnN3F0NERraHNTZVdfc3RkRllBQlc4alNDZzB1c0N2S1QtbF85bk1BLVllVlo3X0haX1hwX0E?oc=5"
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1lRR3NhbFg5Qnp3S09vZkRZV09ENmVGY3pGYXVydUh6cTNTR0VjV2NoZ20waU9DV0Q4N0hqVFlhTmNxSlNTQXZfcUp1d0h4NWFkem5Ib25FZk9sZmhaZ1ZVYnAxbkZPdThhZWd4MFlSWE96VFBrWFlURi04THhtZE80OEpoc1FEaXQwX1F5Y05KOUxDTEYtOXNBZjFHX1YxV29PZVNyOTNhME1sSTN3XzJoNXZ4RUltV01haW13?oc=5",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1lRR3NhbFg5Qnp3S09vZkRZV09ENmVGY3pGYXVydUh6cTNTR0VjV2NoZ20waU9DV0Q4N0hqVFlhTmNxSlNTQXZfcUp1d0h4NWFkem5Ib25FZk9sZmhaZ1ZVYnAxbkZPdThhZWd4MFlSWE96VFBrWFlURi04THhtZE80OEpoc1FEaXQwX1F5Y05KOUxDTEYtOXNBZjFHX1YxV29PZVNyOTNhME1sSTN3XzJoNXZ4RUltV01haW13?oc=5",
+        "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTUZzam44N1BsaVVCbEZ4NzExVXpZeEo4ZTh6TXBVWmlHbVV3d2pfOEVteGRnMW12Y3VnYWVzcXNtNl9abTBCNk5vNVo0aEZ1RDZMaWl3R1drSlYyNWlGbDFzQkFBSDE1ajQ4WFhpblRZd1d1TFJCTDR3WHhSc1dGUjU4WldJQ05BV295RE5lckRPdkREZVJ1aXpqVkVsZmtHSUhFN1dTY3ZaSVFZSWFYQ3JrT3JJTFhOVGtXVHdkZHFqV3dBMUtKLXhpSU5SMnRrS1FwcmctbXFmaUM0LVFFVHlLdTdCdXNqX1ZvazMwTHRaZ9IB9wFBVV95cUxNX285T0N1NFo2YjlzQ1ljZzNFVDdLM25OLVBzenJpeUsybXd3YmdxQnV3Vl91dHFfZmtRMGtnTUs3dk1HVEJ1THBDNzEwa0ktM1FtNVJndnhjSl82SS1LemprNnVZMnVOYVdfNS1lc0U2MjRZd0VoZDlEUHZkdVlWVF9hT1dJdHdqTDlhaEVUSXljMk9TMGhjM2txckh5THhxY1NuVVdmU3BKbHk3cWhCSlJJeHBZaVk1dEZwbVYtTFFVZ1laM1JXODFIcS04TUU0cFpsbVZKaGlOamY0c2lRWVplbjgwOVR6WHFaVWxlZF9kNTRFUFhZ?oc=5"
       ]
     },
     {
-      "title": "Cybersecurity Incidents At RBI-Regulated Entities Double In 2026, Losses Jump Fivefold To Rs 419 Crore",
-      "score": 17.36,
+      "title": "Trump visa curbs, AI layoffs and more: Why 72% of Indian techies want to switch careers from IT | Explained",
+      "score": 20.74,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMkxBeHhVZFB5VDEwd3ViZ1VWRTZ1Um4wM21qa3lTMDcyME5BNjNKenRMZXF6VTVhVlE2YlVaZG9ZaUZyOVZmTnd4bEI1N2pqXzJqWGpjSW5ueEJ4VEI3S01hNkhwZUJHYXAxUElTZDVnaFF5S01RUjcydXdMMzRWajlNbFhyMXg4N1BVRHBMTGxjb0VRek84dlNiM0VQX0w4d182UlN6ZjhqdkVJZkU3eFJ0N091ajFPX3VIMmwwMW5SY3JObURRTkxUS2czM1JqTldqM1MyNjdLSlRNMm440gHnAUFVX3lxTE55MDl6Q1RhdEJsN0x6dFdnSEhGSUU2cjEza1VYQXB5T3hCdEY3MlhwWm5BcDlEQmhrRjZmLTZ6MWdld2J2UFZic0VoSjBoMGJnWXZoTWp0SURTdnQ5eGNPbXNTOVNxOGtEYmdXb05ya0NNYlBwZC1oRy1aSlc1Sl8zZjZ1dGgtYjMyLU5jT1RLYmI1SUlRS2RUbU1qMmVPUVFNUkVfVHQwZW04cVJ3aU9sQkNUblpqUGZiOXo0TWo5QWdsY0puQzdhRFM3NWpVVEJIMkNvMjVtSWdlX2Fxc2dsSk45NVFuSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNT0RZeGxMUnFpR3B3bl9TNUV6ZWd3cTFDcjQwQnkwNEtlMDJ4N29xRnEwQ25na05pSURJRlpEZzlEajB5cFMyVVRkTXJoVWNnYVhxY2dVTnNGMEJLb2N3UThiUHhPdGk3UTJxRkJLa2llbHhHNVZDYU1FeHBtbHlodEFmcUlTUl8xeVhRbEEwc3FydWJIZG45MEdRT05YS3Iwc0UtMTczSHFLTEFtUWdiQUtGbXBFbDR1RS0zdUxsYUJ1N2phMGtnbVlxSGxhRHNndHlpNzIxN3ppdTROS3lWbTFZT3RSMXFKQ2lpNFdxaWlhdlRv?oc=5",
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM0RhbHo0WXFibFRZakRSbGFMNWJoMkdEdlBybTItNU1jYUVWWmVCTXlSNVJGdGk4S19DTE15SmlOdTNMaV9Ea19lakVDc1RXRmJ0MC1SMDhYaWZQeml3SzlYMjRZTDY0TFRDMmxabzdCQjFaUkdxZWFyTEk4amdFb043bzZlX1lxYVF1RzFVTVQybUY5STg5RktoM2NUYVZqWVJtSmwwV0o0MXhzX1pVeVAyVk5kelExT2YtNWVEV1g1SUVxLVlIbWZNdmRHYURJNFNLcUw5TEPSAd4BQVVfeXFMTzNuYm84T0RlOEdaLThNZF9RSTJWX0dGR3l0QlNsQU85X2hYczVPT3N5YjdKRTF4WWhrQnRhUUt1dXdYdExFcm1jaEFYRXo4MlFNQ29hMEtLclV3TjE1R21US0t5dnZiVzFiMGdMVkhHbXhaaG55SGQzb0VmZEZwYVBILVlnRzZYbEhNaE1tYzBlcm9NekpWaHNkeGRVeVBtcEZNa05kNFZsUXE4YVR0R2d4a2J5QVd5QVp3dGlNZE1rRjY5TDc5cnhYT0RCeE5SWnBUNUE4WXk5QW80REtB?oc=5"
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemZUN2ZDM2ZTaHg1c1g4YnV6TklfOWdTelNtS3ZIUlZwUmM3QTNjOTRDRm1EeTR3WDdOSFhFZ3I4amQtdWw4UndQdEpGV2o4cjhTdGx3Wi1pQkRJR296WjVUNmEyQ3Q0OUttSG96X1dicnZ2M3R5VGF5UEtub0x4VlpPbE1rdVVrTVAwS0stMmFMOUpsU05GV0ZrbHdJWThlLTFwZE5nNC1sY18yQlgzME5iaTFrLTVuWmlZUExqVjlPM3MwNUxVMWFWUGNadUN2ZWdHZmpiYVRqaUkxTHZmVTVpZU1zaGvSAewBQVVfeXFMT2lzal92Uk1GR0h5V2RsQUp5VG5RYTFDN3dsSndWaFRNcUNOMFI2dF83RE9xMkJBcDhaanNXVWIza2lla2ZSMDF4ZS1GRXZfRGxrd1BReHZUWVhXOHpaRWRhVmU3ODhnQjFiMzR4MzVORmJyYzBROE9hZ2N3cWdRc0JnMjhvWlhFYlB6TVdKb0w3S215ZFEtbXNNNUtaODg5RlRjWDJzS3dXQmVwNlQ5QmI1N1NJakdOcWtqQ2VoQzhmT29qckU2eVF1R0haZGJub0NkamtramZUcEJ3ekVocnpDbzh1VzFGV2VMS1U?oc=5",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVNoQ01PazBMU3luNG1IVlZENlF0MkNmcmJoMlZIb0dWX2RHd3VWMXk2V1NhVWpQOEY3MEFBQzVtWW1QeWtGSklUT281V1k5bmlIbFhnUk9LV2tHaG9icElkSEVOYVFfaHVHS0VIOTNJYkU0TjdtaXI5bk9pWFlkbTNuT25GYUxDQTZrUVBPbTlpbnN5eE9ocE9qei02R09BdE1MWFdpMll3Q0xMSXc1MXhlX3ZlVU4tWkVGdUlOeHo2Ujh1Zmx5QTJ2cjBWS0ZiLXFnMGFB0gHbAUFVX3lxTE5NMXZDaEdldEdGT1NKcjhTOHRQaVNzM1RHVWQ3aW1NeHBKMjl5UGZxdXVZY2NfT01Cb1NnMzV0ZWI0X3dzaGJ2NTFwVU1IOVkxVjJhd05NbUhCaks0cTBKekMxa3BQai1CTTgwMC1oRTlxTGtNYTUyaDlDRFprZjZ2bDZaTDFoOW1NbTNwckxGbENzc054bWt0NDQ4c0tUaUROckl5emszQ05mbFZIZGQ3ZGVmd2lrWWtZTWVjUUNjTE1uTjM2Z09GNnh2ZjVXRF9UbElnaXpjb1lLVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmdqdkpqNG54d2ZneXlNcUhXV0tBVEVzaG5weDlYMnp4ck83TUZST1ZIaW5zWG1IVmpFc3dvVkRncFNLOGo5ZnU0cWM1WXJaRmRsNWhVbTYzUVQ1SWNqaDZGUHZtVXFWTXdkM3lCdUJLLUhEdVRrdTlmUzExTGR4THE2UUxzSUw3cTJmallXN3J4dmJhUFllOEFEclVHMktrYWhEN1BQRnQ4Q2Uyc3dCWl9WUdIBuwFBVV95cUxNN0RkZkJMb0VYYy00OFotTFhkRU1NdGJuc2kybDd6UFNGaEtGX1MxZkt2VkN1aFZyQU0tRmZTTThDRkFBcjdock1CQXRhQmlBRlpmeDFfQXBOM3d1WVBXZklvWmtJNlFPX242VXVlUjI5Q0JiS1ZlekxQSUgtXzQ5Mm56M0g2cDBjeHFRTXdmWUxzYW1SU3lDeUJDNTZFOGRSRzN3OWJSby0tdFFsdWtGOXRLRlJNVWxPcnNj?oc=5"
       ]
     },
     {
-      "title": "Three Dutch banks limit service due to cybersecurity threats",
-      "score": 19.26,
+      "title": "UPI New Rules for Small Transactions From 1st January 2027",
+      "score": 19.62,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTd5aWszUElwcUNKODVTNUx0dnJKd0NtVUgtWGsyaEFpMU5sQ1U5Yy1uMldoUnN4Y1dIdXFiYjhMdFhLcEQ4MFhXZjd3SVN3SFlVd2RZdVdJcTVjSTRwRjlubXh5eThreGNiZ0M1RWJPZFAxQlNuRExOMGZ6YzM3ZktPbzhkWjZweHg5R3h4UkxVel9hVGVhVURUclFBSGtKbElidGpBSkk?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTd5aWszUElwcUNKODVTNUx0dnJKd0NtVUgtWGsyaEFpMU5sQ1U5Yy1uMldoUnN4Y1dIdXFiYjhMdFhLcEQ4MFhXZjd3SVN3SFlVd2RZdVdJcTVjSTRwRjlubXh5eThreGNiZ0M1RWJPZFAxQlNuRExOMGZ6YzM3ZktPbzhkWjZweHg5R3h4UkxVel9hVGVhVURUclFBSGtKbElidGpBSkk?oc=5"
+      ]
+    },
+    {
+      "title": "NPCI may push 3rd-party UPI app cap to 2027",
+      "score": 19.15,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdUozcE9VMjAzTDNnTXZCQ1psdGwyNk84dzE4TXNGWDBObVJRZ0hPY3l2T092VV91eVh2aGhQd3ZVZkVpaml4ckJWbG00YThpR3dJMHp0ekxjWWlWbEt0VlB4LUpNZkxPcGlodmdnUzVLWkY0bkwzSHJXNTlTOUtlbXZseDR5NmlrRmhjTkdnblFpc1Mxcnc?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdUozcE9VMjAzTDNnTXZCQ1psdGwyNk84dzE4TXNGWDBObVJRZ0hPY3l2T092VV91eVh2aGhQd3ZVZkVpaml4ckJWbG00YThpR3dJMHp0ekxjWWlWbEt0VlB4LUpNZkxPcGlodmdnUzVLWkY0bkwzSHJXNTlTOUtlbXZseDR5NmlrRmhjTkdnblFpc1Mxcnc?oc=5"
+      ]
+    },
+    {
+      "title": "NPCI set to extend UPI market cap deadline for the third time",
+      "score": 19.09,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcnFmdWh1b0JTTVdZejlUODlPZ2V1VkR5WnRqaUpnRnNCR2lTcms1Y2pRNEJkbmpVUTVCNlBhc1RKQkwxMTdiUnNMb2VQQXZWR0FmeDZqRXFrYUl5UksyNWJyT3FwWUVGUE0xVjlIMGVObVRxQUNoU2RocFBMMUFIREVhQ3lEOFdMR3RzN1hmYlcxbGpFQ1EyMG90bXY5VDlLSDNRX0xfV0RveGN6SWxsWFkzb2tLUTR0c0RqNkJycHFGMWNaSkpj0gHOAUFVX3lxTE94SDJhQ1Q0UUd6ZXozM2Q5d2RlaTltMDk2N2R0YnF0OHdNVzhiRnFSamxGZ2t6dUxPUzhfWUdvMDBaVy0zRmFuSGRHOWhLR1lvVmJWV2VvZFlfVm1VQlhKNHVNQXJRVlVvY1FlVk5weGlyQWFOM3dDQUVob1JOU19Ibm1TeUxneXBaSExFd0RTQlIzY3BoWU5YQ3RvLWxFV0pNZHdKaVlIMGNNbU9RUlZqMUpqNEhMeVZQallRS0hWMWhNT1FCd0xETnRLZU93?oc=5",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcnFmdWh1b0JTTVdZejlUODlPZ2V1VkR5WnRqaUpnRnNCR2lTcms1Y2pRNEJkbmpVUTVCNlBhc1RKQkwxMTdiUnNMb2VQQXZWR0FmeDZqRXFrYUl5UksyNWJyT3FwWUVGUE0xVjlIMGVObVRxQUNoU2RocFBMMUFIREVhQ3lEOFdMR3RzN1hmYlcxbGpFQ1EyMG90bXY5VDlLSDNRX0xfV0RveGN6SWxsWFkzb2tLUTR0c0RqNkJycHFGMWNaSkpj0gHOAUFVX3lxTE94SDJhQ1Q0UUd6ZXozM2Q5d2RlaTltMDk2N2R0YnF0OHdNVzhiRnFSamxGZ2t6dUxPUzhfWUdvMDBaVy0zRmFuSGRHOWhLR1lvVmJWV2VvZFlfVm1VQlhKNHVNQXJRVlVvY1FlVk5weGlyQWFOM3dDQUVob1JOU19Ibm1TeUxneXBaSExFd0RTQlIzY3BoWU5YQ3RvLWxFV0pNZHdKaVlIMGNNbU9RUlZqMUpqNEhMeVZQallRS0hWMWhNT1FCd0xETnRLZU93?oc=5"
+      ]
+    },
+    {
+      "title": "Redmi A8 Pro 5G teased to launch in India on January 11th with marathon battery, Snapdragon chipset",
+      "score": 21.93,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBmM05xS1BpVklPdDktcTNTc1NhQWQyVktGZDNVOG8zVWcwazlSVGVUQ1h6QXM0dmhqYzk5MG81T1BJbGt2bXNNWmlfRG45NXdRVWNFUzAtTmJsdnV4UjBrRnBtTGRuSUEydVA5UUlCUDNVZWdqMnpfVWh5YzNaTzh3OUZwTkljZnZoOGJfYllxVXNoRW02aG9HTEJITmlOempUT2o2Z0JmbzB3VFo0?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLVZ0bEcxaFZlX1Q3Z3pHMEcxdHBudk4yZ25EVWI5ZXdtUlhJMWtrM3FBSXVGb1d6S19RbFRuNE9LOGxtSnBEcG93a2Jya0hyLXhoaTVybGdibXVrUWdDNi1OY0plZFNJXzBHUGpKM2hzb0lfTEtFOGpYNmU4LVE5SkRYckVQd29aUW5hWFhpNndoZkZWVl92R2ZVVFZ0WDZwMjgw?oc=5",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmRzUXpPTE9OMWdDRFhBSVdUZ1VxQ0tQT0ZpZGtkVFlGZUN4N3VhbUV0Wkpqa1c4T2c5Y0JXd19BdVl4aHZJU1A3bEFyS01wT2JYazFZZnd1VHBLZkVsaGs0Mjg1NVZKd3RLSndha2tJWVgtQnczTzZDbElDOHd0RTBrQ1JJNmZhNUhnX28tV1VGdER4Qk16QdIBpgFBVV95cUxQV3VuVW5CUmRPOFh2NWYtQ3Q1YnRrT1RkX1pVem9CbTZ4cWR1NEVXNWJhSWl1TnB3OTdBdklncS1ZNEREVWhPT1A3Tnc5WXFhbUgyUERqbXZiWDFNNVdWTmRQVGtPQXA3RmJPTUtIYWJmc2k5MkJhRVF1a3REZ1dJVFV5dVBQOENtQzNtVUVWejVrbG5jWXd5cEx1M0xGM2lXaFFaaU9B?oc=5"
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2eG1ST21CVmRTLXZYU2lfUU1fZHZsa0Q3QWlUYmdzN09yZ0d4S2NlQUZENllJTGd4cUd4NmExUlFEUDF4bHFXS2hvRGg2UGtGVlRvMGJ4UGJjMnBZMzBfRDZPSzQ0aUI0NkFJTXFwQlRFUmRlbmpucWd30gF_QVVfeXFMUDIwV3A1WkQ0YkFmUFotZzljSnhuNzF0TWd0R05NcmtXaFpUMi1oVl9IMGxQdVBPTHZGSDk4Qm9OeXlFaWZ3a1dZMjFzWUhwYWZsc1MteW43UXJDcWRxbXBjQktYZ2pnSk1NLU5UdmJhTjVjYjA4YVFLZEFfT2t1MA?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPYldGakx2YlB1WTlXR1hrZG95RFNUcU92S0I5ZTYwWDZQcHRuSEpTRHRhU0lXcHduX0NlR0dyRlRVcDZJQkdTSXBYc0pxU0dYOHpzWENWZDhpcmNSWElqNlFFekEtY01uZkFjbmpURXVsUTItdktqTndETENSbllQZUVZc0Z4dmdIWmFWMDRvUEdNSWVmQWlSYWJqR0dVZ01WUTZRWm5IYU9RbVg2a1ZJbXFXMGU4OXd0Ymg0R3RHNEtmeWlCc2VTOWlnUkxjak55elFmVlJjc0N6UVZLeFJXR005N0hBWlVWaGVZREsyRjJoRlNXbGNzcEpteVItM2I5Uk1yRFFtYmhmWGs?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE15Tm5zd092eU5Eck1TZGlVRzVpZVh6c0xmcC1udnZZVEpyU0tEYzN4aXlxa3drNkxwcFgzdUpIdkt1QTF3d3JqUE1paXZBc2x5Ti1oT28yMkN5YlU3aTJFSmtJZEsxaDRjVXJlMm9kdUJVck5mNGRzYQ?oc=5"
+      ]
+    },
+    {
+      "title": "Vivo T6 Lite teased to launch in India soon with a 6,500mAh battery",
+      "score": 21.21,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVlk1RkowM3R2dGxLZ1ZnVy1LbURqWGdYWk1DU3lteFpiaVk5akF1RkxRR3NEeHBUSXZGdng3aFgyX0xJN2tOWVlqUDFtUVo0bU1tbnktRnMzWFVabGxILWk2RHhZWmNER1NpV09qdk4wcFl5aDNmcEV5VlfSAYIBQVVfeXFMUFNxRkR6S3V6a0Y5V3hNY3RQSWUyWjBoT0RJdVhsTkgxUmpObE0wUjdyajFoQjRPazhUWHdpTms3cmZFbjNUcUxKb1I0dmpoVVd1ZlZvdHZQRXRIYjlBZmZKRHRwSmJLejJNRFBtMW9WdFd5Rm5qWHdHbzM2NW5JdjF0dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTE5TTljVGdCbE9yV3F3eGpVQ1d0M0paRVZjTFVNQzhtWmVINlFhbUU2aFJFbWxxRnYwV0pfNHdoWURuMXYzWW9GYTlKUjM2djI1UlFSS1BnV2NTWGxOTVQ2TElwYjU2Ry1vMU9UNjFEdEEyaHhjTjNHNjFELUttYmFsYjdvbzFzVEQtSGFTbF9RN3p4eG1EeGpJMlN2Mzh6RDdzVW82allzbGZUbkI5dF9KT2pFd05rT1BnVXJyOEo?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDIyNEp4WG9PZkNGdjV4WHRiaWp3NGxuZXNiX2tPcmRaYU1hdk1MWnA3M1lGWEhfLWJoVkc5VlFNVmFsZk5ZUEE5ZU1oamxMSW9FTWlyVmU5Y1JGX091NUdxS052NzVNckduR28wZExBVEFfdEtib1l6Wlo2YWhVZUpyLURTRWxsWFU1Y21PclZ4WEQ4OVVDOF9STTQzNHZLRHFIOTN5MGxMVWpSY3g40gG0AUFVX3lxTE91T1BNc1BWSHpBMWU1b1g5eUp5MjlNU2xnUi1jemNXYkZoWXJra2FBT1RzcUlkZDU3MXdNZE1RZ0lVYUloeGZNUWM1NHlOeG9VRy1zdGp1V21XTmR6U2NmT2xTLUs1MlQyLUtjSHpGWjJmcUdyaGVKeEMzOGEydkZCaVpVODJRT3pOaXRtN0VEQloySFpZWk1YN0VzVFM3dHRNWTAwUE90XzNsQlJ6Ri1KV2k1Uw?oc=5"
+      ]
+    },
+    {
+      "title": "Xiaomi to launch Redmi A8 Pro in India on January 11, days after Xiaomi 18 Pro debut: What to expect",
+      "score": 19.76,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRU15dGxmQlV5cFNjMjNPQzVKUWxMdExGWE1idkVTRlhCWUt6Y1BBcXJsNlY2TklLOFl2RmFrdWJnaDJwaW0tWVBYc05UbFFfUmdrR1oxdGxiMGwxbm4zTC1pbG0tUnhUVzA2d3ItUjZZb3IzUTQ3OGh0OGJlQmp3azlwNEdOc2ZSNFBzaDd1Y2RMSk5UUmxXMjl4ZDE0a2hQQUVkVTlEVElHajZBUlltdm4tOFB1VEJSTkZYck9RelA3NXdJM2lIeERabHcyNEoxUEVoQ3NKaUVwRWVVakpoOWNhS3JOQ05yNGFyZXdaSVZqYllX0gH6AUFVX3lxTE96a2t0WTVSRGxxOG8yNTdRNG9pOERTRmNTN1pTaU8wZ2F3WmdUQjZEMUs0NURIMTRrTDJCZHhQZl9Xc0FTVHA3RXhKcEx1WjhXTzgyanE5MkRsZEVqRkZQR1lKczhlb1BjRHFUdnREM2VKNklpbzkydGlMaGRPOEdabzVHTEdNeWNkS3phaVdSVXJDNjdUYVJXbkJmdW91em8xNUtTNXZnX0pXNHJUcjN3ZENuLUhBUXZ4cFZ3UnM1OFFCMnBoU0FJSHJOaldEblg1UklfejdDOHFRUTBXU2pQa0pzUnl4SW0tMDBkZ1N3VGt6TWRpeUFTVlE?oc=5",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMHczT1lsSFUyU040S0NST0JfMTJxRWx0ZHFnY3pLRUFhdTkwZ3ljYngtLTZ5RWpUeG9raWZ0SHFWX0d3UThRSERlc3Y0UlB2UGxXdVdqTE1MZDVOcGI5YThubU10ZXlQSWcxYXpUYXZBeDZ3WWg5d0hfVUhuUmlBVnVqaWh4d2s3ajcyYmtlRy1Uc0I4N3hUSnZtM2stWHJsT2dqV2I1Y0d5SlN1T1NadEVMeEtRNWFNUVZFeFpHVEdYRmdTNGR30gHMAUFVX3lxTE1wYWNnNWpEVUlhYTZVQ3YwZWZ6aXd4T2UweDh1cXpudzg2WU5CR1RDNlVEM1RDbVFvdndNRloxRWRINHFEMTNKVUVUaVk3VXNaYnpQbnFIYTRJWUFCOWw4ODFHT1R6bDVXbFJJVzdrTFI5aFVHYU51OWgyMG0ydWNNV2xkZ1V2V3JwYVlVZlE1ZDF2YjRJSlVGWUJrUFNJeGpVRmg4eGVQSnJlamJEVWVwSXI5R2pJRmV5Qm0tekx2eDhNelYtZ0ZIMGtnNA?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kZWItS25QcnBNVUxadTlfODY3cU9uY1Z6YTVpZmdpeWY1empkVGZUUkhKZ0dvcDR2NnBTRl8xRUhTVFhlNGFXeVlyWTZ1NTZJSW1PYkw3elU3dTFReVlBcjV0dF8wZng0SlBOd0JFakFEYWxVeE5xcTAwaw?oc=5"
+      ]
+    },
+    {
+      "title": "SBI restores its digital banking services after hours-long outage,Bandhan Bank detects cybersecurity incident",
+      "score": 20.53,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11OUlSeDlaUk80WXNYUmV6VDFZZElpcnhIYVNfNTRoMnNCU2JpdW0yLS1XYmZmMGU5SWRlTDBGUXhLeWNld2UyT3Y2NUJpUTBmYUl4S3Nfdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcnNfMnpON2ZjSXRYbGVucWljeWJjRVh0b1BEUzJNNXVRcVl5cVVRSlYwZmhMcFFxQm45SUpmUEx4TUNYVGFwaVJnR1pPY1QyMGc5UnI2bDZIMzZwZGYwMGxHXzBLTXdyekM4WUhSUmtUdjdGUFdBMkd0MTdRbUhwQzl3Nm9DdFlGRW5YUElUSzhUeHUwUmNWUk10cFlKeHA0MGFvX3pVcU16c255dXAxck1jdjRJNVI4d0FCeHpWbGU1NzRwTktzLWgzNkZPX095TndtbkRRUF9VN3pUTjUtd1RyS1FWUDhMVzcxcUtoZVdqRTRkNHNscDJiMjhXcVFiYV9MRm9FaWvSAY4CQVVfeXFMTWFUNFR1M2tWQ1pTQS04RTN6bVRacnhrWUpqd2E4VmN0YU95Ni1sZGx4RFNCb0thbm01UFVxTUdtd0xKQmdVeXFENDktSHFFNzRCZmlfNTk4eGZsSUNNb25oV0kxeEl5YVZ5WkVGVE5kWW1BazRPUDhBOWpJRDdTTVZXR21uLWkxSGk2dzFScUJvTklXSC1mSlVEZGVCRkRNR2x6TXdRejhfNnpRSTQ5VDR0MVhPajFyNHBDdnNrR0h1bzc0NGF5MjRRdDlhM2NPMm95Q0dpWHVYNEtOcGFXMkI5YXEyaFBWWmZJc3F5NVRuNmR1UXMxZk5KWlZZS3J5aHNtOHMtZFAwRmItUTlB?oc=5",
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11OUlSeDlaUk80WXNYUmV6VDFZZElpcnhIYVNfNTRoMnNCU2JpdW0yLS1XYmZmMGU5SWRlTDBGUXhLeWNld2UyT3Y2NUJpUTBmYUl4S3Nfdw?oc=5"
       ]
     }
   ]
