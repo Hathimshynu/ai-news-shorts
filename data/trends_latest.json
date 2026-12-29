@@ -1,47 +1,65 @@
 {
-  "job_id": "2026-12-29-evening-1701",
-  "chosen": "Check if Claude Desktop's hidden device check ran on your computer",
-  "reason": "This story gives AI users a practical, actionable privacy tip to check what background device scans Claude Desktop is running on their system.",
+  "job_id": "2026-12-29-evening-1801",
+  "chosen": "6 ways to stick to your 2027 resolutions with Search",
+  "reason": "It highlights practical, official Google Search features that viewers can immediately use to set, automate, and stick to personal goals.",
   "candidates": [
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "score": 19.27,
-      "kinds": [
-        "community"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/LayoutXML/Umber-Finch-check"
-      ]
-    },
-    {
       "title": "6 ways to stick to your 2027 resolutions with Search",
-      "score": 22.14,
+      "score": 23.89,
       "kinds": [
+        "backlog",
         "news",
         "official"
       ],
       "primary": true,
       "links": [
         "https://news.google.com/rss/articles/CBMilgFBVV95cUxORW5VbFViajZydjRWOHUzYXNVMFNVZ19TSHN4SGh2bGdsMTF2aTNJYXN2VjUwWnI3Szh5SmJ0d0E5bUZSeDdlclQ4MHdMR2FHRHdMMlhwajFJYk5iLWVkSm1SZlNvZW96SElfQzFLcDRjZEVoVHNCWllleFNKWG1sWFBOdzg3OXBCczhfMTdDQWlqWHhqOVE?oc=5",
-        "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+        "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxORW5VbFViajZydjRWOHUzYXNVMFNVZ19TSHN4SGh2bGdsMTF2aTNJYXN2VjUwWnI3Szh5SmJ0d0E5bUZSeDdlclQ4MHdMR2FHRHdMMlhwajFJYk5iLWVkSm1SZlNvZW96SElfQzFLcDRjZEVoVHNCWllleFNKWG1sWFBOdzg3OXBCczhfMTdDQWlqWHhqOVE?oc=5"
       ]
     },
     {
       "title": "US visa woes to AI layoffs: 72% of Indian techies willing to switch careers",
-      "score": 19.8,
+      "score": 21.55,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVNoQ01PazBMU3luNG1IVlZENlF0MkNmcmJoMlZIb0dWX2RHd3VWMXk2V1NhVWpQOEY3MEFBQzVtWW1QeWtGSklUT281V1k5bmlIbFhnUk9LV2tHaG9icElkSEVOYVFfaHVHS0VIOTNJYkU0TjdtaXI5bk9pWFlkbTNuT25GYUxDQTZrUVBPbTlpbnN5eE9ocE9qei02R09BdE1MWFdpMll3Q0xMSXc1MXhlX3ZlVU4tWkVGdUlOeHo2Ujh1Zmx5QTJ2cjBWS0ZiLXFnMGFB0gHbAUFVX3lxTE5NMXZDaEdldEdGT1NKcjhTOHRQaVNzM1RHVWQ3aW1NeHBKMjl5UGZxdXVZY2NfT01Cb1NnMzV0ZWI0X3dzaGJ2NTFwVU1IOVkxVjJhd05NbUhCaks0cTBKekMxa3BQai1CTTgwMC1oRTlxTGtNYTUyaDlDRFprZjZ2bDZaTDFoOW1NbTNwckxGbENzc054bWt0NDQ4c0tUaUROckl5emszQ05mbFZIZGQ3ZGVmd2lrWWtZTWVjUUNjTE1uTjM2Z09GNnh2ZjVXRF9UbElnaXpjb1lLVQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmdqdkpqNG54d2ZneXlNcUhXV0tBVEVzaG5weDlYMnp4ck83TUZST1ZIaW5zWG1IVmpFc3dvVkRncFNLOGo5ZnU0cWM1WXJaRmRsNWhVbTYzUVQ1SWNqaDZGUHZtVXFWTXdkM3lCdUJLLUhEdVRrdTlmUzExTGR4THE2UUxzSUw3cTJmallXN3J4dmJhUFllOEFEclVHMktrYWhEN1BQRnQ4Q2Uyc3dCWl9WUdIBuwFBVV95cUxNN0RkZkJMb0VYYy00OFotTFhkRU1NdGJuc2kybDd6UFNGaEtGX1MxZkt2VkN1aFZyQU0tRmZTTThDRkFBcjdock1CQXRhQmlBRlpmeDFfQXBOM3d1WVBXZklvWmtJNlFPX242VXVlUjI5Q0JiS1ZlekxQSUgtXzQ5Mm56M0g2cDBjeHFRTXdmWUxzYW1SU3lDeUJDNTZFOGRSRzN3OWJSby0tdFFsdWtGOXRLRlJNVWxPcnNj?oc=5"
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmdqdkpqNG54d2ZneXlNcUhXV0tBVEVzaG5weDlYMnp4ck83TUZST1ZIaW5zWG1IVmpFc3dvVkRncFNLOGo5ZnU0cWM1WXJaRmRsNWhVbTYzUVQ1SWNqaDZGUHZtVXFWTXdkM3lCdUJLLUhEdVRrdTlmUzExTGR4THE2UUxzSUw3cTJmallXN3J4dmJhUFllOEFEclVHMktrYWhEN1BQRnQ4Q2Uyc3dCWl9WUdIBuwFBVV95cUxNN0RkZkJMb0VYYy00OFotTFhkRU1NdGJuc2kybDd6UFNGaEtGX1MxZkt2VkN1aFZyQU0tRmZTTThDRkFBcjdock1CQXRhQmlBRlpmeDFfQXBOM3d1WVBXZklvWmtJNlFPX242VXVlUjI5Q0JiS1ZlekxQSUgtXzQ5Mm56M0g2cDBjeHFRTXdmWUxzYW1SU3lDeUJDNTZFOGRSRzN3OWJSby0tdFFsdWtGOXRLRlJNVWxPcnNj?oc=5",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVNoQ01PazBMU3luNG1IVlZENlF0MkNmcmJoMlZIb0dWX2RHd3VWMXk2V1NhVWpQOEY3MEFBQzVtWW1QeWtGSklUT281V1k5bmlIbFhnUk9LV2tHaG9icElkSEVOYVFfaHVHS0VIOTNJYkU0TjdtaXI5bk9pWFlkbTNuT25GYUxDQTZrUVBPbTlpbnN5eE9ocE9qei02R09BdE1MWFdpMll3Q0xMSXc1MXhlX3ZlVU4tWkVGdUlOeHo2Ujh1Zmx5QTJ2cjBWS0ZiLXFnMGFB0gHbAUFVX3lxTE5NMXZDaEdldEdGT1NKcjhTOHRQaVNzM1RHVWQ3aW1NeHBKMjl5UGZxdXVZY2NfT01Cb1NnMzV0ZWI0X3dzaGJ2NTFwVU1IOVkxVjJhd05NbUhCaks0cTBKekMxa3BQai1CTTgwMC1oRTlxTGtNYTUyaDlDRFprZjZ2bDZaTDFoOW1NbTNwckxGbENzc054bWt0NDQ4c0tUaUROckl5emszQ05mbFZIZGQ3ZGVmd2lrWWtZTWVjUUNjTE1uTjM2Z09GNnh2ZjVXRF9UbElnaXpjb1lLVQ?oc=5"
+      ]
+    },
+    {
+      "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+      "score": 21.74,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQamNnTmhraFJsbUFLWFR2bENRZDBYRTYtRHZBSEk1X1psSWF0WWdyV3lUNUZpM3RNb00zemZfQUNwaC0wMzVVSUVzNDdIV3dJTGtaSFhScjlYZlcxbXpIbnNmZDRvUmJkOWN2QVZIQXVIZkdXUm02MmttNDNtMWNCcktwRWFrWWNPeXpDUFd0TTBEQVQwQUhNMlJqTXcyUkQ0X2hDRVctUzIxTC04NnVMQkpmSXlOOFpLYkHSAboBQVVfeXFMTzZiMFFOMlVzQzBpaHRiYjI1cndQQzZoZG9mMnhTWlAtempkc092d0xkdlFZekRSdmVfMFRGUHBtRnNoemxmd1dKeDZSS0dRbmVoRlQzdXlWSW9ONW1aZGstanJETVNackl3ci1xRGhpcU1INGtsbTR1eFVGSmFpUDVVTTdSaHNXQmlRaTlremVYOXhKaGx3Zk9yMV9waUd6Tld1MUFJOTlENFBhVHBJS01EM2JCVnV6NUpR?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQamNnTmhraFJsbUFLWFR2bENRZDBYRTYtRHZBSEk1X1psSWF0WWdyV3lUNUZpM3RNb00zemZfQUNwaC0wMzVVSUVzNDdIV3dJTGtaSFhScjlYZlcxbXpIbnNmZDRvUmJkOWN2QVZIQXVIZkdXUm02MmttNDNtMWNCcktwRWFrWWNPeXpDUFd0TTBEQVQwQUhNMlJqTXcyUkQ0X2hDRVctUzIxTC04NnVMQkpmSXlOOFpLYkHSAboBQVVfeXFMTzZiMFFOMlVzQzBpaHRiYjI1cndQQzZoZG9mMnhTWlAtempkc092d0xkdlFZekRSdmVfMFRGUHBtRnNoemxmd1dKeDZSS0dRbmVoRlQzdXlWSW9ONW1aZGstanJETVNackl3ci1xRGhpcU1INGtsbTR1eFVGSmFpUDVVTTdSaHNXQmlRaTlremVYOXhKaGx3Zk9yMV9waUd6Tld1MUFJOTlENFBhVHBJS01EM2JCVnV6NUpR?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxQamNnTmhraFJsbUFLWFR2bENRZDBYRTYtRHZBSEk1X1psSWF0WWdyV3lUNUZpM3RNb00zemZfQUNwaC0wMzVVSUVzNDdIV3dJTGtaSFhScjlYZlcxbXpIbnNmZDRvUmJkOWN2QVZIQXVIZkdXUm02MmttNDNtMWNCcktwRWFrWWNPeXpDUFd0TTBEQVQwQUhNMlJqTXcyUkQ0X2hDRVctUzIxTC04NnVMQkpmSXlOOFpLYkHSAboBQVVfeXFMTzZiMFFOMlVzQzBpaHRiYjI1cndQQzZoZG9mMnhTWlAtempkc092d0xkdlFZekRSdmVfMFRGUHBtRnNoemxmd1dKeDZSS0dRbmVoRlQzdXlWSW9ONW1aZGstanJETVNackl3ci1xRGhpcU1INGtsbTR1eFVGSmFpUDVVTTdSaHNXQmlRaTlremVYOXhKaGx3Zk9yMV9waUd6Tld1MUFJOTlENFBhVHBJS01EM2JCVnV6NUpR?oc=5"
+      ]
+    },
+    {
+      "title": "AI’s Thirst Problem: Nearly 40% Of India’s Data Centres Sit In Water-Stressed States",
+      "score": 19.92,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNFRUTzhhb2VyOTBncTRTb2VjM3ZjLUpZaHNOMGowVkVfV2pNOXVnNU1odWdhaTNyczFvUW9OTmlXanZuNmNNdGhhcXh1RWdnVFdmMVc1Z0U2X3NkSE1ObjhqdmZGekZpVjZkaExyV29MY3ptNlY2RlNVZU43Y0ZxaS03OU1OMklpZk41UXlySkNkbGNwWVdCeWNqRk10WG5BT2R0b2dEbzVmVnF6cVlTRUJRNTN4T2NyMzRpM041a2toWUNMVEV0cA?oc=5",
+        "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZ0IzRWtwOFMxSkJIUVN2UG1CWm5yVFhPU0VrdWkycmVMaEpEWVo0M25Cc2dnNW9kd0ZiTXVYRXNoU0NuQmRSOUdOLXZGUUZ2VzYwdE9Id3M1Z1hMT0l6NWVHRkkzRnNuUEdDV1JTb09Lc3I2d1hVNU1Vd1dQeHlZQW96XzcwX0ZIY1ozanBfRGVNRzVNdGpWd1FTcmVNOUctd2dPdmZmTUQwSGhPbTZ0SVlvUHFIeXIycEstbGVBYXhkQ2NWUmdVUHBsRGpSVVBqSGlmUERoMTE4RFh2TlNTSGRuTnR5cE44c2dQRVY3WUVFaHBC0gH6AUFVX3lxTE9tVDRCT2ZvOFR2eGpRY1RfZWcwSmhtb1haU2Z2Wk5zaFlMTkRtSFk3RVpEUjVCN3V3WDg4c0RkR3U1am01b2wzZTRKcjFXeHdtcjhFVXA0OGxvWEJ4eEtEMDdmRXFzd19LWHNQZGJJNHBrbXpuXzBqMTFhdHpRSFVsOHVIaXJEd25xdmNkaXZ2T1hWbi1hbXR1ZUlZQ1VkcEdJREw2YjZVekNQOGxKb011UDdRMmhqUWc1dUJSNzJYa1VwTTNlZThjZ0dVcktSalpLSENVYnpOTTFudHBwYm9DS2FFQ1J1Qm8yckNIS1IyU3BTMWhBUlJCTXc?oc=5"
       ]
     },
     {
       "title": "Nothing Phone (4c) launched in India at Rs 23,999: Price, specifications and availability",
-      "score": 22.67,
+      "score": 22.42,
       "kinds": [
         "backlog",
         "news"
@@ -55,7 +73,7 @@
     },
     {
       "title": "Vivo Y32 5G Launched in India with 8,000mAh Battery, IP69 Rating and Snapdragon 4 Gen 2",
-      "score": 30.65,
+      "score": 28.4,
       "kinds": [
         "backlog",
         "news"
@@ -63,27 +81,54 @@
       "primary": false,
       "links": [
         "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbDdhYlpYRGs3eGdlcDRfTVVPWGJ1VDF5NzZjUmNMMWRxNDlWeEw2aUlnNlpwM2luV28xeHBQZlg1d19GVl8wbVRHTk1TVUxab3BuSUstX2NtVlFzMTU3aDA0R0pUMjlURHF5RDVUazZWUGVJYUN3ckNONnNHLXF2VWtlWXVuOUxxVGVkMHdMZjEwdnNB?oc=5",
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM3hkd3p5aWVtc2p3d0FveURQWUJOMU1hcVZ0ZU0yVktSekhCVDduTFlXQW0yS3p2YUNRMXVCdUdHTzU5TXdtTFdKWXhOYmNhMExhX1Zub3drcjRINFJ0Y2lMbDQ2YVF1S2pUVVB0RUNTMG1uYUoxX28xSGhaZVJPeTFOTEp3YzR6cmEzUG1ibFB4a0N2ZkF2RTRDMDVRbEY3WDI1VUFGTmFrbGJaZVhzZk1JMkNlZ3NaOEExbjF3V1ZodUd1WWljdjJpejZ4NWs?oc=5",
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUhJOTNncUxLRU16aEVmeWY5b2RhOUQ2R1RfWUNxMHFIYzlrdkdMVkpOTV9xdG4wWUNPT3hRblRjX2xyOEpqa01rZ2RtZTJIM2NIaFh6eFFwSGRfTHhUTjBCUTZpeGF2Qjl3azFqUUQ3TVFjX3E3ZTc2RVJMZzBXdTkyMGhLNzAwT3hFT1ZNb1BUV2JJZzZjY2VHNUtDbzZEREhoODJ2OGN3ZlE?oc=5"
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUhJOTNncUxLRU16aEVmeWY5b2RhOUQ2R1RfWUNxMHFIYzlrdkdMVkpOTV9xdG4wWUNPT3hRblRjX2xyOEpqa01rZ2RtZTJIM2NIaFh6eFFwSGRfTHhUTjBCUTZpeGF2Qjl3azFqUUQ3TVFjX3E3ZTc2RVJMZzBXdTkyMGhLNzAwT3hFT1ZNb1BUV2JJZzZjY2VHNUtDbzZEREhoODJ2OGN3ZlE?oc=5",
+        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOTAzb216MFZxcXJvc2lTamxIUWdYamhkMVREbDRRMTZjb2M2WkxDbjhZWVYydjBpTnhkTlg5ZnUyY29oM1Q0YzZMbVRyckczcndGc1A1c3VyZ1hMbGJHdzB5UTlWSVpSZFlVT052cUFZaHFoQTB4X05heGQ1WVR3RHBONEJQM3k4cDRPWmtlMW1ka3VMYUZqTkRuZ1BoWHo2SkRybnU2NnlvakRpV0wzTVVaMGxiQnFteTFla0tKd2R2M0xtMmYxYkl1RFhSamt6OEpZTVZwNjdJRlhiamZST291eVMtS0hCQ2RUSm9fVFM4eXNsSlVzdVln0gH_AUFVX3lxTE1hQ0RFQzgtRUJDWHNtV1hESnNKcTNlOGVic2xqOUs4ZElzcjdZVUJWQU1XQnB1MkhrT1FkVVJBSmVuQmROSjB2Nnc0eU1sUXZIOG5HdkNkSVZfYzE4WWFybk5lWG1rTm1URFoyNlBZMVNEMl9yY1B6NHM4LXUzbWVzU01DT0R5R2szTjJQUHc2NHZNd3dRRFd3blBvdFhWNElNazZwSTE4d092a3U3TDN3ZGhrNzJLOEpYZ3NMYnlsb3VmTDdkZkYtRjNYNW1WaE00TG43dnZMS1lCaV91V3VNX19QenljdGhLdjlSSjFPZFEwOGloendhVXdtS08zcw?oc=5"
       ]
     },
     {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "score": 19.64,
+      "title": "Redmi A8 Pro 5G teased to launch in India on January 11th with marathon battery, Snapdragon chipset",
+      "score": 27.99,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVm9TQWhyZ295cmdseEk3OTNRQUhBUHlTT1puMmJjMGJHS3FlaWF0eGZPX0Vxa0N6OHhBTjJISDFsZlEtWnhqRTZpbUxEVm1DZERHUnE4UWdwMGpycENsVFR1SUk1T2MwVTlQdmZFNnNPU003SHdjUkcxcENzVFgwZXFDYw?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR1BEaDZqM2k1UnU5cEplblVwcE00aFNJbzhLUG1EeE1XT2ljNDd6VmZKU2Y0OGVFMHNQSnhmMFkxaVE3dkZIZEZueEZsYlU1dnJqVER4SXhhd3ZrMDJWOEJLN0RoeGQ1V3BZdHROVjlkc01UTk11ZDQydUZLQ29sWjF4ckt1bFlDakhBdnFmaEVwM2NNOWwwWlF0NVpETk5qWlVpbHRrbldVNUdFNlVjMw?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR1BEaDZqM2k1UnU5cEplblVwcE00aFNJbzhLUG1EeE1XT2ljNDd6VmZKU2Y0OGVFMHNQSnhmMFkxaVE3dkZIZEZueEZsYlU1dnJqVER4SXhhd3ZrMDJWOEJLN0RoeGQ1V3BZdHROVjlkc01UTk11ZDQydUZLQ29sWjF4ckt1bFlDakhBdnFmaEVwM2NNOWwwWlF0NVpETk5qWlVpbHRrbldVNUdFNlVjMw?oc=5"
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2eG1ST21CVmRTLXZYU2lfUU1fZHZsa0Q3QWlUYmdzN09yZ0d4S2NlQUZENllJTGd4cUd4NmExUlFEUDF4bHFXS2hvRGg2UGtGVlRvMGJ4UGJjMnBZMzBfRDZPSzQ0aUI0NkFJTXFwQlRFUmRlbmpucWd30gF_QVVfeXFMUDIwV3A1WkQ0YkFmUFotZzljSnhuNzF0TWd0R05NcmtXaFpUMi1oVl9IMGxQdVBPTHZGSDk4Qm9OeXlFaWZ3a1dZMjFzWUhwYWZsc1MteW43UXJDcWRxbXBjQktYZ2pnSk1NLU5UdmJhTjVjYjA4YVFLZEFfT2t1MA?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPYldGakx2YlB1WTlXR1hrZG95RFNUcU92S0I5ZTYwWDZQcHRuSEpTRHRhU0lXcHduX0NlR0dyRlRVcDZJQkdTSXBYc0pxU0dYOHpzWENWZDhpcmNSWElqNlFFekEtY01uZkFjbmpURXVsUTItdktqTndETENSbllQZUVZc0Z4dmdIWmFWMDRvUEdNSWVmQWlSYWJqR0dVZ01WUTZRWm5IYU9RbVg2a1ZJbXFXMGU4OXd0Ymg0R3RHNEtmeWlCc2VTOWlnUkxjak55elFmVlJjc0N6UVZLeFJXR005N0hBWlVWaGVZREsyRjJoRlNXbGNzcEpteVItM2I5Uk1yRFFtYmhmWGs?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE15Tm5zd092eU5Eck1TZGlVRzVpZVh6c0xmcC1udnZZVEpyU0tEYzN4aXlxa3drNkxwcFgzdUpIdkt1QTF3d3JqUE1paXZBc2x5Ti1oT28yMkN5YlU3aTJFSmtJZEsxaDRjVXJlMm9kdUJVck5mNGRzYQ?oc=5"
+      ]
+    },
+    {
+      "title": "Vivo T6 Lite teased to launch in India soon with a 6,500mAh battery",
+      "score": 25.18,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVlk1RkowM3R2dGxLZ1ZnVy1LbURqWGdYWk1DU3lteFpiaVk5akF1RkxRR3NEeHBUSXZGdng3aFgyX0xJN2tOWVlqUDFtUVo0bU1tbnktRnMzWFVabGxILWk2RHhZWmNER1NpV09qdk4wcFl5aDNmcEV5VlfSAYIBQVVfeXFMUFNxRkR6S3V6a0Y5V3hNY3RQSWUyWjBoT0RJdVhsTkgxUmpObE0wUjdyajFoQjRPazhUWHdpTms3cmZFbjNUcUxKb1I0dmpoVVd1ZlZvdHZQRXRIYjlBZmZKRHRwSmJLejJNRFBtMW9WdFd5Rm5qWHdHbzM2NW5JdjF0dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTE5TTljVGdCbE9yV3F3eGpVQ1d0M0paRVZjTFVNQzhtWmVINlFhbUU2aFJFbWxxRnYwV0pfNHdoWURuMXYzWW9GYTlKUjM2djI1UlFSS1BnV2NTWGxOTVQ2TElwYjU2Ry1vMU9UNjFEdEEyaHhjTjNHNjFELUttYmFsYjdvbzFzVEQtSGFTbF9RN3p4eG1EeGpJMlN2Mzh6RDdzVW82allzbGZUbkI5dF9KT2pFd05rT1BnVXJyOEo?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzkxekRyeDRPMGlJNGJ6eHZGVmFmZ3ltWWRUX1VReEFiV0h0TkllS180Vlp1anNub284cmh1ZG1iQ1cyNjh4cjVCQWFVcGN1ZEg4QVlZMlgxVVgtNlNIVGc1SGlTdVBSblptbGQ3T3BZeWNHN0VGZWxwNlRQUzNZcDJ4MUdNVC1CbnJlanJxY2Q?oc=5"
+      ]
+    },
+    {
+      "title": "Xiaomi to launch Redmi A8 Pro in India on January 11, days after Xiaomi 18 Pro debut: What to expect",
+      "score": 21.73,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRU15dGxmQlV5cFNjMjNPQzVKUWxMdExGWE1idkVTRlhCWUt6Y1BBcXJsNlY2TklLOFl2RmFrdWJnaDJwaW0tWVBYc05UbFFfUmdrR1oxdGxiMGwxbm4zTC1pbG0tUnhUVzA2d3ItUjZZb3IzUTQ3OGh0OGJlQmp3azlwNEdOc2ZSNFBzaDd1Y2RMSk5UUmxXMjl4ZDE0a2hQQUVkVTlEVElHajZBUlltdm4tOFB1VEJSTkZYck9RelA3NXdJM2lIeERabHcyNEoxUEVoQ3NKaUVwRWVVakpoOWNhS3JOQ05yNGFyZXdaSVZqYllX0gH6AUFVX3lxTE96a2t0WTVSRGxxOG8yNTdRNG9pOERTRmNTN1pTaU8wZ2F3WmdUQjZEMUs0NURIMTRrTDJCZHhQZl9Xc0FTVHA3RXhKcEx1WjhXTzgyanE5MkRsZEVqRkZQR1lKczhlb1BjRHFUdnREM2VKNklpbzkydGlMaGRPOEdabzVHTEdNeWNkS3phaVdSVXJDNjdUYVJXbkJmdW91em8xNUtTNXZnX0pXNHJUcjN3ZENuLUhBUXZ4cFZ3UnM1OFFCMnBoU0FJSHJOaldEblg1UklfejdDOHFRUTBXU2pQa0pzUnl4SW0tMDBkZ1N3VGt6TWRpeUFTVlE?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGFjZzVqRFVJYWE2VUN2MGVmeml3eE9lMHg4dXF6bnc4NllOQkdUQzZVRDNUQ21Rb3Z3TUZaMUVkSDRxRDEzSlVFVGlZN1VzWmJ6UG5xSGE0SVlBQjlsODgxR09Uemw1V2xSSVc3a0xSOWhVR2FOdTloMjBtMnVjTVdsZGdVdldycGFZVWZRNWQxdmI0SUpVRllCa1BTSXhqVUZoOHhlUEpyZWpiRFVlcElyOUdqSUZleUJtLXpMdng4TXpWLWdGSDBrZzTSAcwBQVVfeXFMTXBhY2c1akRVSWFhNlVDdjBlZnppd3hPZTB4OHVxem53ODZZTkJHVEM2VUQzVENtUW92d01GWjFFZEg0cUQxM0pVRVRpWTdVc1pielBucUhhNElZQUI5bDg4MUdPVHpsNVdsUklXN2tMUjloVUdhTnU5aDIwbTJ1Y01XbGRnVXZXcnBhWVVmUTVkMXZiNElKVUZZQmtQU0l4alVGaDh4ZVBKcmVqYkRVZXBJcjlHaklGZXlCbS16THZ4OE16Vi1nRkgwa2c0?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kZWItS25QcnBNVUxadTlfODY3cU9uY1Z6YTVpZmdpeWY1empkVGZUUkhKZ0dvcDR2NnBTRl8xRUhTVFhlNGFXeVlyWTZ1NTZJSW1PYkw3elU3dTFReVlBcjV0dF8wZng0SlBOd0JFakFEYWxVeE5xcTAwaw?oc=5"
       ]
     },
     {
       "title": "RBI asks banks to tighten cybersecurity",
-      "score": 25.87,
+      "score": 25.62,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -95,8 +140,9 @@
     },
     {
       "title": "Bandhan Bank detects cybersecurity incident, says banking operations remain unaffected",
-      "score": 21.08,
+      "score": 22.83,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -107,53 +153,16 @@
       ]
     },
     {
-      "title": "iQOO 16 Series to Launch in India on January 7, 2027",
-      "score": 19.34,
+      "title": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
+      "score": 19.87,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSk1FRGx0WmttbTM3dXZLYTVHV3EySXMtTk9BMXgtMjZhX1NRTXVEVV9acGhxY1o1QWpzdUJDMHJzcXc3RTA4a2htRzlTcUNkdExCTzhVTUxRRVRkSEF2QldiTTlLRFRlN3J1QkFNdmlqUktaeVRIdXFSRF9yM2w0TFAxU3RGUzE1X01R0gGLAUFVX3lxTE1KTUVEbHRaa21tMzd1dkthNUdXcTJJcy1OT0ExeC0yNmFfU1FNdURVX1pwaHFjWjVBanN1QkMwcnNxdzdFMDhraG1HOVNxQ2R0TEJPOFVNTFFFVGRIQXZCV2JNOUtEVGU3cnVCQU12aWpSS1p5VEh1cVJEX3IzbDRMUDFTdEZTMTVfTVE?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE12LVhpWWgxb2ZtZUJORGtrZHlGb1h5Q2pnV3dyVnNYVExVbGphbVB6WjVrcW8xNlE1b3VsMVMyYTlaV1E2bFpUdVE4WGhXX1prdHUzcjNUb1c4MlhHRldhS1V1WDhFd3RsMzNXTGpTZ0h4VFBlOGVveEtPYmE?oc=5"
-      ]
-    },
-    {
-      "title": "After Xiaomi 18 Pro, Redmi A8 Pro launching in India on Jan 11",
-      "score": 21.35,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGFjZzVqRFVJYWE2VUN2MGVmeml3eE9lMHg4dXF6bnc4NllOQkdUQzZVRDNUQ21Rb3Z3TUZaMUVkSDRxRDEzSlVFVGlZN1VzWmJ6UG5xSGE0SVlBQjlsODgxR09Uemw1V2xSSVc3a0xSOWhVR2FOdTloMjBtMnVjTVdsZGdVdldycGFZVWZRNWQxdmI0SUpVRllCa1BTSXhqVUZoOHhlUEpyZWpiRFVlcElyOUdqSUZleUJtLXpMdng4TXpWLWdGSDBrZzTSAcwBQVVfeXFMTXBhY2c1akRVSWFhNlVDdjBlZnppd3hPZTB4OHVxem53ODZZTkJHVEM2VUQzVENtUW92d01GWjFFZEg0cUQxM0pVRVRpWTdVc1pielBucUhhNElZQUI5bDg4MUdPVHpsNVdsUklXN2tMUjloVUdhTnU5aDIwbTJ1Y01XbGRnVXZXcnBhWVVmUTVkMXZiNElKVUZZQmtQU0l4alVGaDh4ZVBKcmVqYkRVZXBJcjlHaklGZXlCbS16THZ4OE16Vi1nRkgwa2c0?oc=5",
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYWQyN1MyUFhaTW1EX21ZcW4tZkdHbHQyUWZ1T1NWN04zb1g0Wk1LRGpZWlh4SWdMYm9kSFZMSl9iTVlMY1U5em51di00QVFSbWp1cmk2bXl3S283YTc3Y3hfeHhac0VaMFhEQTBMMFpsQVBMUzczSUU5SXdSY2o1aTh30gGHAUFVX3lxTE5iWkNtX2VpWlhaUkdqNUF4QjYzMVRzUkdBZ0xRbXJKYUxpMXNydGZkd2RxaUlPUmNhRkJnUEI5eWtjWDdKT1U0YmQtbjFrbzRtOFdoRUd5Z292SVRZYmtHWDQwS3l2TU9UQWRMb1hvZmE0NDZkeml5SHhsMlRGaHpTWjZjamZKOA?oc=5"
-      ]
-    },
-    {
-      "title": "Vivo T6 Lite teased to launch in India soon with a 6,500mAh battery",
-      "score": 27.56,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVlk1RkowM3R2dGxLZ1ZnVy1LbURqWGdYWk1DU3lteFpiaVk5akF1RkxRR3NEeHBUSXZGdng3aFgyX0xJN2tOWVlqUDFtUVo0bU1tbnktRnMzWFVabGxILWk2RHhZWmNER1NpV09qdk4wcFl5aDNmcEV5VlfSAYIBQVVfeXFMUFNxRkR6S3V6a0Y5V3hNY3RQSWUyWjBoT0RJdVhsTkgxUmpObE0wUjdyajFoQjRPazhUWHdpTms3cmZFbjNUcUxKb1I0dmpoVVd1ZlZvdHZQRXRIYjlBZmZKRHRwSmJLejJNRFBtMW9WdFd5Rm5qWHdHbzM2NW5JdjF0dw?oc=5",
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTE15Tm5zd092eU5Eck1TZGlVRzVpZVh6c0xmcC1udnZZVEpyU0tEYzN4aXlxa3drNkxwcFgzdUpIdkt1QTF3d3JqUE1paXZBc2x5Ti1oT28yMkN5YlU3aTJFSmtJZEsxaDRjVXJlMm9kdUJVck5mNGRzYQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTE5TTljVGdCbE9yV3F3eGpVQ1d0M0paRVZjTFVNQzhtWmVINlFhbUU2aFJFbWxxRnYwV0pfNHdoWURuMXYzWW9GYTlKUjM2djI1UlFSS1BnV2NTWGxOTVQ2TElwYjU2Ry1vMU9UNjFEdEEyaHhjTjNHNjFELUttYmFsYjdvbzFzVEQtSGFTbF9RN3p4eG1EeGpJMlN2Mzh6RDdzVW82allzbGZUbkI5dF9KT2pFd05rT1BnVXJyOEo?oc=5"
-      ]
-    },
-    {
-      "title": "ISRO has 99 reserved-category backlog vacancies, special recruitment drives underway",
-      "score": 19.74,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzNJRFM4aWlIVmtMcmZDVnNHYVZpTDZveHBCRUJHNExDcHQ3RjZLZlVXbEFrbWc3NnFtczQwY2o3SlBKVDltZDYyRF9EQ2RnOTdHbWo0RXdNdk9ScjdYSE83ZHVFbUxkdl9zV0RQLUdiZEVza3pFSDdvS0Y4dXZ5YloteURxMzlEWFRiZnc5NWZLcExxbUREbWV0d25GZ1dJOUNTbGtZQ0NhMjJwSU8tRzFGSdIBwAFBVV95cUxQNy1WbERPcWFkdnp1R2VEYVN4eDVhV0lRamV3bW1pQmRRb2RGRExsU2duOVgyUjBBM0ludXExUE9KTXJwWEdrdUVjQ0ZHNnRPa0NBQ2tnWWxfMUIxNVJrejdHWHlkbmNrelJsRDVONHJpTDM2RW01Y0t3MmNvUmhpY1BzQU5kTWIyb0tFbHhNT0RNNXdJeHhYSVF2d0pJNjN0TlFrVEhhZ3diamF5bjdOclUyZ2VnSkNpNFFWUjJia0w?oc=5",
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ0c4M0Nndlp1eEJLakZ2UjZmM1hxYWdPNFNpZ1NBT1RKNHlSYkxtRFRsU3QzZFFDYlNxby15bnh2UDBKLVBKVm41SWQyb3c2ZWJWZTh0T29MNFA5NHVPWDdIMDB6aDRDc21FRFFBSFhJNFdFU1JKXzZhUjdJSnVTU2dZalhMYmhpanpRUkR4MUtueXZuUHJFSXVpSU9iNmRkaXRGYmhkTHJJUVFLRlk3VWJReGtTWlU1R2dfY3FmamVQTkNjd2E0R1BwT3l2SXZrdGN2V1pYODhfZW94c3fSAeMBQVVfeXFMTklqRzdpa3JDQU1Ic2s2Z1kzWENfaVVmYXJWWnlJNkJfNF9HT3pBejg2b0dUTmozOU5JQnV0TS05SXNxcnA0SjZzY3ZvdDcxdGJfTTFMa0pRV3hLWjRXOF9wSzd6aU15RWQxUEk0ck9ZR3g2aXdJX2QtWDVCSXFjWFhjRWgtcnlHYzZlTENseDAwNmRfT0gtbllSdzE0cTYweGt0M3FaRUV3cHIxd05BVHh2emIzamN0ckZLMkNYcXR2dEJqYWY3U2pzWkdyU25aVkVreno2aGgwZmRYQzB3X240NWs?oc=5"
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeENEZFFkQ3lFZkFTX0VydmZsMVMwMFM3V1h0ejFvY0dCaktaTy1kRUxaRmF4WUZabmwyblozaWdudEpBeHRiVFJIWEM5UVljQWU1TnZxWlRLVEtzNFU5Yzh2NE90bFpGbVdoVUpvdng2bkU5eVA5Qk9YemRLTV9fZ01NVEVWYzZzOUw2cWVWUkszSGh3ZGx4VEV6WXo1MDdrQWdnd1Z4RHA0RFdISm5qSy1remVxc0lkc09NTkcySnduT0lTNTFGTlRnN2RDT2lZV3lRM1VIZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeENEZFFkQ3lFZkFTX0VydmZsMVMwMFM3V1h0ejFvY0dCaktaTy1kRUxaRmF4WUZabmwyblozaWdudEpBeHRiVFJIWEM5UVljQWU1TnZxWlRLVEtzNFU5Yzh2NE90bFpGbVdoVUpvdng2bkU5eVA5Qk9YemRLTV9fZ01NVEVWYzZzOUw2cWVWUkszSGh3ZGx4VEV6WXo1MDdrQWdnd1Z4RHA0RFdISm5qSy1remVxc0lkc09NTkcySnduT0lTNTFGTlRnN2RDT2lZV3lRM1VIZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeENEZFFkQ3lFZkFTX0VydmZsMVMwMFM3V1h0ejFvY0dCaktaTy1kRUxaRmF4WUZabmwyblozaWdudEpBeHRiVFJIWEM5UVljQWU1TnZxWlRLVEtzNFU5Yzh2NE90bFpGbVdoVUpvdng2bkU5eVA5Qk9YemRLTV9fZ01NVEVWYzZzOUw2cWVWUkszSGh3ZGx4VEV6WXo1MDdrQWdnd1Z4RHA0RFdISm5qSy1remVxc0lkc09NTkcySnduT0lTNTFGTlRnN2RDT2lZV3lRM1VIZw?oc=5"
       ]
     }
   ]
