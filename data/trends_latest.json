@@ -1,91 +1,75 @@
 {
-  "job_id": "2026-12-30-evening-1801",
-  "chosen": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-  "reason": "Oracle lining up $15.7 billion to secure custom OpenAI chips highlights the massive hardware arms race defining the future of AI infrastructure.",
+  "job_id": "2026-12-31-morning-0009",
+  "chosen": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+  "reason": "This open-source AI agent toolkit allows game developers to create pixel art with dynamic 3D lighting and weather effects directly in Godot.",
   "candidates": [
     {
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "score": 29.85,
+      "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "score": 23.68,
       "kinds": [
-        "news"
+        "github"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2VEaTR6SlN3cmV5bEhfRE5vMUFRbll1dklVS1FmZjBQR1NSajY4c3BXekpVZWJncGpZSG9xa3ZEdWgzN0FyYkF1X2s2NGxETjlkOU5OOFhNbWwzNjh5VjhfQV9DYVQyY3ZCWFkybDZqRGoxbElzcnEtSGg3Umw1R9IBhgFBVV95cUxPWHZuLXpLU01HTzlDYUtadGZiUjhmZk5RemFsc0JiX09ZbUhheTlFd0ZDVVZRYU9uRm5wOHltUmRJV3FaSUxCeDJIUlFnazRka0xaSG9Yb2xiTkZmdVlfZTFreDFBckR4ckt6bGFkS3g5U0d5OWoyYi03aEhoV0h2WENtQ2xDZw?oc=5",
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxORjZxMkxRQk56cVh3b1VfUWIyRm1DcXpCdXFBRmpPYVRSTm9xVUNJQzY2VHowaE52MFd6Mi10TWdVUklpUFRUTmlEU0YzOFdPQTA2dGoyN2VLZVVldVFOU2VFaGw0Ty1QM1dNdzYzLWJLakJEUm9qY1YwSUxMRFBLTnlXUjlObkFFbTUxeXZfSEJJdEpic3JHQkFESncwbDludTJrampOeTRpZHhmOWhZeHpR?oc=5",
-        "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUjhLTU9hc1JHLUVDc2hKTlNlOG82c3JiT3JZX0xpLVdhU0tIYzR1UkExTU9GbjN0Y0NpQXRTbHQ5bnBmTDlVS2cxMnROSzJzVHU5RWFIa2dkZGlrZ2NUZDNKWXBvM2JSMnNDOGtpMm5PMWt5N1EzQWtWVS1LYjNndUxWYmVMMy16Mlo0aENMOVk2MmkwalExLTBXeGFLemxzMEVabncxclpaT1NzdUZFd3N2enhMd0NjWmV1WFVhRHVOcFBlYUZ1X2ZpUjRxeE1LOG8tSHNqdkdLMTNMTWIxejNCdDZIV0RDOXE2U0VpSDdMVG1ZNVZ2WHh3ZG5aV3dkdGhrTDB0TW1maXg2bGV6WGt2Tzk5NnU0NWhCMzRCOTNnaG1MZEUyTE9aSQ?oc=5"
+        "https://github.com/DeadInternetStudios/wet-pixels"
       ]
     },
     {
-      "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
-      "score": 23.57,
+      "title": "Andhra Pradesh offers Nvidia AI chips for about $1 an hour",
+      "score": 18.83,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUdsWUdFS294cnRnYno1UkFrc0xqQTJpbzhNWlRWaUs2bmdiSjhEVDc4QVVNcXFwMGtRVFRPOGEyVFZIRW5mTUVqR0FMWHM0T0c1MFJVcVVzWS1RM1lHaUZpRDRkRzJRa1VfNVBVX2tHMG8yT0lNbmdMeVJPbHJISnFfdmFNVlZoeWQ2WDV6M013b3BhV28wZmVR?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLVVlZ0NOWDBCNnRzcUFZOE1MZDVqbGVlbjlMT3p4TmtYQWhvZGNHcHlLWGJHQmZKQlN1czJ1M0plZm95eXJibWM3ekd4UWlEcENSbVE3ZmdqZWtxZ0VKLW1yNXBmeFdXaGFVYnZpeG92aXFDRXU1NjZKQ2xGSzhOeDFhQTVMM3VzUkg2ZlFTcFdnNHNBbDRIekhRMEtuUl82MmpOVmFQMTRlSDF4ZTIxUVVianM2XzNnU3ZzWXJVVTJzZzNNaHZiYmtn0gHQAUFVX3lxTE9tWXFBczR3R1JEd2ZSeWs0bmdTSVI5M0JrU2U4ZEdrOWxJZ1lpNmN1YldoamloQWpRbDRxM0RISEVKblBsaDBDUU1zZndEVHQzcXF6TFl6cU9Cb0EtSzhoTVk4c3pHUHJldXlLOERLVGVtU3R6VEZiVTQ1eFN5RFVmY0FWeUdKNVY3aWhRYVJvdWdrX1JzbFN2ci1NdDJ3bFdNWl9ucUp6RW9MSGxrWnF0YWk0cTJPeFZkV25FSGQydnpRdnZhb29JS0Ftck1YTlo?oc=5"
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaFlCeWVQSzhycXY5YnhfY01ZWkc3cUZORTV2anR5S3VnZ3ZFSUlEeXg4TE1XY3NjQXJMS3hVWHZKWGJ0emk4U3FJeXNBVi1yNnZhMnloWXJKNW5vRDlCTUhwUnZDTlNad1lkYWMxMExLQV9CaFZQN1QyUFRfeXcxV0gtbkI?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVR2cTc0Z19FQ1V3dG5lenp0am5DSmN1ZGowaDUtU1NjSk05MGdzR1FadGVGVUk4cTRYSmJuOG1fOU44d0oxNDlEV3VpUmRvODNjbzVLRmtERmhJWVVEQ0hqWGFzTFNTTjVvSVhyODc4aUhQTTk0TWVDR241eXVvMjBIdGZpX2xIbjZjeFZwQXNHVW9LN2R4QXFTMEdQZ20wYzZTbG9obzduc20w?oc=5"
+      ]
+    },
+    {
+      "title": "CEOs & Founders to Take Centre Stage at India Agentic AI, MarTech & CX Week 2027",
+      "score": 20.14,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQTZLWG80VmJyS2NMS05ScDlGMGh0N1d4OWxRZXlSSWlNaXBMNUhjckhucnFvU19vN2RHN1g1Ui1GZTR0c2R3T3VkamRqUksxOUt4aUM0WTNxMkI2ZTFpUTdSYWpsNHlWb0xFOGx2QzVaN1VhaUI4UFNLTWFrYnJPOWZTLWhuMXdqWTdPX1FWLXZaSEg5NXkxXzFneFRESE5rMGdPYmZ6YlhDb0IzMnpSeWcwbGxSdlNWelEwZS1NdXVhWmpDY1pRZjJfVXpUdw?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS1g3WEVkMTlyOEFTSzRfZnpiWEdjWGFiQVphYXlMNWszcDZMcnA2b28wWWRpSTN0aE91VnJuZ1FSSnR5NGhDdExfM0thZGpaeTMxazh0Z3NLUFdHUmppVXdNQ1hMSjN1OWJMdHpacS1hamNXM3YwTEdVNEF2WFoyT0JoWVZxOEVHNldPX2xaUkN1aFZwVHpfZkZqaVdiLXRHY2pXbFpSaUVxNktDR1FkZDVJcDE1VEpBVmpOakF2bnNlQlY1R090eWZESFZOZw?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQTZLWG80VmJyS2NMS05ScDlGMGh0N1d4OWxRZXlSSWlNaXBMNUhjckhucnFvU19vN2RHN1g1Ui1GZTR0c2R3T3VkamRqUksxOUt4aUM0WTNxMkI2ZTFpUTdSYWpsNHlWb0xFOGx2QzVaN1VhaUI4UFNLTWFrYnJPOWZTLWhuMXdqWTdPX1FWLXZaSEg5NXkxXzFneFRESE5rMGdPYmZ6YlhDb0IzMnpSeWcwbGxSdlNWelEwZS1NdXVhWmpDY1pRZjJfVXpUdw?oc=5"
+      ]
+    },
+    {
+      "title": "Semiconductor and AI Revolution",
+      "score": 19.1,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE03SS1wZUdJOUt4dlpfa0pSWGJ4a0RSUEstVmRiRmYwYUYtSV9qWFNnZFZhR1ZwN0dqcEw5NEFnb1lxclBGOFI3V1dQMmxKZURwOWw0dk85TWlWWnRFdW91YW90Ujhudm4zSkdramxiVDd0akJfSV80?oc=5",
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObUF4X1ZtaDRSUkNOMkVpZXFYU1dmTFZLN3ZHNTlQZkVDZkZUOU5hM1NCelZHMFJRTjI5ZzYyeEt3dzRZRWUtcFFqQWllcEpwczJkV2lfVVhkR3k3Y0xSeDFIQ0RmUzcwZzgwNGxzZDhOZVFlejhvTEh5RndiSnhOVDVSTjBQOHB6RjdTQndOOWxqdW14dlVYMEZscDA5bG5ta0VKeWxLcFhHM1o1VHF4QTkwTjAyY252aEhjZXp6VFl0SVBhTFQzMWU0UHd5WkVWeTBUc3RXTzlPRk9KLWs0WW83TDc2QQ?oc=5"
       ]
     },
     {
       "title": "60 of our biggest announcements in 2026",
-      "score": 26.67,
+      "score": 23.13,
       "kinds": [
         "backlog",
-        "news",
         "official"
       ],
       "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc1lsTFRYUTdiM0dZbDF6MU41dVYyZ0h5OWpKZFE0bHR2YVpxN1p5cDRKUElqaHBOeG12a2JuMk0weFNaZjAxMXlQejQ0RzBwMDNPWkpNMFM5TGo1QWpQWmtkZ2xKcHlSbkFMR1VzMXQybFFhS04xLTVTRlFTczk2SjAzYTNKbUo3cDVKN3RyRWxIYkU4SlZVZkdGODlUOTVQbVQ4?oc=5",
         "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-        "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
-      ]
-    },
-    {
-      "title": "Isro finalises test vehicle design, launch and landing site for reusable rocket",
-      "score": 20.5,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUUphRjZWR09iYmtZQWVJMnhzY3cyNHpwXzUxc0VwT0ZaN2owYVkya0tOMkNCMVRBOHVVMVo1dmZzNFdxLU85anhsN1pqenU0ZHJETW9YZ3I1RmxrY0YzYnBLSjhUR1NFYTNUTDFWUjFJYmF1MWVidndIOElYdUpva2V0SktQYWV2QmtoekVUdjczUzhlX1F4SUVRLWZiZExtVWpQeE85YVZlMHBiUmNaWjBBS21oYUhTaC1ldUVlSEtrRUxFUWZ1ZU9saGVqRGQ4U3VIT092YmlyQ2lUQ0QxT1J30gHnAUFVX3lxTE5KVEk4ZHBFdV9EUUl0VkthaHNXcmhZVnRfSHF2MmtCZFJsN2dsdDFscWlqNmtQSFFWWl9Ga2FVa21FMklFeUIxQ01rbXBVOUM4WlB5N2Y5bHVtS3RBSHg2eHo3b01fdnQxWlpTRkhVMGVJN0NEZDM1MzQwNm9OZkd2VGhNMDVhamlYdVgtQkJvc29PRHk2ZzdBRTlqWVFvNTNvMENXOHJxZnJxNHJwNFNfMzJfcVJxMUtUbnVHcExBV1A5QTNQbHhmanVSc1RkZ2ZOeFMwVGlIQ01TNndEcVV0RXBqX3FQOA?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeENNQi1UeGU3UGdaTDZkWlBVeUkzTnlHb202cEl3RkM3YzduRzFKUDAwNWxSZjh0WlA1SFBwQW9SZHhmRjJyMC1Eb3BVWFA2MnA1clk3NjJTMFJ0VkpRNUtJS0VNd1JvSDhNNWFuSEZLekJwR2NVeXF3d2tuay1QMnJBQUJOTkh4Y0ZjQ1dHQ1pOcDE0X0U3YzIzUjFmZU0?oc=5",
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaVJzR3ROM3FWZVZwdUVRUVFUWmNIaEZMejJnYVZlbVRrc25LNV8yeldSVlRreWFjZmVUVm9DLUViTEtmY1RaaUNoaUp6Y3NfMjl2NWRBelpHbFVWRnJVeVg3ZFhZY1JUQ05tS2hJMTBjcHhtR0Q0Z3dNS1BPWTdnQ3Zab3VCenFUMGM4Zm5McU11R2JpQ1E1S2xHYnR4TkJiTFNqWmZVY3h2Y3J0QkdrZEloNmhZOE0?oc=5"
-      ]
-    },
-    {
-      "title": "10 Indian startups that raised the biggest funding rounds in 2026",
-      "score": 19.94,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcFVhX3NwZThjNXVDWVRDbzQtd29HWUJuUWJCcklHcUozdHBzOG15Y0RIVlQ0NGxPWEVvMEFHdURURy1ZREx6M0REaDRULWxDQVVWaW8tdTI5dWx0b2E0MW4xMGg2VjNmZk5Ha2taNkIyMUdicEpwbzdDczJoR0h6ODF0WTdCeHVPYUZYUW96UUw0M3RkMW5xSnB2WkhreVNObEsyN3NQZDRDLV92U1R6MV9UbGc3QdIBtgFBVV95cUxPcFVhX3NwZThjNXVDWVRDbzQtd29HWUJuUWJCcklHcUozdHBzOG15Y0RIVlQ0NGxPWEVvMEFHdURURy1ZREx6M0REaDRULWxDQVVWaW8tdTI5dWx0b2E0MW4xMGg2VjNmZk5Ha2taNkIyMUdicEpwbzdDczJoR0h6ODF0WTdCeHVPYUZYUW96UUw0M3RkMW5xSnB2WkhreVNObEsyN3NQZDRDLV92U1R6MV9UbGc3QQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEXzR0XzBYd1QxMkpaUVF4OEYyUXp4S0dMalFtY1owVDNDTlFGTXZldW0xU2RQeDRXeEFqdm1ldFIyN0hpSlpHd2kwUWZ2Wlg0ZGc?oc=5"
-      ]
-    },
-    {
-      "title": "ISRO eyes 14 launches in 2027 as Centre says private sector entry has strengthened space programme",
-      "score": 21.8,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUmVQUXkwUTAtN2RWWGh2SjhYVEhVXzBadTBPMV9GV05UVjEyT1FRbnJ1VldBclY4Y0RENU0tZkwwU0lxZTVVWXJ6OXFjb2tSVG1FOHZWcTNMc0p4UFRHWW1jV21famxjQXpzQjdlZlI4MFRVWmc3NWo3T09hbFFwNlNFc3JpN2NEdVZuUnFyeVk5aTZSbC1PUXhKWk5oWk5zMTlSbnVSejAyV3RRSXA0TFFpQXowNUJoclJpN3M5bDV2U3plMk9nbnV5YmFpZ1F1TnZ0VkVmZzVyWUlZVTl6VkpOMNIB8AFBVV95cUxPRzQzeEpzVjNVWExpem11ZjRaVU9kTE1ZY3ZpeGt3NFhsemExVVRWYzFocllVYmVZcVlxWkhDUFdnREREUXhqQmlDNnhVZTA3NEtnSjFxbk96SUdfaGt5NEpGenl2OUVQN1NtX0FyN1ZxLVkzTllWVTRzNUwwT1VVQm9qRWppSG9nSjUxN3BTZUlmRTU3dUlJa0phTHhkbmdlS2RWVmMwR0RpbGpTeDBDRXdWUDBzQ3ktd3dNaXh3azBESHM1cEdFRktFR3Z1eEtGYU85VzE2ZEhoWmx6b3RJMV9EbzF0bUJsTjZiRVhUVmM?oc=5",
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzZqdFA2cDdPdTRvRXVMRTlRTnRvWUpjYUJ0d1RxaV9FMWhKamlpZ3owT3AwcmZhMDIyRTNHWVdYcERyUFBvVl9VSFRCQ0MyUlhjTTJCMktwa2huUEZGVXJuZ0RjR0JzbjRoZmVzTlB5Z1RYeGNqekZyUWxQclZOZk5tZXZKVVFnd0lXUUVpZVF4VGJ4dTB2bkQxdEhmcllOeHVZXzlLZjNCWERtbHRkYnR30gG_AUFVX3lxTE5icnc1MUF0dmZ3b0Z0OTM1QWZzTmNOaFVpZ2lVZTNvc3M0bFBfQTdYcEVTbzZFR0hyTHBua1drMXBFZmRRdXFPaTllUjlKYU5tRl9qYlpXWm5Bbzhzc3BlakxOVXlFV0daS3dsOW0xSzBJelBzaDdfRXlwRHBWOFNpX2x6dUhuU1dZeENReEUzWjdyS3RwMmFBUE1zNkhVSTNiVS1TMl9OUFhJYkQ0bWxUN0hRMmZRemxxOW1wb0Uw?oc=5",
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWjNKSFhFcVA0eUNLcVVqWTZkR1BETW9BU0ZSRS1uOGpBVUJhS054NDBHQ2w5VDhOQlItNENVUDU3OGppWkhmaHQwWmltLTR4VzQ4S25ROUtBSWlQc2FFUm5WTXR5bDVMZ1YtSm9fNHVNaElwd0thN3RQZ0k4aVpNdVdQV2FQWEZPZ2F5eTJ2NHZSN3Y5R01ZV1ktSDItZFdyRTNTZHBWcmY0bXRVcFg2VGdpc2x3R1dTWXA3WXFkV2dkalNJNlRQa1IwN2kzS0UyemlRTVJ5RHpHZ9IB3wFBVV95cUxNdURkZWlwYllkNzF1ZDFWTGhkc2NoQld3QVdJY0RRdlVJbUlaUjhFNHdPNmVVZ1pnWVcxNlhzbEVybjg1cVVJdi13UDdHY0t4UTRYb1JaS0xiMUdlSThRRUowU2ltRl9lQjNBT3NzeS1YemNBTU85M3pVRS1TQ3JhZ2J0UThIWjdncXhabS0tOFkzcFZCcVphWi1sRV91SlZGV0hPUzhKRUZWVDd5YVJlYlkxMnZCYWdzNEpHdVVNeGRMRmVYR1gtbWRrYU90OW1OUmZ4VTcyVjJkNzlGWllN?oc=5"
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc1lsTFRYUTdiM0dZbDF6MU41dVYyZ0h5OWpKZFE0bHR2YVpxN1p5cDRKUElqaHBOeG12a2JuMk0weFNaZjAxMXlQejQ0RzBwMDNPWkpNMFM5TGo1QWpQWmtkZ2xKcHlSbkFMR1VzMXQybFFhS04xLTVTRlFTczk2SjAzYTNKbUo3cDVKN3RyRWxIYkU4SlZVZkdGODlUOTVQbVQ4?oc=5"
       ]
     },
     {
       "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
-      "score": 21.71,
+      "score": 24.36,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -96,21 +80,62 @@
       ]
     },
     {
-      "title": "CEOs & Founders to Take Centre Stage at India Agentic AI, MarTech & CX Week 2027",
-      "score": 19.67,
+      "title": "Isro finalises test vehicle design, launch and landing site for reusable rocket",
+      "score": 20.97,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUUphRjZWR09iYmtZQWVJMnhzY3cyNHpwXzUxc0VwT0ZaN2owYVkya0tOMkNCMVRBOHVVMVo1dmZzNFdxLU85anhsN1pqenU0ZHJETW9YZ3I1RmxrY0YzYnBLSjhUR1NFYTNUTDFWUjFJYmF1MWVidndIOElYdUpva2V0SktQYWV2QmtoekVUdjczUzhlX1F4SUVRLWZiZExtVWpQeE85YVZlMHBiUmNaWjBBS21oYUhTaC1ldUVlSEtrRUxFUWZ1ZU9saGVqRGQ4U3VIT092YmlyQ2lUQ0QxT1J30gHnAUFVX3lxTE5KVEk4ZHBFdV9EUUl0VkthaHNXcmhZVnRfSHF2MmtCZFJsN2dsdDFscWlqNmtQSFFWWl9Ga2FVa21FMklFeUIxQ01rbXBVOUM4WlB5N2Y5bHVtS3RBSHg2eHo3b01fdnQxWlpTRkhVMGVJN0NEZDM1MzQwNm9OZkd2VGhNMDVhamlYdVgtQkJvc29PRHk2ZzdBRTlqWVFvNTNvMENXOHJxZnJxNHJwNFNfMzJfcVJxMUtUbnVHcExBV1A5QTNQbHhmanVSc1RkZ2ZOeFMwVGlIQ01TNndEcVV0RXBqX3FQOA?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaVJzR3ROM3FWZVZwdUVRUVFUWmNIaEZMejJnYVZlbVRrc25LNV8yeldSVlRreWFjZmVUVm9DLUViTEtmY1RaaUNoaUp6Y3NfMjl2NWRBelpHbFVWRnJVeVg3ZFhZY1JUQ05tS2hJMTBjcHhtR0Q0Z3dNS1BPWTdnQ3Zab3VCenFUMGM4Zm5McU11R2JpQ1E1S2xHYnR4TkJiTFNqWmZVY3h2Y3J0QkdrZEloNmhZOE0?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeENNQi1UeGU3UGdaTDZkWlBVeUkzTnlHb202cEl3RkM3YzduRzFKUDAwNWxSZjh0WlA1SFBwQW9SZHhmRjJyMC1Eb3BVWFA2MnA1clk3NjJTMFJ0VkpRNUtJS0VNd1JvSDhNNWFuSEZLekJwR2NVeXF3d2tuay1QMnJBQUJOTkh4Y0ZjQ1dHQ1pOcDE0X0U3YzIzUjFmZU0?oc=5"
+      ]
+    },
+    {
+      "title": "ISRO eyes 14 launches in 2027 as Centre says private sector entry has strengthened space programme",
+      "score": 22.26,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUmVQUXkwUTAtN2RWWGh2SjhYVEhVXzBadTBPMV9GV05UVjEyT1FRbnJ1VldBclY4Y0RENU0tZkwwU0lxZTVVWXJ6OXFjb2tSVG1FOHZWcTNMc0p4UFRHWW1jV21famxjQXpzQjdlZlI4MFRVWmc3NWo3T09hbFFwNlNFc3JpN2NEdVZuUnFyeVk5aTZSbC1PUXhKWk5oWk5zMTlSbnVSejAyV3RRSXA0TFFpQXowNUJoclJpN3M5bDV2U3plMk9nbnV5YmFpZ1F1TnZ0VkVmZzVyWUlZVTl6VkpOMNIB8AFBVV95cUxPRzQzeEpzVjNVWExpem11ZjRaVU9kTE1ZY3ZpeGt3NFhsemExVVRWYzFocllVYmVZcVlxWkhDUFdnREREUXhqQmlDNnhVZTA3NEtnSjFxbk96SUdfaGt5NEpGenl2OUVQN1NtX0FyN1ZxLVkzTllWVTRzNUwwT1VVQm9qRWppSG9nSjUxN3BTZUlmRTU3dUlJa0phTHhkbmdlS2RWVmMwR0RpbGpTeDBDRXdWUDBzQ3ktd3dNaXh3azBESHM1cEdFRktFR3Z1eEtGYU85VzE2ZEhoWmx6b3RJMV9EbzF0bUJsTjZiRVhUVmM?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzZqdFA2cDdPdTRvRXVMRTlRTnRvWUpjYUJ0d1RxaV9FMWhKamlpZ3owT3AwcmZhMDIyRTNHWVdYcERyUFBvVl9VSFRCQ0MyUlhjTTJCMktwa2huUEZGVXJuZ0RjR0JzbjRoZmVzTlB5Z1RYeGNqekZyUWxQclZOZk5tZXZKVVFnd0lXUUVpZVF4VGJ4dTB2bkQxdEhmcllOeHVZXzlLZjNCWERtbHRkYnR30gG_AUFVX3lxTE5icnc1MUF0dmZ3b0Z0OTM1QWZzTmNOaFVpZ2lVZTNvc3M0bFBfQTdYcEVTbzZFR0hyTHBua1drMXBFZmRRdXFPaTllUjlKYU5tRl9qYlpXWm5Bbzhzc3BlakxOVXlFV0daS3dsOW0xSzBJelBzaDdfRXlwRHBWOFNpX2x6dUhuU1dZeENReEUzWjdyS3RwMmFBUE1zNkhVSTNiVS1TMl9OUFhJYkQ0bWxUN0hRMmZRemxxOW1wb0Uw?oc=5",
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWjNKSFhFcVA0eUNLcVVqWTZkR1BETW9BU0ZSRS1uOGpBVUJhS054NDBHQ2w5VDhOQlItNENVUDU3OGppWkhmaHQwWmltLTR4VzQ4S25ROUtBSWlQc2FFUm5WTXR5bDVMZ1YtSm9fNHVNaElwd0thN3RQZ0k4aVpNdVdQV2FQWEZPZ2F5eTJ2NHZSN3Y5R01ZV1ktSDItZFdyRTNTZHBWcmY0bXRVcFg2VGdpc2x3R1dTWXA3WXFkV2dkalNJNlRQa1IwN2kzS0UyemlRTVJ5RHpHZ9IB3wFBVV95cUxNdURkZWlwYllkNzF1ZDFWTGhkc2NoQld3QVdJY0RRdlVJbUlaUjhFNHdPNmVVZ1pnWVcxNlhzbEVybjg1cVVJdi13UDdHY0t4UTRYb1JaS0xiMUdlSThRRUowU2ltRl9lQjNBT3NzeS1YemNBTU85M3pVRS1TQ3JhZ2J0UThIWjdncXhabS0tOFkzcFZCcVphWi1sRV91SlZGV0hPUzhKRUZWVDd5YVJlYlkxMnZCYWdzNEpHdVVNeGRMRmVYR1gtbWRrYU90OW1OUmZ4VTcyVjJkNzlGWllN?oc=5"
+      ]
+    },
+    {
+      "title": "Upcoming Smartphones in India: January 2027 Launch Dates",
+      "score": 19.71,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQTZLWG80VmJyS2NMS05ScDlGMGh0N1d4OWxRZXlSSWlNaXBMNUhjckhucnFvU19vN2RHN1g1Ui1GZTR0c2R3T3VkamRqUksxOUt4aUM0WTNxMkI2ZTFpUTdSYWpsNHlWb0xFOGx2QzVaN1VhaUI4UFNLTWFrYnJPOWZTLWhuMXdqWTdPX1FWLXZaSEg5NXkxXzFneFRESE5rMGdPYmZ6YlhDb0IzMnpSeWcwbGxSdlNWelEwZS1NdXVhWmpDY1pRZjJfVXpUdw?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS1g3WEVkMTlyOEFTSzRfZnpiWEdjWGFiQVphYXlMNWszcDZMcnA2b28wWWRpSTN0aE91VnJuZ1FSSnR5NGhDdExfM0thZGpaeTMxazh0Z3NLUFdHUmppVXdNQ1hMSjN1OWJMdHpacS1hamNXM3YwTEdVNEF2WFoyT0JoWVZxOEVHNldPX2xaUkN1aFZwVHpfZkZqaVdiLXRHY2pXbFpSaUVxNktDR1FkZDVJcDE1VEpBVmpOakF2bnNlQlY1R090eWZESFZOZw?oc=5"
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRTC1kd2R5T0FpU1ozcE5GNzd6NGJZTVVILVk2LS1KQTU0R29FUDJLMEx6bzRMRmxPbHNTUEZzd1BTQjJ3RnNwNlJ5eVBKRTZsZHdIRVhrZFk5N2ZHQjZJRTJUREVtXzBGN1JER1ZmaDdCdXFEUnc?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkJaZkR4TWlsR2RwbmhSSXE5WEVMTUxxd1Npa2p4SkNJR1RQeDJJZU9SVzAtZXc5VkpmYW0wUmZmcElUcTAxbmMwSDFuVlpuWnpLVm9qb2E1NHc3QVlJRkI2YjF6RFhHSXdDaDVZTGlJU0xWLVdWeVFfT01BU0NXZ094WFIzTlk?oc=5"
+      ]
+    },
+    {
+      "title": "Wobble Speed 5G Display Specifications Confirmed Ahead of India Launch in January",
+      "score": 18.88,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYlNsaVVPYlB5RDRZb0dwYmpYSm5XVVprcWRZbWJCaE1RRWRldmpocFZpN3ZFZHdycjFHR2x3WmpuOURQUEFEb1hKa3JYSnVwamhpUFA3bzB2R3pIM0JaVlphNFd1SHpTT05nTS1pcGxEZVM3ekZQY1NaejBNaG1MdlpLN1lZc2xUVTRaTm5vNUxxYk5iTHVGVzhhc3QyZklERk02UjZBOUQtQWV5M2dLeXA0cVlOZ08zTzNn0gHAAUFVX3lxTE05ckJ0Y0pTTlpZZTN0MldOdUMzY2E5TmxHZm9UYzRCVlRycjVKMEpPUnE2RzFYRXVGZWlFdHhKTG15LW4weUZWbmpqWks4dnlrN3RKY3BEMUo3MlhiYUdFSjBCVUNVN3F3Wi1BdGQyVXlNTGlSVlZpTnJEUkl6THJsUE80ck5FZXdWT2gzSlBERklfQmIwZGlwRUctLUp5WksyY0ptX25XTUlfdllkdE5rdURocjBNLTRfOS1paWxMZA?oc=5",
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZUxHbUdFVEJ2QmlpUXhRVHdkSkpiMFk4ZFlEWG4xcFdUa1RvOXIySjViQ2poRG1hczY4VTg1OGRCcjNFZkkwVld5SE40b0JFNTBuSmduSFFodUJfazdibWp4RmFQS3Mxb3UtOTFvMVY2ZmJFcVEtOGlYbGxzcmpkM3MtOTJKaWpiV2xoX3FrektEbGVGZDVEYnl1cU9HMkVYUXo1b2Z6NWtjYUNDaEgzRUZya1BpbFZkc01FOXl2OEkwc1VYb1pySkk1NFJlbVRwQ1NYNlNQcVF4alFEeUE?oc=5"
       ]
     },
     {
       "title": "Shashi Tharoor questions ISRO's gap between announced and actual launches in Lok Sabha",
-      "score": 21.19,
+      "score": 21.66,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -121,41 +146,15 @@
       ]
     },
     {
-      "title": "Jio Financial falls 3.5% after Jio Payments Bank cybersecurity incident",
-      "score": 19.77,
+      "title": "ISRO Plans 14 Launches In 2027, Private Participation Not Eroding Its Capabilities, Lok Sabha told",
+      "score": 18.55,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQanI2YklUTFJ1TDJGY0ZwMnNRTW1UaVVoMEJJUzFDckhRLTVRWHNQU0lObllYNWhlU2xfM3kwNmRlRF9nR3h0VE9qa2c1ckNxaUtGZktkUDlyVEJwczBkRllEQ3RNVFJrSW1IdlFueWtkcWdNWlFNcnRqRlN6QkpaVjViMUJHbUhmTU42YV9JcW84RnpwLXpkNHF1MnY5bWEzNGQ4UkRwR2VpQ3N2MDdfc21BMGx1WjQwdXYyelFtVHNJSFJOM05YaFVqT2FpdDBnRmM00gHYAUFVX3lxTE5xYmh5cnFqN3czX19abnZZR0dYeVVTX29EdDZmNmJDeTgyNGJZaUg4RmVjd2xTMDVjalN5S3dzbU9laWxraExaTE9aRUxzcjFrN1BmQU52Mk5uR0laVTVQYlJGR2xBWXFYdVc0cC1yblhDUXI3YlZiRTJCcVVZellqNFRZRmJtVng4b0l0NlVkWkljd3hOX1RyTVRFSHJZYkQyLTZRZGI3cVlEdlN0S3JrVlRGSnBsTDFSRllrWHRUd1JYTXhmQmNHY0JqX0NkMjlGTVVTVjJRaw?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxORklFaWNnQ1JDWVR5aXZPQXVxZmtzaTRRNkdSTFNVc21wTFo2VTFCOHBKbUp2SVdlQ2xXY3VmR0pZRV9VdkhTbUthNm1qTm92UFpzRVNKNUhMM0ZQbktNdk9sdGR6cE5sMWVxX1B6c2FoMjI1VEIzU2NxU0Nia0QtNGN2cE9Ibm9VTkVaRE5Qcjg?oc=5"
-      ]
-    },
-    {
-      "title": "Andrew Garfield invites OpenAI employees for a special screening of 'Artificial'",
-      "score": 19.66,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT3VsNFZzV3lzZmJfc09wUU5CUUxybUY1Umd0OWRJaThpZGNYT00xamljNldHcU1oR0FfNnZNRlA4X3FsSmVTVzNuZUpPM0kxTmtSWmFpU3JEYUV3YW9aelRMY0lKdzlSRFBzemNvMTFRTDFMdlRRNzd6SVluVXNZNThaU2VPMUN5VWNjWkRQb2lIN1pLN21hUVV0RUUwVDFqVV9uWFVPSXF2X2UtQ0xwZXNuT0xISUdNcUcxQTI4WG51WWk5b3cwQWIycXlGLWsxVzhVUW52dG5NTk5XTFpkRkczVng1WkHSAewBQVVfeXFMUEpvT3VTbGV3andTelZCRzU1RWpkTlhiZGRMV2E5RFJlODNiUHlqbVYtVmVFekpIX1FycDdyRkpEMldnM3pZYmVkSlQ2WG5vVnUzM18wQlNkUGR0SlF6c0ljTmxBZm52NFh3MktkZ25ScFlBd2s0XzNUU09oMi03Y0ppaGtwcWJEU0djenZxRE1OZW9EdjlBRXZ1MmRMcGJxYnV6TkFPbll5Q3ZTOGNOaHZuOFlPNnVkVWNMM3dJNllhSEpKS0RPU0k2Q0U2Z3FfTXkwUDVfTUJOV0pBRWNMUDNfY0o3MUd1TTV5Mno?oc=5",
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR3hMWk1iUmgtVmQ5ellXQ3psZk83WDUzUHFnMWtKLUtJV2taUkNxT05QZjg3aW1FZ1lqZXhFNnJ5XzUxYW5wTndDRmhiUWRsbmdWelowTXZ1TTdwaGhiMTJHYUYyQ0pVLTNnVTZyZzQydUhHaWVuUHk0TEJkekhCMDloaUNaR0laZjZGaS1MVUFXTjFmV0kxVC1xTFRLWnBETUQ1eGJZQjlpQ0d2b0NkRjdTTlBYSkxCbXg3WmpFSmxXS3R3LU83NHNn0gHPAUFVX3lxTFB4UnRpTG9tRXpEQWpOU0ZScGttTGw3UmlFMmFwRzFxcXhpWWVKTTJPYlJ6eE0yUmNYOHM5WDFVTG1qT1haWEY0RzhuN0JvMGZIbk4yWTFseFRJYmVTNUxmU1Mwd21LV2kxQlR6QzMycE53cjVhRUJNV3NabUtCa0hmNTY2NHhWVXhLMHNWc3JmSFRDRGdTVkRqUDVWc181S1N6RktERllDeWM0Q2JtSFMxZktHbkk1cnRRQURUOVFlcjFEVjJNbkhhQmFEUl9KOA?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdFVCSW1PdjQ1aXo5c1VSMHRVeDVVMFlTcnVsamVTOXhma0JDLW9KeHBUN2dtSFhYaWdKd1JPUXh5RElraVhvcm55YW54Z2hZeVNSRE0zNVE4Sy1qdEZ5ZW10SG4yb3ZpT2NLYzVFRTNjdURNOEc0SklVc29RZ0hicFJmX2dCRUtNdnhfelA3V3QxN2R4MHI3M29HMDI2dExyVmZDanROcWJGSXJNYVVtdVBvbUowRUZxcmx2ZjVjeGHSAcYBQVVfeXFMTzNzSkZ0WVdDdEV3QTREU3dDY25mamdYZkVhN1E4QURKRmtqdUhCMHYxTWVaekhmdVJlWi1IaVNFdzJUYjBTZGpaay1jNWFRbG8zUWU0cHpJVTRfMEpKTDl1dklrVXRNbEpsSEVXbUxDdkNXTFZIck1kV0dYcjNGYkI0R3FDT3BZRWkzeHoyak92MllEdVJzaGJDNndaU3RxX2VaUWNibzFkbzZpeHRudmJmTGxIdVNPLV9LWDE3eEhneDcxT05B?oc=5"
-      ]
-    },
-    {
-      "title": "Embedded Polar Nanoregions by Targeted Pinning Gradient Engineering for Hysteresis-Suppressed Electrobending",
-      "score": 19.77,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNfOElmZWlyUTFtWk5pNjBZZ1ctUFRBUkRGS254bEF5ZTZ0MkFCZXo5SUpCLTMwZ3lubC0xMS1NOEdGMzlhcFk4b2dLWVZldkhiNkt4SHlDWmM4Mk9veEZTWEJKNVdqT0VGNHRkUzZ1Zl9EMlQteGtPNi1rWEJGMnlqbzRQYmMwZm1QS29TRXRYUGpTU1RfdDF4UmFIR3FCeFhMbXZlZC1fa0Y0d3g5X0J0c0c5czh1enc?oc=5",
-        "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNfOElmZWlyUTFtWk5pNjBZZ1ctUFRBUkRGS254bEF5ZTZ0MkFCZXo5SUpCLTMwZ3lubC0xMS1NOEdGMzlhcFk4b2dLWVZldkhiNkt4SHlDWmM4Mk9veEZTWEJKNVdqT0VGNHRkUzZ1Zl9EMlQteGtPNi1rWEJGMnlqbzRQYmMwZm1QS29TRXRYUGpTU1RfdDF4UmFIR3FCeFhMbXZlZC1fa0Y0d3g5X0J0c0c5czh1enc?oc=5",
-        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaFJOSU5RSkhGcUk1TjNKV3cwT0ZESTFkMGhiTjg2MnlUckZ0SHliUGpoT2FJM1d4cUJYNFVIb3ppTkFNUWZmR0pvZU9YRDV5bXowWHJuak9Nc2wwd2F5YjNRLVE1bmxpckZXcGFSTlFxb0tpa1RfYi1FTnpfRTJkMF91V010LWtITVdPYTFpbm94bnZWY0gxcjFRQkwyaUlPT3d1VXdtUDVJbXhuWlpIdE5GTnVFRDFwRE9paUR3SXlkYkk2TUQxbjNSN3dBc3pyeG5SbXpXN25mWlYwNVdvaXo1Y3dmODhTclJFNjMzQmNqMW5Pall5Zg?oc=5"
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR255MHpsVlJyLTlDTGtGWGRZS3VTS3dRT0VJOHUtV2Z4WUh6U2l4OVhhcEwzYlFyaThvMGNidUs0cC1HdmpZbkY5U3BKa3YyZXlGUG9Za205TnFOQTVXS1pQSWJvLXBIRTdwYUhTRi1NS1EyYUUtbVV1cGExTDFBZzB2aFB6ZWdBTGRsVndldWRhUjJ3aFRnam54VlpJSG9HRndNNk1LaEhFdFdzLURBN1M3bFlkaVYzMjlFUHp30gHDAUFVX3lxTFBNZDM0OW9rNUltdmFDUS16UmFId3NBWjRJcFJQeG11d1VlbXk5M1FSMkxXYno1bzh1VlpVUXEwa0lwaWFoZzFiRkFuLXRZVFJvcG4xOVhaV1RjTzNkNndrRmExbGpGMUVwQVVqWVhla1RGYXQ1aGhJTzNKd3A3UkljM2J2bndhNElCR2hyVWNXZExibTR5MkVGckExUkVBSGpCSWRiNUYzQl82dlVsUFMtd0Z4SUIxV09Dd2hnYW5NYW1BVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ob21ZUmpRTnFFMmRoSTZhX2JsOXE3MnV1N1MwbUJXS3dfV3hGMzR5S2RndjQyRVFNUWVFcDZUOFpxZWx6d1c5eG1EQktQT0FCMmgzVE1DcjdTUHRIblpUbnhDV28?oc=5"
       ]
     }
   ]
