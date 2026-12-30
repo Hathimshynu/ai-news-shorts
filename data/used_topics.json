@@ -1,25 +1,5 @@
 [
   {
-    "title": "“A Darwinian moment”: Palo Alto CEO says India's IT workers must adapt to survive AI disruption",
-    "category": "Future of Technology",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "Google launches Gemini-powered ad solutions for Indian businesses",
-    "category": "Trending Technology",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "category": "Build With AI",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-    "category": "AI Tools You Should Know",
-    "date": "2026-11-29"
-  },
-  {
     "title": "OpenAI challenges India copyright law over AI training on foreign servers",
     "category": "Breaking AI News",
     "date": "2026-11-30"
@@ -563,5 +543,10 @@
     "title": "The latest AI news we announced in December 2026",
     "category": "New AI Models",
     "date": "2026-12-29"
+  },
+  {
+    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+    "category": "Breaking AI News",
+    "date": "2026-12-30"
   }
 ]
