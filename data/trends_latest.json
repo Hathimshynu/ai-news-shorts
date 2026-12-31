@@ -1,79 +1,24 @@
 {
-  "job_id": "2027-01-01-morning-0026",
-  "chosen": "NPCI extends UPI market share cap deadline for third time to December 2027",
-  "reason": "NPCI's decision to defer the 30% UPI market share cap to 2027 is a massive development for India's digital payments landscape, directly impacting daily PhonePe and Google Pay users.",
+  "job_id": "2027-01-01-morning-0138",
+  "chosen": "Claude Sift Beacon Evidence",
+  "reason": "It highlights an official update and new capabilities within Anthropic's Claude AI, keeping viewers informed on useful features from major AI models.",
   "candidates": [
     {
-      "title": "NPCI extends UPI market share cap deadline for third time to December 2027",
-      "score": 25.88,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOXEwMW1xZGZ1WDBzZ2NqNERIcmhwWGdPZ3hSbnI3Y3lobHZqVnYtU0hJamZ1Tk9LVUdnVlFVaGtRUWk2WXk1cGtrRVF5djB2bUN6amZVdFZoY0pJRG8yaFdRTkxuME90UkJVU3J4N3FPNk9nSXRZZUx4MkFndWpzWHVOOWNBVE80WDRCQU9VRXY3M0l6NC12aHBmZ1pmM2k4cklJczVTY01Qb2pQd2dKLWNaTTJBTjllcGxpNE9MRmNoODFFYUJKOF9hUWJjelFBWXExLWxmd2TSAd4BQVVfeXFMTnJQUmFneF9lVjFrU3ZnZ3dCeGF4RzlIcFYySUJ3YTlfWEN1NmU3STNHcWZxdHZZMUV1RExwN1RaRUhwOUprTGdkNFNzVjRIYlV0cEZBWEJYX2pjUUxadHRZNUloMWtITTlGQkpJVm44dFN3Q1FJXzZKTW5IVXlkeWdWbGluVmdQc0FIODctN2Z3am1VYXdQTzVvZWYyOVBVdFlheE84eTQzN0lSU3ByeVBKMjByY1FJU2Ixd1lYU0UwMFVoWElpbjlua0VWN29PRWdUanJOVFdTd0Y5eHNn?oc=5",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZkVfRDdUWXRNYk01ejA1RF8wc21fMTF5S0J3UHBLa0lWR0lKRG14eHVuLVlPOVNsR25MQWxvY1NOTGtXZ3BjdDVFdkhGaEgxMFljRGItdzhmNl82Rmp0anlRN1ctYy1OaVc1QmZqSEZaM1F5bC1XaXJhRVEwVUNuY0RFOFFFQlZfNXNmaVpoRE0tbVV4ajdMd2dBVVlOY3F6WjFHYkZZVGl0Zm50a1UweUoydkp4WTRHV05GbUlacHdaYnhOU3BUMGFkRXBzV21r0gHWAUFVX3lxTE1Tbms5UGtUM1JEWnRObVRFUmkxdjVxN1V3eTVvVFJjNElUdndqMmVZN3dmallEZEx0aTRBeUgwbXp6NU5JLWVRU0p0aHUtTW9ZY3k2YkZXOUpTektPNXZzR0hQd0FGSGdmNTRVbmpiUzcwQWNJTTF2X0RLdmpEMTdMa1hWWjlNcEkwWTlYWTlmSWwzWGluN25JNHZFeGNWUGQwUUdtSWNqbmlUcDd5MnlYU2UyQ1NKYnlpZU8zTE1LdmtRVHVINm14bGswQ1VNaFJnY0lOamc?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3I2MTBQM3NPcnlzRGZ5djZ3ckN6TTd1VV96MjRUc2ktbHVoV3IyM2RtTHRpQnZQemFyYWttMTg5YXc5OGlhY0NCV1J6bU1oNUJwZ3Uya1dpcWVWQ2lpM2EtT05JSGtpaUE3SHNydzNaMkJzbkxFelRTODI2WUF6OFc5b3BzZlJXM1N4bmV0NEp0Ul82LURoWXBkQW1WZHYyZHA3adIBqgFBVV95cUxNX3NkQUFmemdzdmtreVEtV002U3FVSXQxcHpOVTlVTksxRmsyekkxYUgzSWlVN0Vqb0NBTU1CaXgwYXVjQ1lQT1o1MzE3SnN5QW9OUHhOazlGbXRJeGNTTkVvWUg1cHJpV2JYM1pUaFNLX0FpOUtQNUloelBWOGhfN05ITk5JWUNXLVAtS0xVLXl5NExGRUE1eFVScUJKUDU5VGhYZklZYVpFdw?oc=5"
-      ]
-    },
-    {
-      "title": "Your UPI payments are changing from January 1, no SMS alerts for these transactions",
-      "score": 22.32,
+      "title": "Claude Sift Beacon Evidence",
+      "score": 24.06,
       "kinds": [
         "backlog",
-        "news"
+        "community"
       ],
-      "primary": false,
+      "primary": true,
       "links": [
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV1ROWWctMk9QckdoWlZ1RFFsTTlPenhBbzVLdFdIWXFXMWlFdUNSN1ZoQ0tfekRVbmxpdkpld29oYmlmS291VHNBYnpacmthR1VsX1Rrb2F2WDVBYVFScC1nVk9HR3hUSXBWbHpyUE9NX0drbVRhZlRlV05jWEFmb2J4eFN1ZUpzVjVRXzhtUHlsVDZLLTk0cDJaRVhIaEFWTzVULUUtOUlMdVlIbURKdTdWZ0F4V3MyUi1YWHZxajJUd3c0ZnFNamgtcGg4WUJjZXpoVGFmUU9QVHktRkJ1ei0xT3Y0SHVf0gHoAUFVX3lxTFBXVE5ZZy0yT1ByR2haVnVEUWxNOU96eEFvNUt0V0hZcVcxaUV1Q1I3VmhDS196RFVubGl2SmV3b2hiaWZLb3VUc0Fielpya2FHVWxfVGtvYXZYNUFhUVJwLWdWT0dHeFRJcFZsenJQT01fR2ttVGFmVGVXTmNYQWZvYnh4U3VlSnNWNVFfOG1QeWxUNkstOTRwMlpFWEhoQVZPNVQtRS05SUx1WUhtREp1N1ZnQXhXczJSLVhYdnFqMlR3dzRmcU1qaC1waDhZQmNlemhUYWZRT1BUeS1GQnV6LTFPdjRIdV8?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcW8zT1IyRW1CVEVXX1pYSFFGZVM1UWl2TGlzVnBuRGZyZjRCb1Fsd0pkNkFBX2g3eWhhVVFnaHZGWW9kczY4V01uV2hPa1BhdXN1ZkttVHNvSWJacFp1MC16YzdHblZiOEZmRXc1WFVEdkdtUXQ3MGFqUnZucUNydmlkUm4xbFoxVjUtVlNhVkFZTjBQWHoyZVRMQjBjcXl3dG5la1Nn0gGrAUFVX3lxTE9tV21MN0N3SkNGcVBqaVBVQ0tWLUZWZlROd3VzakNfbTRpdTJ0MGxfNEQyVGl5SmVSX3JHOFlLcnBSN05Ud0VCYTNGbV9fSERhM0NldS10OTFiVERuLU8xZ1BmVWhhZWFxTDMzS0hyY0F3MU9Lazc3b29xRTJTOVZsa1dRSFQ4X2ZXYXo2RzdVM01jZXJrRjVOQnNVdnlvdldkNmo4NFRoRGdabw?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTd5aWszUElwcUNKODVTNUx0dnJKd0NtVUgtWGsyaEFpMU5sQ1U5Yy1uMldoUnN4Y1dIdXFiYjhMdFhLcEQ4MFhXZjd3SVN3SFlVd2RZdVdJcTVjSTRwRjlubXh5eThreGNiZ0M1RWJPZFAxQlNuRExOMGZ6YzM3ZktPbzhkWjZweHg5R3h4UkxVel9hVGVhVURUclFBSGtKbElidGpBSkk?oc=5"
-      ]
-    },
-    {
-      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-      "score": 29.32,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMEVOT3dqdHJJUndLNWVyRVV4NGg4M205MHI2Y2hpR2dCdGtrUE1QRzlNWWJvSElUN3huR19LMmFFdDliUkk3RjVMVXFBNFZkQm9uMWE4MnFLM0oxMFpzYjAtNUNyRzgydlA4UTdrak4tUUUxWVlqVWxXYjR4aXdlNVdSLUdCSTVNRzJRa1psWnA3bjRoM1U0WUs0RTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeU5obHZBMm1uMFNhb2xnRXZSV1ZlOHlKV1ZpenJ4TzhiNUEweFc1LU5FZHQyekgzWkdMemp0RTB2aXJiMHJvUlFqU3NYLWU5dU5kSVhmOWRONTNGYkN1UnNFZ3JfU0wtS3F3dW53Y3UxR1ZscS1uNmQ0MVU1d0RCTnFXbmZrUkJtclc0eERCWDdsTTJYZFF4UzctOEltbjA1VHd4WDFDY0JWLUh2eEdrVE1EV1F6QmZlX3lnTw?oc=5"
-      ]
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "score": 19.89,
-      "kinds": [
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5"
-      ]
-    },
-    {
-      "title": "AI in Your Pocket: 5 Ways Artificial Intelligence Is Changing Everyday Life in India",
-      "score": 20.35,
-      "kinds": [
-        "backlog",
-        "news"
-      ],
-      "primary": false,
-      "links": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc3lhUTgySEpWZHFpekh4eHBEMWY3dEVNTFBPWjRaZXM0NG9YVVRjd3lXcmh4eVN6UmtiR3Bid2p6U1ZRcVNnTUhwanV3cUZ3QjNLbi04UFhfVnJNRHhNUDhNN0ROcVRncldneEVqRmdRU01yM3lDblBCbGpXUUlPV0dhSldKU0Z4NWNFOVJwYXdXRlh3X19DOTFxblBqSkxHdUNQR2g3Ylk4Qy02bUlGNkM1VG9obVJfMWlqZlE1VkthRWJGWnlKbw?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wbHM2b2ZqeDNCZlFQNkNibGl3S0ZsNGphQmNOR3p1aUhRZENrSDVmM1prT09BaXo5NkNlYU5VYldzV0k3ZG0zenVxTW05ZjBxOHJCQzMxNFR2bmdRWk9fX3YyRjZwdDFKNXNJR3dvdjJYbUlmLVVtSzhXWWFkVHfSAYMBQVVfeXFMT1AxeHVKWGtKMzBiYVJTSkR4QURLZ2lCc1N5VWRIYWdBQTJHVTB2R1F0QVc2RkVzMUJEdWJheXF5ZFl1NmNTeXU2TGxDRjJJazh3eWk0UTVYcGVmeTZKQ055REtaazV2ZjJTRWRzd0JXM1dvSFc1V203c1VLcDdVSVJNMkE?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wbHM2b2ZqeDNCZlFQNkNibGl3S0ZsNGphQmNOR3p1aUhRZENrSDVmM1prT09BaXo5NkNlYU5VYldzV0k3ZG0zenVxTW05ZjBxOHJCQzMxNFR2bmdRWk9fX3YyRjZwdDFKNXNJR3dvdjJYbUlmLVVtSzhXWWFkVHfSAYMBQVVfeXFMT1AxeHVKWGtKMzBiYVJTSkR4QURLZ2lCc1N5VWRIYWdBQTJHVTB2R1F0QVc2RkVzMUJEdWJheXF5ZFl1NmNTeXU2TGxDRjJJazh3eWk0UTVYcGVmeTZKQ055REtaazV2ZjJTRWRzd0JXM1dvSFc1V203c1VLcDdVSVJNMkE?oc=5"
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
       ]
     },
     {
       "title": "Incharz enables app-free EV charging with UPI payments across its stations",
-      "score": 20.8,
+      "score": 20.5,
       "kinds": [
         "backlog",
         "news"
@@ -86,33 +31,77 @@
       ]
     },
     {
-      "title": "PhonePe, Google Pay get more time as NPCI defers 30% cap on UPI market share to Dec 2027",
-      "score": 19.77,
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "score": 21.59,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZEZPczJFWTdQRzQtM2hjQ0I0T2VoY3Fkbk9lUUtuQUJ0RmRsYmxqNWdCanhDWnRka0d3WGN2OFhKd2lrNmpXd0QtNzJZV0RUeDV4algxaUFWdm5lTnZxU2xLaHdtZTh6OVNUOEl3S2xqN1ozbDQ0ZWVyMWN3eXVUdTVZR0xGNllGTUN1VmxxUkxobFRNd21udUJPV1hXSGQ2ellTLUxhWDBTZnVvRDFPbXNYVjZDQ2RHcmdOa2ExaTZuUEI3NEJDM1d4TFpWX19yNlNlbnJR0gHcAUFVX3lxTE9PaVZLX2F0aDhnR1BvY3hrSGdCdGJkZFdMRms4YVZhR29wc2g4V2dJZ0hDcUJRcDNzMmdqb3FITXZHUjdkT29OVmM5Tlg2Q3gyU3dHNlhtT21UNXduUUpJOThsQllMdHE5WFF2NVRGbDZTd2xXNHY2MURiaXFzRDFNZlMyVDdtVHlFTkxwbDdiQVdrQjR4eXdGWk5xSkJfcThtTVZTZk1sZ3I5N1NyYjJYX3VlaW45VWl2N3FoRnhmcXAtTGdlMTNLS3JrX1pVSVNWOU1HRXhab1FwZVU?oc=5",
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdDBXNlZYMGY1VWNQTlVUekVvZk44bHRzbHFpV1p2VWdQQldHLS1HdGQtemVXaC1IWkJEaGhmNU9pTnNEaGcwTzA2ejFQSWNQTlNRMUtvYm5KUTZKOGdob1FqS3IxZlhvZnd0ZXBHMHJzaUJ5VEcySGZqUFc5eERwTEZOZnhlYVR5VnY3MFdNQ0pnT012ODNtT0NlQnc4NGhpZ2VnNl9mdWYwdjFnWGZSSlQ1dFZ6YWZON0xXUEs3Y09KRkdSX0xwZEI4ZFRxUzBVVXdDNmM3YjJPQdIB3wFBVV95cUxNaHdBMHhrUGdoVnBHellremFSUGVBcTN5bF9fNS1RRnIzXzRibjdGRDM2YUVGYXNEM2RVRXE2ektvQ2JtM3I5UnJrXzlRLVlVRWdsd0UxYkE1YWFEZ01paHBuZFoyNV85TTVRQW9jZHd5VlJxUXpQRkVqbHlwbkZ1NXhYVDN6Qkthc0JFZGNrOERUNEdOdUR3a1B3WjBVVTBtWkRxYzNjTUZPa0Rsb18zOF9BU08zU0p2MlZmeWRMX2F3WTY4QUdOYVNSX1k1YVllczdOb2liSk9ZQVlEUk5R?oc=5"
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5"
       ]
     },
     {
-      "title": "India delays UPI market-share cap, easing path for PhonePe, Google Pay",
-      "score": 19.85,
+      "title": "AI in Your Pocket: 5 Ways Artificial Intelligence Is Changing Everyday Life in India",
+      "score": 20.05,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc3lhUTgySEpWZHFpekh4eHBEMWY3dEVNTFBPWjRaZXM0NG9YVVRjd3lXcmh4eVN6UmtiR3Bid2p6U1ZRcVNnTUhwanV3cUZ3QjNLbi04UFhfVnJNRHhNUDhNN0ROcVRncldneEVqRmdRU01yM3lDblBCbGpXUUlPV0dhSldKU0Z4NWNFOVJwYXdXRlh3X19DOTFxblBqSkxHdUNQR2g3Ylk4Qy02bUlGNkM1VG9obVJfMWlqZlE1VkthRWJGWnlKbw?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wbHM2b2ZqeDNCZlFQNkNibGl3S0ZsNGphQmNOR3p1aUhRZENrSDVmM1prT09BaXo5NkNlYU5VYldzV0k3ZG0zenVxTW05ZjBxOHJCQzMxNFR2bmdRWk9fX3YyRjZwdDFKNXNJR3dvdjJYbUlmLVVtSzhXWWFkVHfSAYMBQVVfeXFMT1AxeHVKWGtKMzBiYVJTSkR4QURLZ2lCc1N5VWRIYWdBQTJHVTB2R1F0QVc2RkVzMUJEdWJheXF5ZFl1NmNTeXU2TGxDRjJJazh3eWk0UTVYcGVmeTZKQ055REtaazV2ZjJTRWRzd0JXM1dvSFc1V203c1VLcDdVSVJNMkE?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc3lhUTgySEpWZHFpekh4eHBEMWY3dEVNTFBPWjRaZXM0NG9YVVRjd3lXcmh4eVN6UmtiR3Bid2p6U1ZRcVNnTUhwanV3cUZ3QjNLbi04UFhfVnJNRHhNUDhNN0ROcVRncldneEVqRmdRU01yM3lDblBCbGpXUUlPV0dhSldKU0Z4NWNFOVJwYXdXRlh3X19DOTFxblBqSkxHdUNQR2g3Ylk4Qy02bUlGNkM1VG9obVJfMWlqZlE1VkthRWJGWnlKbw?oc=5"
+      ]
+    },
+    {
+      "title": "India Could Gain As Global Investors Shift Away From US AI Stocks In 2027: Report",
+      "score": 19.88,
       "kinds": [
         "news"
       ],
       "primary": false,
       "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPenkyNlJjOV90QW52WVY1Z0RLTHA4bDZxZjFpSFZJQ1ZndDRyWWpYSFVpYUFjX21aM1BEZy1HeV9nVV94U2NjZktHRzhkbzYzQkxVZ2plZ3JFTGJQa2NVNUd1Si1ZUDlyd1NVdE1oT2xvc2ZqQ2dSdUVBWG1ySmxIazU1TFdQYzJJSnhIS2JnVHVzZmYwU2R6Yk9kRG5NQW9wVlJVeg?oc=5",
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGJ1aU5QU2ZIaVBXYnZ0R0ZsM3lSZFQ0cXJJSlJCUjB4dHJNTmU2dS1yQkpoUEE2UWN5Y2hZZjh1WVJoOTBxUENMQ1RMV1gxcXFPdEpmS3BwYmhNSkhjQm5kTXpncjlRWG5EQjkwbDlDaGlHTHhXWEF1Nk05dEtBTTRaOHRLOTZYdTdrRW5LV0M1Y0Zla185NEZLdXUzS1ZLOGEyTE1DZzBFcDVQbG12dWhoaGNHWjc3NFlob3AwYW9rSGNyTjFsUGs5MG8wb1gtUjd0ag?oc=5"
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQem94Y2JYU1pUX2duQmNaMW5mM2ZxZGNOQmx5ZjRmaEoyNnRzdWU0MVpoZThLWDRkZUtXLTl1ZVg5cFRveUhjZ0N2SlBBak9jRlVlYWJwUWFtZGw0Wl9rWFJWVks4NGZZel9GQkxXZVN3SEtKdkZNN3RjX0U1VUpyUDhXN1RHa3V0dmRJLWNuZHZhc3ZPNV9zUTdsT3dNTkZhZFFmakZZOHVGdnBiUlZPMnJRZG91M1FIUnF0YllZU2d0Zw?oc=5",
+        "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPT2tHRU0xWG1RNDRvUWNOMWNac3pWUnRua3ZMMnRUUF9UZ0phYWVsR1EtaXpvdk1wMDAxSzRNd2N0R09wVE1qU0NBeXlRanl1YWRRWGllM3l2M2g0ZC1pb2l0XzFuRm1CUmlQWWNvWUg1SWdPSmZZRFFKUlFkS0JoVERKb243YTZFS01mbG5tMlZFVGxYQlc4ck9NdmZaTWE4c29USVJjRUlLbUNiM245TEtzMGZ5SnJJbUJJQkR0VFZTM041cHVqOUhHa3FaRFo5LVV6eHdrRnl2SXNhRm0xMUhRY1BBaTFJVkxERlJWTUU4OWvSAfgBQVVfeXFMTXFzRmlNYjQ4RXVQcUJ1c3c3WWhLamt6M2dNX1JSb3VKcl9jYi1SMlZHRXZoS0JBRnZNS2RnVzFOZFN0YkVQd0dvT1N2M0RaWkV4NFRxTlJDMGJieWlrY1JnX1Y1S20xUmt4RTQ1WGNaTmNPZm9HT0VqQnUtWTZTZlFIeTVma2hNbVY2ZUtlQWhqVDlDeUZ6UXdxdmxxbV9mbXVtNzM0cng5LVpxWm9rYTF1aXhHQzdZc2o1bTJqd1JTLUVsd2tEZUlMT0NPbkdxeWpGZ3NKOF9jNEQ3MG1tRHR0QUY4V0JvU0RrQUNzR1dPY1dHcVdtclY?oc=5"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "score": 23.02,
+      "kinds": [
+        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMEVOT3dqdHJJUndLNWVyRVV4NGg4M205MHI2Y2hpR2dCdGtrUE1QRzlNWWJvSElUN3huR19LMmFFdDliUkk3RjVMVXFBNFZkQm9uMWE4MnFLM0oxMFpzYjAtNUNyRzgydlA4UTdrak4tUUUxWVlqVWxXYjR4aXdlNVdSLUdCSTVNRzJRa1psWnA3bjRoM1U0WUs0RTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeU5obHZBMm1uMFNhb2xnRXZSV1ZlOHlKV1ZpenJ4TzhiNUEweFc1LU5FZHQyekgzWkdMemp0RTB2aXJiMHJvUlFqU3NYLWU5dU5kSVhmOWRONTNGYkN1UnNFZ3JfU0wtS3F3dW53Y3UxR1ZscS1uNmQ0MVU1d0RCTnFXbmZrUkJtclc0eERCWDdsTTJYZFF4UzctOEltbjA1VHd4WDFDY0JWLUh2eEdrVE1EV1F6QmZlX3lnTw?oc=5"
+      ]
+    },
+    {
+      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "score": 19.92,
+      "kinds": [
+        "community",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVYc0NBbnZjTzQ2RHh2VktRSFVKUUx6S3hyV3hKc2xrdG1iNGl4Q0pxSjd1UVhFQWIza3VfZ19sNnRJbWY5U05leGlTWmEzYzFCRV9ESlJRaGtUY1lkRllVSUgtZTRxWFdXbnBlbjUtQ1dEaG1FaElnZVl4STMxS0V3?oc=5",
+        "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
       ]
     },
     {
       "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-      "score": 23.7,
+      "score": 25.4,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -123,20 +112,10 @@
       ]
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "score": 20.47,
-      "kinds": [
-        "community"
-      ],
-      "primary": true,
-      "links": [
-        "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-      ]
-    },
-    {
       "title": "Update Your iPhone: Data-Stealing Malware Uses Popular Brand Logos to Evade Detection",
-      "score": 19.46,
+      "score": 21.16,
       "kinds": [
+        "backlog",
         "news"
       ],
       "primary": false,
@@ -147,10 +126,22 @@
       ]
     },
     {
-      "title": "Oppo Reno 17 India Price Leaked Ahead of Launch And It Is Lesser Than You Think",
-      "score": 22.0,
+      "title": "DCB Bank detects cybersecurity incident, says no financial impact on customers",
+      "score": 19.21,
       "kinds": [
-        "backlog",
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMmEwcUR0U3J6aTZZWWI0dHRYeUJpUmo5czI1TmNnZktoZ1FpZjFiWnd0MlRMS1ZncWtpaVNIZTVJdVVjemE5MGN5U0VSa1BLU1BWcmFYblN2NTdvZUhtUkcyWV9sbFZWMTZjVzZzZUhkQkU0U1dVdnNyTkpRbGpKdXhydnJBLXFiQWRXYlljay03YTJrTWs0ZFBaNkpHSnNNZ3dCaVk2VUxBbWxSXzl1SFdSN29NWDN4ZmpZZXRqOVNWZEE3ZThlYjFxYm5Wb0k0R3hfZGZKaE1vN1d2U2JjajZaZk8tdmfSAe4BQVVfeXFMUElLMmFyYW5VcV9CaE0xZ0VMUTdfN2dQS1Z3bXVRVVF5MUFxdWRqRG9wcEUwYTdsV1c2aFdncUNmbnd4SlZQYk9zSS1icE9FSVo0bkdxV2xxdm03REloTHBFMUFzaV9YdFM0MDZERXh4dUZ2OGxhRmZ3WGJFUzVPelRTQThSVjNlUi0xYWh5bUVrdVFYZ185R1JZV2Vycjl3UE93S3RiZ2dFdE5hWDVaN19GVk1Cd0ZTYjhnQ2ZjeUh5eFFFbWJNUU5wRDVnUmNMSXNMdk1iVXJGcGNpdHdtVXhQSzRkU1hGckh6Q3JVdw?oc=5",
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQWZVdGJDVWM5UVBFeS1fc0tXbUJ4by1ZOWlWM3NjZGRyUVZQRVhuQTBhQlIxZ0hqRndBUDhWajhIeWZVRjg3dXRnQ1dlZHg0a1UydHI1TjZHeWxJZ0wtY0o4N2cyaEJaWml6V3hfQk5McmFpZ1lxbWk5eUFwWldvMzAyQ1RxUW83ZmVnS0ZDeGR0d2RHaVB4ZGE3eDB4MFNtNkRXeDNqcm02VTluSlp6blhrTWhrQUdCOVlfVHJvUmpDZnFMc3cxUjN3cC14NGRMRktZMG9NbXhqUlhjTWJ1YkgzOW83bkVleXQzWV9B0gHzAUFVX3lxTE9Hdi1oQTZvMmlKM25pVkFpNzNMcjl1OWF5MU94clVHTldvX0RTZmYzaHQ0dmktNm5nd2JHYWRXOWRvNW1rY2lnelVjdlRmMTRWZUFyMkJEazhNMG9uUHRseHBWRkQ1aU5VRmNpOVpBSzZ4bkh3SjRZMnJOLWp5VG9qNHF1NlFLbnpuQ1psM184eUhxYnhnOG5fb2UzMmxxdm9Wb3RrY01aR1lpWEpLM0I3WEtkc0ZVdGVERHhCNU5WV05JV056ZncwcGRFSmZsbkF6NkFwbGF5Y2c5WlNsaVRjR3pOcDUzUWhxT3JiRkJhMHVIOA?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTFrS0xfNnI1RklMMXVudjNsejc5ancxX1hfcFMzNnBNM0Y0aVhRVDRDdEVMcDRTNTJIaWljSzZINGdFclppRE52WXkyQkdwT1lHZkNCZU5VQlBodW9MUDFNSnU2enEydldyQTJ0aS1nOEpfd0RNNzVsaXdhRVZ5bWF5VWp5aU83ZGlYZkdrb2NiZkZ4anJVWDdqblBYTlhhYVg2Ui1NR0h4YnBTMllaMQ?oc=5"
+      ]
+    },
+    {
+      "title": "Oppo Reno 17 India Price Leaked Ahead of Launch And It Is Lesser Than You Think",
+      "score": 19.7,
+      "kinds": [
         "news"
       ],
       "primary": false,
@@ -158,6 +149,19 @@
         "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdDAta2RqNHBReWpqSkZwWEdDSk51SzVBYVRhSFVsMGs5UFpUSTYyTzg1RUE5dGh6OEc1RTczc2tMT2VrVDlDYnloQlRwU3U0d3dZV0ttQXdPaFdhaTduN3hqdHZXazZ5bERqR2VPd2JzbmI3NzZsY1VfcG5SSkNyNHhHZHZNaHkwblozZ0t6RmZXYW5La3ZxT3IyTG1HNFc5M1dzWVFwajNUdUlReW1HV1FXeWpIb01MTkJmMHgydVZ1M2Zs?oc=5",
         "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3l2a1VodkwxMzlvYksyZ2ktRkNIUUF1czlDVG5aTHBKT3k3ZmloQ2pyWEZNd2tBakIzaDFVaWpoSTJuZXM1X0lDMEhOVElPeVVTZi1GdmEzV1J0RHVfUms4VFpYejR6enF6a3lkR0tmV3kyc2JlNS1XR3ZVR0l0WkF2UzdEbm5HeDFwREdlbVR3ODBxUl9Va09fRGxCZ1pTSVlUZUhNSlVjS2JKSl91Zm5lMnYyb3BiSkR4azVxSkpEQdIBxwFBVV95cUxNVndaUVBJenUyV0xWQVI1STRPUlNwamVuNnYxSGVqUk9oQzNtMU1pRzRqb2dwLWRKX3JuZXFOSHFXOTlOM21Yc1QtZDFlemNGaTZLUWNEMHo3QnJPWmYtNW85V3V2LVpjQmtfMzR1Um9TQ215cVBLV0Jpd0d6VEpLQWI4eEpnY2NyUHV2MEh0SUFvQkVuazlWR19MV0dqbVVlLUZiX0xPa2V0MFhnQ3RXRHc2Z3NlaTRGZkdNRHp6UGZ1MHNYTmRv?oc=5",
         "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pT2RWS1pVYmV0SkJZYjZUVXhkVF9qSlg0QXVTbmYzVDJkY0YzaFAtSnllc2lfY2ZlVDhSNzBTTlhZb2VlYVQ0QWY4NkdYMEtLdGN6NWtBX0hDMXEwU1k0bjkyOHU4OWl6WHIyUm5NNNIBdEFVX3lxTE12SzFtZ1pkdk5mbGFhNzF0RUlVZldFckw1V1BEM0xJUkNvVmFGZWtWbUJPVjhTeFFjeWh0dWxaa1VSWEZoQkVWV0pBVWZvbC05Wnp5VnE2NDhwWEFhbHktRGRkNnZYbU1fcnZyZjdiUXpDcFh0?oc=5"
+      ]
+    },
+    {
+      "title": "Galaxy Buds Active, Galaxy Studio, and Galaxy Watch Ultra2 Golf Edition leak from all angles - GSMArena.com news",
+      "score": 18.97,
+      "kinds": [
+        "news"
+      ],
+      "primary": false,
+      "links": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbHdCbGpydVo1ZjZtRUtZMmQ1a0ZQYWt0U25JYU5ibXUyemZJUnQtdzFva2k1SVJVZnM2WTN4amJOMzNjUzNKd0piYXU2WEFlazZ6YmttRE1uaXpROWFUWFNhamQwVURQRll3aGhvZWlHYkxrWU9iaDJNQV9jc25Hank1azg0RHpmZFdDY1ppS0NzLUF0SnpjZEhGOUtkcThfRUtfQjhlemJ5T2tycmxSUVBGbG42RW9OOVlBWDhmVGRHcjFZaFg1cXlB0gHGAUFVX3lxTFAwMlV5U1dGLWh0eW1lemZrbkJ5eDV5RTdDc1h0c01IR21hdmFYNzJqUHppN25NbldxYUMzaUFLM0RaZFpEV2ZHNE9MdHZxQ1I5YzJNLU5FSzlNSzY0QXZWcndKeXFjbzFqT2xiS2hENG1yRS1fSVcyOGxxd3dfT1NqZ3FRNFlIZU43R1lOX0tUOFFTTEZHM25abVYtcENwTERfamtyYUFDYzNBallBMGdybU9XYWFrcDUxM3BzeGJyNlNLeThZdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbHdCbGpydVo1ZjZtRUtZMmQ1a0ZQYWt0U25JYU5ibXUyemZJUnQtdzFva2k1SVJVZnM2WTN4amJOMzNjUzNKd0piYXU2WEFlazZ6YmttRE1uaXpROWFUWFNhamQwVURQRll3aGhvZWlHYkxrWU9iaDJNQV9jc25Hank1azg0RHpmZFdDY1ppS0NzLUF0SnpjZEhGOUtkcThfRUtfQjhlemJ5T2tycmxSUVBGbG42RW9OOVlBWDhmVGRHcjFZaFg1cXlB0gHGAUFVX3lxTFAwMlV5U1dGLWh0eW1lemZrbkJ5eDV5RTdDc1h0c01IR21hdmFYNzJqUHppN25NbldxYUMzaUFLM0RaZFpEV2ZHNE9MdHZxQ1I5YzJNLU5FSzlNSzY0QXZWcndKeXFjbzFqT2xiS2hENG1yRS1fSVcyOGxxd3dfT1NqZ3FRNFlIZU43R1lOX0tUOFFTTEZHM25abVYtcENwTERfamtyYUFDYzNBallBMGdybU9XYWFrcDUxM3BzeGJyNlNLeThZdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbHdCbGpydVo1ZjZtRUtZMmQ1a0ZQYWt0U25JYU5ibXUyemZJUnQtdzFva2k1SVJVZnM2WTN4amJOMzNjUzNKd0piYXU2WEFlazZ6YmttRE1uaXpROWFUWFNhamQwVURQRll3aGhvZWlHYkxrWU9iaDJNQV9jc25Hank1azg0RHpmZFdDY1ppS0NzLUF0SnpjZEhGOUtkcThfRUtfQjhlemJ5T2tycmxSUVBGbG42RW9OOVlBWDhmVGRHcjFZaFg1cXlB0gHGAUFVX3lxTFAwMlV5U1dGLWh0eW1lemZrbkJ5eDV5RTdDc1h0c01IR21hdmFYNzJqUHppN25NbldxYUMzaUFLM0RaZFpEV2ZHNE9MdHZxQ1I5YzJNLU5FSzlNSzY0QXZWcndKeXFjbzFqT2xiS2hENG1yRS1fSVcyOGxxd3dfT1NqZ3FRNFlIZU43R1lOX0tUOFFTTEZHM25abVYtcENwTERfamtyYUFDYzNBallBMGdybU9XYWFrcDUxM3BzeGJyNlNLeThZdw?oc=5"
       ]
     }
   ]
